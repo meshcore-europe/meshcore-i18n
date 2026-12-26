@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Nikdo",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 skoků: slyšeno přímo",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Vždy",
+    "value": "1 - V každém advertu",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Jen kontakty, které povolíš",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "Do minuty se vrátila 1 odpověď a její první repeater {hop} je sousedem {name}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Všechny kontakty",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 bajty",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 hodin",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Nikdo, stejné jako 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 bajty",
@@ -13285,6 +13304,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "V každém advertu, stejné jako 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "Na každém místě v zobrazení používá víc rádií jiná nastavení, proto je mapa ukazuje. Vyber toto nastavení a uvidíš, kde se používá.",
     "_ai": true,
@@ -22384,6 +22408,11 @@
     "value": "Jen kanály, ke kterým máme klíč. Každá zpráva se počítá jednou.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Telemetrii mohou dostat jen kontakty uložené v rádiu. Když je „Ruční přidávání kontaktů“ vypnuté, rádio přidává uzly, které slyší, jako kontakty. Kontakt, který nedostane „Základní“, nedostane ani „Poloha“ a „Prostředí“.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Jen pro repeatery, které jsou zároveň observer. Jeho vlastní počítadlo zahrnuje i jeho vlastní adverty. Počítají se jen hodiny, ve kterých se sám hlásil. Uchováváme 30 dní.",

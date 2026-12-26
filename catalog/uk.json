@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Ніхто",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 hop: почуто напряму",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Завжди",
+    "value": "1 - У кожному анонсі",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Лише контакти, яким ти дозволиш",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "1 відповідь повернулася протягом хвилини, і її перший ретранслятор {hop} є сусідом {name}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Усі контакти",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 байти",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 години",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Ніхто, як 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 байти",
@@ -13285,6 +13304,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "У кожному анонсі, як 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "У кожній точці в полі зору більше радіо використовують інші налаштування, тому карта показує їх. Вибери це налаштування, щоб побачити, де його використовують.",
     "_ai": true,
@@ -22384,6 +22408,11 @@
     "value": "Лише канали, ключ яких ми маємо. Кожне повідомлення рахується один раз.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Телеметрію можуть отримувати лише контакти, збережені в радіо. Коли «Додавати контакти вручну» вимкнено, радіо додає почуті вузли як контакти. Контакт, який не отримує «Базова», не отримує також «Розташування» і «Середовище».",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Лише для ретрансляторів, які також є спостерігачами. Його власний лічильник включає його власні анонси. Рахуються лише години, коли він сам звітував. Зберігаємо 30 днів.",

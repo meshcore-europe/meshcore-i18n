@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Ei kukaan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 hyppyä: kuultu suoraan",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Aina",
+    "value": "1 - Jokaisessa ilmoituksessa",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Vain sallimasi yhteystiedot",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "1 vastaus tuli takaisin minuutin sisällä, ja sen ensimmäinen toistin {hop} on solmun {name} naapuri.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Kaikki yhteystiedot",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 tavua",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 tuntia",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Ei kukaan, sama kuin 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 tavua",
@@ -13285,6 +13304,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "Jokaisessa ilmoituksessa, sama kuin 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "Jokaisessa näkymän kohdassa useampi radio käyttää muita asetuksia, joten kartta näyttää ne. Valitse tämä asetus nähdäksesi, missä sitä käytetään.",
     "_ai": true,
@@ -22384,6 +22408,11 @@
     "value": "Vain kanavat, joiden avain meillä on. Jokainen viesti lasketaan kerran.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Vain radiossa olevat yhteystiedot voivat saada telemetriaa. Kun ”Lisää yhteystiedot käsin” on pois päältä, radio lisää kuulemansa solmut yhteystiedoiksi. Yhteystieto, joka ei saa kohtaa ”Perus”, ei saa myöskään kohtia ”Sijainti” ja ”Ympäristö”.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Vain toistimille, jotka ovat myös tarkkailijoita. Sen oma laskuri sisältää sen omat ilmoitukset. Vain tunnit, joina se ilmoitti itsestään, lasketaan. Säilytetään 30 päivää.",

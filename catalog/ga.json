@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "0 - Nobody": {
+    "value": "0 - Gan duine ar bith",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 léim: cloiste go díreach",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
   "1 - In every advert": {
-    "value": "1 - I gcónaí",
+    "value": "1 - I ngach fógra",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Teagmhálaithe a cheadaíonn tú amháin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "Tháinig 1 fhreagra ar ais laistigh de nóiméad, agus is comharsa de {name} a chéad athsheoltóir {hop}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "2 - All contacts": {
+    "value": "2 - Gach teagmhálaí",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 bheart",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 uair",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Gan duine ar bith, mar an gcéanna le 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 bheart",
@@ -13280,6 +13299,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "I ngach fógra, mar an gcéanna le 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "I ngach spota san amharc, úsáideann níos mó raidiónna socruithe eile, mar sin taispeánann an léarscáil iadsan. Roghnaigh an socrú seo chun a fheiceáil cá n-úsáidtear é.",
     "_ai": true,
@@ -22379,6 +22403,11 @@
     "value": "Cainéil a bhfuil an eochair againn dóibh amháin. Áirítear gach teachtaireacht uair amháin.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Ní féidir ach le teagmhálaithe atá ar an raidió teiliméadracht a fháil. Nuair atá “Cuir teagmhálaithe leis de láimh” múchta, cuireann an raidió na nóid a chloiseann sé leis mar theagmhálaithe. Teagmhálaí nach bhfaigheann Bunúsach, ní fhaigheann sé Suíomh ná Timpeallacht ach oiread.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "D'athsheoltóirí atá ina mbreathnóir freisin amháin. Cuimsíonn a áiritheoir féin a fhógraí féin. Ní áirítear ach uaireanta inar thuairiscigh sé é féin. Coinnítear 30 lá iad.",

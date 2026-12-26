@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Neviens",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 lēcienu: dzirdēts tieši",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Vienmēr",
+    "value": "1 - Katrā advert",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Tikai kontakti, kuriem atļauj",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "1 atbilde atnāca minūtes laikā, un tās pirmais retranslators {hop} ir {name} kaimiņš.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Visi kontakti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 baiti",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 stundas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Neviens, tas pats, kas 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 baiti",
@@ -13285,6 +13304,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "Katrā advert, tas pats, kas 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "Katrā skata punktā vairāk radio izmanto citus iestatījumus, tāpēc karte rāda tos. Izvēlies šo iestatījumu, lai redzētu, kur to izmanto.",
     "_ai": true,
@@ -22384,6 +22408,11 @@
     "value": "Tikai kanāli, kuru atslēga mums ir. Katra ziņa tiek skaitīta vienreiz.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Telemetriju var saņemt tikai radio esošie kontakti. Ja „Pievienot kontaktus manuāli” ir izslēgts, radio dzirdētos mezglus pievieno kā kontaktus. Kontakts, kas nesaņem „Pamata”, nesaņem arī „Atrašanās vieta” un „Vide”.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Tikai retranslatoriem, kas ir arī novērotāji. Tā skaitītājā ir arī paša adverti. Skaitās tikai stundas, kurās tas pats ziņoja. Glabājam 30 dienas.",
