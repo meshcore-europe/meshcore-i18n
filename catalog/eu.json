@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "0 - Nobody": {
+    "value": "0 - Inor ez",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 jauzi: zuzenean entzuna",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
   "1 - In every advert": {
-    "value": "1 - Beti",
+    "value": "1 - Iragarki guztietan",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Baimentzen dituzun kontaktuak soilik",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "Erantzun 1 itzuli zen minutu baten barruan, eta bere lehen errepikagailua, {hop}, {name}-ren auzokidea da.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "2 - All contacts": {
+    "value": "2 - Kontaktu guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 byte",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 ordu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Inor ez, 0 bezala",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 byte",
@@ -13280,6 +13299,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "Iragarki guztietan, 1 bezala",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "Ikusgai dagoen gune guztietan irrati gehiagok beste ezarpen batzuk erabiltzen dituzte, beraz mapak horiek erakusten ditu. Aukeratu ezarpen hau non erabiltzen den ikusteko.",
     "_ai": true,
@@ -22379,6 +22403,11 @@
     "value": "Gakoa dugun kanalak bakarrik. Mezu bakoitza behin zenbatzen da.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Irratian dauden kontaktuek soilik jaso dezakete telemetria. «Gehitu kontaktuak eskuz» desaktibatuta badago, irratiak entzuten dituen nodoak kontaktu gisa gehitzen ditu. «Oinarrizkoa» jasotzen ez duen kontaktuak ez du «Kokapena» edo «Ingurunea» ere jasotzen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Behatzaile ere badiren errepikagailuentzat bakarrik. Bere kontagailuak bere iragarkiak ere barne hartzen ditu. Bere burua eman zuen orduak bakarrik kontatzen dira. 30 egunez gordetzen da.",

@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Nessuno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 hop: sentito direttamente",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Sempre",
+    "value": "1 - In ogni annuncio",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Solo i contatti che autorizzi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "1 risposta è tornata entro un minuto, e il suo primo ripetitore {hop} è un vicino di {name}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Tutti i contatti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 byte",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 ore",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Nessuno, come 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 byte",
@@ -13281,6 +13300,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "In ogni annuncio, come 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "In ogni punto della vista, più radio usano altre impostazioni, quindi la mappa mostra quelle. Scegli questa impostazione per vedere dove si usa.",
     "_ai": true,
@@ -22380,6 +22404,11 @@
     "value": "Solo i canali di cui abbiamo la chiave. Ogni messaggio conta una volta.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Solo i contatti presenti sulla radio possono ricevere la telemetria. Con «Aggiungi contatti manualmente» disattivato, la radio aggiunge come contatti i nodi che sente. Un contatto che non riceve Base non riceve nemmeno Posizione o Ambiente.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Solo per i ripetitori che sono anche observer. Il suo contatore include i suoi annunci. Contano solo le ore in cui ha comunicato i propri dati. Conservato 30 giorni.",

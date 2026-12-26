@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Ingen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 hopp: hörd direkt",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Alltid",
+    "value": "1 - I varje advert",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Bara kontakter du tillåter",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "1 svar kom tillbaka inom en minut, och dess första repeater {hop} är granne till {name}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Alla kontakter",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 byte",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 timmar",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Ingen, samma som 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 byte",
@@ -13285,6 +13304,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "I varje advert, samma som 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "På varje plats i vyn använder fler radioapparater andra inställningar, så kartan visar dem. Välj den här inställningen för att se var den används.",
     "_ai": true,
@@ -22384,6 +22408,11 @@
     "value": "Bara kanaler vi har nyckeln till. Varje meddelande räknas en gång.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Bara kontakter i radion kan få telemetri. När ”Lägg till kontakter manuellt” är av lägger radion till noder den hör som kontakter. En kontakt som inte får Bas får inte heller Plats eller Miljö.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Bara för repeaters som också är observer. Dess egen räknare inkluderar dess egna adverts. Bara timmar då den själv rapporterade räknas. Sparas i 30 dagar.",

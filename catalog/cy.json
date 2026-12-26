@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "0 - Nobody": {
+    "value": "0 - Neb",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 naid: wedi'i glywed yn uniongyrchol",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
   "1 - In every advert": {
-    "value": "1 - Bob amser",
+    "value": "1 - Ym mhob advert",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Dim ond cysylltiadau rwyt ti'n eu caniatáu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "Daeth 1 ateb yn ôl o fewn munud, ac mae ei ailadroddydd cyntaf {hop} yn gymydog i {name}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "2 - All contacts": {
+    "value": "2 - Pob cysylltiad",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 beit",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 awr",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Neb, yr un fath â 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 beit",
@@ -13280,6 +13299,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "Ym mhob advert, yr un fath ag 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "Ym mhob man yn y golwg, mae mwy o radios yn defnyddio gosodiadau eraill, felly mae'r map yn dangos y rheini. Dewis y gosodiad hwn i weld lle mae'n cael ei ddefnyddio.",
     "_ai": true,
@@ -22379,6 +22403,11 @@
     "value": "Dim ond sianeli y mae gennym eu hallwedd. Mae pob neges yn cyfrif unwaith.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Dim ond cysylltiadau ar y radio sy'n gallu cael telemetreg. Pan fydd “Ychwanegu Cysylltiadau â Llaw” wedi'i ddiffodd, mae'r radio'n ychwanegu'r nodau mae'n eu clywed fel cysylltiadau. Nid yw cyswllt sydd heb gael Sylfaenol yn cael Lleoliad nac Amgylchedd chwaith.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Dim ond ar gyfer ailadroddyddion sydd hefyd yn arsylwr. Mae ei gownter ei hun yn cynnwys ei adverts ei hun. Dim ond oriau pan adroddodd ei hun sy'n cyfrif. Yn cael ei gadw 30 diwrnod.",

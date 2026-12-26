@@ -219,16 +219,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "0 - Nobody": {
+    "value": "0 - Nitko",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "0 hops: heard directly": {
     "value": "0 skokova: čuto izravno",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
   "1 - In every advert": {
-    "value": "1 - Uvijek",
+    "value": "1 - U svakom advertu",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "28920abd"
+    "_seeded": "2026-12-27"
+  },
+  "1 - Only contacts you allow": {
+    "value": "1 - Samo kontakti kojima dopustiš",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 answer came back within a minute, and its first repeater {hop} is a neighbour of {name}.": {
     "value": "1 odgovor vratio se unutar minute, a njegov prvi repetitor {hop} susjed je od {name}.",
@@ -690,6 +699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "2 - All contacts": {
+    "value": "2 - Svi kontakti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "2 bytes": {
     "value": "2 bajta",
     "_ai": true,
@@ -734,6 +748,11 @@
     "value": "24 sata",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "3 - Nobody, same as 0": {
+    "value": "3 - Nitko, isto kao 0",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "3 bytes": {
     "value": "3 bajta",
@@ -13285,6 +13304,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "In every advert, same as 1": {
+    "value": "U svakom advertu, isto kao 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "In every spot in view, more radios use other settings, so the map shows those. Pick this setting to see where it is used.": {
     "value": "Na svakom mjestu u prikazu više radija koristi druge postavke, pa ih karta prikazuje. Odaberi ovu postavku da vidiš gdje se koristi.",
     "_ai": true,
@@ -22384,6 +22408,11 @@
     "value": "Samo kanali čiji ključ imamo. Svaka poruka broji se jednom.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only contacts on the radio can get telemetry. With Manual Add Contacts off, the radio adds nodes it hears as contacts. A contact that does not get Base gets no Location or Environment either.": {
+    "value": "Telemetriju mogu dobiti samo kontakti na radiju. Kad je „Ručno dodavanje kontakata” isključeno, radio dodaje čvorove koje čuje kao kontakte. Kontakt koji ne dobiva „Osnovno” ne dobiva ni „Lokacija” ni „Okolina”.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Samo za repetitore koji su ujedno observer. Njegov vlastiti brojač uključuje i njegove adverte. Broje se samo sati u kojima se sam javio. Čuva se 30 dana.",
