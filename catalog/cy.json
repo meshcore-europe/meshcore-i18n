@@ -9459,15 +9459,17 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you turn on a sharing feature (the MQTT feeder asks separately). Use Export to keep your own backup.": {
+  "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
     "value": "Mae popeth mae'r ap hwn yn ei ddarllen o dy radio yn aros ar y ddyfais hon ac yn y porwr hwn. Pan fyddi di'n cysylltu, mae'r ap yn cysoni'r negeseuon sy'n aros ar dy radio ac yn eu DILEU o'r radio, gan eu cadw ar y ddyfais hon yn unig. Wedyn, alli di ddim eu cael ar ddyfais arall. Does dim yn mynd i unman arall oni bai dy fod di'n troi nodwedd rannu ymlaen (mae'r porthwr MQTT yn gofyn ar wahân). Defnyddia Allforio i gadw dy gopi wrth gefn dy hun.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e7996a3"
   },
-  "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you explicitly turn on a sharing feature. The only sharing feature today is the MQTT feeder, which asks for your consent separately before it publishes anything. Analyzer lookups use only public data and never include your message content.": {
+  "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
     "value": "Mae popeth mae'r ap hwn yn ei ddarllen o dy radio, gan gynnwys negeseuon, cysylltiadau, sianeli a gosodiadau, yn aros ar y ddyfais hon ac yn y porwr hwn. Does dim yn mynd i unman oni bai dy fod di'n troi nodwedd rannu ymlaen yn fwriadol. Yr unig nodwedd rannu heddiw yw'r porthwr MQTT, sy'n gofyn am dy ganiatâd ar wahân cyn cyhoeddi dim. Mae chwiliadau'r Analyzer yn defnyddio data cyhoeddus yn unig a byth yn cynnwys cynnwys dy negeseuon.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "cdde9afe"
   },
   "Everything worked": {
     "value": "Popeth wedi gweithio",
@@ -32199,10 +32201,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Tap a message to see who sent it.": {
+  "Tap a message to see its route and who sent it.": {
     "value": "Tapia neges i weld pwy a'i hanfonodd.",
     "_ai": true,
-    "_seeded": "2026-12-27"
+    "_seeded": "2026-12-27",
+    "_source": "8fe650d5"
   },
   "Tap a node on the map": {
     "value": "Tapia nod ar y map",

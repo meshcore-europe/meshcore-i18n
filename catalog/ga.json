@@ -9459,15 +9459,17 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you turn on a sharing feature (the MQTT feeder asks separately). Use Export to keep your own backup.": {
+  "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
     "value": "Fanann gach rud a léann an aip seo ó do raidió ar an ngléas seo agus sa bhrabhsálaí seo. Nuair a cheanglaíonn tú, sioncronaítear na teachtaireachtaí atá ag fanacht ar do raidió agus BAINTEAR den raidió iad. Coinnítear ar an ngléas seo amháin iad, mar sin ní féidir leat iad a fháil ar ghléas eile ina dhiaidh sin. Ní sheoltar aon rud áit ar bith eile mura gcuireann tú gné chomhroinnte ar siúl (iarrann an fotha MQTT ar leith). Úsáid Easpórtáil chun do chúltaca féin a choinneáil.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "3e7996a3"
   },
-  "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you explicitly turn on a sharing feature. The only sharing feature today is the MQTT feeder, which asks for your consent separately before it publishes anything. Analyzer lookups use only public data and never include your message content.": {
+  "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
     "value": "Fanann gach rud a léann an aip seo ó do raidió ar an ngléas seo agus sa bhrabhsálaí seo, teachtaireachtaí, teagmhálaithe, cainéil agus socruithe san áireamh. Ní sheoltar aon rud áit ar bith mura gcuireann tú gné chomhroinnte ar siúl go sainráite. Is é an fotha MQTT an t-aon ghné chomhroinnte atá ann inniu. Iarrann sé do thoiliú ar leith sula bhfoilsíonn sé aon rud. Ní úsáideann cuardaigh an Analyzer ach sonraí poiblí, agus ní chuireann siad ábhar do theachtaireachtaí san áireamh riamh.",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "cdde9afe"
   },
   "Everything worked": {
     "value": "D'oibrigh gach rud",
@@ -32199,10 +32201,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Tap a message to see who sent it.": {
+  "Tap a message to see its route and who sent it.": {
     "value": "Tapáil teachtaireacht chun a fheiceáil cé a sheol í.",
     "_ai": true,
-    "_seeded": "2026-12-27"
+    "_seeded": "2026-12-27",
+    "_source": "8fe650d5"
   },
   "Tap a node on the map": {
     "value": "Tapáil nód ar an léarscáil",

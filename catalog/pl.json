@@ -9464,15 +9464,17 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you turn on a sharing feature (the MQTT feeder asks separately). Use Export to keep your own backup.": {
+  "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
     "value": "Wszystko, co ta aplikacja odczyta z twojego radia, zostaje na tym urządzeniu i w tej przeglądarce. Gdy się połączysz, zsynchronizujesz wiadomości czekające w radiu i radio je USUNIE. Zostaną tylko na tym urządzeniu, więc nie odczytasz ich potem na innym urządzeniu. Nic nie jest wysyłane nigdzie indziej, dopóki nie włączysz funkcji udostępniania (MQTT feeder pyta osobno). Użyj Eksportu, aby mieć własną kopię zapasową.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "3e7996a3"
   },
-  "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you explicitly turn on a sharing feature. The only sharing feature today is the MQTT feeder, which asks for your consent separately before it publishes anything. Analyzer lookups use only public data and never include your message content.": {
+  "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
     "value": "Wszystko, co ta aplikacja odczyta z twojego radia, w tym wiadomości, kontakty, kanały i ustawienia, zostaje na tym urządzeniu i w tej przeglądarce. Nic nie jest nigdzie wysyłane, dopóki sam nie włączysz funkcji udostępniania. Obecnie jedyną funkcją udostępniania jest MQTT feeder, który osobno prosi o twoją zgodę, zanim cokolwiek opublikuje. Zapytania do Analyzera korzystają tylko z publicznych danych i nigdy nie zawierają treści twoich wiadomości.",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "cdde9afe"
   },
   "Everything worked": {
     "value": "Wszystko działało",
@@ -32204,10 +32206,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Tap a message to see who sent it.": {
+  "Tap a message to see its route and who sent it.": {
     "value": "Dotknij wiadomości, aby zobaczyć, kto ją wysłał.",
     "_ai": true,
-    "_seeded": "2026-12-27"
+    "_seeded": "2026-12-27",
+    "_source": "8fe650d5"
   },
   "Tap a node on the map": {
     "value": "Dotknij węzła na mapie",
