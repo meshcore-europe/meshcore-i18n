@@ -4069,6 +4069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to My radio": {
+    "value": "Retour à Ma radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Back to Observers": {
     "value": "Retour aux observateurs",
     "_ai": true,
@@ -5404,6 +5409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Chat history": {
+    "value": "Historique de chat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Chat on the mesh": {
     "value": "Discuter sur le maillage",
     "_ai": true,
@@ -5788,6 +5798,11 @@
     "value": "Effacer la carte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Clear the chat history?": {
+    "value": "Effacer l'historique de chat ?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Clear the route": {
     "value": "Effacer l'itinéraire",
@@ -8479,6 +8494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Drag, or use the arrow keys. Double-click for the opening width.": {
+    "value": "Fais glisser, ou utilise les flèches. Double-clique pour revenir à la largeur initiale.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Draw polygon": {
     "value": "Dessiner un polygone",
     "_ai": true,
@@ -8633,6 +8653,11 @@
     "value": "Cycle",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Duty cycle": {
+    "value": "Duty cycle",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "E": {
     "value": "E",
@@ -10589,6 +10614,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Fold the list": {
+    "value": "Replier la liste",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Follow one message across the rooftops.": {
     "value": "Suis un message par-dessus les toits.",
     "_ai": true,
@@ -10653,6 +10683,11 @@
     "value": "Par exemple tls://mqtt.example.org:8883. Nous y ouvrons 1 connexion et lisons seulement.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "For example: I cannot find the channel I added": {
+    "value": "Par exemple : je ne trouve pas le canal que j'ai ajouté",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For example: I want to see the temperature of my sensor": {
     "value": "Par exemple : je veux voir la température de mon capteur",
@@ -12224,6 +12259,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Here you share what your radio hears.": {
+    "value": "Ici, tu partages ce que ta radio entend.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Hex cells visited": {
     "value": "Cellules hexagonales visitées",
     "_ai": true,
@@ -13189,6 +13229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "If it sends readings, you find them on its node page.": {
+    "value": "S'il envoie des mesures, tu les trouves sur la page du nœud.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "If one of them goes down, those nodes lose their path to the rest of the mesh. Counted on the last {days} days.": {
     "value": "Si l'un d'eux tombe, ces nœuds perdent leur chemin vers le reste du maillage. Calculé sur les {days} derniers jours.",
     "_ai": true,
@@ -13338,6 +13383,11 @@
     "value": "À beaucoup d'endroits, le maillage est déjà bien développé, donc souvent tu n'as pas besoin de ton propre répéteur. Là où la couverture est faible, un répéteur peut aider. Avec une vue dégagée et une bonne hauteur, il relaie les messages sur de longues distances. Tu peux en acheter un tout prêt ou le construire toi-même. Un répéteur, c'est une radio, un panneau solaire et des batteries avec des régulateurs de charge.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "In messages": {
+    "value": "Dans les messages",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "In numbers": {
     "value": "En chiffres",
@@ -15774,6 +15824,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Log in to the room server": {
+    "value": "Se connecter au room server",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Log in, read its status and change its settings on the Repeater page.": {
+    "value": "Connecte-toi, lis son état et change ses réglages sur la page Répéteur.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Log out": {
     "value": "Se déconnecter",
     "_ai": true,
@@ -15898,6 +15958,11 @@
     "value": "Recherche des canaux autour de toi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looking up the sender": {
+    "value": "Recherche de l'expéditeur",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Loop detect": {
     "value": "Détection de boucle",
@@ -16443,6 +16508,11 @@
     "value": "Cartographes classés par cellules hexagonales visitées. Un cartographe mesure avec KiekR ou via MQTT et envoie ce qu'il a mesuré. Une cellule fait environ 0,7 km² et compte quand le cartographe y a mesuré au moins une fois sur ces 7 jours. Nous recomptons les 7 derniers jours chaque nuit.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Mapping": {
+    "value": "Cartographie",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Mapping did not start. Your radio cannot sign by itself, so the browser has to read its key. Start again and allow that.": {
     "value": "La cartographie n'a pas démarré. Ta radio ne peut pas signer seule, donc le navigateur doit lire sa clé. Relance et autorise-le.",
@@ -17509,6 +17579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "More for My radio": {
+    "value": "Plus d'options pour Ma radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "More for {name}": {
     "value": "Plus pour {name}",
     "_ai": true,
@@ -17824,6 +17899,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "My radio (beta)": {
+    "value": "Ma radio (bêta)",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "N": {
     "value": "N",
     "_ai": true,
@@ -17918,6 +17998,11 @@
     "value": "Nom, clé ou hash",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Name, key or word in a message": {
+    "value": "Nom, clé ou mot d'un message",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Name, logo, colours and the words on your home page. The console suggests colours from your logo, and the preview shows your site as you type.": {
     "value": "Nom, logo, couleurs et textes de ta page d'accueil. La console propose des couleurs tirées de ton logo, et l'aperçu montre ton site pendant que tu tapes.",
@@ -20209,6 +20294,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Node page\u0004nx_rbt_node": {
+    "value": "Page du nœud",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Node place like home.": {
     "value": "Rien ne vaut son nœud.",
     "_ai": true,
@@ -20568,6 +20658,11 @@
     "value": "Aucun pour l'instant, connecte-toi pour en écrire un",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "None yet. Add a channel or a contact from the menu above.": {
+    "value": "Rien pour l'instant. Ajoute un canal ou un contact depuis le menu ci-dessus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Normal: {lo} to {hi} per day, from the {n} days before.": {
     "value": "Normal : {lo} à {hi} par jour, d'après les {n} jours précédents.",
@@ -21008,6 +21103,11 @@
     "value": "Rien trouvé sur {span}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing found.": {
+    "value": "Aucun résultat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing has backed this position yet.": {
     "value": "Rien n'a encore confirmé cette position.",
@@ -22844,6 +22944,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open in Contacts": {
+    "value": "Ouvrir dans Contacts",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Open in Data lab": {
     "value": "Ouvrir dans Data lab",
     "_ai": true,
@@ -23023,6 +23128,11 @@
     "value": "Ouvrir la page du projet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open the radio menu": {
+    "value": "Ouvrir le menu de la radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open the region map at {region}": {
     "value": "Ouvrir la carte des régions sur {region}",
@@ -23989,6 +24099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Parts of My radio": {
+    "value": "Sections de Ma radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Pass my data on to readers of the live feed": {
     "value": "Transmettre mes données aux lecteurs du flux en direct",
     "_ai": true,
@@ -24279,6 +24394,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "People\u0004nx_rbt_f_people": {
+    "value": "Personnes",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "People in your region who also have a radio. Repeaters, radios on roofs and masts, pass your message on from one to the next.": {
     "value": "Les gens de ta région qui ont aussi une radio. Les répéteurs, des radios sur les toits et les mâts, se passent ton message de l'un à l'autre.",
     "_ai": true,
@@ -24418,6 +24538,11 @@
     "value": "Autorisation",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Person": {
+    "value": "Personne",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Phone": {
     "value": "Téléphone",
@@ -27854,6 +27979,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rooms\u0004nx_rbt_f_rooms": {
+    "value": "Rooms",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Root generation": {
     "value": "Génération racine",
     "_ai": true,
@@ -29509,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Setup and tests": {
+    "value": "Réglages et tests",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Setup guides": {
     "value": "Guides d'installation",
     "_ai": true,
@@ -29989,6 +30124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show details\u0004nx_rbt_side_show": {
+    "value": "Afficher les détails",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details as observed": {
     "value": "Afficher les détails observés",
     "_ai": true,
@@ -30013,6 +30153,11 @@
     "value": "Affiche les brokers inactifs pour voir les derniers actifs.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show in the list": {
+    "value": "Afficher dans la liste",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show less": {
     "value": "Afficher moins",
@@ -32138,6 +32283,11 @@
     "value": "Touche un jour.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a message to see who sent it.": {
+    "value": "Touche un message pour voir qui l'a envoyé.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Touche un nœud sur la carte",
@@ -35119,6 +35269,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "This deletes all messages, on this page and on Messages. Export them first if you want to keep them. You cannot undo this.": {
+    "value": "Cela supprime tous les messages, sur cette page et dans Messages. Exporte-les d'abord si tu veux les garder. Tu ne pourras pas annuler.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This does not show how the sender's radio is set. Radios on different spreading factors do not hear each other. So a node passed the message on between them, or an observer reports the wrong setting.": {
     "value": "Ceci n'indique pas le réglage de la radio de l'expéditeur. Des radios sur des spreading factors différents ne s'entendent pas. Un nœud a donc relayé le message entre elles, ou un observateur signale un mauvais réglage.",
     "_ai": true,
@@ -35428,6 +35583,11 @@
     "value": "Cette page est en anglais",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "This page is new and still growing. Tell us what you could not do, or what does not work. We do not send your messages or contacts along.": {
+    "value": "Cette page est nouvelle et évolue encore. Dis-nous ce que tu n'as pas pu faire, ou ce qui ne marche pas. Nous ne joignons ni tes messages ni tes contacts.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This page reaches back 30 days.": {
     "value": "Cette page remonte à 30 jours.",
@@ -36324,6 +36484,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Try My radio (beta)": {
+    "value": "Essayer Ma radio (bêta)",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Try a different word, or clear the search to see all reports.": {
     "value": "Essaie un autre mot, ou efface la recherche pour voir tous les rapports.",
     "_ai": true,
@@ -36468,6 +36633,11 @@
     "value": "Type",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Type\u0004nx_rbt_kind": {
+    "value": "Type",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Type 2 or 4 hex characters (0-9, a-f), not starting with 00 or FF.": {
     "value": "Tape 2 ou 4 caractères hexadécimaux (0-9, a-f), sans commencer par 00 ou FF.",
@@ -36668,6 +36838,11 @@
     "value": "Comprendre le trafic",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Unfold the list": {
+    "value": "Déplier la liste",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Unheard by repeaters": {
     "value": "Non entendus par les répéteurs",
@@ -37569,6 +37744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not look up the sender. Try again later.": {
+    "value": "Nous n'avons pas pu rechercher l'expéditeur. Réessaie plus tard.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not read every channel slot on your radio, so we changed nothing. Disconnect and connect it again, then try once more.": {
     "value": "Nous n'avons pas pu lire chaque emplacement de canal de ta radio, donc nous n'avons rien changé. Déconnecte-la et reconnecte-la, puis réessaie.",
     "_ai": true,
@@ -38113,6 +38293,11 @@
     "value": "Que manque-t-il dans le Data lab ?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What is missing in the new My radio?": {
+    "value": "Que manque-t-il dans la nouvelle page Ma radio ?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What is this?": {
     "value": "Qu'est-ce que c'est ?",
@@ -38963,6 +39148,11 @@
     "value": "Largeur de la ligne derrière le point de trajet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Width of the list": {
+    "value": "Largeur de la liste",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Wiki": {
     "value": "Wiki",
@@ -40133,6 +40323,11 @@
     "value": "Ta radio n'affiche plus {name}. Tu peux le rajouter depuis cette liste.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio transmits at most this share of the time; enter 10 to 100 %.": {
+    "value": "Ta radio émet au plus pendant cette part du temps ; saisis une valeur de 10 à 100 %.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio's name and how many repeaters you checked will then show on Ranking, and the cells you visit with Mapper.": {
     "value": "Le nom de ta radio et le nombre de répéteurs que tu as vérifiés s'afficheront alors dans le Classement. Les cellules que tu visites avec Mapper y sont aussi.",
@@ -41323,6 +41518,11 @@
     "value": "ex. 0",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "e.g. 10": {
+    "value": "ex. 10",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "e.g. nl or nl-zh": {
     "value": "ex. nl ou nl-zh",
@@ -46589,6 +46789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{kind}, heard {ago}": {
+    "value": "{kind}, dernière écoute {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{km} km": {
     "value": "{km} km",
     "_ai": true,
@@ -49643,6 +49848,11 @@
     "value": "{n} paquets uniques sur {range}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} unread": {
+    "value": "Non lus : {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} unread messages": {
     "value": "{n} messages non lus",
