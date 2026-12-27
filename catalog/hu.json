@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "A „Nem található” nem bizonyítja, hogy senki más nem hallotta a csomagot. Lehet, hogy nincs megfigyelő a közeledben, vagy lemaradt a csomagról, vagy nem adta tovább.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "A „Bizonytalan” azt jelenti, hogy a kapcsolódás talán egy másik átjátszóhoz tartozik. Egy útvonal az átjátszót a kulcsa első 1–3 bájtjával nevezi meg, és ezek több átjátszónál is azonosak lehetnek.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "Az „Ismeretlen régió” azt jelenti, hogy az üzenet egy olyan régión halad, amelynek a nevét nem ismerjük.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 új megfigyelő",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 új csomag",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 új átjátszó",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Egy átjátszó csak azokat sorolja fel, amelyeknek az advertjét közvetlenül hallotta, és a listájában korlátozott számú hely van.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Átjátszó a tetődön?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Windowsos és linuxos eszköz, amely a companion rádiódhoz csatlakozik. Megmutatja, melyik közeli átjátszó mekkora forgalmat visz, régió, üzenettípus és csatorna szerint. Megtalálja a körbe járó csomagokat is, és térképre rajzolja az útvonalakat. A csomagadatok a gépeden maradnak. Magáncélra, nem kereskedelmi használatra ingyenes.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Egy nyomkövetés minden ugrásnál megváltozik, ezért a megfigyelőknél gyakran egy másik példánya van meg. Ezért nem mondjuk rá, hogy hiányzik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "A trace egy tesztcsomag. Az útvonal minden átjátszója felírja, milyen erősen hallotta az előzőt.",
@@ -3203,6 +3228,11 @@
     "value": "Egy megfigyelő ezeket a csomópontokat 0 SNR-rel, 0 RSSI-vel és ugrás nélkül jelentette, legalább {days} napon az elmúlt {window} alatt.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Ezt a csomagot egy megfigyelő is jelentette.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "A megfigyelő a saját rádióbeállításait jelenti. Az átjátszó azoknak a megfigyelőknek a beállításait kapja, amelyek közvetlenül hallják. A kódolási arányt kihagyjuk: más kódolási arányú rádiók is hallják egymást.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Válassz országot",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Válassz országot",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Összehasonlítás a megfigyelőkkel",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Összehasonlítod a megfigyelőkkel?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Hasonlítsd össze a többi országgal itt: {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Összehasonlítva a megfigyelőkkel",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Összehasonlítva a megfigyelőkkel: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Összehasonlítva: {from} – {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Csatlakoztasd a rádiódat, hogy itt lásd a beállításait.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Csatlakoztasd a rádiódat, hogy lásd, mit hall.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Csatlakozáskor szinkronizálod a rádión váró üzeneteket, és a rádió TÖRLI őket. Az üzenetek csak ezen az eszközön maradnak, így később más eszközön nem érheted el őket. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót: az MQTT továbbítót, a Térképezőt, a Térképfeltöltést, a Csatornakeresőt vagy a megfigyelőszámokat a Saját rádió (béta) oldalon. Saját biztonsági mentéshez használd az Exportálást.",
+    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Csatlakozáskor szinkronizálod a rádión váró üzeneteket, és a rádió TÖRLI őket. Az üzenetek csak ezen az eszközön maradnak, így később más eszközön nem érheted el őket. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót: az MQTT továbbítót, a Térképezőt, a Térképfeltöltést, a Csatornakeresőt, vagy a megfigyelőszámokat és az összehasonlításokat a Saját rádió (béta) oldalon. Saját biztonsági mentéshez használd az Exportálást.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Ide tartoznak az üzenetek, a kapcsolatok, a csatornák és a beállítások. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót. Ezek a következők: az MQTT továbbító, a Térképező, a Térképfeltöltés, a Csatornakereső és a megfigyelőszámok a Saját rádió (béta) oldalon. A megfigyelőszámok lekérése előtt megkérdezünk. Ezekből a szerverünk azt tudja meg, melyik nyilvános csatornát nyitod meg, azt nem, hogy a rádiód mely üzeneteket hallotta. Az Analyzer lekérdezései csak nyilvános adatokat használnak, és soha nem tartalmazzák az üzeneteid tartalmát.",
+    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Ide tartoznak az üzenetek, a kapcsolatok, a csatornák és a beállítások. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót. Ezek a következők: az MQTT továbbító, a Térképező, a Térképfeltöltés, a Csatornakereső, valamint a megfigyelőszámok és az összehasonlítások a Saját rádió (béta) oldalon. A megfigyelőszámok lekérése és az összehasonlítás előtt megkérdezünk. Ezekből a szerverünk azt tudja meg, melyik nyilvános csatornát, országot vagy átjátszót nézed, azt nem, hogy mit hallott a rádiód. Az Analyzer lekérdezései csak nyilvános adatokat használnak, és soha nem tartalmazzák az üzeneteid tartalmát.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Minden működött",
@@ -11385,6 +11443,11 @@
     "value": "Átjátszó nélküli advertekből. 32 napig őrizzük.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Advertekből, az irány ismeretlen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Egy emojiból, amelyet az üzemeltető a csomópont nevébe tesz: 🔋 akkumulátor, ☀ napelem, ⚡ hálózat.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Nincs azok között a csomagok között, amelyeket átnéztünk ({country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "A feljebb lépéshez több kétirányú szomszéd kell neki.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Jelmagyarázat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Hossz",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "A hossz a két csomópont advertben közölt pozíciója közti gömbi (főköri) távolság. A pozíció nélküli végű kapcsolatok kimaradnak a távolságokból.",
@@ -16350,6 +16423,21 @@
     "value": "Prefixek keresése",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Utolsó keresés: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Keresés",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Keresés",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Mindkettőt látó pontok keresése…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Nincs internet. Próbáld újra, amint online vagy.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Nincs internet. Újra összehasonlítunk, amint online vagy.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Nincs ismert név",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Még nem érkezett csomag.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Egy csomag sem felel meg ezeknek a szűrőknek.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Nincs csomag ehhez a trace-hez az elmúlt 14 napból",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Nincs összehasonlítva",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Nincs megerősítve",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Nincs a nyilvános listánkon",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Nincs benne a kiválasztott listákban. Állíts be legalább 1-es brute force kezdő hosszt a további kereséshez.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Nem látták",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Még nincs elküldve",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "A rádiód még nem hallott semmit. Itt minden csomag megjelenik, amelyet hall.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Még semmit nem hallottunk. Az első jókívánság gyújtja meg az első csillagot.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Semmi sem köt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Még nincs mit összehasonlítani.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Nincs mit flashelni vagy beállítani",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "{n} csomagból {found} csomagot a megfigyelők is jelentettek.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Megfigyelők és élő számok",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "A megfigyelőknek kell egy kis idő, hogy jelentsenek egy csomagot. A választ körülbelül 2 percen belül itt látod.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Online megfigyelők",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "A megfigyelők MQTT-n jelentik, amit hallanak, egy brokernek, egy jelentéseket gyűjtő szervernek. A mqtt.meshcore-analyzer.eu címre vagy egy másik, az Analyzer által olvasott brokernek jelentenek. A KiekR app és a böngészős megfigyelő is jelent. Az Analyzer azokat a CoreScope analizátorokat is lekéri, amelyek tulajdonosai beleegyeztek. Minden brokert és analizátort a tulajdonosa engedélyével olvas.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "A megfigyelők {n} alkalommal jelentették ezt a csomagot. Az a megfigyelő, amelyik több átjátszótól is hallotta, többször számít.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "{mv} mV alatt jelentő megfigyelők.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Csak a másik irányban",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Csak az útvonalban megnevezett átjátszók adják tovább.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Másik ország",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Más firmware-hez, például a DutchMeshCore observer firmware-hez, saját flashelő tartozik: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "35% felett: a régió nélküli üzenetek leállnak.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Beállított útvonalon. A csomag nem mondja meg, ki adta tovább.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Összesített hely",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Nyers csomag",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Nyers csomagok",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Reported by observers": {
+    "value": "Megfigyelők által jelentve",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "A csomópont jelentette",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Jelentve vagy sem",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Jelentett pozíció",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Bejelentett pozíció, az advertjéből.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Jelentve: {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Jelentette: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Látva",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Megfigyelők látták, ebben a listában nincs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Látszik a forgalmában, de nincs beállítva a rádión: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Régebbi csomagok mutatása",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Mutasd a térképen",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Ezek közül néhány ott lehet azok között a szomszédok között, amelyeket nem olvastunk ki.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Valaki más már felajánlotta ezt a brokert. Kérd a csapattól a broker szerepet hozzá.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Összehasonlítás leállítása",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Állítsd meg a flood-ot és a spamet a MeshCore mesh-en",
@@ -34000,6 +34198,11 @@
     "value": "A szín azt mutatja, hány vétel érkezett, a látható legfényesebb cellához viszonyítva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "A „Megfigyelők” oszlop azokat a csomagokat számolja, amelyeket ez az átjátszó az elmúlt 7 napban a szomszédtól átvett. A „Nem látták” nem bizonyítja, hogy nincs kapcsolódás: a megfigyelők 3-nál kevesebb csomagot láttak áthaladni rajta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Az oszlop a flood advertek szerint rendez.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "We are still looking for {n}.": {
+    "value": "Csomagok, amelyeket még keresünk: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Minden beállítást rádión át kérdezünk le, ezért nyomd meg a „Kiolvasás” gombot azon a kártyán, amelyik kell. A módosításaid várnak, amíg el nem küldöd őket.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Nem találjuk ezt a visszajelzést. Ellenőrizd, hogy a hivatkozásod teljes-e.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Ezt a csomagot nem tudjuk elolvasni. Lehet, hogy útközben megsérült.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "{date}-ig nem tudunk levelet küldeni. Egy másik eszközön még be vagy jelentkezve? Az továbbra is működik.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Nem tudtuk betölteni a megfigyelőszámot.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Nem tudtuk betölteni az országokat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Nem tudtuk betölteni a kapcsolódásokat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Nem tudtuk betölteni a megfigyelők csomagjait.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Elutasítottuk a(z) {site} oldalra vonatkozó kérésedet. Kérdezz minket róla Discordon, vagy küldj új kérést.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Ennek az időpontnak a csomagjait nem néztük át. Túl sok volt belőlük, vagy a Csomagnapló nem volt megnyitva.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Ezt az átjátszót nem hasonlítjuk össze. Nincs a nyilvános listánkon, és ha rákérdeznénk, a szerverünk megtudná, hogy létezik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Nincs meg nálunk ez a csomag",
@@ -39585,6 +39823,11 @@
     "value": "Mit küld a saját megfigyelőd vagy feltöltőd, és mely mezőket olvassuk.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Amit a rádiód hall, a legújabb elöl. Ez a böngésző az utolsó {n} csomagot őrzi meg, amíg újra nem töltöd az oldalt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Újdonságok",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Ezután látod, hány megfigyelő (olyan csomópont, amely MQTT-n továbbítja, amit hall) hallotta az egyes üzeneteket. Ehhez elkérjük a szerverünktől az általad megnyitott nyilvános csatorna üzeneteit. A szerver megtudja, melyik csatorna az, de azt nem, hogy a rádiód mely üzeneteket hallotta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Ezután látod, hogy e kapcsolódások közül melyeket látták a megfigyelők is (csomópontok, amelyek MQTT-n továbbítják, amit hallanak). Ehhez lekérjük a szerverünktől ennek az átjátszónak a kapcsolódásait. A szerver azt tudja meg, melyik átjátszót nézed, azt nem, hogy az átjátszó mely szomszédokat adta meg neked.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Ezután látod, mely csomagokat jelentették a megfigyelők is (csomópontok, amelyek MQTT-n továbbítják, amit hallanak). Ehhez lekérjük a szerverünktől az általad választott ország legújabb csomagjait. A szerver az országot tudja meg, azt nem, hogy mit hallott a rádiód.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} bájt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "Még {n} bájt",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "{n} új csomag",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} új átjátszó",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} csomag, bizonytalan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} csomag/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} átjátszó illik ehhez a kulcshoz",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} átjátszónak {hash} a hash-e. Csak ez van {km} km-en belül az előtte vagy utána lévő állomástól.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} átjátszónak {hash} a hash-e: {names}. Nem egyértelmű, melyik adta tovább.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} átjátszónak van ilyen azonosítója",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "{n} átjátszónak van ilyen azonosítója, ezért nem tudjuk megmondani, melyik volt az.",

@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "Το «Δεν βρέθηκε» δεν αποδεικνύει ότι κανείς άλλος δεν άκουσε ένα πακέτο. Μπορεί να μην υπάρχει παρατηρητής κοντά σου, ή να έχασε το πακέτο ή να μην το προώθησε.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "Το «Αβέβαιο» σημαίνει ότι η σύνδεση μπορεί να ανήκει σε άλλον αναμεταδότη. Μια διαδρομή αναφέρει έναν αναμεταδότη με τα πρώτα 1 έως 3 bytes του κλειδιού του, και περισσότεροι αναμεταδότες μπορεί να έχουν τα ίδια.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "«Άγνωστη περιοχή» σημαίνει ότι το μήνυμα ταξιδεύει σε μια περιοχή που δεν ξέρουμε το όνομά της.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 νέος παρατηρητής",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 νέο πακέτο",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 νέος αναμεταδότης",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Ένας αναμεταδότης καταγράφει μόνο εκείνους που άκουσε απευθείας το advert τους, και η λίστα του έχει περιορισμένο αριθμό θέσεων.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Ένας αναμεταδότης στην ταράτσα σου;",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Ένα εργαλείο για Windows και Linux που συνδέεται στο companion ραδιόφωνό σου. Δείχνει πόση κίνηση μεταφέρει κάθε αναμεταδότης κοντά σου, ανά περιοχή, τύπο μηνύματος και κανάλι. Βρίσκει επίσης πακέτα που κάνουν κύκλους και σχεδιάζει διαδρομές σε χάρτη. Τα δεδομένα των πακέτων μένουν στον υπολογιστή σου. Δωρεάν για ιδιωτική, μη εμπορική χρήση.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Μια ιχνηλάτηση αλλάζει σε κάθε άλμα, οπότε οι παρατηρητές έχουν συχνά άλλο αντίγραφό της. Γι' αυτό δεν λέμε ότι λείπει.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Ένα trace είναι ένα πακέτο δοκιμής. Κάθε αναμεταδότης στη διαδρομή σημειώνει πόσο δυνατά άκουσε τον προηγούμενο.",
@@ -3203,6 +3228,11 @@
     "value": "Ένας παρατηρητής ανέφερε αυτούς τους κόμβους με SNR 0, RSSI 0 και χωρίς άλμα σε τουλάχιστον {days} ημέρες μέσα στο τελευταίο {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Αυτό το πακέτο το ανέφερε και ένας παρατηρητής.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Ένας παρατηρητής αναφέρει τις δικές του ρυθμίσεις ραδιοφώνου. Ένας αναμεταδότης παίρνει τις ρυθμίσεις των παρατηρητών που τον ακούν απευθείας. Παραλείπουμε το coding rate: ασύρματοι με άλλο coding rate ακούν και πάλι ο ένας τον άλλον.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Διάλεξε χώρα",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Διάλεξε χώρα",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Σύγκριση με παρατηρητές",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Σύγκριση με παρατηρητές;",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Σύγκρινε με τις άλλες χώρες στο {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Σε σύγκριση με παρατηρητές",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Σε σύγκριση με παρατηρητές: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Σε σύγκριση με {from} έως {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Σύνδεσε τον πομποδέκτη σου για να δεις εδώ τις ρυθμίσεις του.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Σύνδεσε τον πομποδέκτη σου για να δεις τι ακούει.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Όλα όσα διαβάζει αυτή η εφαρμογή από τον πομποδέκτη σου μένουν σε αυτή τη συσκευή και σε αυτόν τον browser. Με τη σύνδεση συγχρονίζεις τα μηνύματα που περιμένουν στον πομποδέκτη σου και τα ΑΦΑΙΡΕΙΣ από αυτόν. Τα μηνύματα μένουν μόνο σε αυτή τη συσκευή, οπότε μετά δεν μπορείς να τα ανακτήσεις σε άλλη συσκευή. Τίποτα δεν στέλνεται αλλού, εκτός αν χρησιμοποιήσεις εσύ μια λειτουργία κοινοποίησης: τον Τροφοδότη MQTT, τον Χαρτογράφο, το Ανέβασμα στον χάρτη, την Εύρεση καναλιών ή τον αριθμό παρατηρητών στη σελίδα «Το ραδιόφωνό μου (beta)». Χρησιμοποίησε την Εξαγωγή για να κρατάς δικό σου αντίγραφο ασφαλείας.",
+    "value": "Όλα όσα διαβάζει αυτή η εφαρμογή από τον πομποδέκτη σου μένουν σε αυτή τη συσκευή και σε αυτόν τον browser. Με τη σύνδεση συγχρονίζεις τα μηνύματα που περιμένουν στον πομποδέκτη σου και τα ΑΦΑΙΡΕΙΣ από αυτόν. Τα μηνύματα μένουν μόνο σε αυτή τη συσκευή, οπότε μετά δεν μπορείς να τα ανακτήσεις σε άλλη συσκευή. Τίποτα δεν στέλνεται αλλού, εκτός αν χρησιμοποιήσεις εσύ μια λειτουργία κοινοποίησης: τον Τροφοδότη MQTT, τον Χαρτογράφο, το Ανέβασμα στον χάρτη, την Εύρεση καναλιών ή τον αριθμό παρατηρητών και τις συγκρίσεις στη σελίδα «Το ραδιόφωνό μου (beta)». Χρησιμοποίησε την Εξαγωγή για να κρατάς δικό σου αντίγραφο ασφαλείας.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Όλα όσα διαβάζει αυτή η εφαρμογή από τον πομποδέκτη σου, μαζί με τα μηνύματα, τις επαφές, τα κανάλια και τις ρυθμίσεις, μένουν σε αυτή τη συσκευή και σε αυτόν τον browser. Τίποτα δεν στέλνεται πουθενά, εκτός αν χρησιμοποιήσεις εσύ μια λειτουργία κοινοποίησης. Αυτές είναι ο Τροφοδότης MQTT, ο Χαρτογράφος, το Ανέβασμα στον χάρτη, η Εύρεση καναλιών και ο αριθμός παρατηρητών στη σελίδα «Το ραδιόφωνό μου (beta)». Για τον αριθμό παρατηρητών σε ρωτάμε πρώτα. Από αυτόν ο διακομιστής μας μαθαίνει ποιο δημόσιο κανάλι ανοίγεις, όχι ποια μηνύματα άκουσε ο πομποδέκτης σου. Οι αναζητήσεις του Analyzer χρησιμοποιούν μόνο δημόσια δεδομένα και δεν περιέχουν ποτέ το περιεχόμενο των μηνυμάτων σου.",
+    "value": "Όλα όσα διαβάζει αυτή η εφαρμογή από τον πομποδέκτη σου, μαζί με τα μηνύματα, τις επαφές, τα κανάλια και τις ρυθμίσεις, μένουν σε αυτή τη συσκευή και σε αυτόν τον browser. Τίποτα δεν στέλνεται πουθενά, εκτός αν χρησιμοποιήσεις εσύ μια λειτουργία κοινοποίησης. Αυτές είναι ο Τροφοδότης MQTT, ο Χαρτογράφος, το Ανέβασμα στον χάρτη, η Εύρεση καναλιών, καθώς και ο αριθμός παρατηρητών και οι συγκρίσεις στη σελίδα «Το ραδιόφωνό μου (beta)». Για τον αριθμό παρατηρητών και τις συγκρίσεις σε ρωτάμε πρώτα. Από αυτά ο διακομιστής μας μαθαίνει ποιο δημόσιο κανάλι, ποια χώρα ή ποιον αναμεταδότη κοιτάς, όχι τι άκουσε ο πομποδέκτης σου. Οι αναζητήσεις του Analyzer χρησιμοποιούν μόνο δημόσια δεδομένα και δεν περιέχουν ποτέ το περιεχόμενο των μηνυμάτων σου.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Όλα λειτούργησαν",
@@ -11385,6 +11443,11 @@
     "value": "Από adverts χωρίς αναμεταδότη ενδιάμεσα. Διατηρούνται 32 ημέρες.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Από advert, άγνωστη κατεύθυνση",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Από ένα emoji που βάζει ο διαχειριστής στο όνομα του κόμβου: 🔋 μπαταρία, ☀ ηλιακή, ⚡ ρεύμα δικτύου.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Δεν είναι ανάμεσα στα πακέτα που ελέγξαμε ({country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Χρειάζεται περισσότερους αμφίδρομα συνδεδεμένους γείτονες για να ανέβει.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Υπόμνημα",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Μήκος",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Το μήκος είναι η απόσταση μεγάλου κύκλου ανάμεσα στις δηλωμένες θέσεις των δύο κόμβων. Οι συνδέσεις με ένα άκρο χωρίς θέση μένουν εκτός αποστάσεων.",
@@ -16350,6 +16423,21 @@
     "value": "Αναζήτηση προθεμάτων",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Τελευταία αναζήτηση: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Αναζήτηση",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Αναζήτηση",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Αναζήτηση σημείων που βλέπουν και τους δύο…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Χωρίς διαδίκτυο. Δοκίμασε ξανά μόλις βρεθείς online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Χωρίς διαδίκτυο. Συγκρίνουμε ξανά μόλις βρεθείς online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Χωρίς γνωστό όνομα",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Δεν έχει έρθει ακόμα κανένα πακέτο.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Κανένα πακέτο δεν ταιριάζει σε αυτά τα φίλτρα.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Κανένα πακέτο για αυτό το trace τις τελευταίες 14 ημέρες",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Δεν συγκρίθηκε",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Δεν επιβεβαιώθηκε",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Όχι στη δημόσια λίστα μας",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Δεν υπάρχει στις επιλεγμένες λίστες. Όρισε αρχικό μήκος brute force 1 ή μεγαλύτερο για να ψάξεις παραπέρα.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Δεν την είδαν",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Δεν στάλθηκε ακόμη",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Δεν ακούστηκε τίποτα ακόμη. Κάθε πακέτο που ακούει ο πομποδέκτης σου εμφανίζεται εδώ.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Τίποτα δεν ακούστηκε ακόμα. Η πρώτη ευχή ανάβει το πρώτο αστέρι.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Τίποτα δεν σε δεσμεύει",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Δεν υπάρχει ακόμη κάτι για σύγκριση.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Τίποτα για φλασάρισμα ή ρύθμιση",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Πακέτα που ανέφεραν και οι παρατηρητές: {found} από {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Observers και ζωντανοί αριθμοί",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Οι παρατηρητές χρειάζονται λίγο χρόνο για να αναφέρουν ένα πακέτο. Βλέπεις την απάντηση εδώ μέσα σε περίπου 2 λεπτά.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Παρατηρητές σε σύνδεση",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Οι παρατηρητές αναφέρουν ό,τι ακούν μέσω MQTT σε έναν broker, έναν διακομιστή που συλλέγει τις αναφορές. Αναφέρουν στο mqtt.meshcore-analyzer.eu ή σε άλλον broker που διαβάζει ο Analyzer. Η εφαρμογή KiekR και ο παρατηρητής browser αναφέρουν επίσης. Ο Analyzer αντλεί επίσης από αναλυτές CoreScope των οποίων οι ιδιοκτήτες συμφώνησαν. Κάθε broker και αναλυτής διαβάζεται με την άδεια του ιδιοκτήτη του.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Οι παρατηρητές ανέφεραν αυτό το πακέτο {n} φορές. Ένας παρατηρητής που το άκουσε από αρκετούς αναμεταδότες μετρά πάνω από μία φορά.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Παρατηρητές που αναφέρουν κάτω από {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Μόνο προς την άλλη κατεύθυνση",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Μόνο οι αναμεταδότες που αναφέρονται στη διαδρομή το προωθούν.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Άλλη χώρα",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Άλλο υλικολογισμικό, όπως το υλικολογισμικό observer του DutchMeshCore, έχει δικό του εργαλείο εγγραφής: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Πάνω από 35%: τα μηνύματα χωρίς περιοχή σταματούν.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Μέσω προκαθορισμένης διαδρομής. Το πακέτο δεν λέει ποιος το προώθησε.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Συνολική θέση",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Ακατέργαστο πακέτο",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Ακατέργαστα πακέτα",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Reported by observers": {
+    "value": "Αναφέρθηκαν από παρατηρητές",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Αναφέρθηκε από τον κόμβο",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Αναφέρθηκαν ή όχι",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Αναφερόμενη θέση",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Δηλωμένη θέση, από το advert του.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Αναφέρθηκε {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Ανέφερε: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Εθεάθη",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Τους είδαν παρατηρητές, δεν είναι σε αυτή τη λίστα",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Φαίνονται στην κίνησή του, χωρίς να είναι ρυθμισμένες στον πομποδέκτη: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Εμφάνιση παλαιότερων πακέτων",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Εμφάνιση στον χάρτη",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Κάποιοι από αυτούς μπορεί να είναι ανάμεσα στους γείτονες που δεν διαβάσαμε.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Κάποιος άλλος έχει ήδη προτείνει αυτόν τον broker. Ζήτα από την ομάδα τον ρόλο broker για αυτόν.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Διακοπή",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Διακοπή σύγκρισης",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Σταμάτα τα flood και το spam σε ένα mesh MeshCore",
@@ -34000,6 +34198,11 @@
     "value": "Το χρώμα δείχνει πόσες λήψεις έφτασαν, σε σχέση με το πιο φωτεινό κελί που βλέπεις.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Η στήλη «Παρατηρητές» μετρά τα πακέτα που πήρε αυτός ο αναμεταδότης από τον γείτονα τις τελευταίες 7 ημέρες. Το «Δεν την είδαν» δεν αποδεικνύει ότι δεν υπάρχει σύνδεση: οι παρατηρητές είδαν λιγότερα από 3 πακέτα να περνούν από αυτήν.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Η στήλη ταξινομείται με βάση τα flood advert.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "We are still looking for {n}.": {
+    "value": "Πακέτα που αναζητούμε ακόμη: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Ζητάμε κάθε ρύθμιση ασύρματα, οπότε πάτησε «Ανάγνωση» στην κάρτα που χρειάζεσαι. Οι αλλαγές σου περιμένουν μέχρι να τις στείλεις.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Δεν βρίσκουμε αυτά τα σχόλια. Έλεγξε ότι ο σύνδεσμός σου είναι πλήρης.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Δεν μπορούμε να διαβάσουμε αυτό το πακέτο. Μπορεί να καταστράφηκε στον δρόμο.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Δεν μπορούμε να στείλουμε mail μέχρι {date}. Είσαι ακόμα συνδεδεμένος σε άλλη συσκευή; Εκεί συνεχίζει να λειτουργεί.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Δεν μπορέσαμε να φορτώσουμε τον αριθμό.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Δεν μπορέσαμε να φορτώσουμε τις χώρες.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Δεν μπορέσαμε να φορτώσουμε τις συνδέσεις.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Δεν μπορέσαμε να φορτώσουμε τα πακέτα των παρατηρητών.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Απορρίψαμε το αίτημά σου για το {site}. Ρώτησέ μας στο Discord ή στείλε νέο αίτημα.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Δεν ελέγξαμε τα πακέτα αυτής της στιγμής. Ήταν πάρα πολλά ή το Αρχείο πακέτων δεν ήταν ανοιχτό.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Δεν συγκρίνουμε αυτόν τον αναμεταδότη. Δεν είναι στη δημόσια λίστα μας και, αν ρωτούσαμε για αυτόν, ο διακομιστής μας θα μάθαινε ότι υπάρχει.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Δεν έχουμε αυτό το πακέτο",
@@ -39585,6 +39823,11 @@
     "value": "Τι δημοσιεύει ο δικός σου παρατηρητής ή uploader και ποια πεδία διαβάζουμε.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Ό,τι ακούει ο πομποδέκτης σου, με τα νεότερα πρώτα. Αυτός ο browser κρατά τα τελευταία {n} πακέτα μέχρι να φορτώσεις ξανά τη σελίδα.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Τι νέο υπάρχει",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Τότε βλέπεις πόσοι παρατηρητές (κόμβοι που προωθούν μέσω MQTT ό,τι ακούν) άκουσαν κάθε μήνυμα. Για αυτό ζητάμε από τον διακομιστή μας τα μηνύματα του δημόσιου καναλιού που ανοίγεις. Μαθαίνει ποιο κανάλι είναι αυτό, όχι ποια μηνύματα άκουσε ο πομποδέκτης σου.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Μετά βλέπεις ποιες από αυτές τις συνδέσεις είδαν και οι παρατηρητές (κόμβοι που προωθούν μέσω MQTT ό,τι ακούν). Για αυτό ζητάμε από τον διακομιστή μας τις συνδέσεις αυτού του αναμεταδότη. Μαθαίνει ποιον αναμεταδότη κοιτάς, όχι ποιους γείτονες σου έδωσε ο αναμεταδότης.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Μετά βλέπεις ποια πακέτα ανέφεραν και οι παρατηρητές (κόμβοι που προωθούν μέσω MQTT ό,τι ακούν). Για αυτό ζητάμε από τον διακομιστή μας τα νεότερα πακέτα στη χώρα που διαλέγεις. Μαθαίνει τη χώρα, όχι τι άκουσε ο πομποδέκτης σου.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} bytes",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "Απομένουν {n} bytes",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "{n} νέα πακέτα",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} νέοι αναμεταδότες",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} πακέτα, αβέβαιο",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} πακέτα/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} αναμεταδότες ταιριάζουν σε αυτό το κλειδί",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} αναμεταδότες έχουν hash {hash}. Μόνο αυτός απέχει έως {km} km από τη στάση πριν ή μετά.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} αναμεταδότες έχουν hash {hash}: {names}. Δεν είναι σαφές ποιος το προώθησε.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} αναμεταδότες έχουν αυτό το ID",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "{n} αναμεταδότες έχουν αυτό το ID, οπότε δεν μπορούμε να πούμε ποιος ήταν.",

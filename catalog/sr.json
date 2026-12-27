@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "„Nije pronađeno“ ne dokazuje da paket nije čuo niko drugi. Možda u tvojoj blizini nema observera, ili je propustio paket ili ga nije prosledio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "„Nesigurno“ znači da veza možda pripada drugom repetitoru. Ruta navodi repetitor pomoću prvih 1 do 3 bajta njegovog ključa, a njih može da deli više repetitora.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "„Nepoznat region” znači da poruka putuje na regionu čije ime ne znamo.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 novi observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 novi paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 novi repetitor",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Repetitor navodi samo one čiji je advert čuo direktno, a njegov spisak ima ograničen broj mesta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Repetitor na tvom krovu?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Alat za Windows i Linux koji se povezuje sa tvojim companion radiom i pokazuje koliko saobraćaja nose repetitori blizu tebe, po regionu, tipu poruke i kanalu. Pronalazi i pakete koji kruže u petlji i crta rute na mapi. Podaci o paketima ostaju na tvom računaru. Besplatan za privatnu, nekomercijalnu upotrebu.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Trace se menja pri svakom hopu, pa observeri često imaju neku drugu njegovu kopiju. Zato ne pišemo da nedostaje.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Trace je testni paket. Svaki repetitor na ruti zapisuje koliko je jako čuo prethodnog.",
@@ -3203,6 +3228,11 @@
     "value": "Observer je prijavio ove čvorove sa SNR 0, RSSI 0 i bez hopa u najmanje {days} dana u poslednjih {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Ovaj paket je prijavio i jedan observer.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Observer prijavljuje svoja radio podešavanja. Repetitor dobija podešavanja observera koji ga čuju direktno. Izostavljamo coding rate: uređaji sa drugim coding rate-om se i dalje čuju.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Izaberi zemlju",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Izaberi zemlju",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Uporedi sa observerima",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Da uporedimo sa observerima?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Uporedi sa ostalim zemljama na {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Upoređeno sa observerima",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Upoređeno sa observerima: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "U poređenju sa {from} do {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Poveži svoj radio da ovde vidiš njegova podešavanja.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Poveži svoj radio da vidiš šta čuje.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Sve što ova aplikacija pročita sa tvog radija ostaje na ovom uređaju i u ovom pregledaču. Povezivanjem sinhronizuješ poruke koje čekaju na radiju i BRIŠEŠ ih sa radija, pa ostaju samo na ovom uređaju. Zato ih kasnije ne možeš preuzeti na drugom uređaju. Ništa se ne šalje nigde drugde, osim ako ti upotrebiš neku funkciju deljenja: MQTT feeder, Maper, Otpremanje na mapu, Pronalazač kanala ili broj observera na stranici Moj radio (beta). Koristi Izvezi da sačuvaš svoju rezervnu kopiju.",
+    "value": "Sve što ova aplikacija pročita sa tvog radija ostaje na ovom uređaju i u ovom pregledaču. Povezivanjem sinhronizuješ poruke koje čekaju na radiju i BRIŠEŠ ih sa radija, pa ostaju samo na ovom uređaju. Zato ih kasnije ne možeš preuzeti na drugom uređaju. Ništa se ne šalje nigde drugde, osim ako ti upotrebiš neku funkciju deljenja: MQTT feeder, Maper, Otpremanje na mapu, Pronalazač kanala ili broj observera i poređenja sa observerima na stranici Moj radio (beta). Koristi Izvezi da sačuvaš svoju rezervnu kopiju.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Sve što ova aplikacija pročita sa tvog radija ostaje na ovom uređaju i u ovom pregledaču. To uključuje poruke, kontakte, kanale i podešavanja. Ništa se nigde ne šalje, osim ako ti upotrebiš neku funkciju deljenja. To su MQTT feeder, Maper, Otpremanje na mapu, Pronalazač kanala i broj observera na stranici Moj radio (beta). Za broj observera te prvo pitamo. Naš server iz toga saznaje koji javni kanal otvaraš, a ne koje je poruke čuo tvoj radio. Pretrage u Analyzeru koriste samo javne podatke i nikad ne sadrže sadržaj tvojih poruka.",
+    "value": "Sve što ova aplikacija pročita sa tvog radija ostaje na ovom uređaju i u ovom pregledaču. To uključuje poruke, kontakte, kanale i podešavanja. Ništa se nigde ne šalje, osim ako ti upotrebiš neku funkciju deljenja. To su MQTT feeder, Maper, Otpremanje na mapu, Pronalazač kanala, kao i broj observera i poređenja sa observerima na stranici Moj radio (beta). Za broj i poređenja te prvo pitamo. Naš server iz toga saznaje koji javni kanal, koju zemlju ili koji repetitor gledaš, a ne šta je čuo tvoj radio. Pretrage u Analyzeru koriste samo javne podatke i nikad ne sadrže sadržaj tvojih poruka.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Sve je radilo",
@@ -11385,6 +11443,11 @@
     "value": "Iz adverta bez repetitora između. Čuva se 32 dana.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Iz adverta, smer nepoznat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Iz emojija koji operater stavi u ime čvora: 🔋 baterija, ☀ solar, ⚡ mreža.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Nije među paketima koje smo pregledali za ovu zemlju: {country}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Treba mu više suseda povezanih u oba smera da bi napredovao.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Legenda",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Dužina",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Dužina je rastojanje po velikom krugu između objavljenih pozicija dva čvora. Linkovi sa krajem bez pozicije nisu uračunati u rastojanja.",
@@ -16350,6 +16423,21 @@
     "value": "Potraži prefikse",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Traženo {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Tražimo",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Tražimo",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Tražim mesta koja vide oba…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Nema interneta. Pokušaj ponovo kad budeš onlajn.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Nema interneta. Ponovo ćemo uporediti kad budeš onlajn.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Nema poznatog imena",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Još nije stigao nijedan paket.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Nijedan paket ne odgovara ovim filterima.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Nema paketa za ovaj trace u poslednjih 14 dana",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Nije upoređeno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Nije potvrđeno",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Nije na našem javnom spisku",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Nije u izabranim listama. Podesi početnu dužinu za brute force na 1 ili više da pretražuješ dalje.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Nije viđeno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Još nije poslato",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Još se ništa nije čulo. Svaki paket koji tvoj radio čuje pojavi se ovde.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Još ništa nije čuto. Prva želja pali prvu zvezdu.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Ništa te ne vezuje",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Još nema šta da se uporedi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Ništa ne flešuješ i ne podešavaš",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Paketi koje su prijavili i observeri: {found} od {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Observeri i brojke uživo",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Observerima treba malo vremena da prijave paket. Odgovor vidiš ovde u roku od otprilike 2 minuta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Observeri na mreži",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Observeri preko MQTT-a javljaju šta čuju brokeru, serveru koji prikuplja izveštaje. Javljaju na mqtt.meshcore-analyzer.eu ili drugom brokeru koji Analyzer čita. Aplikacija KiekR i observer u pregledaču takođe šalju izveštaje. Analyzer preuzima podatke i sa CoreScope analizatora čiji su se vlasnici složili. Svaki broker i analizator čita se uz dozvolu vlasnika.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Observeri su ovaj paket prijavili {n} puta. Observer koji ga je čuo od više repetitora računa se više od jedanput.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Observeri koji prijavljuju manje od {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Samo u drugom smeru",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Prosleđuju ga samo repetitori navedeni u putanji.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Druga zemlja",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Drugi firmver, kao što je DutchMeshCore observer firmver, ima sopstveni flešer: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Iznad 35%: poruke bez regiona se zaustavljaju.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Zadatom rutom. Paket ne navodi ko ga je prosledio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Ukupno mesto",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Sirovi paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Sirovi paketi",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Prijavili observeri",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Prijavio čvor",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Prijavljeno ili ne",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Prijavljena pozicija",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Prijavljena pozicija, iz njegovog adverta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Prijavljeno {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Prijavio: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Viđen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Videli su ih observeri, nisu na ovom spisku",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Viđeno u njegovom saobraćaju, nije podešeno na radiju: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Prikaži starije pakete",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Prikaži na mapi",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Neki od njih mogu biti među susedima koje nismo očitali.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Neko drugi je već ponudio ovaj broker. Zatraži od tima ulogu brokera za njega.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Prekini poređenje",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Zaustavi flood i spam na MeshCore mesh mreži",
@@ -34000,6 +34198,11 @@
     "value": "Boja pokazuje koliko je prijema stiglo, u odnosu na najsvetliju ćeliju u prikazu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Kolona „Observeri“ broji pakete koje je ovaj repetitor preuzeo od suseda u poslednjih 7 dana. „Nije viđeno“ ne dokazuje da veze nema: observeri su videli da je njom prošlo manje od 3 paketa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Kolona se sortira po flood advertima.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Još tražimo: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Svako podešavanje tražimo radio-vezom, zato pritisni „Očitaj“ na kartici koja ti treba. Tvoje izmene čekaju dok ih ne pošalješ.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Ne možemo da nađemo ove povratne informacije. Proveri da li je tvoj link potpun.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Ne možemo da pročitamo ovaj paket. Možda se usput oštetio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Ne možemo slati mejlove do {date}. Prijavljen si na drugom uređaju? To i dalje radi.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Nismo uspeli da učitamo broj.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Nismo uspeli da učitamo zemlje.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Nismo uspeli da učitamo veze.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Nismo uspeli da učitamo pakete observera.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Odbili smo tvoj zahtev za {site}. Pitaj nas o tome na Discord, ili pošalji novi zahtev.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Nismo pregledali pakete iz ovog trenutka. Bilo ih je previše ili Dnevnik paketa nije bio otvoren.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Ovaj repetitor ne upoređujemo. Nije na našem javnom spisku, a upit o njemu bi našem serveru otkrio da postoji.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Nemamo ovaj paket",
@@ -39585,6 +39823,11 @@
     "value": "Šta objavljuje tvoj observer ili uploader i koja polja čitamo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Šta čuje tvoj radio, najnovije prvo. Ovaj pregledač čuva poslednjih {n} paketa dok ponovo ne učitaš stranicu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Šta je novo",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Tada vidiš koliko je observera (čvorova koji preko MQTT prosleđuju ono što čuju) čulo svaku poruku. Za to od našeg servera tražimo poruke javnog kanala koji otvoriš. Server saznaje koji je to kanal, a ne koje je poruke čuo tvoj radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Tada vidiš koje su od ovih veza videli i observeri (čvorovi koji preko MQTT prosleđuju ono što čuju). Za to od našeg servera tražimo veze ovog repetitora. Server saznaje koji repetitor gledaš, a ne koje ti je susede repetitor naveo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Tada vidiš koje su pakete prijavili i observeri (čvorovi koji preko MQTT prosleđuju ono što čuju). Za to od našeg servera tražimo najnovije pakete u zemlji koju izabereš. Server saznaje koja je to zemlja, a ne šta je čuo tvoj radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "Bajtova: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "Preostalo bajtova: {n}",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "Novih paketa: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "Novih repetitora: {n}",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} paketa, nesigurno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} paketa/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "Repetitora koji odgovaraju ovom ključu: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} repetitora ima heš {hash}. Samo je ovaj na manje od {km} km od prethodne ili sledeće stanice.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} repetitora ima heš {hash}: {names}. Nije jasno koji ga je prosledio.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "Repetitora sa ovim ID-jem: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Ovaj ID ima više repetitora ({n}), pa ne možemo da kažemo koji je to bio.",

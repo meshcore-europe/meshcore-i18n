@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "‘Net fûn’ bewiist net dat nimmen oars in pakket heard hat. Miskien is der gjin observer by dy yn 'e buert, of hat er it pakket mist of net trochjûn.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "‘Unwis’ betsjut dat de ferbining fan in oare repeater wêze kin. In rûte neamt in repeater mei de earste 1 oant 3 bytes fan syn kaai, en mear repeaters kinne dy diele.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "\"Unbekende regio\" betsjut dat it berjocht op in regio giet dêr't wy de namme net fan kenne.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 nije observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 nij pakket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 nije repeater",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "In repeater set allinnich dy yn syn list waans advert er direkt heard hat, en dy list hat in beheind tal plakken.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "In repeater op dyn dak?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "In ark foar Windows en Linux dat ferbining makket mei dyn companion-radio. It lit sjen hokker repeaters by dy yn de buert hoefolle ferkear drage, per regio, berjochttype en kanaal. It fynt ek pakketten dy't yn in rûntsje gean en tekenet rûtes op in kaart. De pakketgegevens bliuwe op dyn kompjûter. Fergees foar privee, net-kommersjeel gebrûk.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "In trace feroaret by elke hop, dus observers hawwe der faak in oare kopy fan. Dêrom sizze wy net dat er ûntbrekt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "In trace is in testpakket. Elke repeater op de rûte skriuwt op hoe sterk er de foarige hearde.",
@@ -3203,6 +3228,11 @@
     "value": "In observer meldde dizze nodes mei SNR 0, RSSI 0 en gjin hop op op syn minst {days} dagen binnen de lêste {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "In observer hat dit pakket ek meld.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "In observer meldt syn eigen radio-ynstellings. In repeater kriget de ynstellings fan de observers dy't him direkt hearre. Wy litte de coding rate wei: radio's mei in oare coding rate hearre inoar dochs.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Kies in lân",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Kies in lân",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Fergelykje mei observers",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Fergelykje mei observers?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Ferlykje mei de oare lannen op {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Fergelike mei observers",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Fergelike mei observers: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Fergelike mei {from} oant {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Ferbyn dyn radio om hjir de ynstellingen te sjen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Ferbyn dyn radio om te sjen wat er heart.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Alles wat dizze app fan dyn radio lêst, bliuwt op dit apparaat en yn dizze browser. As do ferbynst, syngronisearret de app de berjochten dy't op dyn radio wachtsje en HELLET dy FAN de radio ôf. Se bliuwe allinnich op dit apparaat, dus do kinst se dêrnei net op in oar apparaat ophelje. Der giet neat earne oars hinne, útsein as do sels in dielfunksje brûkst: de MQTT-feeder, de Mapper, de Kaart-upload, de Kanaalfiner of de observertallen yn Myn radio (beta). Brûk Eksportearje om dyn eigen reservekopy te hâlden.",
+    "value": "Alles wat dizze app fan dyn radio lêst, bliuwt op dit apparaat en yn dizze browser. As do ferbynst, syngronisearret de app de berjochten dy't op dyn radio wachtsje en HELLET dy FAN de radio ôf. Se bliuwe allinnich op dit apparaat, dus do kinst se dêrnei net op in oar apparaat ophelje. Der giet neat earne oars hinne, útsein as do sels in dielfunksje brûkst: de MQTT-feeder, de Mapper, de Kaart-upload, de Kanaalfiner, of de observertallen en fergelikingen yn Myn radio (beta). Brûk Eksportearje om dyn eigen reservekopy te hâlden.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Alles wat dizze app fan dyn radio lêst, ek berjochten, kontakten, kanalen en ynstellingen, bliuwt op dit apparaat en yn dizze browser. Der giet neat earne hinne, útsein as do sels in dielfunksje brûkst. Dat binne de MQTT-feeder, de Mapper, de Kaart-upload, de Kanaalfiner en de observertallen yn Myn radio (beta). De observertallen freegje dy earst om tastimming. Se fertelle ús server hokker iepenbier kanaal do iepenest, net hokker berjochten dyn radio heard hat. Analyzer-opsiken brûke allinnich iepenbiere gegevens en befetsje nea dyn berjochtynhâld.",
+    "value": "Alles wat dizze app fan dyn radio lêst, ek berjochten, kontakten, kanalen en ynstellingen, bliuwt op dit apparaat en yn dizze browser. Der giet neat earne hinne, útsein as do sels in dielfunksje brûkst. Dat binne de MQTT-feeder, de Mapper, de Kaart-upload, de Kanaalfiner, en de observertallen en fergelikingen yn Myn radio (beta). De observertallen en fergelikingen freegje dy earst om tastimming. Se fertelle ús server hokker iepenbier kanaal, lân of repeater do besjochst, net wat dyn radio heard hat. Analyzer-opsiken brûke allinnich iepenbiere gegevens en befetsje nea dyn berjochtynhâld.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Alles wurke",
@@ -11385,6 +11443,11 @@
     "value": "Ut adverts sûnder repeater dertusken. 32 dagen bewarre.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Ut adverts, rjochting ûnbekend",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Ut in emoji dy't de behearder yn de nodenamme set: 🔋 batterij, ☀ sinne, ⚡ stroomnet.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "It sit net by de pakketten dy't wy foar {country} trochsocht hawwe.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Hy hat mear buorlju nedich dy't twa kanten op keppele binne om op te kommen.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Leginda",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Lingte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "De lingte is de grutte-sirkelôfstân tusken de advertearre posysjes fan de twa nodes. Ferbiningen mei in ein sûnder posysje litte wy út de ôfstannen.",
@@ -16350,6 +16423,21 @@
     "value": "Prefiksen opsykje",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Socht {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Oan it sykjen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Oan it sykjen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Plakken sykje dy't beide sjogge…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Gjin ynternet. Besykje it nochris sa gau'tst online bist.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Gjin ynternet. Wy fergelykje opnij sa gau'tst online bist.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Gjin bekende namme",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Der is noch gjin pakket binnenkommen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Gjin pakket past by dizze filters.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Gjin pakketten foar dizze trace yn de lêste 14 dagen",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Net fergelike",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Net befêstige",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Net yn ús iepenbiere list",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Net yn de selektearre listen. Set in startlingte brute force fan 1 of mear om fierder te sykjen.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Net sjoen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Noch net ferstjoerd",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Noch neat heard. Elk pakket dat dyn radio heart, komt hjir te stean.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Noch neat heard. De earste winsk stekt de earste stjer oan.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Neat bynt dy fêst",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Noch neat te fergelykjen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Neat te flashen of yn te stellen",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Observers hawwe ek {found} fan {n} pakketten meld.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Observers en live sifers",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Observers hawwe efkes nedich om in pakket te melden. Do sjochst it antwurd hjir binnen likernôch 2 minuten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Observers online",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Observers jouwe oer MQTT troch wat se hearre oan in broker, in server dy't de rapporten sammelet. Se rapportearje oan mqtt.meshcore-analyzer.eu of oan in oare broker dy't de Analyzer lêst. De KiekR-app en de browser-observer rapportearje ek. De Analyzer hellet ek CoreScope-analysers op fan eigeners dy't dêrmei ynstimd hawwe. De Analyzer lêst elke broker en analyser mei tastimming fan de eigener.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Observers hawwe dit pakket {n} kear meld. In observer dy't it fan ferskate repeaters heard hat, telt mear as ien kear.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Observers dy't minder as {mv} mV melde.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Allinnich de oare kant op",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Allinnich de repeaters dy't yn it paad neamd binne, stjoere it troch.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Oar lân",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Oare firmware, lykas de DutchMeshCore-observerfirmware, hat in eigen flasher: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Boppe 35%: berjochten sûnder regio stopje.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Oer in fêste rûte. It pakket seit net wa't it trochjûn hat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Plak oer it gehiel",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Rau pakket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Rauwe pakketten",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Reported by observers": {
+    "value": "Meld troch observers",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Rapportearre troch de node",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Meld of net",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Meldde posysje",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Meldde posysje, út syn advert.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "{n}× meld",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Meldde: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Sjoen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Sjoen troch observers, net yn dizze list",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Sjoen yn it ferkear, net ynsteld op de radio: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Aldere pakketten sjen litte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Op kaart sjen litte",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Guon hjirfan kinne by de buorlju sitte dy't wy net lêzen hawwe.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "In oar hat dizze broker al oanbean. Freegje it team om de brokerrol dêrfoar.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Stopje mei fergelykjen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Stopje floods en spam op in MeshCore-mesh",
@@ -34000,6 +34198,11 @@
     "value": "De kleur lit sjen hoefolle ûntfangsten der binnenkamen, ôfmetten oan de helderste sel yn byld.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "De kolom Observers telt de pakketten dy't dizze repeater de lêste 7 dagen fan de buorman oernommen hat. ‘Net sjoen’ bewiist net dat der gjin ferbining is: observers seagen der minder as 3 pakketten oerhinne gean.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "De kolom sortearret op flood-adverts.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "We are still looking for {n}.": {
+    "value": "Wy sykje noch nei {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Wy freegje elke ynstelling troch de loft op, dus druk op Lêze by it kaartsje datst nedich hast. Dyn feroarings wachtsje oantst se ferstjoerst.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Wy kinne dizze feedback net fine. Kontrolearje oft dyn keppeling folslein is.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Wy kinne dit pakket net lêze. It kin ûnderweis skansearre wêze.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Wy kinne oant {date} gjin mail stjoere. Bist noch oanmeld op in oar apparaat? Dat bliuwt wurkjen.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Wy koene it tal net lade.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Wy koene de lannen net lade.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Wy koene de ferbinings net lade.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Wy koene de pakketten fan de observers net lade.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Wy hawwe dyn fersyk foar {site} ôfwiisd. Freegje ús der op Discord nei, of stjoer in nij fersyk.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Wy hawwe de pakketten fan dit tiidstip net trochsocht. It wiene der tefolle, of de Pakketlog stie net iepen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Wy fergelykje dizze repeater net. Er stiet net yn ús iepenbiere list, en as wy dernei freegje, wit ús server dat er bestiet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Wy hawwe dit pakket net",
@@ -39585,6 +39823,11 @@
     "value": "Wat dyn eigen observer of uploader publisearret, en hokker fjilden wy lêze.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Wat dyn radio heart, nijste earst. Dizze browser bewarret de lêste {n} pakketten oantst de side opnij laadst.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Wat is der nij",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Do sjochst dan hoefolle observers (nodes dy't fia MQTT trochstjoere wat se hearre) elk berjocht heard hawwe. Dêrfoar freegje wy ús server om de berjochten fan it iepenbiere kanaal datst iepenest. Dy wit dan hokker kanaal dat is, net hokker berjochten dyn radio heard hat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Do sjochst dan hokker fan dizze ferbinings observers (nodes dy't fia MQTT trochstjoere wat se hearre) ek sjoen hawwe. Dêrfoar freegje wy ús server om de ferbinings fan dizze repeater. Dy wit dan hokker repeater do besjochst, net hokker buorlju de repeater dy jûn hat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Do sjochst dan hokker pakketten observers (nodes dy't fia MQTT trochstjoere wat se hearre) ek meld hawwe. Dêrfoar freegje wy ús server om de nijste pakketten yn it lân datst kiest. Dy wit dan hokker lân dat is, net wat dyn radio heard hat.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} bytes",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} bytes oer",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "{n} nije pakketten",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} nije repeaters",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} pakketten, ûnwis",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} pakketten/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} repeaters passe by dizze kaai",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} repeaters hawwe hash {hash}. Allinne dizze leit binnen {km} km fan de stop dêrfoar of dêrnei.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} repeaters hawwe hash {hash}: {names}. Hokker it trochjoech, is net dúdlik.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} repeaters hawwe dizze ID",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "{n} repeaters hawwe dizze ID, dus wy kinne net sizze hokker it wie.",

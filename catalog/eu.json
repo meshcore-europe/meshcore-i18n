@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "«Ez da aurkitu» agertzeak ez du frogatzen beste inork ez duela pakete bat entzun. Baliteke zure inguruan behatzailerik ez egotea, edo behatzaileak paketea galdu izana edo aurrera ez bidali izana.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "«Ziurgabea» hitzak esan nahi du lotura beste errepikagailu batena izan daitekeela. Ibilbide batek errepikagailu bat bere gakoaren lehen 1-3 byteekin izendatzen du, eta errepikagailu gehiagok izan ditzakete byte horiek berak.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "\"Eskualde ezezaguna\": mezua guk izena ezagutzen ez dugun eskualde batean ibiltzen da.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "Behatzaile berri 1",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "1 new packet": {
+    "value": "Pakete berri 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "Errepikagailu berri 1",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Errepikagailu batek iragarkia zuzenean entzun dienak bakarrik zerrendatzen ditu, eta bere zerrendak leku kopuru mugatua du.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Errepikagailu bat zure teilatuan?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Windows eta Linuxerako tresna da: zure companion irratira konektatzen da eta zure inguruko errepikagailuek zenbat trafiko daramaten erakusten du. Eskualdeka, mezu motaka eta kanalka erakusten du. Begiztan dabiltzan paketeak ere aurkitzen ditu, eta ibilbideak mapa batean marrazten ditu. Paketeen datuak zure ordenagailuan geratzen dira. Doakoa da erabilera pribatu eta ez-komertzialerako.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Arrasto bat jauzi bakoitzean aldatzen da; beraz, behatzaileek askotan haren beste kopia bat dute. Horregatik ez dugu esaten falta dela.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Trace bat proba-pakete bat da. Ibilbideko errepikagailu bakoitzak aurrekoa zer indarrekin entzun duen idazten du.",
@@ -3203,6 +3228,11 @@
     "value": "Behatzaile batek nodo hauek SNR 0, RSSI 0 eta jauzirik gabe jakinarazi zituen, azken {window} barruan gutxienez {days} egunetan.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An observer reported this packet too.": {
+    "value": "Pakete hau behatzaile batek ere jakinarazi du.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Behatzaile batek bere irrati-ezarpenak jakinarazten ditu. Errepikagailu batek zuzenean entzuten duten behatzaileen ezarpenak hartzen ditu. Kodetze-tasa kanpoan uzten dugu: beste kodetze-tasa bat duten irratiek elkar entzuten dute.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Aukeratu herrialde bat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Aukeratu herrialde bat",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Compare with observers": {
+    "value": "Alderatu behatzaileekin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Behatzaileekin alderatu?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Alderatu beste herrialdeekin hemen: {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Behatzaileekin alderatuta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Behatzaileekin alderatuta: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "{from}(e)tik {to}(e)rako tartearekin alderatuta.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Konektatu zure irratia haren ezarpenak hemen ikusteko.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Konektatu zure irratia zer entzuten duen ikusteko.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9775,16 +9835,14 @@
     "_seeded": "2026-12-24"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Aplikazio honek zure irratitik irakurtzen duen guztia gailu honetan eta nabigatzaile honetan geratzen da. Konektatzean, zure irratian zain dauden mezuak sinkronizatuko dira eta irratitik KENDU egingo dira. Gailu honetan bakarrik geratuko dira, eta gero ezin dituzu beste gailu batean berreskuratu. Ez da ezer beste inora bidaltzen, zuk zeuk partekatze-funtzio bat erabiltzen ez baduzu: MQTT elikatzailea, Mapatzailea, Mapara igotzea, Kanal-bilatzailea edo Nire irratia (beta) orriko behatzaile-kopuruak. Erabili Esportatu zure babeskopia gordetzeko.",
+    "value": "Aplikazio honek zure irratitik irakurtzen duen guztia gailu honetan eta nabigatzaile honetan geratzen da. Konektatzean, zure irratian zain dauden mezuak sinkronizatuko dira eta irratitik KENDU egingo dira. Gailu honetan bakarrik geratuko dira, eta gero ezin dituzu beste gailu batean berreskuratu. Ez da ezer beste inora bidaltzen, zuk zeuk partekatze-funtzio bat erabiltzen ez baduzu: MQTT elikatzailea, Mapatzailea, Mapara igotzea, Kanal-bilatzailea, edo Nire irratia (beta) orriko behatzaile-kopuruak eta alderaketak. Erabili Esportatu zure babeskopia gordetzeko.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Aplikazio honek zure irratitik irakurtzen duen guztia gailu honetan eta nabigatzaile honetan geratzen da, mezuak, kontaktuak, kanalak eta ezarpenak barne. Ez da ezer inora bidaltzen, zuk zeuk partekatze-funtzio bat erabiltzen ez baduzu. Funtzio horiek hauek dira: MQTT elikatzailea, Mapatzailea, Mapara igotzea, Kanal-bilatzailea eta Nire irratia (beta) orriko behatzaile-kopuruak. Behatzaile-kopuruek aurretik baimena eskatzen dizute. Gure zerbitzariari esaten diote zein kanal publiko irekitzen duzun, ez zure irratiak zein mezu entzun dituen. Analyzer-eko bilaketek datu publikoak bakarrik erabiltzen dituzte, eta ez dute inoiz zure mezuen edukirik barne hartzen.",
+    "value": "Aplikazio honek zure irratitik irakurtzen duen guztia gailu honetan eta nabigatzaile honetan geratzen da, mezuak, kontaktuak, kanalak eta ezarpenak barne. Ez da ezer inora bidaltzen, zuk zeuk partekatze-funtzio bat erabiltzen ez baduzu. Funtzio horiek hauek dira: MQTT elikatzailea, Mapatzailea, Mapara igotzea, Kanal-bilatzailea, eta Nire irratia (beta) orriko behatzaile-kopuruak eta alderaketak. Behatzaile-kopuruek eta alderaketek aurretik baimena eskatzen dizute. Gure zerbitzariari esaten diote zein kanal publiko, herrialde edo errepikagailu begiratzen duzun, ez zure irratiak zer entzun duen. Analyzer-eko bilaketek datu publikoak bakarrik erabiltzen dituzte, eta ez dute inoiz zure mezuen edukirik barne hartzen.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Dena ondo ibili zen",
@@ -11380,6 +11438,11 @@
     "value": "Tartean errepikagailurik gabeko iragarkietatik. 32 egunez gordetzen da.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "From adverts, direction unknown": {
+    "value": "Iragarkietatik, norabide ezezaguna",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Kudeatzaileak nodoaren izenean jartzen duen emoji batetik: 🔋 bateria, ☀ eguzki-energia, ⚡ sare elektrikoa.",
@@ -14366,6 +14429,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Ez dago begiratu ditugun paketeen artean ({country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Bi norabideetan lotzen diren auzokide gehiago behar ditu gora egiteko.",
     "_ai": true,
@@ -15270,6 +15338,11 @@
     "value": "Legenda",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Length": {
+    "value": "Luzera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Luzera bi nodoek iragarritako kokapenen arteko zirkulu handiko distantzia da. Kokapenik gabeko muturra duten loturak distantzietatik kanpo geratzen dira.",
@@ -16345,6 +16418,21 @@
     "value": "Bilatu aurrizkiak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Looked {ago}": {
+    "value": "Azken bilaketa: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Bilatzen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Bilatzen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Biak ikusten dituzten puntuak bilatzen…",
@@ -19536,6 +19624,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Ez dago internetik. Saiatu berriro linean zaudenean.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Ez dago internetik. Berriro alderatuko dugu linean zaudenean.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Izen ezagunik ez",
     "_ai": true,
@@ -20075,6 +20173,11 @@
     "value": "Oraindik ez da paketerik iritsi.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No packet fits these filters.": {
+    "value": "Ez dago iragazki hauekin bat datorren paketerik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Ez dago trace honen paketerik azken 14 egunetan",
@@ -21261,6 +21364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not compared": {
+    "value": "Alderatu gabe",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Berretsi gabe",
     "_ai": true,
@@ -21416,6 +21524,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not in our public list": {
+    "value": "Ez dago gure zerrenda publikoan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Ez dago hautatutako zerrendetan. Ezarri 1 edo gehiagoko hasierako luzera bat gehiago bilatzeko.",
     "_ai": true,
@@ -21546,6 +21659,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Ez da ikusi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Oraindik bidali gabe",
     "_ai": true,
@@ -21666,6 +21784,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Oraindik ez da ezer entzun. Zure irratiak entzuten duen pakete bakoitza hemen agertzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Oraindik ez da ezer entzun. Lehen desioak lehen izarra pizten du.",
     "_ai": true,
@@ -21740,6 +21863,11 @@
     "value": "Ezerk ez zaitu lotzen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Nothing to compare yet.": {
+    "value": "Oraindik ez dago zer alderaturik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Ez dago ezer flasheatu edo konfiguratu beharrik",
@@ -21951,6 +22079,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Behatzaileek ere jakinarazitako paketeak: {n} paketetik {found}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Behatokiak eta zuzeneko zenbakiak",
     "_ai": true,
@@ -22026,6 +22159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Behatzaileek denbora pixka bat behar dute pakete bat jakinarazteko. Erantzuna hemen ikusten duzu, 2 minutu inguruko epean.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Behatzaileak linean",
     "_ai": true,
@@ -22050,6 +22188,11 @@
     "value": "Behatzaileek entzuten dutenaren berri ematen diote MQTT bidez broker bati, txostenak biltzen dituen zerbitzari bati. mqtt.meshcore-analyzer.eu helbidera edo Analyzer-ek irakurtzen duen beste broker batera bidaltzen dituzte txostenak. KiekR aplikazioak eta nabigatzaileko behatzaileak ere txostenak bidaltzen dituzte. Analyzer-ek jabeek onartutako CoreScope analizatzaileen datuak ere eskuratzen ditu. Analyzer-ek broker eta analizatzaile guztiak jabearen baimenarekin irakurtzen ditu.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Behatzaileek {n} aldiz jakinarazi dute pakete hau. Hainbat errepikagailutatik entzun duen behatzailea behin baino gehiagotan zenbatzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "{mv} mV-tik behera jakinarazten duten behatzaileak.",
@@ -23306,6 +23449,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only the other way": {
+    "value": "Beste norabidean bakarrik",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Bidean izendatutako errepikagailuek bakarrik bidaltzen dute aurrera.",
     "_ai": true,
@@ -23906,6 +24054,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other country": {
+    "value": "Beste herrialde bat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Beste firmware batzuek, adibidez DutchMeshCore behatzaile-firmwareak, beren flasherra dute: {link}.",
     "_ai": true,
@@ -24055,6 +24208,11 @@
     "value": "%35etik gora: eskualderik gabeko mezuak gelditzen dira.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Aurrez ezarritako ibilbide batetik. Paketeak ez du esaten nork bidali duen aurrera.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Postu orokorra",
@@ -26711,6 +26869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Raw packet": {
+    "value": "Pakete gordina",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Pakete gordinak",
     "_ai": true,
@@ -28106,6 +28269,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Behatzaileek jakinarazita",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Nodoak jakinarazia",
     "_ai": true,
@@ -28131,6 +28299,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Reported or not": {
+    "value": "Jakinarazita edo ez",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Jakinarazitako kokapena",
     "_ai": true,
@@ -28145,6 +28318,11 @@
     "value": "Jakinarazitako kokapena, bere iragarkitik.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reported {n}×": {
+    "value": "Jakinarazita: {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Jakinarazia: {text}.",
@@ -29515,6 +29693,11 @@
     "value": "Ikusia",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Behatzaileek ikusiak, zerrenda honetan ez daudenak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Bere trafikoan ikusita, baina ez dago irratian ezarrita: {list}.",
@@ -30996,6 +31179,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show older packets": {
+    "value": "Erakutsi pakete zaharragoak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Erakutsi mapan",
     "_ai": true,
@@ -32051,6 +32239,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Hauetako batzuk irakurri ez ditugun auzokideen artean egon daitezke.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Beste norbaitek eskaini du broker hau dagoeneko. Eskatu taldeari haren broker-rola.",
     "_ai": true,
@@ -32690,6 +32883,11 @@
     "value": "Gelditu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Stop comparing": {
+    "value": "Gelditu alderaketa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Geldiarazi flood eta spama MeshCore mesh sare batean",
@@ -33995,6 +34193,11 @@
     "value": "Koloreak zenbat harrera iritsi diren erakusten du, ikusgai dagoen gelaxkarik distiratsuenaren aldean.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "«Behatzaileak» zutabeak errepikagailu honek azken 7 egunetan auzokidearengandik hartu dituen paketeak zenbatzen ditu. «Ez da ikusi» agertzeak ez du frogatzen loturarik ez dagoela: behatzaileek 3 pakete baino gutxiago ikusi dituzte bertatik pasatzen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Zutabea flood iragarkien arabera ordenatzen da.",
@@ -38706,6 +38909,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Oraindik bilatzen ari garen paketeak: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Ezarpen bakoitza irrati bidez eskatzen dugu, beraz sakatu «Irakurri» behar duzun txartelean. Zure aldaketak zain geratzen dira bidali arte.",
     "_ai": true,
@@ -38750,6 +38958,11 @@
     "value": "Ezin dugu iritzi hau aurkitu. Egiaztatu zure esteka osoa dela.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Ezin dugu pakete hau irakurri. Baliteke bidean hondatu izana.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Ezin dugu mezurik bidali {date} arte. Saioa hasita duzu beste gailu batean? Horrek funtzionatzen jarraitzen du.",
@@ -38808,6 +39021,21 @@
   },
   "We could not load the count.": {
     "value": "Ezin izan dugu kopurua kargatu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Ezin izan ditugu herrialdeak kargatu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Ezin izan ditugu loturak kargatu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Ezin izan ditugu behatzaileen paketeak kargatu.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38890,6 +39118,16 @@
     "value": "{site} gunerako zure eskaera ukatu dugu. Galdetu iezaguzu Discord-en, edo bidali eskaera berri bat.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Ez ditugu une horretako paketeak begiratu. Gehiegi ziren, edo Pakete-erregistroa ez zegoen irekita.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Ez dugu errepikagailu hau alderatzen. Ez dago gure zerrenda publikoan, eta hari buruz galdetzeak gure zerbitzariari esango lioke existitzen dela.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Ez dugu pakete hau",
@@ -39580,6 +39818,11 @@
     "value": "Zure behatzaileak edo igotzaileak zer argitaratzen duen, eta zein eremu irakurtzen ditugun.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Zure irratiak entzuten duena, berriena lehenik. Nabigatzaile honek azken {n} paketeak gordetzen ditu, orria berriro kargatzen duzun arte.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Berrikuntzak",
@@ -40978,6 +41221,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Orduan ikusiko duzu zenbat behatzailek (entzuten dutena MQTT bidez birbidaltzen duten nodoak) entzun duten mezu bakoitza. Horretarako, irekitzen duzun kanal publikoko mezuak eskatzen dizkiogu gure zerbitzariari. Zerbitzariak jakiten du zein kanal den, ez zure irratiak zein mezu entzun dituen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Orduan ikusten duzu lotura hauetatik zein ikusi dituzten behatzaileek ere (entzuten dutena MQTT bidez birbidaltzen duten nodoak). Horretarako, errepikagailu honen loturak eskatzen dizkiogu gure zerbitzariari. Zerbitzariak zein errepikagailu begiratzen duzun jakiten du, ez errepikagailuak zein auzokide eman dizkizun.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Orduan ikusten duzu zein pakete jakinarazi dituzten behatzaileek ere (entzuten dutena MQTT bidez birbidaltzen duten nodoak). Horretarako, aukeratzen duzun herrialdeko pakete berrienak eskatzen dizkiogu gure zerbitzariari. Zerbitzariak herrialdea jakiten du, ez zure irratiak zer entzun duen.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49911,6 +50164,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} byte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} byte geratzen dira",
     "_ai": true,
@@ -50506,6 +50764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} new packets": {
+    "value": "{n} pakete berri",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} errepikagailu berri",
     "_ai": true,
@@ -50926,6 +51189,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} pakete, ziurgabea",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} pakete/s",
     "_ai": true,
@@ -51086,6 +51354,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} errepikagailu datoz bat gako honekin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} errepikagailuk dute {hash} hash-a. Hau bakarrik dago aurreko edo hurrengo geldialditik {km} km-ko barruan.",
     "_ai": true,
@@ -51095,6 +51368,11 @@
     "value": "{n} errepikagailuk dute {hash} hash-a: {names}. Ez dago argi zeinek birbidali zuen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} errepikagailuk dute ID hau",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "{n} errepikagailuk dute ID hau, beraz ezin dugu esan zein izan den.",

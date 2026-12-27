@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "„Negăsit” nu dovedește că nimeni altcineva nu a auzit un pachet. Poate că nu e niciun observator lângă tine, sau observatorul a ratat pachetul ori nu l-a trimis mai departe.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "„Nesigur” înseamnă că legătura poate fi a altui repetor. O rută numește un repetor prin primii 1 până la 3 bytes ai cheii lui, iar mai multe repetoare îi pot avea pe aceiași.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "„Regiune necunoscută” înseamnă că mesajul circulă pe o regiune al cărei nume nu îl cunoaștem.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 observator nou",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 pachet nou",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 repetor nou",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Un repetor le trece în listă doar pe cele al căror anunț l-a auzit direct, iar lista lui are un număr limitat de locuri.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Un repetor pe acoperișul tău?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Un instrument pentru Windows și Linux care se conectează la radioul tău companion și arată cât trafic transportă repetoarele din apropiere, pe regiune, tip de mesaj și canal. Găsește și pachetele care circulă în buclă și desenează rutele pe o hartă. Datele pachetelor rămân pe computerul tău. Gratuit pentru uz privat, necomercial.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Un trace se schimbă la fiecare salt, așa că observatorii au adesea altă copie a lui. De aceea nu spunem că lipsește.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Un trace este un pachet de test. Fiecare repetor din rută notează cât de puternic l-a auzit pe cel dinainte.",
@@ -3203,6 +3228,11 @@
     "value": "Un observator a raportat aceste noduri cu SNR 0, RSSI 0 și fără salt în cel puțin {days} zile din ultimele {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Și un observator a raportat acest pachet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Un observator își raportează propriile setări radio. Un repetor primește setările observatorilor care îl aud direct. Omitem rata de codare: radiourile cu altă rată de codare se aud totuși între ele.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Alege o țară",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Alege o țară",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Compară cu observatorii",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Compari cu observatorii?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Compară cu celelalte țări pe {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Comparat cu observatorii",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Comparat cu observatorii: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Comparat cu {from} – {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Conectează-ți radioul ca să-i vezi setările aici.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Conectează-ți radioul ca să vezi ce aude.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Tot ce citește această aplicație de pe radioul tău rămâne pe acest dispozitiv și în acest browser. Când te conectezi, aplicația sincronizează mesajele care așteaptă pe radio și le ȘTERGE de pe radio. Le păstrează doar pe acest dispozitiv, deci nu le mai poți recupera apoi pe alt dispozitiv. Nimic nu se trimite în altă parte decât dacă folosești chiar tu o funcție de partajare: Feeder MQTT, Mapper, Încărcare pe hartă, Căutare canale sau numărul de observatori din Radioul meu (beta). Folosește Exportă ca să-ți păstrezi propria copie de rezervă.",
+    "value": "Tot ce citește această aplicație de pe radioul tău rămâne pe acest dispozitiv și în acest browser. Când te conectezi, aplicația sincronizează mesajele care așteaptă pe radio și le ȘTERGE de pe radio. Le păstrează doar pe acest dispozitiv, deci nu le mai poți recupera apoi pe alt dispozitiv. Nimic nu se trimite în altă parte decât dacă folosești chiar tu o funcție de partajare: Feeder MQTT, Mapper, Încărcare pe hartă, Căutare canale sau numărul de observatori și comparațiile cu ei din Radioul meu (beta). Folosește Exportă ca să-ți păstrezi propria copie de rezervă.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Tot ce citește această aplicație de pe radioul tău, inclusiv mesaje, contacte, canale și setări, rămâne pe acest dispozitiv și în acest browser. Nimic nu se trimite nicăieri decât dacă folosești chiar tu o funcție de partajare. Aceste funcții sunt Feeder MQTT, Mapper, Încărcare pe hartă, Căutare canale și numărul de observatori din Radioul meu (beta). Pentru numărul de observatori, aplicația îți cere mai întâi acordul. Serverul nostru află atunci ce canal public deschizi, nu ce mesaje a auzit radioul tău. Căutările din Analyzer folosesc doar date publice și nu includ niciodată conținutul mesajelor tale.",
+    "value": "Tot ce citește această aplicație de pe radioul tău, inclusiv mesaje, contacte, canale și setări, rămâne pe acest dispozitiv și în acest browser. Nimic nu se trimite nicăieri decât dacă folosești chiar tu o funcție de partajare. Aceste funcții sunt Feeder MQTT, Mapper, Încărcare pe hartă, Căutare canale, precum și numărul de observatori și comparațiile cu ei din Radioul meu (beta). Pentru numărul de observatori și pentru comparații, aplicația îți cere mai întâi acordul. Serverul nostru află atunci la ce canal public, țară sau repetor te uiți, nu ce a auzit radioul tău. Căutările din Analyzer folosesc doar date publice și nu includ niciodată conținutul mesajelor tale.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Totul a funcționat",
@@ -11385,6 +11443,11 @@
     "value": "Din anunțuri fără niciun repetor între ei. Păstrat 32 de zile.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Din anunțuri, sens necunoscut",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Dintr-un emoji pe care operatorul îl pune în numele nodului: 🔋 baterie, ☀ solar, ⚡ rețea electrică.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Nu este printre pachetele pe care le-am verificat (țara: {country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Are nevoie de mai mulți vecini legați în ambele sensuri ca să urce.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Legendă",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Lungime",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Lungimea este distanța pe ortodromă între pozițiile anunțate de cele două noduri. Legăturile cu un capăt fără poziție nu intră în distanțe.",
@@ -16350,6 +16423,21 @@
     "value": "Caută prefixe",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Ultima căutare: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Se caută",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Se caută",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Se caută locuri care le văd pe ambele…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Fără internet. Încearcă din nou când ești online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Fără internet. Comparăm din nou când ești online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Fără nume cunoscut",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Nu a sosit încă niciun pachet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Niciun pachet nu se potrivește cu aceste filtre.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Niciun pachet pentru acest trace în ultimele 14 zile",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Necomparat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Neconfirmat",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Nu este în lista noastră publică",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Nu este în listele selectate. Setează o lungime de start brute force de 1 sau mai mult ca să cauți mai departe.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Nevăzută",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Netrimis încă",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Încă nu s-a auzit nimic. Fiecare pachet pe care îl aude radioul tău apare aici.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Nimic auzit încă. Prima urare aprinde prima stea.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Nimic nu te leagă",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Încă nu e nimic de comparat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Nimic de scris pe placă sau de configurat",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Pachete pe care le-au raportat și observatorii: {found} din {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Observatoare și cifre în timp real",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Observatorii au nevoie de un moment ca să raporteze un pachet. Vezi răspunsul aici în aproximativ 2 minute.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Observatori online",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Observatorii raportează ce aud prin MQTT către un broker, un server care adună rapoartele. Raportează către mqtt.meshcore-analyzer.eu sau către un alt broker citit de Analyzer. Aplicația KiekR și observatorul din browser raportează și ele. Analyzer preia și analizoare CoreScope ai căror proprietari au fost de acord. Fiecare broker și analizor e citit cu permisiunea proprietarului.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "De câte ori au raportat observatorii acest pachet: {n}. Un observator care l-a auzit de la mai multe repetoare se numără de mai multe ori.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Observatori care raportează sub {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Doar în celălalt sens",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Doar repetoarele numite în rută îl transmit mai departe.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Altă țară",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Alt firmware, cum ar fi firmware-ul de observator DutchMeshCore, vine cu propriul flasher: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Peste 35%: mesajele fără regiune se opresc.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Pe o rută prestabilită. Pachetul nu spune cine l-a dat mai departe.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Loc general",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Pachet brut",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Pachete brute",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Reported by observers": {
+    "value": "Raportat de observatori",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Raportat de nod",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Raportat sau nu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Poziție raportată",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Poziție raportată, din anunțul lui.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Raportat {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "A raportat: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Văzut",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Văzute de observatori, dar nu în această listă",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Văzute în traficul lui, nesetate pe radio: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Arată pachete mai vechi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Arată pe hartă",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Unele dintre acestea pot fi printre vecinii pe care nu i-am citit.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Altcineva a oferit deja acest broker. Cere echipei rolul de broker pentru el.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Oprește compararea",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Oprește flood-ul și spamul într-un mesh MeshCore",
@@ -34000,6 +34198,11 @@
     "value": "Culoarea arată câte recepții au sosit, față de cea mai luminoasă celulă vizibilă.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Coloana Observatori numără pachetele pe care acest repetor le-a preluat de la vecin în ultimele 7 zile. „Nevăzută” nu dovedește că nu există o legătură: observatorii au văzut trecând prin ea mai puțin de 3 pachete.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Coloana se sortează după anunțurile flood.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "We are still looking for {n}.": {
+    "value": "Încă mai căutăm {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Cerem fiecare setare prin radio, așa că apasă Citește pe cardul de care ai nevoie. Modificările tale așteaptă până le trimiți.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Nu găsim acest feedback. Verifică dacă linkul tău e complet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Nu putem citi acest pachet. Poate că s-a deteriorat pe drum.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Nu putem trimite mailuri până pe {date}. Ești încă autentificat pe alt dispozitiv? Acolo funcționează în continuare.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Nu am putut încărca numărul.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Nu am putut încărca țările.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Nu am putut încărca legăturile.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Nu am putut încărca pachetele observatorilor.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Am respins cererea ta pentru {site}. Întreabă-ne despre ea pe Discord sau trimite o cerere nouă.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Nu am verificat pachetele din acel moment. Erau prea multe sau Jurnalul de pachete nu era deschis.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Nu comparăm acest repetor. Nu este în lista noastră publică, iar o cerere despre el i-ar spune serverului nostru că există.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Nu avem acest pachet",
@@ -39585,6 +39823,11 @@
     "value": "Ce publică observatorul sau uploaderul tău și ce câmpuri citim.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Ce aude radioul tău, cele mai noi la început. Acest browser păstrează ultimele pachete ({n}) până când reîncarci pagina.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Noutăți",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Vezi atunci câți observatori (noduri care transmit mai departe prin MQTT ce aud) au auzit fiecare mesaj. Pentru asta cerem serverului nostru mesajele din canalul public pe care îl deschizi. El află ce canal este, nu ce mesaje a auzit radioul tău.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Vezi atunci care dintre aceste legături au fost văzute și de observatori (noduri care trimit mai departe prin MQTT ce aud). Pentru asta cerem serverului nostru legăturile acestui repetor. El află la ce repetor te uiți, nu ce vecini ți-a dat repetorul.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Vezi atunci ce pachete au raportat și observatorii (noduri care trimit mai departe prin MQTT ce aud). Pentru asta cerem serverului nostru cele mai noi pachete din țara pe care o alegi. El află țara, nu ce a auzit radioul tău.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} bytes",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} octeți rămași",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "Pachete noi: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} repetoare noi",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} pachete, nesigur",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} pachete/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "Repetoare care se potrivesc cu această cheie: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} repetoare au hash-ul {hash}. Doar acesta e la cel mult {km} km de oprirea dinainte sau de după el.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} repetoare au hash-ul {hash}: {names}. Nu e clar care dintre ele l-a transmis mai departe.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "Repetoare cu acest ID: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Repetoare cu acest ID: {n}. De aceea nu putem spune care a fost.",

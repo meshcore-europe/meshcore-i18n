@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "„Nenájdené“ nedokazuje, že paket nepočul nikto iný. Možno v tvojom okolí nie je žiadny observer, alebo paket nezachytil či ho neposlal ďalej.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "„Neisté“ znamená, že spojenie môže patriť inému repeateru. Trasa označuje repeater prvými 1 až 3 bajtmi jeho kľúča a tie môže mať viac repeaterov rovnaké.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "„Neznámy región“ znamená, že správa ide v regióne, ktorého názov nepoznáme.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 nový observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 nový paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 nový repeater",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Repeater uvádza len tie, ktorých advert počul priamo, a jeho zoznam má obmedzený počet miest.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Repeater na tvojej streche?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Nástroj pre Windows a Linux, ktorý sa pripojí k tvojmu companion rádiu. Ukáže, ktoré repeatery okolo teba prenášajú koľko prevádzky, podľa regiónu, typu správy a kanála. Nájde aj pakety, ktoré sa točia v slučke, a kreslí trasy na mapu. Dáta paketov zostávajú v tvojom počítači. Zadarmo na súkromné, nekomerčné použitie.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Trace sa mení pri každom hope, takže observery často majú jeho inú kópiu. Preto nepíšeme, že chýba.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Trace je testovací paket. Každý repeater na trase zapíše, ako silno počul ten predchádzajúci.",
@@ -3203,6 +3228,11 @@
     "value": "Observer hlásil tieto uzly so SNR 0, RSSI 0 a bez hopu aspoň {days} dní za posledných {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Tento paket nahlásil aj jeden observer.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Observer hlási vlastné rádiové nastavenia. Repeater dostane nastavenia observerov, ktorí ho počujú priamo. Coding rate vynechávame: rádiá s iným coding rate sa stále počujú.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Vyber krajinu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Vyber krajinu",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Porovnať s observermi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Porovnať s observermi?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Porovnaj s ostatnými krajinami na {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Porovnané s observermi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Porovnané s observermi: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "V porovnaní s obdobím {from} až {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Pripoj svoje rádio a uvidíš tu jeho nastavenia.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Pripoj svoje rádio a uvidíš, čo počuje.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Všetko, čo táto aplikácia prečíta z tvojho rádia, zostáva v tomto zariadení a v tomto prehliadači. Keď sa pripojíš, synchronizuješ správy čakajúce v rádiu a ODSTRÁNIŠ ich z rádia. Zostanú len v tomto zariadení, takže v inom zariadení ich už nezískaš. Nič sa neposiela nikam inam, pokiaľ ty nepoužiješ niektorú funkciu zdieľania: MQTT feeder, Mapper, Nahrávanie na mapu, Hľadač kanálov alebo počty observerov na stránke Moje rádio (beta). Vlastnú zálohu si urobíš cez Export.",
+    "value": "Všetko, čo táto aplikácia prečíta z tvojho rádia, zostáva v tomto zariadení a v tomto prehliadači. Keď sa pripojíš, synchronizuješ správy čakajúce v rádiu a ODSTRÁNIŠ ich z rádia. Zostanú len v tomto zariadení, takže v inom zariadení ich už nezískaš. Nič sa neposiela nikam inam, pokiaľ ty nepoužiješ niektorú funkciu zdieľania: MQTT feeder, Mapper, Nahrávanie na mapu, Hľadač kanálov alebo počty observerov a porovnania s observermi na stránke Moje rádio (beta). Vlastnú zálohu si urobíš cez Export.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Všetko, čo táto aplikácia prečíta z tvojho rádia, vrátane správ, kontaktov, kanálov a nastavení, zostáva v tomto zariadení a v tomto prehliadači. Nič sa nikam neposiela, pokiaľ ty nepoužiješ niektorú funkciu zdieľania. Sú to MQTT feeder, Mapper, Nahrávanie na mapu, Hľadač kanálov a počty observerov na stránke Moje rádio (beta). Pri počtoch observerov sa ťa najprv opýtame. Náš server sa z nich dozvie, ktorý verejný kanál otváraš, nie ktoré správy počulo tvoje rádio. Vyhľadávania v Analyzeri používajú len verejné dáta a nikdy neobsahujú obsah tvojich správ.",
+    "value": "Všetko, čo táto aplikácia prečíta z tvojho rádia, vrátane správ, kontaktov, kanálov a nastavení, zostáva v tomto zariadení a v tomto prehliadači. Nič sa nikam neposiela, pokiaľ ty nepoužiješ niektorú funkciu zdieľania. Sú to MQTT feeder, Mapper, Nahrávanie na mapu, Hľadač kanálov a počty observerov a porovnania s observermi na stránke Moje rádio (beta). Pri počtoch a porovnaniach sa ťa najprv opýtame. Náš server sa z nich dozvie, ktorý verejný kanál, ktorú krajinu alebo ktorý repeater si pozeráš, nie čo počulo tvoje rádio. Vyhľadávania v Analyzeri používajú len verejné dáta a nikdy neobsahujú obsah tvojich správ.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Všetko fungovalo",
@@ -11385,6 +11443,11 @@
     "value": "Z advertov bez repeatera medzi nimi. Uchováva sa 32 dní.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Z advertov, smer neznámy",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Podľa emoji, ktoré prevádzkovateľ dá do názvu uzla: 🔋 batéria, ☀ solár, ⚡ sieť.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Nie je medzi paketmi, ktoré sme prešli pre túto krajinu: {country}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Na posun nahor potrebuje viac susedov spojených oboma smermi.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Legenda",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Dĺžka",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Dĺžka je vzdialenosť po hlavnej kružnici medzi pozíciami, ktoré oba uzly ohlásili. Spojenia s koncom bez pozície sa do vzdialeností nezapočítavajú.",
@@ -16350,6 +16423,21 @@
     "value": "Vyhľadať prefixy",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Hľadané {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Hľadáme",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Hľadáme",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Hľadám miesta, ktoré vidia na oba…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Bez internetu. Skús to znova, keď budeš online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Bez internetu. Znova porovnáme, keď budeš online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Bez známeho názvu",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Zatiaľ neprišiel žiadny paket.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Týmto filtrom nevyhovuje žiadny paket.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Žiadne pakety pre tento trace za posledných 14 dní",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Neporovnané",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Nepotvrdené",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Nie je v našom verejnom zozname",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Nie je vo vybraných zoznamoch. Nastav počiatočnú dĺžku brute force na 1 alebo viac a hľadaj ďalej.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Nevidené",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Zatiaľ neodoslané",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Zatiaľ nebolo nič počuť. Každý paket, ktorý tvoje rádio počuje, sa ukáže tu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Zatiaľ nič nezachytené. Prvé želanie rozsvieti prvú hviezdu.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Nič ťa neviaže",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Zatiaľ nie je čo porovnať.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Nič netreba flashovať ani nastavovať",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Pakety, ktoré nahlásili aj observery: {found} z {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Pozorovatelia a aktuálne čísla",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Observery potrebujú chvíľu, kým paket nahlásia. Odpoveď uvidíš tu asi do 2 minút.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Observery online",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Observery hlásia, čo počujú, cez MQTT brokerovi, serveru, ktorý hlásenia zbiera. Hlásia na mqtt.meshcore-analyzer.eu alebo inému brokerovi, ktorého Analyzer číta. Hlási aj aplikácia KiekR a observer v prehliadači. Analyzer načítava aj analyzátory CoreScope, ktorých vlastníci súhlasili. Každý broker a analyzátor sa číta so súhlasom vlastníka.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Observery nahlásili tento paket {n}-krát. Observer, ktorý ho počul od viacerých repeaterov, sa počíta viac ako raz.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Observery, ktoré hlásia menej ako {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Len opačným smerom",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Ďalej ho posielajú iba repeatery uvedené v ceste.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Iná krajina",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Iný firmvér, napríklad firmvér observer od DutchMeshCore, má vlastný flasher: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Nad 35 %: správy bez regiónu sa zastavia.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Po nastavenej trase. Paket neuvádza, kto ho poslal ďalej.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Celkové miesto",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Surový paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Surové pakety",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Nahlásené observermi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Hlásené uzlom",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Nahlásené alebo nie",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Hlásená poloha",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Hlásená poloha, z jeho advertu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Nahlásené {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Hlásil: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Videný",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Observery ich videli, v tomto zozname nie sú",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Vidno v jeho prevádzke, ale nie je nastavené v rádiu: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Zobraziť staršie pakety",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Ukázať na mape",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Niektoré z nich môžu byť medzi susedmi, ktorých sme nenačítali.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Tento broker už ponúkol niekto iný. Požiadaj tím o rolu brokera preň.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Prestať porovnávať",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Zastav flood a spam v mesh sieti MeshCore",
@@ -34000,6 +34198,11 @@
     "value": "Farba ukazuje, koľko príjmov prišlo, v pomere k najjasnejšej bunke v zábere.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Stĺpec „Observery“ počíta pakety, ktoré tento repeater prevzal od suseda za posledných 7 dní. „Nevidené“ nedokazuje, že spojenie neexistuje: observery videli, že cezeň prešlo menej ako 3 pakety.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Stĺpec je zoradený podľa flood advertov.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Ešte hľadáme: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Na každé nastavenie sa pýtame vzduchom, preto stlač „Načítať“ na karte, ktorú potrebuješ. Tvoje zmeny počkajú, kým ich neodošleš.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Túto spätnú väzbu nevieme nájsť. Skontroluj, či je tvoj odkaz celý.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Tento paket nevieme prečítať. Možno sa cestou poškodil.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Do {date} nemôžeme posielať maily. Si stále prihlásený na inom zariadení? Tam to funguje ďalej.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Počet sa nám nepodarilo načítať.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Krajiny sa nám nepodarilo načítať.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Spojenia sa nám nepodarilo načítať.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Pakety observerov sa nám nepodarilo načítať.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Tvoju žiadosť o {site} sme zamietli. Spýtaj sa nás na Discord, alebo pošli novú žiadosť.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Pakety z tejto chvíle sme neprešli. Bolo ich priveľa alebo nebol otvorený Záznam paketov.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Tento repeater neporovnávame. Nie je v našom verejnom zozname a otázka naň by nášmu serveru prezradila, že existuje.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Tento paket nemáme",
@@ -39585,6 +39823,11 @@
     "value": "Čo publikuje tvoj vlastný observer alebo uploader a ktoré polia čítame.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Čo počuje tvoje rádio, od najnovšieho. Tento prehliadač uchováva posledných {n} paketov, kým stránku neobnovíš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Čo je nové",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Potom uvidíš, koľko observerov (uzlov, ktoré cez MQTT posielajú ďalej, čo počujú) počulo každú správu. Kvôli tomu žiadame náš server o správy verejného kanála, ktorý otvoríš. Server sa dozvie, ktorý kanál to je, nie ktoré správy počulo tvoje rádio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Potom uvidíš, ktoré z týchto spojení videli aj observery (uzly, ktoré cez MQTT posielajú ďalej, čo počujú). Kvôli tomu žiadame náš server o spojenia tohto repeatera. Server sa dozvie, ktorý repeater si pozeráš, nie ktorých susedov ti repeater uviedol.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Potom uvidíš, ktoré pakety nahlásili aj observery (uzly, ktoré cez MQTT posielajú ďalej, čo počujú). Kvôli tomu žiadame náš server o najnovšie pakety v krajine, ktorú vyberieš. Server sa dozvie, ktorá krajina to je, nie čo počulo tvoje rádio.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "Bajty: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "Zostáva bajtov: {n}",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "Nové pakety: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "Nové repeatery: {n}",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} paketov, neisté",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} paketov/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "Repeatery zodpovedajúce tomuto kľúču: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "Hash {hash} majú {n} repeatery. Iba tento je do {km} km od zastávky pred ním alebo po ňom.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "Hash {hash} majú {n} repeatery: {names}. Nie je jasné, ktorý ho poslal ďalej.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "Repeatery s týmto ID: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Toto ID má viac repeaterov ({n}), takže nevieme povedať, ktorý to bol.",

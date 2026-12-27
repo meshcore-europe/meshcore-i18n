@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "عبارة «لم يُعثر عليه» لا تثبت أن أحدًا غيرك لم يسمع الحزمة. قد لا يوجد مراقب قربك، أو ربما فاتته الحزمة أو لم يمرّرها.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "عبارة «غير مؤكد» تعني أن الرابط قد يعود إلى مكرّر آخر. يسمّي المسار المكرّر بأول 1 إلى 3 بايت من مفتاحه، وقد تشترك في هذه البايتات مكرّرات أخرى.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "\"منطقة غير معروفة\" تعني أن الرسالة تمر على منطقة لا نعرف اسمها.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 مراقب جديد",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "حزمة جديدة: 1",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 مكرّر جديد",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "لا يُدرج المكرّر إلا من سمع إشعاره مباشرةً، وفي قائمته عدد محدود من الأماكن.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "مكرّر على سطحك؟",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "أداة لنظامي Windows وLinux تتصل بجهازك المرافق وتعرض حجم الحركة التي ينقلها كل مكرّر قريب منك، حسب المنطقة ونوع الرسالة والقناة. وتعثر أيضًا على الحزم التي تدور في حلقة وترسم المسارات على خريطة. تبقى بيانات الحزم على حاسوبك. مجانية للاستخدام الشخصي غير التجاري.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "تتغيّر حزمة التتبّع عند كل قفزة، لذا كثيرًا ما تكون لدى المراقبين نسخة أخرى منها. ولهذا لا نقول إنها مفقودة.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "التتبع حزمة اختبار. يسجّل كل مكرّر في مساره مدى قوة سماعه للمكرّر السابق.",
@@ -3208,6 +3233,11 @@
     "value": "أبلغ مراقب عن هذه العُقد بقيمة SNR 0 وRSSI 0 وبلا قفزات في {days} أيام على الأقل خلال آخر {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "أبلغ مراقب عن هذه الحزمة أيضًا.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "المراقب يبلّغ عن إعدادات الراديو الخاصة به. المكرّر يأخذ إعدادات المراقبين الذين يسمعونه مباشرة. نستبعد معدل الترميز: أجهزة الراديو بمعدل ترميز مختلف يسمع بعضها بعضًا.",
@@ -5789,6 +5819,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "اختر بلدًا",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "اختر دولة",
     "_ai": true,
@@ -6564,10 +6599,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "مقارنة مع المراقبين",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "مقارنة مع المراقبين؟",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "قارن مع البلدان الأخرى في {link}.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "Compared with observers": {
+    "value": "تمت المقارنة مع المراقبين",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "تمت المقارنة مع المراقبين: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "مقارنةً بالفترة من {from} إلى {to}.",
@@ -6811,6 +6866,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "صِل الراديو الخاص بك لترى إعداداته هنا.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "صِل الراديو الخاص بك لترى ما يسمعه.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9810,16 +9870,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "كل ما يقرؤه هذا التطبيق من جهاز الراديو يبقى على هذا الجهاز وفي هذا المتصفح. عند الاتصال تُزامَن الرسائل المنتظرة على الراديو. انتبه: تُحذف هذه الرسائل من الراديو وتبقى على هذا الجهاز فقط، فلا يمكنك استرجاعها على جهاز آخر بعد ذلك. لا يُرسَل أي شيء إلى مكان آخر إلا إذا استخدمت أنت ميزة مشاركة: «مغذّي MQTT» أو «راسم الخرائط» أو «رفع إلى الخريطة» أو «Channel Finder» أو أعداد المراقبين في «الراديو الخاص بي (beta)». استخدم «تصدير» لتحتفظ بنسخة احتياطية خاصة بك.",
+    "value": "كل ما يقرؤه هذا التطبيق من جهاز الراديو يبقى على هذا الجهاز وفي هذا المتصفح. عند الاتصال تُزامَن الرسائل المنتظرة على الراديو. انتبه: تُحذف هذه الرسائل من الراديو وتبقى على هذا الجهاز فقط، فلا يمكنك استرجاعها على جهاز آخر بعد ذلك. لا يُرسَل أي شيء إلى مكان آخر إلا إذا استخدمت أنت ميزة مشاركة: «مغذّي MQTT» أو «راسم الخرائط» أو «رفع إلى الخريطة» أو «Channel Finder» أو أعداد المراقبين والمقارنات في «الراديو الخاص بي (beta)». استخدم «تصدير» لتحتفظ بنسخة احتياطية خاصة بك.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "كل ما يقرؤه هذا التطبيق من جهاز الراديو، بما في ذلك الرسائل وجهات الاتصال والقنوات والإعدادات، يبقى على هذا الجهاز وفي هذا المتصفح. لا يُرسَل أي شيء إلى أي مكان إلا إذا استخدمت أنت ميزة مشاركة. وهذه الميزات هي «مغذّي MQTT» و«راسم الخرائط» و«رفع إلى الخريطة» و«Channel Finder» وأعداد المراقبين في «الراديو الخاص بي (beta)». نسألك أولًا قبل استخدام أعداد المراقبين. ومنها يعرف خادمنا أي قناة عامة تفتحها، لا أي رسائل سمعها الراديو الخاص بك. تستخدم استعلامات Analyzer البيانات العامة فقط ولا تتضمن أبدًا محتوى رسائلك.",
+    "value": "كل ما يقرؤه هذا التطبيق من جهاز الراديو، بما في ذلك الرسائل وجهات الاتصال والقنوات والإعدادات، يبقى على هذا الجهاز وفي هذا المتصفح. لا يُرسَل أي شيء إلى أي مكان إلا إذا استخدمت أنت ميزة مشاركة. وهذه الميزات هي «مغذّي MQTT» و«راسم الخرائط» و«رفع إلى الخريطة» و«Channel Finder» وأعداد المراقبين والمقارنات في «الراديو الخاص بي (beta)». نسألك أولًا قبل استخدام أعداد المراقبين والمقارنات. ومنها يعرف خادمنا أي قناة عامة أو بلد أو مكرّر تنظر إليه، لا ما سمعه الراديو الخاص بك. تستخدم استعلامات Analyzer البيانات العامة فقط ولا تتضمن أبدًا محتوى رسائلك.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "كل شيء عمل",
@@ -11415,6 +11473,11 @@
     "value": "من إشعارات دون مكرّر بينها. تُحفظ 32 يومًا.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "من الإشعارات، الاتجاه غير معروف",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "من رمز تعبيري يضعه المشغّل في اسم العقدة: 🔋 بطارية، ☀ طاقة شمسية، ⚡ كهرباء الشبكة.",
@@ -14406,6 +14469,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "ليست بين الحزم التي بحثنا فيها ({country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "يحتاج إلى جيران أكثر مرتبطين في الاتجاهين ليصعد.",
     "_ai": true,
@@ -15320,6 +15388,11 @@
     "value": "المفتاح",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "الطول",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "الطول هو مسافة الدائرة العظمى بين الموقعين اللذين أعلنتهما العقدتان. الروابط التي ينقص أحد طرفيها موقع لا تدخل في المسافات.",
@@ -16405,6 +16478,21 @@
     "value": "ابحث عن البادئات",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "آخر بحث: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "جارٍ البحث",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "جارٍ البحث",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "أبحث عن مواقع ترى الطرفين…",
@@ -19596,6 +19684,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "لا يوجد إنترنت. حاول من جديد عندما تتصل بالإنترنت.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "لا يوجد إنترنت. سنقارن من جديد عندما تتصل بالإنترنت.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "لا اسم معروف",
     "_ai": true,
@@ -20135,6 +20233,11 @@
     "value": "لم تصل أي حزمة بعد.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "لا توجد حزمة تطابق عوامل التصفية هذه.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "لا توجد حزم لهذا التتبع في آخر 14 يومًا",
@@ -21321,6 +21424,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "لم تُقارَن",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "غير مؤكَّدة",
     "_ai": true,
@@ -21476,6 +21584,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "ليس في قائمتنا العامة",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "ليس في القوائم المختارة. اضبط طول البداية للتخمين الشامل على 1 أو أكثر لتبحث أبعد.",
     "_ai": true,
@@ -21606,6 +21719,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "لم يُرَ",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "لم تُرسَل بعد",
     "_ai": true,
@@ -21726,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "لم يُسمع شيء بعد. تظهر هنا كل حزمة يسمعها الراديو الخاص بك.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "لم يُسمع شيء بعد. أول أمنية تضيء أول نجمة.",
     "_ai": true,
@@ -21800,6 +21923,11 @@
     "value": "لا شيء يقيّدك",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "لا يوجد ما نقارنه بعد.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "لا شيء لتثبيته أو إعداده",
@@ -22011,6 +22139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "الحزم التي أبلغ عنها المراقبون أيضًا: {found} من {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "المراقبون وأرقام مباشرة",
     "_ai": true,
@@ -22086,6 +22219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "يحتاج المراقبون إلى بعض الوقت للإبلاغ عن حزمة. سترى الإجابة هنا خلال دقيقتين (2) تقريبًا.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "مراقبون متصلون",
     "_ai": true,
@@ -22110,6 +22248,11 @@
     "value": "يبلّغ المراقبون عمّا يسمعونه عبر MQTT إلى وسيط (broker)، وهو خادم يجمع التقارير. يرسلون تقاريرهم إلى mqtt.meshcore-analyzer.eu أو إلى وسيط آخر يقرأه Analyzer. يبلّغ تطبيق KiekR ومراقب المتصفح أيضًا. ويجلب Analyzer كذلك بيانات محلّلات CoreScope التي وافق أصحابها. يُقرأ كل وسيط ومحلّل بإذن صاحبه.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "عدد المرات التي أبلغ فيها المراقبون عن هذه الحزمة: {n}. المراقب الذي سمعها من عدة مكرّرات يُحسب أكثر من مرة.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "المراقبون الذين يبلغون عن أقل من {mv} mV.",
@@ -23366,6 +23509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "في الاتجاه الآخر فقط",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "تمرّره فقط المكرّرات المذكورة في المسار.",
     "_ai": true,
@@ -23966,6 +24114,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "بلد آخر",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "للبرامج الثابتة الأخرى، مثل برنامج المراقب الثابت من DutchMeshCore، أداة تثبيت خاصة بها: {link}.",
     "_ai": true,
@@ -24115,6 +24268,11 @@
     "value": "أكثر من 35%: تتوقف الرسائل التي بلا منطقة.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "عبر مسار محدد مسبقًا. لا تذكر الحزمة من مرّرها.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "المرتبة الإجمالية",
@@ -26776,6 +26934,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "الحزمة الخام",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "الحزم الخام",
     "_ai": true,
@@ -28171,6 +28334,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "Reported by observers": {
+    "value": "مُبلَّغ عنها من المراقبين",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "أبلغت عنه العقدة",
     "_ai": true,
@@ -28196,6 +28364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "مُبلَّغ عنها أو لا",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "الموقع المُبلَغ عنه",
     "_ai": true,
@@ -28210,6 +28383,11 @@
     "value": "موقع مُبلَغ عنه، من إشعاره.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "مُبلَّغ عنها {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "أبلغ: {text}.",
@@ -29580,6 +29758,11 @@
     "value": "شوهد",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "رآها المراقبون، وليست في هذه القائمة",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "مرئية في حركته، غير مضبوطة على الراديو: {list}.",
@@ -31061,6 +31244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "اعرض الحزم الأقدم",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "اعرض على الخريطة",
     "_ai": true,
@@ -32136,6 +32324,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "قد يكون بعض هذه المكرّرات بين الجيران الذين لم نقرأهم.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "عرض شخص آخر هذا الـ broker بالفعل. اطلب من الفريق دور الـ broker له.",
     "_ai": true,
@@ -32775,6 +32968,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "أوقف المقارنة",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "أوقف رسائل flood والرسائل المزعجة على شبكة MeshCore",
@@ -34090,6 +34288,11 @@
     "value": "يُظهر اللون عدد الاستقبالات، نسبةً إلى ألمع خلية في العرض.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "يعدّ عمود «المراقبون» الحزم التي أخذها هذا المكرّر من الجار في آخر 7 أيام. عبارة «لم يُرَ» لا تثبت عدم وجود رابط: رأى المراقبون أقل من 3 حزم تمرّ عبره.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "يُرتَّب العمود حسب إشعارات flood.",
@@ -38801,6 +39004,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "We are still looking for {n}.": {
+    "value": "الحزم التي ما زلنا نبحث عنها: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "نطلب كل إعداد لاسلكيًا، لذلك اضغط «اقرأ» في البطاقة التي تحتاجها. تنتظر تغييراتك حتى ترسلها.",
     "_ai": true,
@@ -38845,6 +39053,11 @@
     "value": "لا نجد هذه الملاحظات. تحقّق من أن رابطك كامل.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "لا نستطيع قراءة هذه الحزمة. ربما تلفت في الطريق.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "لا يمكننا إرسال بريد حتى {date}. هل ما زلت مسجّل الدخول على جهاز آخر؟ هذا يبقى يعمل.",
@@ -38903,6 +39116,21 @@
   },
   "We could not load the count.": {
     "value": "تعذّر علينا تحميل العدد.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "تعذّر علينا تحميل البلدان.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "تعذّر علينا تحميل الروابط.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "تعذّر علينا تحميل حزم المراقبين.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38985,6 +39213,16 @@
     "value": "رفضنا طلبك لـ {site}. اسألنا عنه على Discord، أو أرسل طلبًا جديدًا.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "لم نبحث في حزم هذه اللحظة. كانت كثيرة جدًا، أو لم يكن «سجل الحزم» مفتوحًا.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "لا نقارن هذا المكرّر. فهو ليس في قائمتنا العامة، والسؤال عنه سيُخبر خادمنا بوجوده.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "لا نملك هذه الحزمة",
@@ -39675,6 +39913,11 @@
     "value": "ما ينشره مراقبك أو أداة الرفع الخاصة بك، والحقول التي نقرؤها.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "ما يسمعه الراديو الخاص بك، الأحدث أولًا. عدد الحزم الأخيرة التي يحتفظ بها هذا المتصفح حتى تعيد تحميل الصفحة: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "ما الجديد",
@@ -41073,6 +41316,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "عندئذ ترى كم مراقبًا (عقدة تمرّر ما تسمعه عبر MQTT) سمع كل رسالة. ولهذا نطلب من خادمنا رسائل القناة العامة التي تفتحها. فيعرف الخادم أي قناة هي، لا أي رسائل سمعها الراديو الخاص بك.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "سترى عندئذٍ أي هذه الروابط رآها المراقبون أيضًا (عُقد تمرّر ما تسمعه عبر MQTT). ولهذا نطلب من خادمنا روابط هذا المكرّر. يعرف الخادم أي مكرّر تنظر إليه، لا أي جيران أعطاك إياهم المكرّر.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "سترى عندئذٍ أي الحزم أبلغ عنها المراقبون أيضًا (عُقد تمرّر ما تسمعه عبر MQTT). ولهذا نطلب من خادمنا أحدث الحزم في البلد الذي تختاره. يعرف الخادم البلد، لا ما سمعه الراديو الخاص بك.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -50006,6 +50259,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} بايت",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "تبقّى {n} بايت",
     "_ai": true,
@@ -50601,6 +50859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "حزم جديدة: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} مكرّرات جديدة",
     "_ai": true,
@@ -51021,6 +51284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} حزمة، غير مؤكد",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} حزمة/ث",
     "_ai": true,
@@ -51181,6 +51449,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "المكرّرات المطابقة لهذا المفتاح: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "لدى {n} مكرّرات البصمة {hash}. هذا وحده يقع ضمن {km} km من المحطة التي قبله أو بعده.",
     "_ai": true,
@@ -51190,6 +51463,11 @@
     "value": "لدى {n} مكرّرات البصمة {hash}: {names}. ليس واضحًا أيّها مرّرها.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "المكرّرات التي لها هذا المعرّف: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "عدد المكرّرات التي لها هذا المعرّف: {n}، لذلك لا يمكننا تحديد أيها كان.",

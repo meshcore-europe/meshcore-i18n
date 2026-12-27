@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "«Non trovato» non dimostra che nessun altro abbia sentito un pacchetto. Forse non c'è nessun observer vicino a te, oppure l'observer ha perso il pacchetto o non l'ha inoltrato.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "«Incerto» significa che il collegamento può essere di un altro ripetitore. Un percorso indica un ripetitore con i primi 1-3 byte della sua chiave, e più ripetitori possono avere gli stessi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "\"Regione sconosciuta\" significa che il messaggio viaggia su una regione di cui non conosciamo il nome.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 nuovo observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 nuovo pacchetto",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 nuovo ripetitore",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Un ripetitore elenca solo quelli di cui ha sentito direttamente l'annuncio, e il suo elenco ha un numero limitato di posti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Un ripetitore sul tuo tetto?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Uno strumento per Windows e Linux che si collega alla tua radio companion. Mostra quanto traffico portano i ripetitori vicino a te, per regione, tipo di messaggio e canale. Trova anche i pacchetti che girano in tondo e disegna i percorsi su una mappa. I dati dei pacchetti restano sul tuo computer. Gratuito per uso privato e non commerciale.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Un trace cambia a ogni hop, quindi gli observer ne hanno spesso un'altra copia. Per questo non diciamo che manca.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Un trace è un pacchetto di prova. Ogni ripetitore del percorso annota con quanta forza ha sentito il precedente.",
@@ -3203,6 +3228,11 @@
     "value": "Un observer ha segnalato questi nodi con SNR 0, RSSI 0 e nessun hop in almeno {days} giorni negli ultimi {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Anche un observer ha segnalato questo pacchetto.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Un observer comunica le proprie impostazioni radio. Un ripetitore riceve le impostazioni degli observer che lo sentono direttamente. Escludiamo il coding rate: radio con un altro coding rate si sentono comunque.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Scegli un paese",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Scegli un paese",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Confronta con gli observer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Confrontare con gli observer?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Confronta con gli altri paesi su {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Confrontato con gli observer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Confrontato con gli observer: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Rispetto al periodo dal {from} al {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Collega la tua radio per vedere qui le sue impostazioni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Collega la tua radio per vedere che cosa sente.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Tutto ciò che questa app legge dalla tua radio resta su questo dispositivo e in questo browser. Quando ti colleghi, sincronizzi i messaggi in attesa sulla radio e li RIMUOVI dalla radio: restano solo su questo dispositivo e non puoi più recuperarli su un altro. Niente viene inviato altrove, a meno che non sia tu a usare una funzione di condivisione: il Feeder MQTT, il Mapper, il Caricamento sulla mappa, Cerca canali o i conteggi degli observer in La mia radio (beta). Usa Esporta per tenere un tuo backup.",
+    "value": "Tutto ciò che questa app legge dalla tua radio resta su questo dispositivo e in questo browser. Quando ti colleghi, sincronizzi i messaggi in attesa sulla radio e li RIMUOVI dalla radio: restano solo su questo dispositivo e non puoi più recuperarli su un altro. Niente viene inviato altrove, a meno che non sia tu a usare una funzione di condivisione: il Feeder MQTT, il Mapper, il Caricamento sulla mappa, Cerca canali, o i conteggi degli observer e i confronti con loro in La mia radio (beta). Usa Esporta per tenere un tuo backup.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Tutto ciò che questa app legge dalla tua radio, compresi messaggi, contatti, canali e impostazioni, resta su questo dispositivo e in questo browser. Niente viene inviato altrove, a meno che non sia tu a usare una funzione di condivisione. Queste funzioni sono il Feeder MQTT, il Mapper, il Caricamento sulla mappa, Cerca canali e i conteggi degli observer in La mia radio (beta). I conteggi degli observer ti chiedono prima il consenso. Dicono al nostro server quale canale pubblico apri, non quali messaggi ha sentito la tua radio. Le ricerche dell'Analyzer usano solo dati pubblici e non includono mai il contenuto dei tuoi messaggi.",
+    "value": "Tutto ciò che questa app legge dalla tua radio, compresi messaggi, contatti, canali e impostazioni, resta su questo dispositivo e in questo browser. Niente viene inviato altrove, a meno che non sia tu a usare una funzione di condivisione. Queste funzioni sono il Feeder MQTT, il Mapper, il Caricamento sulla mappa, Cerca canali, e i conteggi degli observer e i confronti con loro in La mia radio (beta). I conteggi e i confronti ti chiedono prima il consenso. Dicono al nostro server quale canale pubblico, paese o ripetitore guardi, non che cosa ha sentito la tua radio. Le ricerche dell'Analyzer usano solo dati pubblici e non includono mai il contenuto dei tuoi messaggi.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Tutto ha funzionato",
@@ -11385,6 +11443,11 @@
     "value": "Da annunci senza ripetitori in mezzo. Conservato 32 giorni.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Da annunci, direzione sconosciuta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Da un emoji che il gestore mette nel nome del nodo: 🔋 batteria, ☀ solare, ⚡ rete elettrica.",
@@ -14367,6 +14430,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Non è tra i pacchetti che abbiamo esaminato (paese: {country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Per salire gli servono più vicini collegati in entrambe le direzioni.",
     "_ai": true,
@@ -15271,6 +15339,11 @@
     "value": "Legenda",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Lunghezza",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "La lunghezza è la distanza ortodromica tra le posizioni annunciate dei due nodi. I collegamenti con un'estremità senza posizione restano fuori dalle distanze.",
@@ -16346,6 +16419,21 @@
     "value": "Cerca i prefissi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Ultima ricerca: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Ricerca in corso",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Ricerca in corso",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Ricerca di punti che vedono entrambi…",
@@ -19537,6 +19625,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Niente internet. Riprova appena sei online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Niente internet. Confrontiamo di nuovo appena sei online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Nessun nome noto",
     "_ai": true,
@@ -20076,6 +20174,11 @@
     "value": "Non è ancora arrivato nessun pacchetto.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Nessun pacchetto corrisponde a questi filtri.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Nessun pacchetto per questo trace negli ultimi 14 giorni",
@@ -21262,6 +21365,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Non confrontato",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Non confermato",
     "_ai": true,
@@ -21417,6 +21525,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Non nel nostro elenco pubblico",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Non è negli elenchi selezionati. Imposta una lunghezza iniziale della forza bruta di 1 o più per cercare oltre.",
     "_ai": true,
@@ -21547,6 +21660,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Non visto",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Non ancora inviato",
     "_ai": true,
@@ -21667,6 +21785,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Ancora niente. Ogni pacchetto che la tua radio sente compare qui.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Ancora nulla sentito. Il primo augurio accende la prima stella.",
     "_ai": true,
@@ -21741,6 +21864,11 @@
     "value": "Nessun vincolo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Ancora niente da confrontare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Niente da flashare o configurare",
@@ -21952,6 +22080,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Pacchetti segnalati anche dagli observer: {found} su {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Observer e numeri in tempo reale",
     "_ai": true,
@@ -22027,6 +22160,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Agli observer serve un momento per segnalare un pacchetto. Vedi la risposta qui entro circa 2 minuti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Observer online",
     "_ai": true,
@@ -22051,6 +22189,11 @@
     "value": "Gli osservatori riportano ciò che sentono via MQTT a un broker, un server che raccoglie i report. Riportano a mqtt.meshcore-analyzer.eu o a un altro broker che l'Analyzer legge. Anche l'app KiekR e l'osservatore nel browser riportano. L'Analyzer recupera anche gli analizzatori CoreScope i cui proprietari hanno acconsentito. Ogni broker e analizzatore viene letto con il permesso del proprietario.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Gli observer hanno segnalato questo pacchetto {n} volte. Un observer che l'ha sentito da più ripetitori conta più di una volta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Observer che riportano meno di {mv} mV.",
@@ -23307,6 +23450,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Solo nell'altra direzione",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Solo i ripetitori indicati nel percorso lo inoltrano.",
     "_ai": true,
@@ -23907,6 +24055,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Altro paese",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Altri firmware, come il firmware observer di DutchMeshCore, hanno un loro flasher: {link}.",
     "_ai": true,
@@ -24056,6 +24209,11 @@
     "value": "Sopra il 35%: i messaggi senza regione si fermano.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Su un percorso predefinito. Il pacchetto non dice chi l'ha inoltrato.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Posizione complessiva",
@@ -26712,6 +26870,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Pacchetto grezzo",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Pacchetti grezzi",
     "_ai": true,
@@ -28107,6 +28270,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Reported by observers": {
+    "value": "Segnalato da observer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Riportato dal nodo",
     "_ai": true,
@@ -28132,6 +28300,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Segnalato o no",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Posizione segnalata",
     "_ai": true,
@@ -28146,6 +28319,11 @@
     "value": "Posizione dichiarata, dal suo annuncio.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Segnalato {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Ha segnalato: {text}.",
@@ -29516,6 +29694,11 @@
     "value": "Visto",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Visti dagli observer, non in questo elenco",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Viste nel suo traffico, non impostate sulla radio: {list}.",
@@ -30997,6 +31180,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Mostra pacchetti più vecchi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Mostra sulla mappa",
     "_ai": true,
@@ -32052,6 +32240,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Alcuni di questi possono essere tra i vicini che non abbiamo letto.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Qualcun altro ha già proposto questo broker. Chiedi al team il ruolo broker per quel broker.",
     "_ai": true,
@@ -32691,6 +32884,11 @@
     "value": "Ferma",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Smetti di confrontare",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Ferma flood e spam su una mesh MeshCore",
@@ -33996,6 +34194,11 @@
     "value": "Il colore mostra quante ricezioni sono arrivate, rispetto alla cella più luminosa in vista.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "La colonna Observer conta i pacchetti che questo ripetitore ha ripreso dal vicino negli ultimi 7 giorni. «Non visto» non dimostra che non ci sia un collegamento: gli observer ci hanno visto passare meno di 3 pacchetti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "La colonna è ordinata per annunci flood.",
@@ -38707,6 +38910,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "We are still looking for {n}.": {
+    "value": "Ne stiamo ancora cercando {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Chiediamo ogni impostazione via radio, quindi premi Leggi nel riquadro che ti serve. Le tue modifiche aspettano finché non le invii.",
     "_ai": true,
@@ -38751,6 +38959,11 @@
     "value": "Non troviamo questo feedback. Controlla che il link sia completo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Non possiamo leggere questo pacchetto. Forse si è danneggiato lungo la strada.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Non possiamo inviare mail fino al {date}. Hai ancora l'accesso su un altro dispositivo? Quello continua a funzionare.",
@@ -38809,6 +39022,21 @@
   },
   "We could not load the count.": {
     "value": "Non siamo riusciti a caricare il conteggio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Non siamo riusciti a caricare i paesi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Non siamo riusciti a caricare i collegamenti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Non siamo riusciti a caricare i pacchetti degli observer.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38891,6 +39119,16 @@
     "value": "Abbiamo rifiutato la tua richiesta per {site}. Chiedici il motivo su Discord, o invia una nuova richiesta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Non abbiamo esaminato i pacchetti di quel momento. Erano troppi, oppure il Registro pacchetti non era aperto.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Non confrontiamo questo ripetitore. Non è nel nostro elenco pubblico, e chiedere di lui direbbe al nostro server che esiste.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Non abbiamo questo pacchetto",
@@ -39581,6 +39819,11 @@
     "value": "Cosa pubblica il tuo observer o uploader, e quali campi leggiamo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Ciò che sente la tua radio, dal più recente. Questo browser conserva gli ultimi {n} pacchetti finché non ricarichi la pagina.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Novità",
@@ -40979,6 +41222,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Vedi così quanti observer (nodi che inoltrano via MQTT ciò che sentono) hanno sentito ogni messaggio. Per questo chiediamo al nostro server i messaggi del canale pubblico che apri. Il server viene a sapere quale canale è, non quali messaggi ha sentito la tua radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Così vedi quali di questi collegamenti hanno visto anche gli observer (nodi che inoltrano via MQTT ciò che sentono). Per questo chiediamo al nostro server i collegamenti di questo ripetitore. Il server viene a sapere quale ripetitore guardi, non quali vicini ti ha dato il ripetitore.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Così vedi quali pacchetti hanno segnalato anche gli observer (nodi che inoltrano via MQTT ciò che sentono). Per questo chiediamo al nostro server i pacchetti più recenti del paese che scegli. Il server viene a sapere il paese, non che cosa ha sentito la tua radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49912,6 +50165,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} byte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} byte rimanenti",
     "_ai": true,
@@ -50507,6 +50765,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "{n} nuovi pacchetti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} nuovi ripetitori",
     "_ai": true,
@@ -50927,6 +51190,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} pacchetti, incerto",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} pacchetti/s",
     "_ai": true,
@@ -51087,6 +51355,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} ripetitori corrispondono a questa chiave",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} ripetitori hanno l'hash {hash}. Solo questo è entro {km} km dalla tappa prima o dopo.",
     "_ai": true,
@@ -51096,6 +51369,11 @@
     "value": "{n} ripetitori hanno l'hash {hash}: {names}. Non è chiaro quale l'abbia inoltrato.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} ripetitori hanno questo ID",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "{n} ripetitori hanno questo ID, quindi non possiamo dire quale fosse.",

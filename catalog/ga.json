@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "Ní chruthaíonn “Gan aimsiú” nár chuala aon duine eile paicéad. B'fhéidir nach bhfuil breathnóir in aice leat, nó gur chaill sé an paicéad nó nár chuir sé ar aghaidh é.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "Ciallaíonn “Éiginnte” go bhféadfadh an nasc a bheith ag athsheoltóir eile. Ainmníonn bealach athsheoltóir leis an gcéad 1 go 3 bheart dá eochair, agus féadfaidh na bearta céanna a bheith ag níos mó ná athsheoltóir amháin.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "Ciallaíonn \"Réigiún anaithnid\" go dtaistealaíonn an teachtaireacht ar réigiún nach eol dúinn a ainm.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 bhreathnóir nua",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "1 new packet": {
+    "value": "1 phaicéad nua",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 athsheoltóir nua",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Ní liostaíonn athsheoltóir ach iad siúd ar chuala sé a bhfógra go díreach, agus tá líon teoranta áiteanna ar a liosta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Athsheoltóir ar do dhíon?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Uirlis do Windows agus Linux a cheanglaíonn le do raidió compánach. Taispeánann sí cé mhéad tráchta a iompraíonn gach athsheoltóir in aice leat, de réir réigiúin, cineál teachtaireachta agus cainéil. Aimsíonn sí freisin paicéid a théann i lúb agus tarraingíonn sí bealaí ar léarscáil. Fanann sonraí na bpaicéad ar do ríomhaire. Saor in aisce d'úsáid phríobháideach neamhthráchtála.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Athraíonn rian ag gach léim, mar sin is minic a bhíonn cóip eile de ag breathnóirí. Sin é an fáth nach ndeirimid go bhfuil sé ar iarraidh.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Is paicéad tástála é rian. Scríobhann gach athsheoltóir ar a bhealach cé chomh láidir agus a chuala sé an ceann roimhe.",
@@ -3203,6 +3228,11 @@
     "value": "Thuairiscigh breathnóir na nóid seo le SNR 0, RSSI 0 agus gan léim ar {days} lá ar a laghad laistigh den {window} deireanach.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An observer reported this packet too.": {
+    "value": "Thuairiscigh breathnóir an paicéad seo freisin.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Tuairiscíonn breathnóir a shocruithe raidió féin. Faigheann athsheoltóir socruithe na mbreathnóirí a chloiseann go díreach é. Fágaimid an ráta códaithe amach: cloiseann raidiónna le ráta códaithe eile a chéile fós.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Roghnaigh tír",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Roghnaigh tír",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Compare with observers": {
+    "value": "Comparáid le breathnóirí",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Comparáid le breathnóirí?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Cuir i gcomparáid leis na tíortha eile ar {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "I gcomparáid le breathnóirí",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "I gcomparáid le breathnóirí: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "I gcomparáid le {from} go {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Ceangail do raidió chun a shocruithe a fheiceáil anseo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Ceangail do raidió chun a fheiceáil cad a chloiseann sé.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9775,16 +9835,14 @@
     "_seeded": "2026-12-24"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Fanann gach rud a léann an aip seo ó do raidió ar an ngléas seo agus sa bhrabhsálaí seo. Nuair a cheanglaíonn tú, sioncronaítear na teachtaireachtaí atá ag fanacht ar do raidió agus BAINTEAR den raidió iad. Coinnítear ar an ngléas seo amháin iad, mar sin ní féidir leat iad a fháil ar ghléas eile ina dhiaidh sin. Ní sheoltar aon rud áit ar bith eile mura n-úsáideann tú féin gné chomhroinnte: an Fothaitheoir MQTT, an Mapálaí, Uaslódáil léarscáile, an tAimsitheoir cainéal nó líon na mbreathnóirí in Mo raidió (béite). Úsáid Easpórtáil chun do chúltaca féin a choinneáil.",
+    "value": "Fanann gach rud a léann an aip seo ó do raidió ar an ngléas seo agus sa bhrabhsálaí seo. Nuair a cheanglaíonn tú, sioncronaítear na teachtaireachtaí atá ag fanacht ar do raidió agus BAINTEAR den raidió iad. Coinnítear ar an ngléas seo amháin iad, mar sin ní féidir leat iad a fháil ar ghléas eile ina dhiaidh sin. Ní sheoltar aon rud áit ar bith eile mura n-úsáideann tú féin gné chomhroinnte: an Fothaitheoir MQTT, an Mapálaí, Uaslódáil léarscáile, an tAimsitheoir cainéal, nó líon na mbreathnóirí agus na comparáidí in Mo raidió (béite). Úsáid Easpórtáil chun do chúltaca féin a choinneáil.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Fanann gach rud a léann an aip seo ó do raidió ar an ngléas seo agus sa bhrabhsálaí seo, teachtaireachtaí, teagmhálaithe, cainéil agus socruithe san áireamh. Ní sheoltar aon rud áit ar bith mura n-úsáideann tú féin gné chomhroinnte. Is iad sin an Fothaitheoir MQTT, an Mapálaí, Uaslódáil léarscáile, an tAimsitheoir cainéal agus líon na mbreathnóirí in Mo raidió (béite). Fiafraímid díot ar dtús faoi líon na mbreathnóirí. Uaidh sin faigheann ár bhfreastalaí amach cén cainéal poiblí a osclaíonn tú, ach ní fhaigheann sé amach cé na teachtaireachtaí a chuala do raidió. Ní úsáideann cuardaigh an Analyzer ach sonraí poiblí, agus ní chuireann siad ábhar do theachtaireachtaí san áireamh riamh.",
+    "value": "Fanann gach rud a léann an aip seo ó do raidió ar an ngléas seo agus sa bhrabhsálaí seo, teachtaireachtaí, teagmhálaithe, cainéil agus socruithe san áireamh. Ní sheoltar aon rud áit ar bith mura n-úsáideann tú féin gné chomhroinnte. Is iad sin an Fothaitheoir MQTT, an Mapálaí, Uaslódáil léarscáile, an tAimsitheoir cainéal, agus líon na mbreathnóirí agus na comparáidí in Mo raidió (béite). Fiafraímid díot ar dtús faoi líon na mbreathnóirí agus faoi na comparáidí. Uathu sin faigheann ár bhfreastalaí amach cén cainéal poiblí, cén tír nó cén t-athsheoltóir a bhfuil tú ag féachaint air, ach ní fhaigheann sé amach cad a chuala do raidió. Ní úsáideann cuardaigh an Analyzer ach sonraí poiblí, agus ní chuireann siad ábhar do theachtaireachtaí san áireamh riamh.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "D'oibrigh gach rud",
@@ -11380,6 +11438,11 @@
     "value": "Ó fhógraí gan athsheoltóir eatarthu. Coinnítear 32 lá iad.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "From adverts, direction unknown": {
+    "value": "Ó fhógraí, treo anaithnid",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Ó emoji a chuireann an t-oibreoir in ainm an nóid: 🔋 ceallra, ☀ grian, ⚡ príomhlíonra.",
@@ -14366,6 +14429,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Níl sé i measc na bpaicéad a chuardaíomar ({country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Teastaíonn níos mó comharsana a nascann an dá bhealach uaidh le bogadh suas.",
     "_ai": true,
@@ -15270,6 +15338,11 @@
     "value": "Eochair",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Length": {
+    "value": "Fad",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Is é an fad an fad ciorcail mhóir idir na suímh a d'fhógair an dá nód; fágtar nascanna a bhfuil ceann gan suíomh acu as na faid.",
@@ -16345,6 +16418,21 @@
     "value": "Cuardaigh réimíreanna",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Looked {ago}": {
+    "value": "Cuardach deireanach: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Ag cuardach",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Ag cuardach",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Ag lorg pointí a fheiceann an dá cheann…",
@@ -19536,6 +19624,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Gan idirlíon. Bain triail eile as a luaithe a bheidh tú ar líne.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Gan idirlíon. Déanfaimid comparáid arís a luaithe a bheidh tú ar líne.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Gan ainm aitheanta",
     "_ai": true,
@@ -20075,6 +20173,11 @@
     "value": "Níor tháinig aon phaicéad isteach fós.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No packet fits these filters.": {
+    "value": "Níl aon phaicéad ann a oireann do na scagairí seo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Níl aon phaicéad don rian seo sna 14 lá seo caite",
@@ -21261,6 +21364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not compared": {
+    "value": "Gan chomparáid",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Gan dearbhú",
     "_ai": true,
@@ -21416,6 +21524,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not in our public list": {
+    "value": "Níl sé ar ár liosta poiblí",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Níl sé sna liostaí roghnaithe. Socraigh fad tosaigh brúfhórsa de 1 nó níos mó chun cuardach níos faide.",
     "_ai": true,
@@ -21546,6 +21659,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Ní fhacthas",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Gan seoladh fós",
     "_ai": true,
@@ -21666,6 +21784,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Níor chualathas aon rud fós. Taispeántar anseo gach paicéad a chloiseann do raidió.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Níor chualathas faic fós. Lasann an chéad mhian an chéad réalta.",
     "_ai": true,
@@ -21740,6 +21863,11 @@
     "value": "Níl aon rud do do cheangal",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Nothing to compare yet.": {
+    "value": "Níl aon rud le cur i gcomparáid fós.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Rud ar bith le splancadh nó le socrú",
@@ -21951,6 +22079,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Paicéid a thuairiscigh breathnóirí freisin: {found} as {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Breathnóirí agus uimhreacha beo",
     "_ai": true,
@@ -22026,6 +22159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Teastaíonn tamall beag ó bhreathnóirí chun paicéad a thuairisciú. Feiceann tú an freagra anseo laistigh de thart ar 2 nóiméad.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Breathnóirí ar líne",
     "_ai": true,
@@ -22050,6 +22188,11 @@
     "value": "Tuairiscíonn breathnóirí a gcloiseann siad thar MQTT chuig bróicéir, freastalaí a bhailíonn na tuairiscí. Tuairiscíonn siad chuig mqtt.meshcore-analyzer.eu nó chuig bróicéir eile a léann an Analyzer. Tuairiscíonn an aip KiekR agus an breathnóir brabhsálaí freisin. Faigheann an Analyzer sonraí freisin ó anailíseoirí CoreScope ar thoiligh a n-úinéirí leis. Léann an Analyzer gach bróicéir agus anailíseoir le cead a úinéara.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Líon na n-uaireanta a thuairiscigh breathnóirí an paicéad seo: {n}. Áirítear breathnóir níos mó ná uair amháin má chuala sé ó roinnt athsheoltóirí é.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Breathnóirí a thuairiscíonn faoi {mv} mV.",
@@ -23306,6 +23449,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only the other way": {
+    "value": "An treo eile amháin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Ní sheolann ach na hathsheoltóirí atá ainmnithe sa chonair ar aghaidh é.",
     "_ai": true,
@@ -23906,6 +24054,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other country": {
+    "value": "Tír eile",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Tagann a fhlaiseálaí féin le dochtearraí eile, mar shampla dochtearraí breathnóra DutchMeshCore: {link}.",
     "_ai": true,
@@ -24055,6 +24208,11 @@
     "value": "Os cionn 35%: stopann teachtaireachtaí gan réigiún.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Ar bhealach socraithe. Ní deir an paicéad cé a chuir ar aghaidh é.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Áit iomlán",
@@ -26711,6 +26869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Raw packet": {
+    "value": "Paicéad amh",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Paicéid amha",
     "_ai": true,
@@ -28106,6 +28269,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Tuairiscithe ag breathnóirí",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Tuairiscithe ag an nód",
     "_ai": true,
@@ -28131,6 +28299,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Reported or not": {
+    "value": "Tuairiscithe nó gan a bheith",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Suíomh tuairiscithe",
     "_ai": true,
@@ -28145,6 +28318,11 @@
     "value": "Suíomh tuairiscithe, óna fhógra.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reported {n}×": {
+    "value": "Tuairiscithe {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Tuairiscithe: {text}.",
@@ -29515,6 +29693,11 @@
     "value": "Feicthe",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Feicthe ag breathnóirí, gan a bheith sa liosta seo",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Le feiceáil ina thrácht, ach níl sé socraithe ar an raidió: {list}.",
@@ -30996,6 +31179,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show older packets": {
+    "value": "Taispeáin paicéid níos sine",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Taispeáin ar an léarscáil",
     "_ai": true,
@@ -32051,6 +32239,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "D'fhéadfadh cuid díobh seo a bheith i measc na gcomharsan nár léamar.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Thairg duine éigin eile an bróicéir seo cheana. Iarr ról an bhróicéara air ar an bhfoireann.",
     "_ai": true,
@@ -32690,6 +32883,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Stop comparing": {
+    "value": "Stop an chomparáid",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Stop tuilte agus turscar ar mhogalra MeshCore",
@@ -33995,6 +34193,11 @@
     "value": "Taispeánann an dath cé mhéad glacadh a tháinig isteach, i gcomparáid leis an gcill is gile san amharc.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Comhaireann an colún “Breathnóirí” na paicéid a ghlac an t-athsheoltóir seo ón gcomharsa le 7 lá anuas. Ní chruthaíonn “Ní fhacthas” nach bhfuil nasc ann: chonaic breathnóirí níos lú ná 3 phaicéad ag dul tríd.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Sórtálann an colún de réir fógraí tuile.",
@@ -38706,6 +38909,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Paicéid atá á gcuardach againn fós: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Iarraimid gach socrú thar an aer, mar sin brúigh “Léigh” ar an gcárta atá uait. Fanann do chuid athruithe go dtí go seolann tú iad.",
     "_ai": true,
@@ -38750,6 +38958,11 @@
     "value": "Ní féidir linn an t-aiseolas seo a aimsiú. Seiceáil go bhfuil do nasc iomlán.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Ní féidir linn an paicéad seo a léamh. B'fhéidir go ndearnadh damáiste dó ar an mbealach.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Ní féidir linn ríomhphost a sheoladh go dtí {date}. Fós sínithe isteach ar ghléas eile? Leanann sé sin ag obair.",
@@ -38808,6 +39021,21 @@
   },
   "We could not load the count.": {
     "value": "Níorbh fhéidir linn an líon a lódáil.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Níorbh fhéidir linn na tíortha a lódáil.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Níorbh fhéidir linn na naisc a lódáil.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Níorbh fhéidir linn paicéid na mbreathnóirí a lódáil.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38890,6 +39118,16 @@
     "value": "Dhiúltaigh muid d’iarratas ar {site}. Fiafraigh dínn faoi ar Discord, nó seol iarratas nua.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Níor chuardaíomar na paicéid ón am seo. Bhí an iomarca ann, nó ní raibh an Loga paicéad ar oscailt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Ní chuirimid an t-athsheoltóir seo i gcomparáid. Níl sé ar ár liosta poiblí, agus dá bhfiafróimis faoi, gheobhadh ár bhfreastalaí amach go bhfuil sé ann.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Níl an paicéad seo againn",
@@ -39580,6 +39818,11 @@
     "value": "Cad a fhoilsíonn do bhreathnóir nó d'uaslódálaí féin, agus na réimsí a léimid.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "An méid a chloiseann do raidió, an ceann is nuaí ar dtús. Líon na bpaicéad deireanach a choinníonn an brabhsálaí seo go dtí go n-athlódálann tú an leathanach: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Cad atá nua",
@@ -40978,6 +41221,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Feiceann tú ansin cé mhéad breathnóir (nóid a chuireann an méid a chloiseann siad ar aghaidh thar MQTT) a chuala gach teachtaireacht. Chuige sin iarraimid teachtaireachtaí an chainéil phoiblí a osclaíonn tú ar ár bhfreastalaí. Faigheann sé amach cén cainéal é sin, ach ní fhaigheann sé amach cé na teachtaireachtaí a chuala do raidió.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Feiceann tú ansin cé acu de na naisc seo a chonaic breathnóirí (nóid a chuireann an méid a chloiseann siad ar aghaidh thar MQTT) freisin. Chuige sin iarraimid ar ár bhfreastalaí naisc an athsheoltóra seo. Faigheann sé amach cén t-athsheoltóir a bhfuil tú ag féachaint air, ach ní fhaigheann sé amach cé na comharsana a thug an t-athsheoltóir duit.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Feiceann tú ansin cé na paicéid a thuairiscigh breathnóirí (nóid a chuireann an méid a chloiseann siad ar aghaidh thar MQTT) freisin. Chuige sin iarraimid ar ár bhfreastalaí na paicéid is nuaí sa tír a roghnaíonn tú. Faigheann sé amach an tír, ach ní fhaigheann sé amach cad a chuala do raidió.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49911,6 +50164,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} beart",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} beart fágtha",
     "_ai": true,
@@ -50506,6 +50764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} new packets": {
+    "value": "Paicéid nua: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} athsheoltóir nua",
     "_ai": true,
@@ -50926,6 +51189,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} paicéad, éiginnte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} paicéad/s",
     "_ai": true,
@@ -51086,6 +51354,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "Athsheoltóirí a oireann don eochair seo: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "Tá an haiseáil {hash} ag {n} athsheoltóir. Níl ach an ceann seo laistigh de {km} km ón stad roimhe nó ina dhiaidh.",
     "_ai": true,
@@ -51095,6 +51368,11 @@
     "value": "Tá an haiseáil {hash} ag {n} athsheoltóir: {names}. Níl sé soiléir cé acu a sheol ar aghaidh é.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} repeaters have this ID": {
+    "value": "Athsheoltóirí a bhfuil an ID seo acu: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Athsheoltóirí leis an aitheantas seo: {n}. Mar sin ní féidir linn a rá cé acu a bhí ann.",

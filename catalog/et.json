@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "„Ei leitud“ ei tõenda, et keegi teine paketti ei kuulnud. Võib-olla pole sinu lähedal vaatlejat või jäi pakett tal kuulmata või ei andnud ta seda edasi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "„Ebakindel“ tähendab, et ühendus võib kuuluda teisele repiiterile. Marsruut nimetab repiiterit selle võtme esimese 1 kuni 3 baidi järgi ja need võivad olla mitmel repiiteril samad.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "„Tundmatu piirkond” tähendab, et sõnum liigub piirkonnas, mille nime me ei tea.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 uus vaatleja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 uus pakett",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 uus repiiter",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Repiiter loetleb ainult neid, kelle kuulutust ta otse kuulis, ja tema loendis on piiratud arv kohti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Repiiter sinu katusel?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Windowsi ja Linuxi tööriist, mis ühendub sinu companion-raadioga ja näitab, kui palju liiklust su lähedal olevad repiiterid edastavad. Ta jaotab selle piirkonna, sõnumitüübi ja kanali järgi. Samuti leiab ta ringlevad paketid ja joonistab teekonnad kaardile. Pakettide andmed jäävad sinu arvutisse. Tasuta isiklikuks, mitteäriliseks kasutuseks.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Jälitus muutub igal hüppel, nii et vaatlejatel on sellest sageli teine koopia. Seepärast me ei ütle, et see puudub.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Jälitus on testpakett. Iga repiiter teekonnal paneb kirja, kui tugevalt ta eelmist kuulis.",
@@ -3203,6 +3228,11 @@
     "value": "Vaatleja teatas neist sõlmedest SNR 0, RSSI 0 ja ilma hüppeta vähemalt {days} päeval viimase {window} jooksul.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Ka üks vaatleja teatas sellest paketist.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Vaatleja teatab oma raadioseaded ise. Repiiter saab nende vaatlejate seaded, kes seda otse kuulevad. Kodeerimiskiiruse jätame välja: eri kodeerimiskiirusega raadiod kuulevad üksteist ikkagi.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Vali riik",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Vali riik",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Võrdle vaatlejatega",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Kas võrrelda vaatlejatega?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Võrdle teiste riikidega lehel {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Võrreldud vaatlejatega",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Võrreldud vaatlejatega: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Võrreldes perioodiga {from} kuni {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Ühenda oma raadio, et näha siin selle seadeid.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Ühenda oma raadio, et näha, mida see kuuleb.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Kõik, mida see rakendus sinu raadiost loeb, jääb sellesse seadmesse ja brauserisse. Ühendamisel sünkroonitakse raadios ootavad sõnumid ja need EEMALDATAKSE raadiost. Sõnumid jäävad ainult sellesse seadmesse ja hiljem ei saa sa neid teises seadmes kätte. Mujale ei saadeta midagi, kui sa ise jagamisfunktsiooni ei kasuta: MQTT edastaja, Kaardistaja, Kaardile üleslaadimine, Kanalileidja või vaatlejate arv lehel Minu raadio (beta). Oma varukoopia hoidmiseks kasuta eksporti.",
+    "value": "Kõik, mida see rakendus sinu raadiost loeb, jääb sellesse seadmesse ja brauserisse. Ühendamisel sünkroonitakse raadios ootavad sõnumid ja need EEMALDATAKSE raadiost. Sõnumid jäävad ainult sellesse seadmesse ja hiljem ei saa sa neid teises seadmes kätte. Mujale ei saadeta midagi, kui sa ise jagamisfunktsiooni ei kasuta: MQTT edastaja, Kaardistaja, Kaardile üleslaadimine, Kanalileidja või vaatlejate arv ja võrdlused lehel Minu raadio (beta). Oma varukoopia hoidmiseks kasuta eksporti.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Kõik, mida see rakendus sinu raadiost loeb, sealhulgas sõnumid, kontaktid, kanalid ja seaded, jääb sellesse seadmesse ja brauserisse. Midagi ei saadeta kuhugi, kui sa ise jagamisfunktsiooni ei kasuta. Need on MQTT edastaja, Kaardistaja, Kaardile üleslaadimine, Kanalileidja ja vaatlejate arv lehel Minu raadio (beta). Enne vaatlejate arvu näitamist küsime sinult. Siis saab meie server teada, millise avaliku kanali sa avad, aga mitte seda, milliseid sõnumeid sinu raadio kuulis. Analyzeri päringud kasutavad ainult avalikke andmeid ega sisalda kunagi sinu sõnumite sisu.",
+    "value": "Kõik, mida see rakendus sinu raadiost loeb, sealhulgas sõnumid, kontaktid, kanalid ja seaded, jääb sellesse seadmesse ja brauserisse. Midagi ei saadeta kuhugi, kui sa ise jagamisfunktsiooni ei kasuta. Need on MQTT edastaja, Kaardistaja, Kaardile üleslaadimine, Kanalileidja ning vaatlejate arv ja võrdlused lehel Minu raadio (beta). Enne vaatlejate arvu ja võrdluste näitamist küsime sinult. Siis saab meie server teada, millist avalikku kanalit, riiki või repiiterit sa vaatad, aga mitte seda, mida sinu raadio kuulis. Analyzeri päringud kasutavad ainult avalikke andmeid ega sisalda kunagi sinu sõnumite sisu.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Kõik töötas",
@@ -11385,6 +11443,11 @@
     "value": "Ilma vahepealse repiiterita kuulutustest. Säilitatakse 32 päeva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Kuulutustest, suund teadmata",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Emojist, mille haldaja paneb sõlme nimesse: 🔋 aku, ☀ päike, ⚡ võrgutoide.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Seda pole nende pakettide seas, mille läbi vaatasime (riik: {country}).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Kõrgemale tõusmiseks vajab see rohkem mõlemas suunas ühendatud naabreid.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Legend",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Pikkus",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Pikkus on suurringjoone kaugus kahe sõlme kuulutatud asukohtade vahel. Kui lingi ühel otsal pole asukohta, jääb see kauguste hulgast välja.",
@@ -16350,6 +16423,21 @@
     "value": "Otsi prefikseid",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Otsitud {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Otsime",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Otsime",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Otsin kohti, mis näevad mõlemat…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Internetiühendus puudub. Proovi uuesti, kui oled võrgus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Internetiühendus puudub. Võrdleme uuesti, kui oled võrgus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Teadaolev nimi puudub",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Ühtegi paketti pole veel saabunud.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Ükski pakett ei vasta nendele filtritele.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Viimase 14 päeva seest pole selle jälituse pakette",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Võrdlemata",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Kinnitamata",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Pole meie avalikus loendis",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Valitud loendites pole. Määra jõumeetodi alguspikkuseks 1 või rohkem, et edasi otsida.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Pole nähtud",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Veel saatmata",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Midagi pole veel kuuldud. Siia ilmub iga pakett, mida sinu raadio kuuleb.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Veel pole midagi kuuldud. Esimene soov süütab esimese tähe.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Miski ei seo sind",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Pole veel midagi võrrelda.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Pole midagi kirjutada ega seadistada",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Ka vaatlejad teatasid {found} paketist {n}-st.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Vaatlejad ja reaalajas arvud",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Vaatlejatel kulub paketist teatamiseks veidi aega. Näed vastust siin umbes 2 minuti jooksul.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Vaatlejaid võrgus",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Vaatlejad teatavad kuuldust MQTT kaudu brokerile, serverile, mis teated kokku kogub. Nad teatavad aadressile mqtt.meshcore-analyzer.eu või mõnele teisele brokerile, mida Analyzer loeb. Teatavad ka rakendus KiekR ja brauseri vaatleja. Analyzer hangib andmeid ka CoreScope analüsaatoritest, mille omanikud on nõus. Iga brokerit ja analüsaatorit loetakse selle omaniku loal.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Vaatlejad teatasid sellest paketist {n} korda. Vaatleja, kes kuulis seda mitmelt repiiterilt, läheb arvesse rohkem kui üks kord.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Vaatlejad, mis teatavad alla {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Ainult teises suunas",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Seda saadavad edasi ainult teekonnas nimetatud repiitrid.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Teine riik",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Muul püsivaral, näiteks DutchMeshCore'i vaatleja püsivaral, on oma kirjutaja: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Üle 35%: piirkonnata sõnumid peatuvad.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Mööda kindlaks määratud marsruuti. Pakett ei ütle, kes selle edasi andis.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Üldkoht",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Toorpakett",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Toorpaketid",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Vaatlejate teatatud",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Sõlme teatatud",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Teatatud või mitte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Teatatud asukoht",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Teatatud asukoht, selle kuulutusest.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Teatatud {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Teatas: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Nähtud",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Vaatlejate nähtud, pole selles loendis",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Selle liikluses nähtud, kuid raadios seadmata: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Näita vanemaid pakette",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Näita kaardil",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Mõned neist võivad olla nende naabrite seas, keda me ei lugenud.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Keegi teine on selle brokeri juba pakkunud. Küsi meeskonnalt selle jaoks brokeri rolli.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stopp",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Lõpeta võrdlemine",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Peata üleujutused ja spämm MeshCore'i võrgus",
@@ -34000,6 +34198,11 @@
     "value": "Värv näitab, mitu vastuvõttu saabus, võrreldes vaates oleva kõige heledama ruuduga.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Veerg Vaatlejad loeb pakette, mille see repiiter viimase 7 päeva jooksul naabrilt üle võttis. „Pole nähtud“ ei tõenda, et ühendust pole: vaatlejad nägid selle kaudu liikumas vähem kui 3 paketti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Veerg sorteerib üleujutuskuulutuste järgi.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Otsime endiselt {n} paketti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Me küsime iga seadet raadio teel, seega vajuta Loe sellel kaardil, mida vajad. Sinu muudatused ootavad, kuni need saadad.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Me ei leia seda tagasisidet. Kontrolli, et su link oleks terve.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Me ei saa seda paketti lugeda. See võis teel kahjustuda.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Me ei saa kirju saata kuni {date}. Oled teises seadmes veel sisse logitud? See töötab edasi.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Meil ei õnnestunud arvu laadida.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Me ei saanud riike laadida.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Me ei saanud ühendusi laadida.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Me ei saanud vaatlejate pakette laadida.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Lükkasime sinu taotluse saidile {site} tagasi. Küsi meilt selle kohta Discordis või saada uus taotlus.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Selle hetke pakette me läbi ei vaadanud. Neid oli liiga palju või polnud Paketilogi avatud.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Me ei võrdle seda repiiterit. Seda pole meie avalikus loendis ja päring annaks meie serverile teada, et see on olemas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Meil pole seda paketti",
@@ -39585,6 +39823,11 @@
     "value": "Mida sinu oma vaatleja või üleslaadija avaldab ja milliseid välju me loeme.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Mida sinu raadio kuuleb, uuemad enne. See brauser hoiab alles viimased {n} paketti, kuni sa lehe uuesti laadid.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Mis on uut",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Siis näed, mitu vaatlejat (sõlme, mis saadab kuuldu MQTT kaudu edasi) iga sõnumit kuulis. Selleks küsime oma serverilt selle avaliku kanali sõnumeid, mille sa avad. Server saab teada, mis kanal see on, aga mitte seda, milliseid sõnumeid sinu raadio kuulis.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Siis näed, milliseid neist ühendustest nägid ka vaatlejad (sõlmed, mis edastavad kuuldu MQTT kaudu). Selleks küsime oma serverilt selle repiiteri ühendusi. Server saab teada, millist repiiterit sa vaatad, aga mitte seda, millised naabrid repiiter sulle andis.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Siis näed, millistest pakettidest teatasid ka vaatlejad (sõlmed, mis edastavad kuuldu MQTT kaudu). Selleks küsime oma serverilt sinu valitud riigi uusimaid pakette. Server saab teada riigi, aga mitte seda, mida sinu raadio kuulis.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} baiti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} baiti jäänud",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "{n} uut paketti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} uut repiiterit",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} paketti, ebakindel",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} paketti/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} repiiterit sobib selle võtmega",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "Räsi {hash} on {n} repiitril. Ainult see asub {km} km raadiuses eelmisest või järgmisest peatusest.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "Räsi {hash} on {n} repiitril: {names}. Pole selge, milline neist selle edasi saatis.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} repiiteril on see ID",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Selle ID-ga on {n} repiiterit, seega ei saa me öelda, milline neist see oli.",
