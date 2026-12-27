@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "«Не знайдено» не доводить, що пакета не чув ніхто інший. Можливо, поруч із тобою немає спостерігача, або він пропустив пакет чи не передав його далі.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "«Невизначено» означає, що зв'язок може належати іншому ретранслятору. Маршрут позначає ретранслятор першими 1–3 байтами його ключа, а вони можуть збігатися в кількох ретрансляторів.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "«Невідомий регіон» означає, що повідомлення йде в регіоні, назви якого ми не знаємо.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 новий спостерігач",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 новий пакет",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 новий ретранслятор",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Ретранслятор вносить у список лише тих, чий анонс він почув напряму, а кількість місць у його списку обмежена.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Ретранслятор на твоєму даху?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Інструмент для Windows і Linux, який під'єднується до твого радіо-компаньйона. Він показує, скільки трафіку несуть ретранслятори поруч, за регіоном, типом повідомлення і каналом. Також він знаходить пакети, що ходять по колу, і малює маршрути на карті. Дані пакетів залишаються на твоєму комп'ютері. Безкоштовно для приватного некомерційного використання.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Trace змінюється на кожному hop, тому спостерігачі часто мають іншу його копію. Через це ми не пишемо, що його бракує.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Trace це тестовий пакет. Кожен ретранслятор на маршруті записує, наскільки сильно він почув попередній.",
@@ -3203,6 +3228,11 @@
     "value": "Спостерігач повідомив про ці вузли з SNR 0, RSSI 0 і без hop щонайменше за {days} днів протягом останніх {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Про цей пакет повідомив і спостерігач.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Спостерігач повідомляє власні радіоналаштування. Ретранслятор отримує налаштування спостерігачів, які чують його напряму. Ми не враховуємо coding rate: радіо з іншим coding rate однаково чують одне одного.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Вибери країну",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Вибери країну",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Порівняння зі спостерігачами",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Порівняти зі спостерігачами?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Порівняй з іншими країнами на {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Порівняно зі спостерігачами",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Порівняно зі спостерігачами: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Порівняно з періодом з {from} по {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Підключи своє радіо, щоб побачити тут його налаштування.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Підключи своє радіо, щоб побачити, що воно чує.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Усе, що застосунок зчитує з твого радіо, залишається на цьому пристрої та в цьому браузері. Під час підключення повідомлення, що чекають на радіо, синхронізуються й ВИДАЛЯЮТЬСЯ з радіо. Вони зберігаються лише на цьому пристрої, тож на іншому пристрої їх потім не отримати. Більше нічого нікуди не надсилається, якщо ти не скористаєшся функцією поширення: MQTT-фідер, Картограф, Завантаження на мапу, Пошук каналів або кількість спостерігачів на сторінці Моє радіо (бета). Скористайся Експортом, щоб мати власну резервну копію.",
+    "value": "Усе, що застосунок зчитує з твого радіо, залишається на цьому пристрої та в цьому браузері. Під час підключення повідомлення, що чекають на радіо, синхронізуються й ВИДАЛЯЮТЬСЯ з радіо. Вони зберігаються лише на цьому пристрої, тож на іншому пристрої їх потім не отримати. Більше нічого нікуди не надсилається, якщо ти не скористаєшся функцією поширення: MQTT-фідер, Картограф, Завантаження на мапу, Пошук каналів або кількість спостерігачів і порівняння зі спостерігачами на сторінці Моє радіо (бета). Скористайся Експортом, щоб мати власну резервну копію.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Усе, що застосунок зчитує з твого радіо (зокрема повідомлення, контакти, канали й налаштування), залишається на цьому пристрої та в цьому браузері. Нічого нікуди не надсилається, якщо ти не скористаєшся функцією поширення. Це MQTT-фідер, Картограф, Завантаження на мапу, Пошук каналів і кількість спостерігачів на сторінці Моє радіо (бета). Щодо кількості спостерігачів ми спершу питаємо тебе. З неї наш сервер дізнається, який публічний канал ти відкриваєш, а не які повідомлення почуло твоє радіо. Запити до Analyzer використовують лише публічні дані й ніколи не містять вмісту твоїх повідомлень.",
+    "value": "Усе, що застосунок зчитує з твого радіо (зокрема повідомлення, контакти, канали й налаштування), залишається на цьому пристрої та в цьому браузері. Нічого нікуди не надсилається, якщо ти не скористаєшся функцією поширення. Це MQTT-фідер, Картограф, Завантаження на мапу, Пошук каналів, а також кількість спостерігачів і порівняння зі спостерігачами на сторінці Моє радіо (бета). Щодо кількості й порівнянь ми спершу питаємо тебе. З них наш сервер дізнається, який публічний канал, яку країну чи який ретранслятор ти переглядаєш, а не що почуло твоє радіо. Запити до Analyzer використовують лише публічні дані й ніколи не містять вмісту твоїх повідомлень.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Усе працювало",
@@ -11385,6 +11443,11 @@
     "value": "З анонсів без ретранслятора між ними. Зберігається 32 дні.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "З анонсів, напрямок невідомий",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "За емодзі, яке оператор додає до назви вузла: 🔋 акумулятор, ☀ сонце, ⚡ мережа.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Його немає серед пакетів, які ми переглянули для цієї країни: {country}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Щоб піднятися, йому треба більше сусідів зі зв'язком в обидва боки.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Легенда",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Довжина",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Довжина є відстанню по великому колу між анонсованими позиціями двох вузлів. Зв'язки, у яких один кінець без позиції, у відстані не входять.",
@@ -16350,6 +16423,21 @@
     "value": "Пошук префіксів",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Шукали {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Шукаємо",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Шукаємо",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Шукаємо точки, з яких видно обидва…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Немає інтернету. Спробуй ще раз, коли будеш онлайн.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Немає інтернету. Ми порівняємо знову, коли ти будеш онлайн.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Назва невідома",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Ще не надійшло жодного пакета.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Жоден пакет не відповідає цим фільтрам.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Немає пакетів для цього trace за останні 14 днів",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Не порівняно",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Не підтверджено",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Немає в нашому публічному списку",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Немає у вибраних списках. Встанови початкову довжину перебору 1 або більше, щоб шукати далі.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Не бачили",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Ще не надіслано",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Ще нічого не почуто. Тут з'являється кожен пакет, який чує твоє радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Поки нічого не почуто. Перше побажання запалить першу зірку.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Нічого тебе не зобов'язує",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Поки що нема чого порівнювати.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Нічого не треба прошивати чи налаштовувати",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Пакети, про які повідомили й спостерігачі: {found} з {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Спостерігачі та живі показники",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Спостерігачам потрібен час, щоб повідомити про пакет. Відповідь з'явиться тут протягом приблизно 2 хвилин.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Спостерігачі онлайн",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Спостерігачі через MQTT повідомляють почуте брокеру, серверу, який збирає ці звіти. Вони надсилають звіти на mqtt.meshcore-analyzer.eu або іншому брокеру, якого читає Analyzer. Застосунок KiekR і браузерний спостерігач теж надсилають звіти. Analyzer також отримує дані з аналізаторів CoreScope, власники яких погодилися. Analyzer читає кожного брокера й аналізатор із дозволу власника.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Скільки разів спостерігачі повідомили про цей пакет: {n}. Спостерігач, який почув його від кількох ретрансляторів, рахується більше ніж один раз.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Спостерігачі, що повідомляють менше {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Лише у зворотному напрямку",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Далі його передають лише ретранслятори, названі в шляху.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Інша країна",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Інша прошивка, наприклад прошивка спостерігача DutchMeshCore, має власний прошивальник: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Понад 35%: повідомлення без регіону зупиняються.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Заданим маршрутом. Пакет не вказує, хто його передав далі.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Загальне місце",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Сирий пакет",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Сирі пакети",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Повідомлено спостерігачами",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Повідомлено вузлом",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Повідомлено чи ні",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Повідомлена позиція",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Повідомлена позиція, з його анонсу.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Повідомлено {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Повідомив: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Бачено",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Їх бачили спостерігачі, але в цьому списку їх немає",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Видно в його трафіку, але не задано на радіо: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Показати старіші пакети",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Показати на карті",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Деякі з них можуть бути серед сусідів, яких ми не зчитали.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Хтось інший уже запропонував цей брокер. Попроси в команди роль брокера для нього.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Стоп",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Припинити порівняння",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Зупини flood і спам у мережі MeshCore",
@@ -34000,6 +34198,11 @@
     "value": "Колір показує, скільки прийомів надійшло, порівняно з найяскравішою клітинкою в полі зору.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Стовпець «Спостерігачі» рахує пакети, які цей ретранслятор перейняв від сусіда за останні 7 днів. «Не бачили» не доводить, що зв'язку немає: спостерігачі бачили, що ним пройшло менше ніж 3 пакети.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Стовпець сортується за flood-анонсами.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Ще шукаємо: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Кожне налаштування ми запитуємо через ефір, тож натисни «Зчитати» на потрібній картці. Твої зміни чекають, доки ти їх не надішлеш.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Ми не можемо знайти цей відгук. Перевір, чи посилання повне.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Ми не можемо прочитати цей пакет. Можливо, він пошкодився дорогою.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Ми не можемо надсилати листи до {date}. Ти досі ввійшов на іншому пристрої? Там усе працює далі.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Нам не вдалося завантажити кількість.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Нам не вдалося завантажити країни.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Нам не вдалося завантажити зв'язки.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Нам не вдалося завантажити пакети спостерігачів.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Ми відхилили твій запит на {site}. Запитай нас про це в Discord або надішли новий запит.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Ми не переглянули пакети за цей момент. Їх було забагато, або Журнал пакетів не був відкритий.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Ми не порівнюємо цей ретранслятор. Його немає в нашому публічному списку, а запит про нього розкрив би нашому серверу, що він існує.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "У нас немає цього пакета",
@@ -39585,6 +39823,11 @@
     "value": "Що публікує твій власний спостерігач або завантажувач і які поля ми читаємо.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Що чує твоє радіо, спершу найновіше. Цей браузер зберігає останні {n} пакетів, доки ти не перезавантажиш сторінку.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Що нового",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Тоді ти бачиш, скільки спостерігачів (вузлів, які передають через MQTT те, що чують) почули кожне повідомлення. Для цього ми запитуємо в нашого сервера повідомлення публічного каналу, який ти відкриваєш. Він дізнається, який це канал, а не які повідомлення почуло твоє радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Тоді ти бачиш, які з цих зв'язків бачили й спостерігачі (вузли, які передають через MQTT те, що чують). Для цього ми запитуємо в нашого сервера зв'язки цього ретранслятора. Сервер дізнається, який ретранслятор ти переглядаєш, а не яких сусідів цей ретранслятор тобі назвав.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Тоді ти бачиш, про які пакети повідомили й спостерігачі (вузли, які передають через MQTT те, що чують). Для цього ми запитуємо в нашого сервера найновіші пакети в країні, яку ти вибереш. Він дізнається, яка це країна, а не що почуло твоє радіо.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "Байтів: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "Залишилося байтів: {n}",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "Нових пакетів: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "Нових ретрансляторів: {n}",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} пакетів, невизначено",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} пакетів/с",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "Ретрансляторів, що відповідають цьому ключу: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} ретрансляторів мають хеш {hash}. Лише цей розташований у межах {km} km від попередньої чи наступної зупинки.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} ретрансляторів мають хеш {hash}: {names}. Незрозуміло, який із них його передав.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "Ретрансляторів із цим ID: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Цей ID має більше ніж один ретранслятор ({n}), тож ми не можемо сказати, який це був.",

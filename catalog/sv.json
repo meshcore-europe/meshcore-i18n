@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "”Hittades inte” bevisar inte att ingen annan hörde ett paket. Kanske finns det ingen observer nära dig, eller så missade den paketet eller skickade det inte vidare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "”Osäkert” betyder att länken kan höra till en annan repeater. En rutt anger en repeater med de första 1 till 3 byten i dess nyckel, och flera repeatrar kan dela dem.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "”Okänd region” betyder att meddelandet färdas i en region vars namn vi inte känner till.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 ny observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 nytt paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 ny repeater",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "En repeater listar bara dem vars advert den hörde direkt, och dess lista har ett begränsat antal platser.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "En repeater på ditt tak?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Ett verktyg för Windows och Linux som ansluter till din companion-radio. Det visar hur mycket trafik repeatrarna nära dig bär, per region, meddelandetyp och kanal. Det hittar också paket som går i loop och ritar rutter på en karta. Paketdatan stannar på din dator. Gratis för privat, icke-kommersiell användning.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "En trace ändras vid varje hopp, så observers har ofta en annan kopia av den. Därför säger vi inte att den saknas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "En trace är ett testpaket. Varje repeater på rutten noterar hur starkt den hörde den förra.",
@@ -3203,6 +3228,11 @@
     "value": "En observer rapporterade dessa noder med SNR 0, RSSI 0 och inget hopp under minst {days} dagar inom de senaste {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "En observer rapporterade också det här paketet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "En observer rapporterar sina egna radioinställningar. En repeater får inställningarna från de observers som hör den direkt. Vi utelämnar kodningshastigheten: radioapparater med en annan kodningshastighet hör ändå varandra.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Välj ett land",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Välj ett land",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Jämför med observers",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Jämföra med observers?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Jämför med de andra länderna på {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Jämfört med observers",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Jämfört med observers: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Jämfört med {from} till {to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Anslut din radio för att se dess inställningar här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Anslut din radio för att se vad den hör.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Allt som appen läser från din radio stannar på den här enheten och i den här webbläsaren. När du ansluter synkas meddelandena som väntar på din radio och TAS BORT från radion. De finns sedan bara på den här enheten, så du kan inte hämta dem på en annan enhet efteråt. Inget skickas någon annanstans om du inte själv använder en delningsfunktion: MQTT-mataren, Mapper, Kartuppladdning, Kanalsökare eller antal observers i Min radio (beta). Använd Exportera för att spara en egen säkerhetskopia.",
+    "value": "Allt som appen läser från din radio stannar på den här enheten och i den här webbläsaren. När du ansluter synkas meddelandena som väntar på din radio och TAS BORT från radion. De finns sedan bara på den här enheten, så du kan inte hämta dem på en annan enhet efteråt. Inget skickas någon annanstans om du inte själv använder en delningsfunktion: MQTT-mataren, Mapper, Kartuppladdning, Kanalsökare eller antal observers och jämförelser i Min radio (beta). Använd Exportera för att spara en egen säkerhetskopia.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Allt som appen läser från din radio stannar på den här enheten och i den här webbläsaren. Det gäller även meddelanden, kontakter, kanaler och inställningar. Inget skickas någonstans om du inte själv använder en delningsfunktion. De funktionerna är MQTT-mataren, Mapper, Kartuppladdning, Kanalsökare och antal observers i Min radio (beta). För antal observers frågar vi dig först. Då får vår server veta vilken publik kanal du öppnar, inte vilka meddelanden din radio hörde. Sökningar i Analyzer använder bara offentliga data och innehåller aldrig dina meddelanden.",
+    "value": "Allt som appen läser från din radio stannar på den här enheten och i den här webbläsaren. Det gäller även meddelanden, kontakter, kanaler och inställningar. Inget skickas någonstans om du inte själv använder en delningsfunktion. De funktionerna är MQTT-mataren, Mapper, Kartuppladdning, Kanalsökare samt antal observers och jämförelser i Min radio (beta). För antal observers och jämförelser frågar vi dig först. Då får vår server veta vilken publik kanal, vilket land eller vilken repeater du tittar på, inte vad din radio hörde. Sökningar i Analyzer använder bara offentliga data och innehåller aldrig dina meddelanden.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Allt fungerade",
@@ -11385,6 +11443,11 @@
     "value": "Från adverts utan repeater emellan. Sparas 32 dagar.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Från adverts, riktning okänd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Från en emoji som operatören lägger i nodens namn: 🔋 batteri, ☀ solenergi, ⚡ elnät.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Det finns inte bland de paket vi sökte igenom för {country}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Den behöver fler grannar som länkar åt båda hållen för att klättra.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Förklaring",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Längd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Längden är storcirkelavståndet mellan nodernas annonserade positioner. Länkar där en ände saknar position räknas inte med i avstånden.",
@@ -16350,6 +16423,21 @@
     "value": "Slå upp prefix",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Sökte {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Söker",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Söker",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Söker platser som ser båda…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Inget internet. Försök igen när du är online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Inget internet. Vi jämför igen när du är online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Inget känt namn",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Inget paket har kommit in än.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Inget paket passar de här filtren.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Inga paket för den här tracen de senaste 14 dagarna",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Inte jämfört",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Inte bekräftat",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Inte i vår publika lista",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Finns inte i de valda listorna. Ställ in en startlängd för brute force på 1 eller mer för att söka vidare.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Inte sedd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Inte skickat än",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Inget hört än. Varje paket som din radio hör visas här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Inget hört än. Den första önskan tänder den första stjärnan.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Inget binder dig",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Inget att jämföra än.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Inget att flasha eller ställa in",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Observers rapporterade också {found} av {n} paket.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Observers och livesiffror",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Observers behöver en stund för att rapportera ett paket. Du ser svaret här inom cirka 2 minuter.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Observers online",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Observatörer rapporterar vad de hör över MQTT till en broker, en server som samlar in rapporterna. De rapporterar till mqtt.meshcore-analyzer.eu eller till en annan broker som Analyzer läser. KiekR-appen och webbläsarobservatören rapporterar också. Analyzer hämtar även CoreScope-analysatorer vars ägare har godkänt det. Varje broker och analysator läses med ägarens tillstånd.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Observers rapporterade det här paketet {n} gånger. En observer som hörde det från flera repeatrar räknas mer än en gång.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Observers som rapporterar under {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Bara åt andra hållet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Bara repeatrarna som namnges i vägen skickar den vidare.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Annat land",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Annan firmware, som DutchMeshCores observer-firmware, har sin egen flasher: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Över 35%: meddelanden utan region stoppas.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Via en fast rutt. Paketet anger inte vem som skickade det vidare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Total plats",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Rått paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Råa paket",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Reported by observers": {
+    "value": "Rapporterat av observers",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Rapporterat av noden",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Rapporterat eller inte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Rapporterad position",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Rapporterad position, från dess advert.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Rapporterat {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Rapporterade: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Sedd",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Sedda av observers, inte i den här listan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Sedd i dess trafik, inte inställd på radion: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Visa äldre paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Visa på kartan",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Några av dem kan finnas bland grannarna som vi inte läste av.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Någon annan har redan erbjudit den här brokern. Be teamet om brokerrollen för den.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stoppa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Sluta jämföra",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Stoppa flood och spam i ett MeshCore-mesh",
@@ -34000,6 +34198,11 @@
     "value": "Färgen visar hur många mottagningar som kom in, jämfört med den ljusaste rutan i vyn.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Kolumnen Observers räknar paketen som den här repeatern tog över från grannen de senaste 7 dagarna. ”Inte sedd” bevisar inte att det saknas en länk: observers såg färre än 3 paket gå över den.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Kolumnen sorteras efter flood-adverts.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "We are still looking for {n}.": {
+    "value": "Vi söker fortfarande efter {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Vi frågar efter varje inställning via radio, så tryck på Läs av på det kort du behöver. Dina ändringar väntar tills du skickar dem.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Vi hittar inte den här feedbacken. Kontrollera att länken är fullständig.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Vi kan inte läsa det här paketet. Det kan ha skadats på vägen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Vi kan inte skicka mejl förrän {date}. Fortfarande inloggad på en annan enhet? Det fungerar fortfarande.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Vi kunde inte ladda antalet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Vi kunde inte ladda länderna.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Vi kunde inte ladda länkarna.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Vi kunde inte ladda paketen från observers.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Vi avslog din förfrågan om {site}. Fråga oss om det på Discord, eller skicka en ny förfrågan.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Vi sökte inte igenom paketen från den här tidpunkten. De var för många, eller så var Paketlogg inte öppen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Vi jämför inte den här repeatern. Den finns inte i vår publika lista, och om vi frågade efter den skulle vår server få veta att den finns.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Vi har inte det här paketet",
@@ -39585,6 +39823,11 @@
     "value": "Vad din egen observer eller uploader publicerar, och vilka fält vi läser.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Det din radio hör, nyast först. Den här webbläsaren sparar de senaste {n} paketen tills du laddar om sidan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Nyheter",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Då ser du hur många observers (noder som skickar vidare det de hör via MQTT) som hörde varje meddelande. För det ber vi vår server om meddelandena i den publika kanal du öppnar. Servern får veta vilken kanal det är, inte vilka meddelanden din radio hörde.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Då ser du vilka av de här länkarna som även observers (noder som skickar vidare det de hör via MQTT) såg. För det ber vi vår server om den här repeaterns länkar. Servern får veta vilken repeater du tittar på, inte vilka grannar den gav dig.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Då ser du vilka paket som även observers (noder som skickar vidare det de hör via MQTT) rapporterade. För det ber vi vår server om de nyaste paketen i det land du väljer. Servern får veta landet, inte vad din radio hörde.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "{n} byte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "{n} byte kvar",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "{n} nya paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "{n} nya repeaters",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "{n} paket, osäkert",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} paket/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "{n} repeatrar passar den här nyckeln",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "{n} repeatrar har hash {hash}. Bara den här ligger inom {km} km från stoppet före eller efter.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "{n} repeatrar har hash {hash}: {names}. Det är oklart vilken som skickade det vidare.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "{n} repeatrar har detta ID",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "{n} repeatrar har det här ID:t, så vi kan inte säga vilken det var.",

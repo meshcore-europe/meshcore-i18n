@@ -14,6 +14,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "\"Not found\" does not prove that nobody else heard a packet. There may be no observer near you, or it missed the packet or did not pass it on.": {
+    "value": "„Nerasta“ neįrodo, kad paketo negirdėjo niekas kitas. Galbūt netoli tavęs nėra stebėtojo arba jis paketą praleido ar neperdavė toliau.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "\"Uncertain\" means that the link may belong to another repeater. A route names a repeater by the first 1 to 3 bytes of its key, and more repeaters can share those.": {
+    "value": "„Neaišku“ reiškia, kad ryšys gali priklausyti kitam retransliatoriui. Maršrutas nurodo retransliatorių pirmaisiais 1–3 jo rakto baitais, o jie gali sutapti keliuose retransliatoriuose.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "\"Unknown region\" means the message travels on a region whose name we do not know.": {
     "value": "„Nežinomas regionas“ reiškia, kad žinutė keliauja regione, kurio pavadinimo nežinome.",
     "_ai": true,
@@ -443,6 +453,11 @@
     "value": "1 naujas stebėtojas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "1 new packet": {
+    "value": "1 naujas paketas",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "1 new repeater": {
     "value": "1 naujas retransliatorius",
@@ -1519,6 +1534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A repeater lists only whose advert it heard directly, and its list has a limited number of places.": {
+    "value": "Retransliatorius į sąrašą įtraukia tik tuos, kurių skelbimą girdėjo tiesiogiai, o vietų jo sąraše yra ribotas skaičius.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater on your roof?": {
     "value": "Retransliatorius ant tavo stogo?",
     "_ai": true,
@@ -1738,6 +1758,11 @@
     "value": "Įrankis Windows ir Linux, kuris jungiasi prie tavo kompaniono radijo ir rodo, kiek srauto perduoda retransliatoriai šalia tavęs, pagal regioną, žinutės tipą ir kanalą. Jis taip pat randa ratu sukančius paketus ir braižo maršrutus žemėlapyje. Paketų duomenys lieka tavo kompiuteryje. Nemokamas privačiam, nekomerciniam naudojimui.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "A trace changes at every hop, so observers often have another copy of it. That is why we do not call it missing.": {
+    "value": "Trace paketas pasikeičia per kiekvieną šuolį, todėl stebėtojai dažnai turi kitą jo kopiją. Dėl to nesakome, kad jo trūksta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A trace is a test packet. Each repeater on its route writes down how strongly it heard the one before.": {
     "value": "Trace yra bandomasis paketas. Kiekvienas maršruto retransliatorius užrašo, kaip stipriai girdėjo ankstesnį.",
@@ -3203,6 +3228,11 @@
     "value": "Stebėtojas pranešė apie šiuos mazgus su SNR 0, RSSI 0 ir be šuolio bent {days} dienas per paskutines {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "An observer reported this packet too.": {
+    "value": "Apie šį paketą pranešė ir stebėtojas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "An observer reports its own radio settings. A repeater gets the settings of the observers that hear it directly. We leave out the coding rate: radios with another coding rate still hear each other.": {
     "value": "Stebėtojas praneša savo radijo nustatymus. Retransliatorius gauna stebėtojų, kurie jį girdi tiesiogiai, nustatymus. Kodavimo spartos nerodome: radijo stotys su kita kodavimo sparta vis tiek girdi viena kitą.",
@@ -5779,6 +5809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Choose a country\u0004nx_rbt_k_pick": {
+    "value": "Pasirink šalį",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Choose a country\u0004nx_rkb_narrow_country": {
     "value": "Pasirink šalį",
     "_ai": true,
@@ -6554,10 +6589,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Compare with observers": {
+    "value": "Palyginimas su stebėtojais",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compare with observers?": {
+    "value": "Palyginti su stebėtojais?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Compare with the other countries on {link}.": {
     "value": "Palygink su kitomis šalimis puslapyje {link}.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Compared with observers": {
+    "value": "Palyginta su stebėtojais",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Compared with observers: {country}": {
+    "value": "Palyginta su stebėtojais: {country}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Compared with {from} to {to}.": {
     "value": "Palyginti su {from}–{to}.",
@@ -6801,6 +6856,11 @@
   },
   "Connect your radio to see its settings here.": {
     "value": "Prijunk savo radiją, kad čia matytum jo nustatymus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Connect your radio to see what it hears.": {
+    "value": "Prijunk savo radiją, kad matytum, ką jis girdi.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -9780,16 +9840,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Viskas, ką ši programėlė nuskaito iš tavo radijo, lieka šiame įrenginyje ir šioje naršyklėje. Prisijungus tavo radijuje laukiančios žinutės bus sinchronizuotos ir PAŠALINTOS iš radijo. Jos liks tik šiame įrenginyje, todėl vėliau kitame įrenginyje jų gauti nebegalėsi. Niekas kitur nesiunčiama, nebent pats naudoji bendrinimo funkciją: MQTT tiekėją, Žemėlapiuotoją, Įkėlimą į žemėlapį, Kanalų ieškiklį arba stebėtojų skaičių puslapyje „Mano radijas (beta)“. Naudok eksportą, kad turėtum savo atsarginę kopiją.",
+    "value": "Viskas, ką ši programėlė nuskaito iš tavo radijo, lieka šiame įrenginyje ir šioje naršyklėje. Prisijungus tavo radijuje laukiančios žinutės bus sinchronizuotos ir PAŠALINTOS iš radijo. Jos liks tik šiame įrenginyje, todėl vėliau kitame įrenginyje jų gauti nebegalėsi. Niekas kitur nesiunčiama, nebent pats naudoji bendrinimo funkciją: MQTT tiekėją, Žemėlapiuotoją, Įkėlimą į žemėlapį, Kanalų ieškiklį arba stebėtojų skaičių ir palyginimus su stebėtojais puslapyje „Mano radijas (beta)“. Naudok eksportą, kad turėtum savo atsarginę kopiją.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "2227a320"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder, and the observer counts and comparisons in My radio (beta). The counts and comparisons ask you first. They tell our server which public channel, country or repeater you look at, not what your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Viskas, ką ši programėlė nuskaito iš tavo radijo, įskaitant žinutes, kontaktus, kanalus ir nustatymus, lieka šiame įrenginyje ir šioje naršyklėje. Niekas niekur nesiunčiama, nebent pats naudoji bendrinimo funkciją. Tai MQTT tiekėjas, Žemėlapiuotojas, Įkėlimas į žemėlapį, Kanalų ieškiklis ir stebėtojų skaičius puslapyje „Mano radijas (beta)“. Dėl stebėtojų skaičiaus pirmiausia paklausiame tavęs. Tada mūsų serveris sužino, kurį viešąjį kanalą atidarai, bet ne tai, kurias žinutes girdėjo tavo radijas. Analyzer užklausos naudoja tik viešus duomenis ir niekada neapima tavo žinučių turinio.",
+    "value": "Viskas, ką ši programėlė nuskaito iš tavo radijo, įskaitant žinutes, kontaktus, kanalus ir nustatymus, lieka šiame įrenginyje ir šioje naršyklėje. Niekas niekur nesiunčiama, nebent pats naudoji bendrinimo funkciją. Tai MQTT tiekėjas, Žemėlapiuotojas, Įkėlimas į žemėlapį, Kanalų ieškiklis, taip pat stebėtojų skaičius ir palyginimai su stebėtojais puslapyje „Mano radijas (beta)“. Dėl skaičiaus ir palyginimų pirmiausia paklausiame tavęs. Tada mūsų serveris sužino, kurį viešąjį kanalą, kurią šalį ar kurį retransliatorių žiūri, bet ne tai, ką girdėjo tavo radijas. Analyzer užklausos naudoja tik viešus duomenis ir niekada neapima tavo žinučių turinio.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "657a3a1b"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Viskas veikė",
@@ -11385,6 +11443,11 @@
     "value": "Iš skelbimų be retransliatoriaus tarp jų. Saugoma 32 dienas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From adverts, direction unknown": {
+    "value": "Iš skelbimų, kryptis nežinoma",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "From an emoji the operator puts in the node name: 🔋 battery, ☀ solar, ⚡ mains.": {
     "value": "Pagal jaustuką, kurį operatorius įrašo į mazgo pavadinimą: 🔋 baterija, ☀ saulė, ⚡ elektros tinklas.",
@@ -14371,6 +14434,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "It is not among the packets we looked through for {country}.": {
+    "value": "Jo nėra tarp paketų, kuriuos peržiūrėjome šiai šaliai: {country}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It needs more neighbours that link both ways to move up.": {
     "value": "Kad pakiltų, jam reikia daugiau kaimynų, susietų abiem kryptimis.",
     "_ai": true,
@@ -15275,6 +15343,11 @@
     "value": "Legenda",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length": {
+    "value": "Ilgis",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Length is the great-circle distance between the two nodes' advertised positions; links with an unpositioned end are left out of the distances.": {
     "value": "Ilgis yra didžiojo apskritimo atstumas tarp abiejų mazgų skelbimuose nurodytų padėčių. Jungtys, kurių vienas galas neturi padėties, į atstumus neįtraukiamos.",
@@ -16350,6 +16423,21 @@
     "value": "Ieškoti prefiksų",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Looked {ago}": {
+    "value": "Ieškota {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking": {
+    "value": "Ieškome",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Looking\u0004nx_rbt_k_c_wait": {
+    "value": "Ieškome",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Looking for spots that see both…": {
     "value": "Ieškoma vietų, iš kurių matyti abu…",
@@ -19541,6 +19629,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "No internet. Try again once you are online.": {
+    "value": "Nėra interneto. Bandyk dar kartą, kai prisijungsi prie interneto.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No internet. We compare again once you are online.": {
+    "value": "Nėra interneto. Vėl palyginsime, kai prisijungsi prie interneto.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No known name": {
     "value": "Nėra žinomo pavadinimo",
     "_ai": true,
@@ -20080,6 +20178,11 @@
     "value": "Dar negautas nė vienas paketas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packet fits these filters.": {
+    "value": "Šių filtrų neatitinka joks paketas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No packets for this trace in the last 14 days": {
     "value": "Per pastarąsias 14 dienų šio trace paketų nėra",
@@ -21266,6 +21369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not compared": {
+    "value": "Nepalyginta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not confirmed": {
     "value": "Nepatvirtinta",
     "_ai": true,
@@ -21421,6 +21529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not in our public list": {
+    "value": "Nėra mūsų viešajame sąraše",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not in the selected lists. Set a brute-force start length of 1 or more to search further.": {
     "value": "Nėra pasirinktuose sąrašuose. Nustatyk brute force pradinį ilgį 1 ar daugiau, kad ieškotum toliau.",
     "_ai": true,
@@ -21551,6 +21664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not seen": {
+    "value": "Nematyta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not sent yet": {
     "value": "Dar neišsiųsta",
     "_ai": true,
@@ -21671,6 +21789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nothing heard yet. Every packet your radio hears shows up here.": {
+    "value": "Kol kas nieko negirdėta. Kiekvienas paketas, kurį išgirsta tavo radijas, pasirodo čia.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Nothing heard yet. The first wish lights the first star.": {
     "value": "Kol kas nieko neišgirsta. Pirmasis linkėjimas uždegs pirmąją žvaigždę.",
     "_ai": true,
@@ -21745,6 +21868,11 @@
     "value": "Niekas tavęs nesaisto",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing to compare yet.": {
+    "value": "Kol kas nėra ko lyginti.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Nothing to flash or set up": {
     "value": "Nieko nereikia įrašyti ar nustatyti",
@@ -21956,6 +22084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers also reported {found} of {n} packets.": {
+    "value": "Paketai, apie kuriuos pranešė ir stebėtojai: {found} iš {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers and live numbers": {
     "value": "Stebėtojai ir tiesioginiai skaičiai",
     "_ai": true,
@@ -22031,6 +22164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers need a moment to report a packet. You see the answer here within about 2 minutes.": {
+    "value": "Stebėtojams reikia šiek tiek laiko, kad praneštų apie paketą. Atsakymą čia pamatysi maždaug per 2 minutes.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Observers online": {
     "value": "Prisijungę stebėtojai",
     "_ai": true,
@@ -22055,6 +22193,11 @@
     "value": "Stebėtojai per MQTT praneša, ką girdi, brokeriui, serveriui, kuris renka pranešimus. Jie praneša mqtt.meshcore-analyzer.eu arba kitam brokeriui, kurį skaito Analyzer. Taip pat praneša KiekR programėlė ir naršyklės stebėtojas. Analyzer dar gauna duomenis iš CoreScope analizatorių, kurių savininkai sutiko. Kiekvieną brokerį ir analizatorių Analyzer skaito su jo savininko leidimu.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Observers reported this packet {n} times. An observer that heard it from several repeaters counts more than once.": {
+    "value": "Kiek kartų stebėtojai pranešė apie šį paketą: {n}. Stebėtojas, kuris jį girdėjo iš kelių retransliatorių, skaičiuojamas daugiau nei vieną kartą.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Observers reporting under {mv} mV.": {
     "value": "Stebėtojai, pranešantys mažiau nei {mv} mV.",
@@ -23311,6 +23454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only the other way": {
+    "value": "Tik priešinga kryptimi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only the repeaters named in the path pass it on.": {
     "value": "Jį perduoda tik maršrute nurodyti retransliatoriai.",
     "_ai": true,
@@ -23911,6 +24059,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other country": {
+    "value": "Kita šalis",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Other firmware, such as the DutchMeshCore observer firmware, comes with its own flasher: {link}.": {
     "value": "Kita mikroprograma, pavyzdžiui, DutchMeshCore stebėtojo mikroprograma, turi savo įrašymo įrankį: {link}.",
     "_ai": true,
@@ -24060,6 +24213,11 @@
     "value": "Daugiau nei 35%: žinutės be regiono sustoja.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Over a set route. The packet does not say who passed it on.": {
+    "value": "Nustatytu maršrutu. Paketas nenurodo, kas jį perdavė toliau.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Overall place": {
     "value": "Bendra vieta",
@@ -26716,6 +26874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Raw packet": {
+    "value": "Neapdorotas paketas",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Raw packets": {
     "value": "Neapdoroti paketai",
     "_ai": true,
@@ -28111,6 +28274,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported by observers": {
+    "value": "Pranešė stebėtojai",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported by the node": {
     "value": "Pranešė mazgas",
     "_ai": true,
@@ -28136,6 +28304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Reported or not": {
+    "value": "Pranešta arba ne",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Reported position": {
     "value": "Pranešta vieta",
     "_ai": true,
@@ -28150,6 +28323,11 @@
     "value": "Praneštoji vieta, iš jo skelbimo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported {n}×": {
+    "value": "Pranešta {n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Reported: {text}.": {
     "value": "Pranešė: {text}.",
@@ -29520,6 +29698,11 @@
     "value": "Matytas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen by observers, not in this list": {
+    "value": "Matė stebėtojai, šiame sąraše nėra",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Seen in its traffic, not set on the radio: {list}.": {
     "value": "Matyta jo sraute, bet nenustatyta radijuje: {list}.",
@@ -31001,6 +31184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show older packets": {
+    "value": "Rodyti senesnius paketus",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show on map": {
     "value": "Rodyti žemėlapyje",
     "_ai": true,
@@ -32056,6 +32244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Some of these can be among the neighbours we did not read.": {
+    "value": "Kai kurie iš jų gali būti tarp kaimynų, kurių nenuskaitėme.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Šį brokerį jau pasiūlė kažkas kitas. Paprašyk komandos suteikti tau jo brokerio vaidmenį.",
     "_ai": true,
@@ -32695,6 +32888,11 @@
     "value": "Stop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Stop comparing": {
+    "value": "Baigti palyginimą",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Stop floods and spam on a MeshCore mesh": {
     "value": "Sustabdyk flood ir šlamštą MeshCore mesh tinkle",
@@ -34000,6 +34198,11 @@
     "value": "Spalva rodo, kiek priėmimų gauta, palyginti su ryškiausiu matomu langeliu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The column Observers counts the packets this repeater took over from the neighbour in the last 7 days. \"Not seen\" does not prove that there is no link: observers saw fewer than 3 packets pass over it.": {
+    "value": "Stulpelyje „Stebėtojai“ skaičiuojami paketai, kuriuos šis retransliatorius perėmė iš kaimyno per paskutines 7 dienas. „Nematyta“ neįrodo, kad ryšio nėra: stebėtojai matė, kad juo praėjo mažiau nei 3 paketai.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The column sorts by flood adverts.": {
     "value": "Stulpelis rikiuojamas pagal flood skelbimus.",
@@ -38711,6 +38914,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "We are still looking for {n}.": {
+    "value": "Dar ieškome: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
     "value": "Kiekvieno nustatymo klausiame per eterį, todėl spausk „Nuskaityti“ toje kortelėje, kurios tau reikia. Tavo pakeitimai laukia, kol juos išsiunti.",
     "_ai": true,
@@ -38755,6 +38963,11 @@
     "value": "Nerandame šio atsiliepimo. Patikrink, ar nuoroda pilna.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We cannot read this packet. It may have been damaged on the way.": {
+    "value": "Negalime perskaityti šio paketo. Galbūt jis buvo sugadintas pakeliui.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We cannot send mail until {date}. Still signed in on another device? That keeps working.": {
     "value": "Iki {date} negalime siųsti laiškų. Esi prisijungęs kitame įrenginyje? Ten viskas veikia toliau.",
@@ -38813,6 +39026,21 @@
   },
   "We could not load the count.": {
     "value": "Mums nepavyko įkelti skaičiaus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the countries.": {
+    "value": "Mums nepavyko įkelti šalių.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the links.": {
+    "value": "Mums nepavyko įkelti ryšių.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We could not load the packets of the observers.": {
+    "value": "Mums nepavyko įkelti stebėtojų paketų.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -38895,6 +39123,16 @@
     "value": "Atmetėme tavo prašymą dėl {site}. Paklausk mūsų apie tai Discord arba siųsk naują prašymą.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We did not look through the packets of this moment. There were too many, or the Packet Log was not open.": {
+    "value": "Šio momento paketų neperžiūrėjome. Jų buvo per daug arba Paketų žurnalas nebuvo atidarytas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not compare this repeater. It is not in our public list, and asking for it would tell our server that it exists.": {
+    "value": "Šio retransliatoriaus nelyginame. Jo nėra mūsų viešajame sąraše, o jei apie jį paklaustume, mūsų serveris sužinotų, kad jis yra.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We do not have this packet": {
     "value": "Šio paketo neturime",
@@ -39585,6 +39823,11 @@
     "value": "Ką skelbia tavo paties stebėtojas ar įkėlėjas ir kuriuos laukus skaitome.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What your radio hears, newest first. This browser keeps the last {n} packets until you reload the page.": {
+    "value": "Ką girdi tavo radijas, naujausi viršuje. Ši naršyklė saugo paskutinius paketus (jų skaičius: {n}), kol perkrausi puslapį.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What's new": {
     "value": "Kas naujo",
@@ -40983,6 +41226,16 @@
   },
   "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
     "value": "Tada matysi, kiek stebėtojų (mazgų, kurie per MQTT persiunčia tai, ką girdi) girdėjo kiekvieną žinutę. Tam iš savo serverio paprašome tavo atidaryto viešojo kanalo žinučių. Serveris sužino, koks tai kanalas, bet ne tai, kurias žinutes girdėjo tavo radijas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which of these links observers (nodes that forward what they hear over MQTT) saw too. For that we ask our server for the links of this repeater. It learns which repeater you look at, not which neighbours it gave you.": {
+    "value": "Tada matysi, kuriuos iš šių ryšių matė ir stebėtojai (mazgai, kurie per MQTT persiunčia tai, ką girdi). Tam iš savo serverio paprašome šio retransliatoriaus ryšių. Serveris sužino, kurį retransliatorių žiūri, bet ne tai, kokius kaimynus tau nurodė retransliatorius.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "You then see which packets observers (nodes that forward what they hear over MQTT) reported too. For that we ask our server for the newest packets in the country you choose. It learns the country, not what your radio heard.": {
+    "value": "Tada matysi, apie kuriuos paketus pranešė ir stebėtojai (mazgai, kurie per MQTT persiunčia tai, ką girdi). Tam iš savo serverio paprašome naujausių paketų tavo pasirinktoje šalyje. Serveris sužino, kokia tai šalis, bet ne tai, ką girdėjo tavo radijas.",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -49916,6 +50169,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} bytes\u0004nx_rbt_k_bytes": {
+    "value": "Baitų: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} bytes left": {
     "value": "Liko baitų: {n}",
     "_ai": true,
@@ -50511,6 +50769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} new packets": {
+    "value": "Naujų paketų: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} new repeaters": {
     "value": "Naujų retransliatorių: {n}",
     "_ai": true,
@@ -50931,6 +51194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packets, uncertain": {
+    "value": "Paketų: {n}, neaišku",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} packets/s": {
     "value": "{n} paketų/s",
     "_ai": true,
@@ -51091,6 +51359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters fit this key": {
+    "value": "Šį raktą atitinkančių retransliatorių: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters have hash {hash}. Only this one is within {km} km of the stop before or after it.": {
     "value": "Maišą {hash} turi retransliatorių: {n}. Tik šis yra {km} km atstumu nuo ankstesnės ar kitos stotelės.",
     "_ai": true,
@@ -51100,6 +51373,11 @@
     "value": "Maišą {hash} turi retransliatorių: {n}: {names}. Neaišku, kuris jį perdavė.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} repeaters have this ID": {
+    "value": "Retransliatorių su šiuo ID: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} repeaters have this ID, so we cannot say which one it was.": {
     "value": "Retransliatorių su šiuo ID yra {n}, todėl negalime pasakyti, kuris tai buvo.",
