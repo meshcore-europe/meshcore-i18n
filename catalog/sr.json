@@ -264,6 +264,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "1 change.": {
+    "value": "1 izmena.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 channel heard in {country}.": {
     "value": "Kanali koji se čuju u zemlji {country}: 1.",
     "_ai": true,
@@ -949,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A change goes over the air and is read back.": {
+    "value": "Izmena ide radio-vezom i zatim se ponovo očita.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Heš kanala ima 1 bajt. Više privatnih kanala može deliti isti heš. Zato ovaj red može sadržati više kanala.",
     "_ai": true,
@@ -1003,6 +1013,11 @@
     "value": "Klub, hakerspejs ili ime koje želiš da prikažeš",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "A command that only reads goes out at once. Any other asks first. We hide passwords here.": {
+    "value": "Komanda koja samo čita šalje se odmah. Za svaku drugu te prvo pitamo. Lozinke ovde skrivamo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A companion does not relay, so it is not in the path.": {
     "value": "Companion ne prosleđuje pakete, pa nije u putanji.",
@@ -1113,6 +1128,11 @@
     "value": "Zdrav čvor oglašava jednu stabilnu veličinu heša; više veličina obično znači promenjena podešavanja firmvera.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A key has 64 characters: 0 to 9 and a to f.": {
+    "value": "Ključ ima 64 znaka: od 0 do 9 i od a do f.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A library's default agent is blocked. Do not ask for an answer more often than the cache time we send along: asking faster gets you the same answer. Name the source where you show the data, \"Data: EU MeshCore Analyzer\", with a link. And tell us in Discord what you build.": {
     "value": "Podrazumevani agent biblioteke je blokiran. Ne traži odgovor češće od vremena keša koje šaljemo: brže traženje daje isti odgovor. Gde prikazuješ podatke, navedi izvor, \"Data: EU MeshCore Analyzer\", sa linkom. I javi nam na Discord-u šta praviš.",
@@ -1429,6 +1449,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "A region limits how far a flood packet travels. Here you choose which regions this repeater passes on.": {
+    "value": "Region ograničava koliko daleko putuje flood paket. Ovde biraš koje regione prosleđuje ovaj repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A relay that forwards many small frames can still trail one that forwards a few large ones: the gap between the grey count dot and the coloured airtime dot is that difference.": {
     "value": "Relej koji prosleđuje mnogo malih frejmova i dalje može zaostajati za onim koji prosleđuje nekoliko velikih: razmak između sive tačke za broj i obojene tačke za vreme emitovanja je ta razlika.",
     "_ai": true,
@@ -1499,6 +1524,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "A repeater takes every message as a command. To send one, use the tab Console.": {
+    "value": "Repetitor svaku poruku shvata kao komandu. Za slanje komande koristi karticu „Konzola“.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater with its adverts off no longer shows up when others search for nodes.": {
     "value": "Repetitor s isključenim advertima više se ne pojavljuje kada drugi traže čvorove.",
     "_ai": true,
@@ -1533,6 +1563,11 @@
     "value": "Prsten tamo gde paket kreće",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A room only names its admins.": {
+    "value": "Soba navodi samo svoje administratore.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A row is the repeater that asked, a column the repeater it asked. Each cell shows how many of the asked fragments an observer heard. Tap a cell for its history, a name to open the repeater.": {
     "value": "Red je repetitor koji je tražio, kolona repetitor od kog je tražio. Svaka ćelija pokazuje koliko je traženih fragmenata observer čuo. Dodirni ćeliju za njenu istoriju, a ime da otvoriš repetitor.",
@@ -1729,6 +1764,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "About the owner": {
+    "value": "O vlasniku",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "About this number": {
     "value": "O ovom broju",
     "_ai": true,
@@ -1918,6 +1958,16 @@
     "value": "Dodaj javnu stranicu o ovom sastanku.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Add a radio": {
+    "value": "Dodaj radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Add a region": {
+    "value": "Dodaj region",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Add an observer": {
     "value": "Dodaj observer",
@@ -2164,6 +2214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Admin\u0004nx_rbt_w_admin": {
+    "value": "Administrator",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Admin\u0004tool_repeater_acl_lvl_admin": {
     "value": "Admin",
     "_ai": true,
@@ -2393,6 +2448,11 @@
     "value": "Posle ponovnog pokretanja proveri vezu sa:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "After the restart it uses {value}. With other settings on your radio you cannot reach it over the air. Then you can only change it back with a cable.": {
+    "value": "Posle ponovnog pokretanja koristi {value}. Ako tvoj radio ima druga podešavanja, ne možeš da dopreš do njega radio-vezom. Tada to možeš da vratiš samo kablom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "After the upload": {
     "value": "Posle slanja",
@@ -2994,6 +3054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An answer holds 160 characters, so this list stops early. The node knows more regions.": {
+    "value": "U odgovor staje 160 znakova, pa se ova lista završava pre kraja. Čvor poznaje i druge regione.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "An empty place on the map means we have no measurement there, not that nothing can be heard. For a prediction from the terrain, see pd0dp.nl/range.": {
     "value": "Prazno mesto na mapi znači da tamo nemamo merenje. To ne znači da se ništa ne čuje. Za predviđanje na osnovu terena pogledaj pd0dp.nl/range.",
     "_ai": true,
@@ -3244,6 +3309,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Another key": {
+    "value": "Drugi ključ",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Another node": {
     "value": "Drugi čvor",
     "_ai": true,
@@ -3283,6 +3353,11 @@
     "value": "Odgovor tima",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Answer: {reply}": {
+    "value": "Odgovor: {reply}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Answered": {
     "value": "Odgovoreno",
@@ -3389,10 +3464,20 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Anyone can ask the node for this text. A | starts a new line.": {
+    "value": "Svako može da zatraži ovaj tekst od čvora. Znak | započinje novi red.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
     "value": "Na ovaj susret može da dođe svako, bez pozivnice. Možeš i da se prijaviš unapred.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Anyone can log in and read the posts. Writing still takes a password.": {
+    "value": "Svako može da se prijavi i čita objave. Za pisanje i dalje treba lozinka.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Svako može da čita poruke u javnom kanalu i u hashtag kanalima kao što je #privacy. U hashtag kanalu ime je ključ: ko zna ime, čita, na svom radiju i ovde. Zamisli to kao javni forum, ili pismo čitalaca u štampanim novinama.",
@@ -3773,6 +3858,11 @@
     "value": "Najviše 60 upita na sat. Jedno pitanje traži dva ili više. Preko asistenta možeš i da nam pošalješ povratnu informaciju: prvo ti pokaže tekst. Više na {join}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "At most {n} characters. Accents and emoji count for more.": {
+    "value": "Najviše znakova: {n}. Slova sa akcentima i emodžiji se broje kao više znakova.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "At other repeaters": {
     "value": "Kod drugih repetitora",
@@ -4418,6 +4508,11 @@
     "value": "Blokirano",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Blocked. You do not see new messages from this contact.": {
+    "value": "Blokirano. Ne vidiš nove poruke ovog kontakta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Blocklist": {
     "value": "Lista blokiranih",
@@ -5149,6 +5244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change": {
+    "value": "Promeni",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Promena",
     "_ai": true,
@@ -5169,6 +5269,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change password": {
+    "value": "Promeni lozinku",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Change the address, topic or username": {
     "value": "Promeni adresu, temu ili korisničko ime",
     "_ai": true,
@@ -5183,6 +5288,11 @@
     "value": "Promeni reči",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Change {name}?": {
+    "value": "Izmeniti čvor {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Changed from MeshCore's defaults": {
     "value": "Izmenjeno u odnosu na MeshCore podrazumevana podešavanja",
@@ -6159,6 +6269,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Commands": {
+    "value": "Komande",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Commands for your broker": {
     "value": "Komande za tvoj broker",
     "_ai": true,
@@ -6713,6 +6828,11 @@
     "value": "Konzola",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Contact": {
+    "value": "Kontakt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Contact / notes": {
     "value": "Kontakt / beleške",
@@ -8644,6 +8764,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Duty cycle, percent": {
+    "value": "Duty cycle, u procentima",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "E": {
     "value": "I",
     "_ai": true,
@@ -8683,6 +8808,11 @@
     "value": "Svaka tabela broji jednu meru. Ukupno mesto repetitora je prosek njegovih mesta na ostalim tabelama repetitora. Redovi sa istim brojem dele mesto.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Each button sends a command over the air.": {
+    "value": "Svako dugme šalje komandu radio-vezom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Each cell of about 500 m is a place where someone heard the mesh.": {
     "value": "Svaka ćelija od oko 500 m je mesto gde je neko čuo mesh.",
@@ -8943,6 +9073,11 @@
     "value": "Unesi poruku pre slanja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Enter a number from {min} to {max}.": {
+    "value": "Upiši broj od {min} do {max}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Unesi ispravan ws:// ili wss:// URL.",
@@ -9444,6 +9579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Every repeater that hears the advert passes it on, so it costs airtime across the mesh.": {
+    "value": "Svaki repetitor koji čuje advert prosleđuje ga, pa to troši vreme emitovanja u celom mesh-u.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Every setting": {
     "value": "Sva podešavanja",
     "_ai": true,
@@ -9908,6 +10048,11 @@
     "value": "Prvo upiši {value} u komande iznad.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Fill this in.": {
+    "value": "Popuni ovo polje.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Filled dot: a data frame": {
     "value": "Popunjena tačka: okvir podataka",
@@ -10489,6 +10634,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Flood advert, hours in between": {
+    "value": "Flood advert, razmak u satima",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Flood adverts": {
     "value": "Flood adverti",
     "_ai": true,
@@ -10649,6 +10799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "For a number of minutes. After that the node goes back by itself.": {
+    "value": "Na određeni broj minuta. Posle toga se čvor sam vraća na staro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "For an observer at a fixed spot": {
     "value": "Za observer na fiksnom mestu",
     "_ai": true,
@@ -10708,6 +10863,11 @@
     "value": "Za telefon, računar ili pregledač",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For {n} minutes it uses {value}. It then only hears radios with the same settings, so nodes around it lose it for that time. After that it goes back by itself.": {
+    "value": "{n} min koristi {value}. Tada čuje samo radije sa istim podešavanjima, pa ga čvorovi u okolini za to vreme gube. Posle toga se sam vraća na staro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Force verify (admin)": {
     "value": "Prinudno potvrdi (admin)",
@@ -10978,6 +11138,11 @@
     "value": "Frekvencija, širina opsega, spreading factor i coding rate zajedno. Dva čvora se čuju samo na istom presetu. Stranica s podešavanjima pokazuje onaj koji se koristi u tvom području.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Frequency, bandwidth, spreading factor and coding rate. They start after a restart.": {
+    "value": "Frekvencija, širina opsega, faktor širenja i brzina kodiranja. Počinju da važe posle ponovnog pokretanja.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Fresh install: for a new board or one with other firmware. Wipes the board, keys included.": {
     "value": "Nova instalacija: za novu ploču ili ploču s drugim firmverom. Briše ploču, uključujući ključeve.",
@@ -12554,6 +12719,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Home\u0004nx_rbt_g_home": {
+    "value": "Matični",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Home Assistant integration that exposes MeshCore nodes, messages and telemetry as entities for monitoring and automations.": {
     "value": "Home Assistant integracija koja prikazuje MeshCore čvorove, poruke i telemetriju kao entitete za nadzor i automatizacije.",
     "_ai": true,
@@ -12983,6 +13153,11 @@
     "value": "Koliko je privatan privatni kanal?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How soon it stops a packet that came past here before.": {
+    "value": "Koliko brzo zaustavlja paket koji je ovuda već prošao.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "How strong are the signals?": {
     "value": "Koliko su signali jaki?",
@@ -13929,6 +14104,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It does not pass on a flood packet with this many hops.": {
+    "value": "Ne prosleđuje flood paket koji ima ovoliko hopova.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "Ne radi preko virtuelnog čvora u MeshMonitoru, jer on ne prosleđuje ključ.",
     "_ai": true,
@@ -13973,6 +14153,11 @@
     "value": "Treba mu više suseda povezanih u oba smera da bi napredovao.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "It passes nothing on until it is back, and its counters start at 0. Its settings stay. You cannot stop a restart.": {
+    "value": "Ništa ne prosleđuje dok se ne vrati, a brojači mu kreću od 0. Podešavanja ostaju. Ponovno pokretanje ne možeš da zaustaviš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "It takes little work": {
     "value": "Ne traži mnogo posla",
@@ -14873,6 +15058,11 @@
     "value": "Dužina je rastojanje po velikom krugu između objavljenih pozicija dva čvora. Linkovi sa krajem bez pozicije nisu uračunati u rastojanja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length of IDs in a route": {
+    "value": "Dužina ID-jeva u ruti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Lengths 7 and 8 take days per message, because they run on the processor of your device. Hits that long are often wrong, so check each one.": {
     "value": "Dužine 7 i 8 traju danima po poruci, jer rade na procesoru tvog uređaja. Pogoci te dužine su često pogrešni, pa proveri svaki.",
@@ -15959,6 +16149,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Loop detection": {
+    "value": "Otkrivanje petlji",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Loud": {
     "value": "Glasno",
     "_ai": true,
@@ -16203,6 +16398,11 @@
     "value": "Napravi spam profil",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Make home": {
+    "value": "Postavi kao matični",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Make it yours, then publish": {
     "value": "Prilagodi ga sebi, pa objavi",
@@ -16633,6 +16833,21 @@
     "value": "Maks. poruka/sat @ 1% radnog ciklusa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Maximum hops": {
+    "value": "Najviše hopova",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Maximum hops, adverts": {
+    "value": "Najviše hopova, adverti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Maximum hops, without a region": {
+    "value": "Najviše hopova, bez regiona",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Mean of every observer's live noise floor. Placeholder readings (above -40 dBm) are left out.": {
     "value": "Prosek trenutnog nivoa šuma svih observera. Privremena očitavanja (iznad -40 dBm) su izostavljena.",
@@ -17419,10 +17634,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Minimal": {
+    "value": "Minimalna",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Minute": {
     "value": "Minut",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Minutes": {
+    "value": "Minuti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Missing": {
     "value": "Nedostaje",
@@ -17576,6 +17801,11 @@
   },
   "More for My radio": {
     "value": "Još opcija za Moj radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "More for this node": {
+    "value": "Više za ovaj čvor",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -17934,6 +18164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Name and place": {
+    "value": "Ime i pozicija",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Name changed: {was} → {name}": {
     "value": "Ime promenjeno: {was} → {name}",
     "_ai": true,
@@ -17958,6 +18193,11 @@
     "value": "Ime novog profila",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Name of the region": {
+    "value": "Ime regiona",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Name of your community": {
     "value": "Ime tvoje zajednice",
@@ -18329,6 +18569,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New password again": {
+    "value": "Ponovi novu lozinku",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "New profile…": {
     "value": "Novi profil…",
     "_ai": true,
@@ -18543,6 +18788,16 @@
     "value": "Još nema odgovora. Povratne informacije čitamo kasnije, pa proveri ovde ponovo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No answer, so we do not know whether it changed. Read it again before you send it again.": {
+    "value": "Nema odgovora, pa ne znamo da li se promenilo. Očitaj ponovo pre nego što opet pošalješ.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No answer, so we do not know which password it has now. Log out, and try the new one and the old one.": {
+    "value": "Nema odgovora, pa ne znamo koju lozinku sada ima. Odjavi se i pokušaj sa novom i sa starom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No beacons heard in this window.": {
     "value": "U ovom periodu nije čut nijedan beacon.",
@@ -20999,6 +21254,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not read yet": {
+    "value": "Još nije očitano",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not replaceable": {
     "value": "Nezamenljiv",
     "_ai": true,
@@ -21718,6 +21978,11 @@
     "value": "Podrazumevano isključeno. Kad je uključeno, istorija četa ostaje samo u ovom pregledaču, nikad na serveru.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Off means that it no longer works as a repeater.": {
+    "value": "Isključeno znači da više ne radi kao repetitor.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Off since {time}.": {
     "value": "Isključeno od {time}.",
@@ -22704,6 +22969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only nodes in range hear this advert. No repeater passes it on.": {
+    "value": "Ovaj advert čuju samo čvorovi u dometu. Nijedan repetitor ga ne prosleđuje.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only nodes on {radio} show. A node whose radio setting we do not know is hidden too.": {
     "value": "Prikazuju se samo čvorovi na {radio}. Čvor čija radio podešavanja ne znamo je takođe sakriven.",
     "_ai": true,
@@ -23429,6 +23699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Others see it in their contacts after the next advert.": {
+    "value": "Drugi ga vide u svojim kontaktima posle sledećeg adverta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Others see its name, its public key, its kind and its position if you share it. Your direct messages stay encrypted. Messages on Public and on hashtag channels are readable for anyone, the Analyzer included.": {
     "value": "Drugi vide njegovo ime, javni ključ, vrstu i poziciju ako je deliš. Tvoje direktne poruke ostaju šifrovane. Poruke na Public i hashtag kanalima može da čita svako, pa i Analyzer.",
     "_ai": true,
@@ -23763,6 +24038,11 @@
     "value": "Paketi i greške, brojači od pokretanja radija",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets and signal": {
+    "value": "Paketi i signal",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Packets as they happen": {
     "value": "Paketi u trenutku kad se dešavaju",
@@ -24129,6 +24409,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pass on packets": {
+    "value": "Prosleđuj pakete",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Pass on {region}": {
+    "value": "Prosleđuj: {region}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Passed on per neighbour": {
     "value": "Prosleđeno po susedu",
     "_ai": true,
@@ -24159,6 +24449,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Passing on packets": {
+    "value": "Prosleđivanje paketa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Passing on: off": {
     "value": "Prosleđivanje: isključeno",
     "_ai": true,
@@ -24188,6 +24483,11 @@
     "value": "Lozinka (opciono)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Passwords": {
+    "value": "Lozinke",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
     "value": "Nalepi ključ kanala od 32 znaka ili meshcore://channel/add link. Ključevi ostaju u ovom pregledaču.",
@@ -25104,6 +25404,11 @@
     "_ai": true,
     "_seeded": "2026-12-19"
   },
+  "Posts\u0004nx_rbt_p_posts": {
+    "value": "Objave",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Posts a message in the room as the room server itself. Everyone in the room receives it like any other post.": {
     "value": "Objavljuje poruku u sobi u ime samog room servera. Svi u sobi je primaju kao i svaku drugu objavu.",
     "_ai": true,
@@ -25498,6 +25803,11 @@
     "value": "Javni ključ",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Public key, 64 characters": {
+    "value": "Javni ključ, 64 znaka",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Public keys starting with 00 or FF are reserved by the MeshCore protocol. The generator refuses those prefixes and skips any matching key it happens to find.": {
     "value": "Javni ključevi koji počinju sa 00 ili FF su rezervisani u MeshCore protokolu. Generator odbija te prefikse i preskače svaki takav ključ na koji naiđe.",
@@ -26184,6 +26494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Read\u0004nx_rbt_p_read": {
+    "value": "Očitaj",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read MQTT (live feed)": {
     "value": "Čitaj MQTT (uživo)",
     "_ai": true,
@@ -26203,6 +26518,16 @@
     "value": "Pročitaj više",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Read neighbours": {
+    "value": "Očitaj susede",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Read status": {
+    "value": "Očitaj status",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Read the English version": {
     "value": "Pročitaj englesku verziju",
@@ -26224,15 +26549,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Read without a password": {
+    "value": "Čitanje bez lozinke",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read your radio's configuration, change it, and write it back. Nothing is written until you press Write.": {
     "value": "Pročitaj konfiguraciju svog radija, promeni je i upiši je nazad. Ništa se ne upisuje dok ne pritisneš Upiši.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Read {ago}": {
+    "value": "Očitano {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read-only": {
     "value": "Samo čitanje",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Read-only\u0004nx_rbt_w_ro": {
+    "value": "Samo čitanje",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Read-write": {
     "value": "Čitanje i upis",
@@ -27029,6 +27369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove {name}?": {
+    "value": "Ukloniti kontakt {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Uklanja region po tačnom imenu, kada više nema podređenih regiona. Zatim pokreni region save da uklanjanje ostane i posle restarta.",
     "_ai": true,
@@ -27729,10 +28074,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Restart": {
+    "value": "Ponovo pokreni",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Restart needed": {
+    "value": "Potrebno je ponovno pokretanje",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Restart your repeater": {
     "value": "Restartuj svoj repetitor",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Restart {name}?": {
+    "value": "Ponovo pokrenuti čvor {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Restart, reset and update": {
     "value": "Restart, resetovanje i ažuriranje",
@@ -28939,6 +29299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_rbt_p_send": {
+    "value": "Pošalji",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send KiekR some hearts": {
     "value": "Pošalji KiekR-u malo srca",
     "_ai": true,
@@ -28973,6 +29338,11 @@
     "value": "Pošalji povratne informacije",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Send flood advert": {
+    "value": "Pošalji flood advert",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Send it": {
     "value": "Pošalji",
@@ -29039,6 +29409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send this to {name}?": {
+    "value": "Poslati ovo čvoru {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send to": {
     "value": "Pošalji",
     "_ai": true,
@@ -29063,6 +29438,11 @@
     "value": "Šalji svoj flood advert svaka 24 sata.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Send zero hop advert": {
+    "value": "Pošalji zero-hop advert",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sender": {
     "value": "Pošiljalac",
@@ -29284,6 +29664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sent and read back.": {
+    "value": "Poslato i ponovo očitano.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Sent as a flood in the last {window}: {flood} of {frames}.": {
     "value": "Poslato kao flood u poslednjih {window}: {flood} od {frames}.",
     "_ai": true,
@@ -29323,6 +29708,11 @@
     "value": "Poslato, ali je tvoj repetitor odbio neke komande ili nije odgovorio. Proveri odgovore.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Sent. The node does not answer this command.": {
+    "value": "Poslato. Čvor ne odgovara na ovu komandu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent. Your repeater accepted every command.": {
     "value": "Poslato. Tvoj repetitor je prihvatio sve komande.",
@@ -29398,6 +29788,11 @@
     "value": "U podešavanjima svog observera postavi tebi najbliži aerodrom.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set the clock": {
+    "value": "Podesi sat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Set the default path hash size to 3 bytes.": {
     "value": "Postavi podrazumevanu veličinu hash-a putanje na 3 bajta.",
@@ -31379,6 +31774,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sort by hops": {
+    "value": "Poređaj po hopovima",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Sort by last heard": {
+    "value": "Poređaj po poslednjem prijemu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Sort by name": {
+    "value": "Poređaj po imenu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Sort by {col}": {
     "value": "Sortiraj po {col}",
     "_ai": true,
@@ -31809,6 +32219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Starts at once.": {
+    "value": "Važi odmah.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Starts bulk input of a region tree, one region per line, indented with spaces. Add F to allow flooding, and send a blank line to finish.": {
     "value": "Pokreće grupni unos stabla regiona, jedan region po redu, uvučen razmacima. Dodaj F da dozvoliš flood, a pošalji prazan red da završiš.",
     "_ai": true,
@@ -32013,6 +32428,11 @@
     "value": "Raspoređeno preko onoga što vidiš: od najtiše do najglasnije tačke u prikazu. Dodirni tačku da vidiš njenu vrednost.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Strict": {
+    "value": "Stroga",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Strike altitude": {
     "value": "Visina udara",
@@ -32754,6 +33174,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "The ID each repeater adds to packets from this node. Longer mixes up fewer repeaters, but leaves room for fewer hops.": {
+    "value": "ID koji svaki repetitor dodaje paketima ovog čvora. Sa dužim se pomeša manje repetitora, ali ostaje mesta za manje hopova.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
     "value": "Veličina ID-a je u paketu i bira je pošiljalac. Duži ID-ovi ređe odgovaraju za dva repetitora.",
     "_ai": true,
@@ -32968,6 +33393,11 @@
     "value": "Odgovor se nije učitao. Pokušaj ponovo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The answer is empty.": {
+    "value": "Odgovor je prazan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The app lists these European presets too, without naming an area for them. A 433 MHz preset needs a board with a 433 MHz radio.": {
     "value": "Aplikacija navodi i ova evropska podešavanja, bez oblasti za koju važe. Za podešavanje na 433 MHz treba ti ploča sa radiom od 433 MHz.",
@@ -33484,6 +33914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The first {n} of {total}.": {
+    "value": "Prikazano: prvih {n} od {total}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The flasher needs JavaScript. Without it, {link} have every file.": {
     "value": "Flešeru je potreban JavaScript. Bez njega, {link} sadrže sve fajlove.",
     "_ai": true,
@@ -33618,6 +34053,11 @@
     "value": "Najveći ID sa kojim je repetitor poslao advert, kako ga sada znamo, i za ranije dane.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The largest share of the time it may transmit.": {
+    "value": "Najveći udeo vremena u kojem sme da emituje.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Poslednji hop u putanji je repetitor koji je observer sam čuo. Kratak ID koji odgovara većem broju repetitora naveden je kao kod.",
@@ -33824,6 +34264,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The message that says it exists, passed on by every repeater. 3 to 168, or 0 for off.": {
+    "value": "Poruka koja javlja da čvor postoji, a prosleđuje je svaki repetitor. Od 3 do 168, ili 0 za isključeno.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The messages did not load. We try again in a moment.": {
     "value": "Poruke se nisu učitale. Pokušavamo ponovo za trenutak.",
     "_ai": true,
@@ -33984,6 +34429,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The node still says {value}.": {
+    "value": "Čvor i dalje javlja {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The node switches off. Someone has to go there to switch it on again.": {
+    "value": "Čvor se isključuje. Neko mora da ode do njega da ga ponovo uključi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The nodes list has no entry for this key. There is no node page to open.": {
     "value": "Lista čvorova nema unos za ovaj ključ. Nema stranice čvora koju možeš da otvoriš.",
     "_ai": true,
@@ -34103,6 +34558,26 @@
     "value": "Zvanične napomene o izdanju",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The old password stops working at once. With both fields empty, anyone can log in as a guest.": {
+    "value": "Stara lozinka odmah prestaje da važi. Ako su oba polja prazna, svako može da se prijavi kao gost.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. With both fields empty, anyone can read and write here.": {
+    "value": "Stara lozinka odmah prestaje da važi. Ako su oba polja prazna, svako ovde može da čita i piše.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. With both fields empty, this login is off.": {
+    "value": "Stara lozinka odmah prestaje da važi. Ako su oba polja prazna, ova prijava je isključena.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. Write the new one down first: if you lose it, you may need a cable to set another one.": {
+    "value": "Stara lozinka odmah prestaje da važi. Novu prvo zapiši: ako je izgubiš, možda će ti trebati kabl da postaviš drugu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The one known repeater with this ID is out of reach of this connection.": {
     "value": "Jedini poznati repetitor sa ovim ID-jem je van dometa ove veze.",
@@ -34239,6 +34714,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The password goes over the air, encrypted for this node. We do not keep it. If you are on its list of people who may log in, leave the field empty.": {
+    "value": "Lozinka ide radio-vezom, šifrovana za ovaj čvor. Mi je ne čuvamo. Ako si na njegovoj listi ljudi koji smeju da se prijave, ostavi polje prazno.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The path did not load. Try again in a moment.": {
     "value": "Putanja se nije učitala. Pokušaj ponovo za trenutak.",
     "_ai": true,
@@ -34313,6 +34793,11 @@
     "value": "Pozicija ovog čvora još nije potvrđena, pa je svaka udaljenost zaokružena.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The position the node reports in its advert, in degrees.": {
+    "value": "Pozicija koju čvor javlja u svom advertu, u stepenima.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The positions could not be loaded.": {
     "value": "Pozicije nisu mogle da se učitaju.",
@@ -34413,6 +34898,11 @@
     "value": "Radio podešavanja čvorova se nisu učitala, pa nijedan čvor nije izostavljen po radiju. Ponovo izaberi Radio u gornjoj traci da pokušaš opet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The radio settings start after a restart. {name} then only hears radios with the same settings. With other settings on your radio you can only change it back with a cable.": {
+    "value": "Radio podešavanja počinju da važe posle ponovnog pokretanja. Čvor {name} tada čuje samo radije sa istim podešavanjima. Ako tvoj radio ima druga podešavanja, to možeš da vratiš samo kablom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The radio you message from. Pair it with your phone or laptop, or pick one with its own screen and keyboard that works on its own.": {
     "value": "Radio sa kojeg šalješ poruke. Upari ga sa telefonom ili laptopom, ili izaberi model sa sopstvenim ekranom i tastaturom koji radi samostalno.",
@@ -34519,6 +35009,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The repeaters it heard directly, from their adverts (the message a node sends to say it exists).": {
+    "value": "Repetitori koje je čuo direktno, iz njihovih adverta (poruka kojima čvor javlja da postoji).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Repetitori koji su ga prvi čuli stoje skoro na jednoj liniji. Čvor može biti sa bilo koje strane te linije, pa je krug velik.",
     "_ai": true,
@@ -34544,10 +35039,20 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The restart is sent. The node does not answer it. Read the status in a minute: the uptime then starts again.": {
+    "value": "Komanda za ponovno pokretanje je poslata. Čvor na nju ne odgovara. Očitaj status za minut: vreme rada tada kreće ispočetka.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The rollup is written once per night; the window sets how many days it covers (at least 7).": {
     "value": "Zbirni pregled se upisuje jednom za noć. Period određuje koliko dana pokriva (najmanje 7).",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The room sends you its posts once you are logged in.": {
+    "value": "Soba ti šalje svoje objave kad se prijaviš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The route names who passed it on first. No position is known, so the map shows no marker.": {
     "value": "Ruta navodi ko ju je prvi prosledio. Pozicija nije poznata, pa mapa ne prikazuje oznaku.",
@@ -34568,6 +35073,21 @@
     "value": "Isti izbor kao Radio u gornjoj traci. Važi i za Kanale.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The same message, only for nodes in range. 60 to 240, or 0 for off.": {
+    "value": "Ista poruka, samo za čvorove u dometu. Od 60 do 240, ili 0 za isključeno.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The same, for adverts of other nodes.": {
+    "value": "Isto, za adverte drugih čvorova.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The same, for packets that carry no region.": {
+    "value": "Isto, za pakete koji nemaju region.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The scan tunes your radio to every combination in turn, and the radio saves each change. While it scans it does not hear your own mesh. Your current settings are {params}. They are written back when you stop the scan or leave this page. If the tab closes or the radio disconnects mid-scan they cannot be written back: reconnect and press Restore on this page, or enter them in Radio Setup.": {
     "value": "Skeniranje redom podešava tvoj radio na svaku kombinaciju, a radio čuva svaku izmenu. Dok skenira, radio ne čuje tvoju mesh mrežu. Tvoja trenutna podešavanja su {params}. Vraćaju se kad zaustaviš skeniranje ili napustiš ovu stranicu. Ako se kartica zatvori ili se radio isključi tokom skeniranja, ne mogu da se vrate: ponovo poveži radio i pritisni Vrati na ovoj stranici, ili ih unesi u Podešavanje radija.",
@@ -34648,6 +35168,11 @@
     "value": "Server još gradi imenik čvorova. Pokušaj ponovo za nekoliko sekundi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The set route has IDs of {n} bytes. We can only trace routes with IDs of 1 byte.": {
+    "value": "Zadata ruta ima ID-jeve od {n} bajta. Možemo da pratimo samo rute sa ID-jevima od 1 bajta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The setting of the observers that heard it directly.": {
     "value": "Podešavanje observera koji su ga čuli direktno.",
@@ -34884,6 +35409,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The two passwords are different.": {
+    "value": "Lozinke se razlikuju.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Dvosmerni udeo od {name} bio je {d} procentnih poena {word} nego kod {other}.",
     "_ai": true,
@@ -35089,6 +35619,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "There is no repeater in between, so there is nothing to trace.": {
+    "value": "Između nema repetitora, pa nema šta da se prati.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "There were too many checks in a short time. Try again later.": {
     "value": "Bilo je previše provera za kratko vreme. Pokušaj kasnije.",
     "_ai": true,
@@ -35138,6 +35673,11 @@
     "value": "Ove radio postavke određuju koji radiji mogu da razgovaraju s tvojim.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These radios get in without a password. Who logs in with the admin password lands here too.": {
+    "value": "Ovi radiji ulaze bez lozinke. Ko se prijavi administratorskom lozinkom, takođe dolazi na ovu listu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "These repeaters have no known position, so the map shows no marker.": {
     "value": "Ovi repetitori nemaju poznatu poziciju, pa ih mapa ne označava.",
@@ -35284,6 +35824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This command can change {name}. We do not know whether you can undo it.": {
+    "value": "Ova komanda može da izmeni čvor {name}. Ne znamo da li možeš da je poništiš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This command will be sent to the repeater over the mesh:": {
     "value": "Ova komanda biće poslata repetitoru preko mesh mreže:",
     "_ai": true,
@@ -35374,6 +35919,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This is your own radio. You are logged out at once and only get back in with the password.": {
+    "value": "Ovo je tvoj radio. Odmah gubiš prijavu i nazad možeš da uđeš samo sa lozinkom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This is your repeater's private key. Anyone who has it can act as your repeater, so keep it to yourself. Your browser made it, and this page sends it nowhere.": {
     "value": "Ovo je privatni ključ tvog repetitora. Svako ko ga ima može da se predstavlja kao tvoj repetitor, zato ga čuvaj za sebe. Napravio ga je tvoj pregledač, a ova stranica ga nikome ne šalje.",
     "_ai": true,
@@ -35438,6 +35988,11 @@
     "value": "Ovaj čvor kao observer takođe šalje u mrežu pakete koje primi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This node does not have this setting. Newer firmware may have it.": {
+    "value": "Ovaj čvor nema to podešavanje. Noviji firmver ga možda ima.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This node has direct neighbours, but none with a map position.": {
     "value": "Ovaj čvor ima direktne susede, ali nijedan nema poziciju na mapi.",
@@ -36459,6 +37014,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Transmit power, dBm": {
+    "value": "Snaga predajnika, dBm",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Transmits up to 30 dBm, above the European limit: the repeater guide shows how to stay within it. Each version runs either on a battery or on 5 V, check the label.": {
     "value": "Emituje do 30 dBm, iznad evropskog limita: vodič za repetitore pokazuje kako da ostaneš u limitu. Svaka verzija radi ili na bateriju ili na 5 V, proveri oznaku.",
     "_ai": true,
@@ -36534,6 +37094,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Try": {
+    "value": "Isprobaj",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Try My radio (beta)": {
     "value": "Isprobaj Moj radio (beta)",
     "_ai": true,
@@ -36573,6 +37138,16 @@
     "value": "Isprobaj u Data lab-u",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Try radio settings": {
+    "value": "Isprobaj radio podešavanja",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Try this on {name}?": {
+    "value": "Isprobati ovo na čvoru {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Trying keys: {n} so far.": {
     "value": "Isprobavanje ključeva: dosad {n}.",
@@ -36888,6 +37463,11 @@
     "value": "Razumi saobraćaj",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Undo\u0004nx_rbt_p_undo": {
+    "value": "Poništi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Unfold the list": {
     "value": "Proširi listu",
@@ -37279,6 +37859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Use letters, digits, - and #, at most 30 characters.": {
+    "value": "Koristi slova, cifre, - i #, najviše 30 znakova.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Use my location": {
     "value": "Koristi moju lokaciju",
     "_ai": true,
@@ -37554,6 +38139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waiting for the answer": {
+    "value": "Čeka se odgovor",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Waiting for the team": {
     "value": "Čeka se tim",
     "_ai": true,
@@ -37693,6 +38283,11 @@
     "value": "Ovu stranicu još pravimo.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
+    "value": "Svako podešavanje tražimo radio-vezom, zato pritisni „Očitaj“ na kartici koja ti treba. Tvoje izmene čekaju dok ih ne pošalješ.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We build the mesh graph from packet paths. No node is known yet.": {
     "value": "Graf mesh mreže gradimo iz putanja paketa. Još nijedan čvor nije poznat.",
@@ -39019,6 +39614,26 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who has it can change everything.": {
+    "value": "Ko je ima, može sve da promeni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read and write posts.": {
+    "value": "Ko je ima, može da čita i piše objave.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read more than a guest, and change nothing.": {
+    "value": "Ko je ima, može da čita više od gosta, ali ne može ništa da promeni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read the status, not change anything.": {
+    "value": "Ko je ima, može da čita status, ali ne može ništa da promeni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Ko je čuo poruku čuva se {n} dana. Ova je starija, pa nema mape.",
     "_ai": true,
@@ -39088,6 +39703,11 @@
     "value": "Ko mapira tvoj region preko #wardriving?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who may log in": {
+    "value": "Ko sme da se prijavi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Who passes the packets on": {
     "value": "Ko prosleđuje pakete",
@@ -39338,6 +39958,11 @@
     "value": "Sa odgovorom",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "With less power {name} reaches less far. If it no longer reaches your radio, you do not see its answer.": {
+    "value": "Sa manjom snagom čvor {name} ima manji domet. Ako više ne dopire do tvog radija, ne vidiš njegov odgovor.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "With music": {
     "value": "Sa muzikom",
@@ -39684,6 +40309,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "You are logged in without a password, so you can only read. To write, log out and log in with a password.": {
+    "value": "Tvoja prijava je bez lozinke, pa možeš samo da čitaš. Za pisanje se odjavi i prijavi lozinkom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Nalaziš se više od 250 m od prijavljene pozicije. Stranica će navesti da je približna, bez udaljenosti.",
     "_ai": true,
@@ -39808,6 +40438,11 @@
     "value": "Potrebno ti je",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You need the admin password for this. Log out, and log in with that password.": {
+    "value": "Za ovo ti treba administratorska lozinka. Odjavi se i prijavi se tom lozinkom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "You no longer manage the broker {broker}": {
     "value": "Više ne upravljaš brokerom {broker}",
@@ -40349,6 +40984,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio did not confirm this, so {name} may still be in its contacts. Try again.": {
+    "value": "Tvoj radio to nije potvrdio, pa je kontakt {name} možda još među njegovim kontaktima. Pokušaj ponovo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio did not remove {name}. Try again.": {
     "value": "Tvoj radio nije uklonio {name}. Pokušaj ponovo.",
     "_ai": true,
@@ -40404,6 +41044,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is busy or not connected. Try again in a moment.": {
+    "value": "Tvoj radio je zauzet ili nije povezan. Pokušaj ponovo za koji trenutak.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio is full": {
     "value": "Tvoj radio je pun",
     "_ai": true,
@@ -40418,6 +41063,11 @@
     "value": "Tvoj radio potpisuje tvoj put.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio lost its connection, so we do not know whether this arrived.": {
+    "value": "Tvoj radio je izgubio vezu, pa ne znamo da li je ovo stiglo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio preset": {
     "value": "Tvoj radio preset",
@@ -40608,6 +41258,11 @@
     "value": "Zero-hop advert poslat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Zero hop advert, minutes in between": {
+    "value": "Zero-hop advert, razmak u minutima",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Zoom in": {
     "value": "Uvećaj",
@@ -43398,6 +44053,11 @@
     "value": "nema prijavljene pozicije",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "no set route": {
+    "value": "bez zadate rute",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "no signal": {
     "value": "nema signala",
@@ -47254,6 +47914,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} did not answer. It is out of reach, or you are no longer logged in. Try again, or log out and in.": {
+    "value": "Čvor {name} nije odgovorio. Van dometa je ili tvoja prijava više ne važi. Pokušaj ponovo ili se odjavi i opet prijavi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} did not answer. The password is wrong, or the node is out of reach. Check the password and try again.": {
+    "value": "Čvor {name} nije odgovorio. Lozinka je pogrešna ili je čvor van dometa. Proveri lozinku i pokušaj ponovo.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} did not map in this period.": {
     "value": "{name} u ovom periodu nije mapirao.",
     "_ai": true,
@@ -47263,6 +47933,21 @@
     "value": "{name} se nije restartovao.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} gets the region {region}. You can remove it again.": {
+    "value": "Čvor {name} dobija region {region}. Možeš ponovo da ga ukloniš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} gets the time of this computer or phone. A clock can only go forward: you cannot turn it back over the air.": {
+    "value": "Čvor {name} dobija vreme ovog računara ili telefona. Sat može da ide samo napred: radio-vezom ne možeš da ga vratiš unazad.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} goes from the contacts on your radio. The messages stay in this browser. You can add the contact again later.": {
+    "value": "Kontakt {name} se uklanja iz kontakata na tvom radiju. Poruke ostaju u ovom pregledaču. Kontakt možeš kasnije ponovo da dodaš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} had 1 neighbour on an average day.": {
     "value": "{name} je prosečnog dana imao 1 suseda.",
@@ -47599,6 +48284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} keeps its old radio settings until it restarts.": {
+    "value": "Čvor {name} zadržava stara radio podešavanja dok se ponovo ne pokrene.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} logo": {
     "value": "Logo {name}",
     "_ai": true,
@@ -47608,6 +48298,11 @@
     "value": "{name} je napravio nalog preko tvoje pozivnice",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} no longer knows the region {region} and stops passing on its packets. You can add it again.": {
+    "value": "Čvor {name} više ne poznaje region {region} i prestaje da prosleđuje njegove pakete. Možeš ponovo da ga dodaš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} not heard for {days} days": {
     "value": "{name} se ne čuje već {days} d",
@@ -47653,6 +48348,11 @@
     "value": "{name} je prosečnog dana prosledio {v} onoga što su poslali njegovi susedi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} passes on flood packets for: {region}. You can switch it off again.": {
+    "value": "Čvor {name} prosleđuje flood pakete za: {region}. To možeš ponovo da isključiš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} passes on the most from {top}: {v}.": {
     "value": "{name} najviše prosleđuje od {top}: {v}.",
@@ -47958,6 +48658,21 @@
     "value": "{name} je ostao na {n} čvorova.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} stops passing on every flood packet without a region. Nodes that send without one no longer get through here. If your own radio sends without a region, you may only get back in from close by.": {
+    "value": "Čvor {name} više ne prosleđuje nijedan flood paket bez regiona. Čvorovi koji šalju bez regiona ovuda više ne prolaze. Ako tvoj radio šalje bez regiona, možda ćeš moći da se vratiš samo iz neposredne blizine.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} stops passing on flood packets for {region}. You can switch it on again.": {
+    "value": "Čvor {name} prestaje da prosleđuje flood pakete za region {region}. To možeš ponovo da uključiš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} stops passing on packets. Nodes that depend on it lose their connection. If you reach it directly, you can switch it on again here.": {
+    "value": "Čvor {name} prestaje da prosleđuje pakete. Čvorovi koji zavise od njega gube vezu. Ako dopireš do njega direktno, prosleđivanje možeš ovde ponovo da uključiš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} visited 1 hex cell on an average day on the road.": {
     "value": "{name} je na terenu prosečnog dana posetio 1 hex ćeliju.",
@@ -48638,6 +49353,11 @@
     "value": "Zabeleženo promena: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} changes.": {
+    "value": "Izmene: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} channels heard in {country}, most messages first.": {
     "value": "Kanali koji se čuju u zemlji {country}: {n}, prvo oni sa najviše poruka.",
@@ -49659,6 +50379,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} questions over the air": {
+    "value": "Upiti radio-vezom: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} radios in {level}": {
     "value": "{n} radija u {level}",
     "_ai": true,
@@ -50359,6 +51084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{region} becomes the home region of {name}. You can choose another one later.": {
+    "value": "Region {region} postaje matični region za čvor {name}. Kasnije možeš da izabereš drugi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{region} carries the most mapping traffic: {messages} messages from {senders} senders caused {repeats} repeats.": {
     "value": "{region} nosi najviše saobraćaja mapiranja: {messages} poruka od {senders} pošiljalaca izazvalo je {repeats} ponavljanja.",
     "_ai": true,
@@ -50699,6 +51429,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{what}: from {from} to {to}": {
+    "value": "{what}: sada {from}, posle izmene {to}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{when}, one hour": {
     "value": "{when}, jedan sat",
     "_ai": true,
@@ -50879,6 +51614,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{who} gets in without a password, as {level}. You can remove them again here.": {
+    "value": "Radio {who} ulazi bez lozinke (nivo: {level}). Ovde možeš ponovo da ga ukloniš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{who} in {channel}": {
     "value": "{who} u {channel}",
     "_ai": true,
@@ -50888,6 +51628,11 @@
     "value": "{who} u {channel}: {text}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{who} is logged out and needs a password from now on. To put them back, you add them again.": {
+    "value": "Radio {who} se odjavljuje i od sada mu treba lozinka. Ako želiš da mu vratiš pristup, ponovo ga dodaj.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{who} now reports {pages} of {total} pages.": {
     "value": "{who} sada prijavljuje {pages} od {total} stranica.",
