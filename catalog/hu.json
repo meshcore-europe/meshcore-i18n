@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 üzenet még nincs elküldve. Küldd el vagy távolítsd el.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 perc",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Újracsatlakozás",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Megfigyelő csatlakoztatása",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Csatlakoztatva",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Újra csatlakoztatva",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Kapcsolódva ezeken át: {brokers}, de az elmúlt órában semmit nem hallott.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Csatlakozáskor szinkronizálod a rádión váró üzeneteket, és a rádió TÖRLI őket. Az üzenetek csak ezen az eszközön maradnak, így később más eszközön nem érheted el őket. Semmi nem kerül máshová, hacsak be nem kapcsolsz egy megosztási funkciót (az MQTT-továbbító külön kérdez). Saját biztonsági mentéshez használd az Exportálást.",
+    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Csatlakozáskor szinkronizálod a rádión váró üzeneteket, és a rádió TÖRLI őket. Az üzenetek csak ezen az eszközön maradnak, így később más eszközön nem érheted el őket. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót: az MQTT továbbítót, a Térképezőt, a Térképfeltöltést, a Csatornakeresőt vagy a megfigyelőszámokat a Saját rádió (béta) oldalon. Saját biztonsági mentéshez használd az Exportálást.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Ide tartoznak az üzenetek, a kapcsolatok, a csatornák és a beállítások. Semmi nem kerül máshová, hacsak kifejezetten be nem kapcsolsz egy megosztási funkciót. Jelenleg az egyetlen ilyen funkció az MQTT-továbbító, amely közzététel előtt külön kéri a beleegyezésedet. Az Analyzer lekérdezései csak nyilvános adatokat használnak, és soha nem tartalmazzák az üzeneteid tartalmát.",
+    "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Ide tartoznak az üzenetek, a kapcsolatok, a csatornák és a beállítások. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót. Ezek a következők: az MQTT továbbító, a Térképező, a Térképfeltöltés, a Csatornakereső és a megfigyelőszámok a Saját rádió (béta) oldalon. A megfigyelőszámok lekérése előtt megkérdezünk. Ezekből a szerverünk azt tudja meg, melyik nyilvános csatornát nyitod meg, azt nem, hogy a rádiód mely üzeneteket hallotta. Az Analyzer lekérdezései csak nyilvános adatokat használnak, és soha nem tartalmazzák az üzeneteid tartalmát.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Minden működött",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Először hallva",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Első bájt: {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "A Comunidad de Madrid, valamint Castilla-La Mancha és Castilla y León Sierra de Guadarrama és Montes de Toledo közötti részei számára. A helyi csoport 2026. december 1-jétől az es-centro régiót választotta alapértelmezettnek.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "A listához erről az egy üzenetről kérdezzük a szerverünket, így megtudja, melyik üzenetet nézed.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Arra az esetre, ha nincs meg a megszokott hálózat: túrán, vízen, rendezvényen vagy áramszünetkor. Csak szöveget küld: hangot, fotót és internetet nem.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Értem",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Gráf",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "{hops} ugrásként hallva, ebből {lead} nem illeszkedik. Az útvonal csak {entry} pontnál illeszkedik, ez az utolsó ugrás a megfigyelő előtt.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Visszahallva 1 átjátszótól",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Visszahallva {n} átjátszótól",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Korábban hallottuk, de nem válaszolt a hatókör-lekérdezésre.",
@@ -12330,6 +12368,11 @@
     "value": "Mobil csomópontok elrejtése",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Megfigyelőszámok elrejtése",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Offline/elavult elrejtése",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Legutóbb ez volt: {old}. Minden rádiónak saját üzenetei és kapcsolatai vannak, ezért most másik listát látsz.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Legutóbb {v} dBm. Közeledsz.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Megfigyelőszám lekérdezése",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "A feladó keresése",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Azonosító és vétel alapján egyeztetve, nem aláírt. Utolsó keret: {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Küldő, szöveg és idő alapján egyeztetve.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Találatok: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Még nincs megfigyelőszám. Magától betöltődik, amint online vagy.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Nincs számolt FUOTA keret ebben az időablakban",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Most nincs kép. A link kimásolva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Nincs internet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Nincs ismert név",
@@ -19365,6 +19433,11 @@
     "value": "Még egy megfigyelő (csomópont, amely feltölti, amit hall) és egy telefon sem hallotta közvetlenül ezt az átjátszót, ezért a Live nem rajzol hozzá zónát.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Ehhez az üzenethez nincs megfigyelőszám. Egy megfigyelő sem jelentette, vagy régebbi, mint az általunk átnézett üzenetek.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Még egy megfigyelő sem hallotta.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Most nem",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "7 nappal korábban nem volt a táblán",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Nincs mentve. Próbáld újra.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Még nincs elküldve",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Még nincs elküldve: {n}. A térképre kerül, amint az elérhető.",
@@ -22965,6 +23048,11 @@
     "value": "Megfigyelő megnyitása",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Megnyitás a térképen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Megnyitás a térképen →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Eltávolítás",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Csillag eltávolítása",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Átjátszók, amelyeket megfigyelők hallottak, áramforrás szerint, {from} és {to} között.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Átjátszók, amelyek továbbadták",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Átjátszók, amelyek elsőként továbbították ennek a párnak a floodját, 300 km-en belül azoktól a megfigyelőktől, amelyek a legkevesebb ugrással hallják. A küldő ezek rádiós hatótávolságán belül van.",
@@ -27965,6 +28063,11 @@
     "value": "Útvonaltervező",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Útvonal a rádiómig",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Útvonal ide: {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Küldés",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Küldjetek kódot",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Küldött",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Elküldve",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Egy másik csomópont újraküldte",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Számok mutatása",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Részletek mutatása",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Megjelenítés a listában",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Mutasd",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Csomópontok megjelenítése",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Megfigyelőszámok mutatása",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Megmutassuk a megfigyelőszámokat?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Offline/elavult megjelenítése",
@@ -30320,6 +30453,11 @@
     "value": "Térképrétegek megjelenítése",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Megfigyelők mutatása",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Az utolsó 15 perc csomagjai, ahogy beérkeznek.",
@@ -30820,6 +30958,11 @@
     "value": "A jel, az aktivitás és a szomszédok üresek az elmúlt {range} alatt. Visszatérnek, ha újra halljuk, vagy ha olyan időszakot választasz, amikor még adott.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Jel, utolsó ugrás",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Aláírás",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Koppints egy üzenetre, hogy lásd, ki küldte.",
+    "value": "Koppints egy üzenetre, hogy lásd az útvonalát, és azt, hogy ki küldte.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Koppints egy csomópontra a térképen",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Ez a csatorna már nincs a rádiódon, ezért ez az üzenet nem mehet ki. Másold ki a szöveget, ha még kell.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Ez a diagram egész napokat számol, ezért a legrövidebb időszak 24 óra",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Ez az üzenet egy spamkampányhoz tartozik, amelyet a csapat megnézett. Nem spam? Szólj nekünk az üzenet részleteinél.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Ez az üzenet beállított útvonalon érkezett. A rádiód nem mondja meg, mely átjátszók vannak rajta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Ez az üzenet titkosított, és egyik kulcsod sem illik a csatornájához",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "A rádiódra vár",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Megvárja, amíg a rádiód visszatér",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Sétálj vagy autózz, és amit a rádiód hall, az kitölti a lefedettségi térképet.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Nem tudtuk betölteni a megfigyelőszámot.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Nem sikerült betölteni a rangsort. Próbáld újra.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Ezt az irányítószámot nem ismerjük itt: {country}. Ellenőrizd, vagy próbálj egy közeli irányítószámot.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Ezt nem kérdezzük le, mert privát.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Ezt nem kérdezzük le. Ez a csatorna nincs a nyilvános listánkon, és a lekérdezéssel a szerverünk megtudná a nevét.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Töröltük a jelszót, amikor a csapat elutasította az ajánlatodat. Add meg újra. Hagyd üresen, ha ennek a brokernek nincs jelszava.",
@@ -38371,6 +38548,11 @@
     "value": "Mire van szükséged",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Amit a(z) {old} rádión írtál, várakozik, amíg újra nem csatlakoztatod.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Amit a csomópontod mond",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Az üzeneteidet továbbra is olvashatod. Amit most küldesz, itt vár. Amint újra csatlakoztál, te döntöd el, hogy kimenjen-e.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Az ajánlatot így is elküldheted.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Ezután látod, hány megfigyelő (olyan csomópont, amely MQTT-n továbbítja, amit hall) hallotta az egyes üzeneteket. Ehhez elkérjük a szerverünktől az általad megnyitott nyilvános csatorna üzeneteit. A szerver megtudja, melyik csatorna az, de azt nem, hogy a rádiód mely üzeneteket hallotta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Ezt írtad",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "A módosításod a csapatra vár. Addig a régi kapcsolattal olvasunk tovább.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "A beszélgetéseid a rádiódon keresztül mennek tovább. A megfigyelőszámok és a térkép várnak, amíg online nem leszel.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Az ellenőrzéseid beszámítanak a Rangsorba.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "A rádiód az ugrások számát adja meg, az átjátszókat nem. Azokat csak azoknál az üzeneteknél ismerjük, amelyek azután érkeztek, hogy megnyitottad ezt az oldalt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "A rádiód nem hallotta, hogy egy átjátszó továbbadta volna ezt az üzenetet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "A rádiód még nem jelezte a kulcsát. Várj egy kicsit, aztán indítsd újra.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "A rádiód semmit nem hallott ebben a munkamenetben.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "A rádiód magát a küldőt hallotta.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "A rádiód {n} csomagot hallott, de a telefonodnak nem volt hozzájuk pozíciója.",
@@ -40211,6 +40423,11 @@
     "value": "A rádiód megtelt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "A rádiód nincs csatlakoztatva",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "A rádiód aláírja az utadat.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "vissza {n} átjátszótól",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "vissza {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "vételek szerint · top 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "{n} megfigyelő",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "bájt",
@@ -43821,6 +44048,11 @@
     "value": "egyszer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "egyszer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "egy csatorna területenként",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Csatlakoztatva: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name} csomópontot naponta 1 megfigyelővel kevesebben hallják, mint ezt: {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "{n} különböző",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} különböző küldőnév",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} üzenet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "{n} üzenet még nincs elküldve. Küldd el vagy távolítsd el őket.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} üzenet a(z) {hash} csatornáról most a sorban van.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "{n} átjátszónak van ilyen azonosítója, ezért nem tudjuk megmondani, melyik volt az.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "{n} átjátszó hallott téged",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n} alkalommal",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} alkalommal",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} kétbájtos előtagon több csomópont osztozik (érintett csomópontok: {m}).",

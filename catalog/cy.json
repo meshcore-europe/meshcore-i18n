@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "Mae 1 neges heb ei hanfon eto. Anfona hi neu dilea hi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 munud",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connect again": {
+    "value": "Cysylltu eto",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Cysylltu arsylwr",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Wedi cysylltu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Connected again": {
+    "value": "Wedi cysylltu eto",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Wedi cysylltu drwy {brokers}, ond dim byd wedi'i glywed yn yr awr ddiwethaf.",
@@ -9460,16 +9475,14 @@
     "_seeded": "2026-12-24"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Mae popeth mae'r ap hwn yn ei ddarllen o dy radio yn aros ar y ddyfais hon ac yn y porwr hwn. Pan fyddi di'n cysylltu, mae'r ap yn cysoni'r negeseuon sy'n aros ar dy radio ac yn eu DILEU o'r radio, gan eu cadw ar y ddyfais hon yn unig. Wedyn, alli di ddim eu cael ar ddyfais arall. Does dim yn mynd i unman arall oni bai dy fod di'n troi nodwedd rannu ymlaen (mae'r porthwr MQTT yn gofyn ar wahân). Defnyddia Allforio i gadw dy gopi wrth gefn dy hun.",
+    "value": "Mae popeth mae'r ap hwn yn ei ddarllen o dy radio yn aros ar y ddyfais hon ac yn y porwr hwn. Pan fyddi di'n cysylltu, mae'r ap yn cysoni'r negeseuon sy'n aros ar dy radio ac yn eu DILEU o'r radio, gan eu cadw ar y ddyfais hon yn unig. Wedyn, alli di ddim eu cael ar ddyfais arall. Does dim yn mynd i unman arall oni bai dy fod di dy hun yn defnyddio nodwedd rannu: y Bwydwr MQTT, y Mapiwr, Uwchlwytho i'r map, y Canfyddwr Sianeli neu nifer yr arsylwyr yn Fy radio (beta). Defnyddia Allforio i gadw dy gopi wrth gefn dy hun.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Mae popeth mae'r ap hwn yn ei ddarllen o dy radio, gan gynnwys negeseuon, cysylltiadau, sianeli a gosodiadau, yn aros ar y ddyfais hon ac yn y porwr hwn. Does dim yn mynd i unman oni bai dy fod di'n troi nodwedd rannu ymlaen yn fwriadol. Yr unig nodwedd rannu heddiw yw'r porthwr MQTT, sy'n gofyn am dy ganiatâd ar wahân cyn cyhoeddi dim. Mae chwiliadau'r Analyzer yn defnyddio data cyhoeddus yn unig a byth yn cynnwys cynnwys dy negeseuon.",
+    "value": "Mae popeth mae'r ap hwn yn ei ddarllen o dy radio, gan gynnwys negeseuon, cysylltiadau, sianeli a gosodiadau, yn aros ar y ddyfais hon ac yn y porwr hwn. Does dim yn mynd i unman oni bai dy fod di dy hun yn defnyddio nodwedd rannu. Y rhain yw'r Bwydwr MQTT, y Mapiwr, Uwchlwytho i'r map, y Canfyddwr Sianeli a nifer yr arsylwyr yn Fy radio (beta). Rydyn ni'n gofyn i ti yn gyntaf am nifer yr arsylwyr. O hynny mae ein gweinydd yn dod i wybod pa sianel gyhoeddus rwyt ti'n ei hagor, nid pa negeseuon a glywodd dy radio. Mae chwiliadau'r Analyzer yn defnyddio data cyhoeddus yn unig a byth yn cynnwys cynnwys dy negeseuon.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Popeth wedi gweithio",
@@ -10256,6 +10269,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "First at": {
+    "value": "Clywyd gyntaf",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Beit cyntaf {byte}",
     "_ai": true,
@@ -10665,6 +10683,11 @@
     "value": "Ar gyfer y Comunidad de Madrid a'r rhannau o Castilla-La Mancha a Castilla y León rhwng y Sierra de Guadarrama a'r Montes de Toledo. Dewisodd y grŵp lleol es-centro fel y rhanbarth diofyn o 1 Rhagfyr 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Ar gyfer y rhestr rydyn ni'n holi ein gweinydd am yr un neges hon, felly mae'n dod i wybod pa neges rwyt ti'n edrych arni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Ar gyfer pan nad yw'r rhwydwaith arferol yno: ar daith gerdded, ar y dŵr, mewn digwyddiad neu mewn toriad pŵer. Testun yn unig: dim llais, lluniau na rhyngrwyd.",
@@ -11646,6 +11669,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Got it": {
+    "value": "Deall",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Graff",
     "_ai": true,
@@ -11975,6 +12003,16 @@
     "value": "Wedi'i glywed fel {hops} naid, a {lead} ohonyn nhw ddim yn ffitio. Dim ond yn {entry} mae'r llwybr yn ffitio, y naid olaf cyn yr arsylwr.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Clywyd yn ôl gan 1 ailadroddydd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Clywyd yn ôl gan {n} ailadroddydd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Clywyd o'r blaen, ond ni atebodd yr ymholiad cwmpas.",
@@ -12325,6 +12363,11 @@
     "value": "Cuddio nodau symudol",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Hide observer counts": {
+    "value": "Cuddio nifer yr arsylwyr",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Cuddio all-lein/hen",
@@ -14606,6 +14649,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Y tro diwethaf: {old}. Mae gan bob radio ei negeseuon a'i gysylltiadau ei hun, felly rwyt ti'n gweld rhestr arall nawr.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Y tro diwethaf {v} dBm. Rwyt ti'n agosáu.",
     "_ai": true,
@@ -15901,6 +15949,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Looking up the count": {
+    "value": "Yn chwilio am y nifer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Yn chwilio am yr anfonwr",
     "_ai": true,
@@ -16525,6 +16578,11 @@
     "value": "Wedi'i baru yn ôl ID a derbyniad, heb ei lofnodi. Ffrâm olaf {when}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Wedi'i pharu yn ôl anfonwr, testun ac amser.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Cyfatebiaethau: {n}",
@@ -18721,6 +18779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Dim nifer eto. Bydd yn llwytho ar ei ben ei hun pan fyddi di ar-lein.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Dim fframiau FUOTA wedi'u cyfrif yn y cyfnod hwn",
     "_ai": true,
@@ -18975,6 +19038,11 @@
     "value": "Dim delwedd ar hyn o bryd. Dolen wedi'i chopïo.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No internet": {
+    "value": "Dim rhyngrwyd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Dim enw hysbys",
@@ -19360,6 +19428,11 @@
     "value": "Does dim arsylwr (nod sy'n uwchlwytho'r hyn mae'n ei glywed) na ffôn wedi clywed yr ailadroddydd hwn yn uniongyrchol eto, felly dydy Live ddim yn tynnu parth iddo.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Does dim nifer arsylwyr ar gyfer y neges hon. Wnaeth dim un arsylwr ei hadrodd, neu mae'n hŷn na'r negeseuon y gwnaethon ni edrych drwyddyn nhw.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Does dim arsylwr wedi'i glywed eto.",
@@ -20891,6 +20964,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not now": {
+    "value": "Nid nawr",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Ddim ar y bwrdd 7 diwrnod ynghynt",
     "_ai": true,
@@ -20960,6 +21038,11 @@
     "value": "Heb ei gadw. Rho gynnig arall arni.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Heb ei hanfon eto",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Heb ei anfon eto: {n}. Mae'n mynd i'r map cyn gynted ag y bydd modd ei gyrraedd.",
@@ -22960,6 +23043,11 @@
     "value": "Agor arsylwr",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Open on the map": {
+    "value": "Agor ar y map",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Agor ar y map →",
@@ -26871,6 +26959,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Remove it": {
+    "value": "Dileu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Tynnu'r seren",
     "_ai": true,
@@ -27225,6 +27318,11 @@
     "value": "Ailadroddwyr a glywodd arsylwyr, yn ôl ffynhonnell bŵer, {from} i {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Ailadroddyddion a'i pasiodd ymlaen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Ailadroddyddion a aildrosglwyddodd orlif y pâr hwn gyntaf, o fewn 300 km i'r arsylwyr sy'n ei glywed gyda'r lleiaf o neidiau. Mae'r anfonwr o fewn ystod radio iddyn nhw.",
@@ -27960,6 +28058,11 @@
     "value": "Cynllunydd llwybr",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Route to my radio": {
+    "value": "Llwybr i fy radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Llwybr i {name}",
@@ -28881,6 +28984,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send it": {
+    "value": "Anfon",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Anfon god ataf i",
     "_ai": true,
@@ -29170,6 +29278,11 @@
     "value": "Wedi'u hanfon",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Anfonwyd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Wedi'i anfon eto gan nod arall",
@@ -30056,6 +30169,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show counts": {
+    "value": "Dangos y nifer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Dangos manylion",
     "_ai": true,
@@ -30093,6 +30211,11 @@
   },
   "Show in the list": {
     "value": "Dangos yn y rhestr",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Dangos",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30135,6 +30258,16 @@
     "value": "Dangos nodau",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Show observer counts": {
+    "value": "Dangos nifer yr arsylwyr",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Dangos nifer yr arsylwyr?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Dangos all-lein/hen",
@@ -30315,6 +30448,11 @@
     "value": "Dangos haenau'r map",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Show the observers": {
+    "value": "Dangos yr arsylwyr",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Dangos pecynnau'r 15 mun olaf wrth iddyn nhw gyrraedd.",
@@ -30815,6 +30953,11 @@
     "value": "Mae signal, gweithgarwch a chymdogion yn wag yn y {range} diwethaf. Maen nhw'n dod yn ôl pan fydd yn cael ei glywed eto, neu pan fyddi di'n dewis cyfnod pan oedd yn dal i anfon.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Signal, last hop": {
+    "value": "Signal, naid olaf",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Llofnod",
@@ -32202,10 +32345,9 @@
     "_seeded": "2026-12-24"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Tapia neges i weld pwy a'i hanfonodd.",
+    "value": "Tapia neges i weld ei llwybr a phwy a'i hanfonodd.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Tapia nod ar y map",
@@ -35137,6 +35279,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Dydy'r sianel hon ddim ar dy radio bellach, felly all y neges hon ddim cael ei hanfon. Copïa'r testun os oes ei angen arnat ti o hyd.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Mae'r siart hwn yn cyfrif diwrnodau cyfan, felly'r cyfnod byrraf yw 24 h",
     "_ai": true,
@@ -35261,6 +35408,11 @@
     "value": "Mae'r neges hon yn perthyn i ymgyrch sbam yr edrychodd y tîm arni. Ddim yn sbam? Dywed wrthon ni ym manylion y neges.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Daeth y neges hon ar hyd llwybr wedi'i osod. Dydy dy radio ddim yn dweud pa ailadroddyddion sydd arno.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Mae'r neges hon wedi'i hamgryptio ac nid yw'r un o dy allweddi'n ffitio ei sianel",
@@ -37442,6 +37594,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Waits for your radio": {
+    "value": "Yn aros am dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Yn aros nes bydd dy radio yn ôl",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Cerdda neu gyrra, ac mae'r hyn mae dy radio'n ei glywed yn llenwi'r map darpariaeth.",
     "_ai": true,
@@ -37637,6 +37799,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "We could not load the count.": {
+    "value": "Doedden ni ddim yn gallu llwytho'r nifer.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Methon ni lwytho'r safle. Rho gynnig arall arni.",
     "_ai": true,
@@ -37721,6 +37888,16 @@
     "value": "Dydyn ni ddim yn adnabod y cod post hwnnw yn {country}. Gwiria fe neu ceisia god post cyfagos.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Dydyn ni ddim yn chwilio am hyn, achos mae'n breifat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Dydyn ni ddim yn chwilio am hyn. Dydy'r sianel hon ddim yn ein rhestr gyhoeddus, a byddai holi amdani yn dweud ei henw wrth ein gweinydd.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Fe ddileon ni'r cyfrinair pan wrthododd y tîm dy gynnig. Llenwa fe eto. Gad e'n wag os nad oes gan y brocer hwn un.",
@@ -38366,6 +38543,11 @@
     "value": "Yr hyn sydd ei angen arnat ti",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Mae'r hyn a deipiaist ar gyfer y radio {old} yn aros nes i ti ei gysylltu eto.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Be mae dy nod yn ei ddweud",
@@ -39592,6 +39774,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Rwyt ti'n dal i allu darllen dy negeseuon. Mae'r hyn rwyt ti'n ei anfon nawr yn aros yma. Pan fyddi di wedi cysylltu eto, ti sy'n dewis a yw'n cael ei anfon.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Galli di anfon y cynnig o hyd.",
     "_ai": true,
@@ -39697,6 +39884,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Wedyn rwyt ti'n gweld faint o arsylwyr (nodau sy'n anfon ymlaen dros MQTT yr hyn maen nhw'n ei glywed) a glywodd bob neges. I wneud hynny, rydyn ni'n gofyn i'n gweinydd am negeseuon y sianel gyhoeddus rwyt ti'n ei hagor. Mae'n dod i wybod pa sianel yw honno, nid pa negeseuon a glywodd dy radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Ysgrifennaist ti",
     "_ai": true,
@@ -39791,6 +39983,11 @@
     "value": "Mae dy newid yn aros am y tîm. Rydyn ni'n dal i ddarllen gyda'r hen gysylltiad tan hynny.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Mae dy sgyrsiau'n mynd ymlaen drwy dy radio. Mae nifer yr arsylwyr a'r map yn aros nes byddi di ar-lein.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Mae dy wiriadau'n cyfrif ar gyfer Ranking.",
@@ -40182,6 +40379,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Mae dy radio'n rhoi nifer y neidiau, nid yr ailadroddyddion. Dim ond ar gyfer negeseuon a ddaeth i mewn ar ôl i ti agor y dudalen hon rydyn ni'n gwybod y rheini.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Dydy dy radio ddim wedi clywed ailadroddydd yn pasio'r neges hon ymlaen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Dydy dy radio ddim wedi adrodd ei allwedd eto. Aros eiliad, yna dechreua eto.",
     "_ai": true,
@@ -40191,6 +40398,11 @@
     "value": "Chlywodd dy radio ddim byd yn y sesiwn hon.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Clywodd dy radio yr anfonwr ei hun.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Clywodd dy radio {n} pecyn, a doedd gan dy ffôn ddim lleoliad ar eu cyfer.",
@@ -40206,6 +40418,11 @@
     "value": "Mae dy radio'n llawn",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio is not connected": {
+    "value": "Dydy dy radio ddim wedi cysylltu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Mae dy radio yn llofnodi dy daith.",
@@ -40842,6 +41059,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "yn ôl gan {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "yn ôl {v} dB",
     "_ai": true,
@@ -41006,6 +41228,11 @@
     "value": "yn ôl derbyniadau · 15 uchaf",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "by {n}": {
+    "value": "gan {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "beit",
@@ -43816,6 +44043,11 @@
     "value": "unwaith",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "unwaith",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "un sianel fesul ardal",
@@ -47302,6 +47534,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} is connected": {
+    "value": "Wedi cysylltu: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "Mae 1 arsylwr yn llai y dydd yn clywed {name} na {other}.",
     "_ai": true,
@@ -48502,6 +48739,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} different": {
+    "value": "{n} gwahanol",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} enw anfonwr gwahanol",
     "_ai": true,
@@ -48711,6 +48953,11 @@
     "value": "{n} neges",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "Mae {n} neges heb eu hanfon eto. Anfona nhw neu dilea nhw.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "Mae {n} neges o sianel {hash} yn y ciw nawr.",
@@ -49532,6 +49779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "Mae gan {n} ailadroddydd yr ID hwn, felly allwn ni ddim dweud pa un oedd e.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "Clywodd {n} ailadroddydd di",
     "_ai": true,
@@ -49736,6 +49988,11 @@
     "value": "{n} gwaith",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} gwaith",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "Mae mwy nag un nod yn rhannu {n} rhagddodiad dau-beit ({m} nod dan sylw).",

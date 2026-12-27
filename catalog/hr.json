@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 poruka još nije poslana. Pošalji je ili je ukloni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 minuta",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Ponovno se spoji",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Poveži observer",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Spojeno",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Ponovno spojeno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Spojen preko {brokers}, ali u zadnjih sat vremena ništa nije čuo.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Sve što ova aplikacija pročita s tvog radija ostaje na ovom uređaju i u ovom pregledniku. Kad se spojiš, sinkroniziraju se poruke koje čekaju na tvom radiju i BRIŠU se s radija. Ostaju samo na ovom uređaju, pa ih poslije ne možeš dohvatiti na drugom uređaju. Ništa se ne šalje nikamo drugamo, osim ako uključiš značajku dijeljenja (MQTT feeder traži pristanak posebno). Koristi Izvoz da sačuvaš vlastitu sigurnosnu kopiju.",
+    "value": "Sve što ova aplikacija pročita s tvog radija ostaje na ovom uređaju i u ovom pregledniku. Kad se spojiš, sinkroniziraju se poruke koje čekaju na tvom radiju i BRIŠU se s radija. Ostaju samo na ovom uređaju, pa ih poslije ne možeš dohvatiti na drugom uređaju. Ništa se ne šalje nikamo drugamo, osim ako ti upotrijebiš neku značajku dijeljenja: MQTT feeder, Mapper, Prijenos na kartu, Tražilica kanala ili broj observera na stranici Moj radio (beta). Koristi Izvoz da sačuvaš vlastitu sigurnosnu kopiju.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Sve što ova aplikacija pročita s tvog radija, uključujući poruke, kontakte, kanale i postavke, ostaje na ovom uređaju i u ovom pregledniku. Ništa se nikamo ne šalje, osim ako izričito uključiš neku značajku dijeljenja. Jedina značajka dijeljenja zasad je MQTT feeder, koji posebno traži tvoj pristanak prije nego što išta objavi. Pretrage u Analyzeru koriste samo javne podatke i nikad ne uključuju sadržaj tvojih poruka.",
+    "value": "Sve što ova aplikacija pročita s tvog radija, uključujući poruke, kontakte, kanale i postavke, ostaje na ovom uređaju i u ovom pregledniku. Ništa se nikamo ne šalje, osim ako ti upotrijebiš neku značajku dijeljenja. To su MQTT feeder, Mapper, Prijenos na kartu, Tražilica kanala i broj observera na stranici Moj radio (beta). Za broj observera prvo te pitamo. Naš poslužitelj iz toga saznaje koji javni kanal otvaraš, a ne koje je poruke čuo tvoj radio. Pretrage u Analyzeru koriste samo javne podatke i nikad ne uključuju sadržaj tvojih poruka.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Sve je radilo",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Prvi put",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Prvi bajt {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "Za Comunidad de Madrid i dijelove Castilla-La Mancha i Castilla y León između Sierra de Guadarrama i Montes de Toledo. Lokalna grupa odabrala je es-centro kao zadanu regiju od 1. prosinca 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Za popis pitamo naš poslužitelj za ovu jednu poruku, pa on saznaje koju gledaš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Za trenutke kad uobičajene mreže nema: na planinarenju, na vodi, na događaju ili kad nestane struje. Šalje samo tekst: bez glasa, fotografija i interneta.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Razumijem",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Graf",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Čuto kao {hops} skokova, od kojih {lead} ne odgovara. Put odgovara tek kod {entry}, zadnjeg skoka prije observera.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Čuto natrag od 1 repetitora",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Čuto natrag od {n} repetitora",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Ranije se čuo, ali nije odgovorio na upit o opsegu.",
@@ -12330,6 +12368,11 @@
     "value": "Sakrij mobilne čvorove",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Sakrij broj observera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Sakrij offline/zastarjele",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Prošli put bio je to radio {old}. Svaki radio ima svoje poruke i kontakte, pa sada vidiš drugi popis.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Prošli put {v} dBm. Približavaš se.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Provjeravamo broj",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Tražim pošiljatelja",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Prepoznat po ID-u i prijemu, nije potpisan. Zadnji okvir {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Upareno prema pošiljatelju, tekstu i vremenu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Podudaranja: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Još nema broja. Učitat će se sam kad budeš online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Nema brojenih FUOTA okvira u ovom razdoblju",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Trenutno nema slike. Poveznica je kopirana.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Nema interneta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Nema poznatog imena",
@@ -19365,6 +19433,11 @@
     "value": "Nijedan observer (čvor koji šalje ono što čuje) i nijedan telefon još nije izravno čuo ovaj repetitor, pa Live za njega ne crta zonu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Nema broja observera za ovu poruku. Nije je prijavio nijedan observer ili je starija od poruka koje smo pregledali.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Nijedan observer ga još nije čuo.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Ne sada",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Nije bio na ploči 7 dana ranije",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Nije spremljeno. Pokušaj ponovno.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Još nije poslano",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Još nije poslano: {n}. Ide na kartu čim ona bude dostupna.",
@@ -22965,6 +23048,11 @@
     "value": "Otvori observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Otvori na karti",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Otvori na karti →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Ukloni",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Ukloni zvjezdicu",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Repetitori koje su observeri čuli, po izvoru napajanja, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Repetitori koji su je proslijedili",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Repetitori koji su prvi proslijedili flood ovog para, unutar 300 km od observera koji ga čuju s najmanje skokova. Pošiljatelj je u njihovom radijskom dometu.",
@@ -27965,6 +28063,11 @@
     "value": "Planer rute",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Ruta do mog radija",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Ruta do {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Pošalji",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Pošalji mi kod",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Poslano",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Poslano",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Ponovno poslao drugi čvor",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Prikaži broj",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Prikaži detalje",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Prikaži na popisu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Prikaži",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Prikaži čvorove",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Prikaži broj observera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Prikazati broj observera?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Prikaži offline/zastarjele",
@@ -30320,6 +30453,11 @@
     "value": "Prikaži slojeve karte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Prikaži observere",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Prikaži pakete iz zadnjih 15 min kako stižu.",
@@ -30820,6 +30958,11 @@
     "value": "Signal, aktivnost i susjedi u zadnjih {range} su prazni. Vratit će se čim se čvor opet čuje. Ili odaberi razdoblje u kojem je još slao.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Signal, zadnji skok",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Potpis",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Dodirni poruku da vidiš tko ju je poslao.",
+    "value": "Dodirni poruku da vidiš njezinu rutu i tko ju je poslao.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Dodirni čvor na karti",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Ovog kanala više nema na tvom radiju, pa se ova poruka ne može poslati. Kopiraj tekst ako ti još treba.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Ovaj grafikon broji cijele dane, pa je najkraće razdoblje 24 h",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Ova poruka pripada spam kampanji koju je tim pregledao. Nije spam? Javi nam u detaljima poruke.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Ova je poruka stigla unaprijed zadanom rutom. Tvoj radio ne navodi koji su repetitori na njoj.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Ova poruka je šifrirana, a nijedan tvoj ključ ne odgovara njezinom kanalu",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Čeka tvoj radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Čeka dok se tvoj radio ne vrati",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Hodaj ili vozi, a ono što tvoj radio čuje puni kartu pokrivenosti.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Nismo uspjeli učitati broj.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Nismo mogli učitati ljestvicu. Pokušaj ponovno.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Taj poštanski broj ne poznajemo u zemlji {country}. Provjeri ga ili pokušaj s obližnjim poštanskim brojem.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Ovo ne provjeravamo jer je privatno.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Ovo ne provjeravamo. Ovaj kanal nije na našem javnom popisu, a upit o njemu otkrio bi našem poslužitelju ime kanala.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Obrisali smo lozinku kad je tim odbio tvoju ponudu. Upiši je ponovno. Ostavi prazno ako ovaj broker nema lozinku.",
@@ -38371,6 +38548,11 @@
     "value": "Što ti treba",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Tekst napisan za radio {old} čeka dok taj radio ponovno ne spojiš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Što tvoj čvor govori",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "I dalje možeš čitati svoje poruke. Što sada pošalješ, čeka ovdje. Kad se ponovno spojiš, biraš hoće li se poslati.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Ponudu i dalje možeš poslati.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Tada vidiš koliko je observera (čvorova koji preko MQTT prosljeđuju ono što čuju) čulo svaku poruku. Za to od našeg poslužitelja tražimo poruke javnog kanala koji otvoriš. Poslužitelj saznaje koji je to kanal, a ne koje je poruke čuo tvoj radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Napisao si",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Tvoja promjena čeka tim. Do tada čitamo dalje preko stare veze.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Tvoji razgovori idu dalje preko radija. Broj observera i karta čekaju dok ne budeš online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Tvoje provjere se računaju za Poredak.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Tvoj radio daje broj skokova, a ne repetitore. Njih znamo samo za poruke koje su stigle nakon otvaranja ove stranice.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Tvoj radio nije čuo da je neki repetitor proslijedio ovu poruku.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Tvoj radio još nije javio svoj ključ. Pričekaj trenutak, a zatim pokreni ponovno.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Tvoj radio u ovoj sesiji nije ništa čuo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Tvoj radio čuo je pošiljatelja izravno.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Tvoj radio čuo je pakete ({n}), a tvoj mobitel za njih nije imao poziciju.",
@@ -40211,6 +40423,11 @@
     "value": "Tvoj radio je pun",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Tvoj radio nije spojen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Tvoj radio potpisuje tvoj put.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "natrag od {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "natrag {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "po prijemima · top 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "observeri: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "bajtova",
@@ -43821,6 +44048,11 @@
     "value": "jednom",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "jednom",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "jedan kanal po području",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Spojen radio: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name}: dnevno ga čuje 1 observer manje nego {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "različiti: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} različitih imena pošiljatelja",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} poruka",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "Još neposlane poruke: {n}. Pošalji ih ili ih ukloni.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} poruka s kanala {hash} sada je u redu čekanja.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "Ovaj ID ima više repetitora ({n}), pa ne možemo reći koji je to bio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "Repetitori koji su te čuli: {n}",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n} puta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} puta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} dvobajtnih prefiksa dijeli više od jednog čvora ({m} uključenih čvorova).",

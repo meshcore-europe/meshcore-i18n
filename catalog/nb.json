@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 melding er ikke sendt ennå. Send den eller fjern den.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 minutt",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Koble til igjen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Koble til en observatør",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Tilkoblet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Koblet til igjen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Tilkoblet via {brokers}, men ingenting hørt den siste timen.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Alt denne appen leser fra radioen din, blir på denne enheten og i denne nettleseren. Når du kobler til, synkroniseres meldingene som venter på radioen din, og de FJERNES fra radioen. De ligger da bare på denne enheten, og du kan ikke hente dem på en annen enhet etterpå. Ingenting sendes noe annet sted med mindre du slår på en delingsfunksjon (MQTT-feederen spør separat). Bruk Eksporter for å ta din egen sikkerhetskopi.",
+    "value": "Alt denne appen leser fra radioen din, blir på denne enheten og i denne nettleseren. Når du kobler til, synkroniseres meldingene som venter på radioen din, og de FJERNES fra radioen. De ligger da bare på denne enheten, og du kan ikke hente dem på en annen enhet etterpå. Ingenting sendes noe annet sted med mindre du selv bruker en delingsfunksjon: MQTT-feederen, Mapper, Kartopplasting, Kanalsøker eller antall observatører i Min radio (beta). Bruk Eksporter for å ta din egen sikkerhetskopi.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Alt denne appen leser fra radioen din, også meldinger, kontakter, kanaler og innstillinger, blir på denne enheten og i denne nettleseren. Ingenting sendes noe sted med mindre du selv slår på en delingsfunksjon. Den eneste delingsfunksjonen i dag er MQTT-feederen, som ber om samtykket ditt separat før den publiserer noe. Analyzer-oppslag bruker bare offentlige data og tar aldri med innholdet i meldingene dine.",
+    "value": "Alt denne appen leser fra radioen din, også meldinger, kontakter, kanaler og innstillinger, blir på denne enheten og i denne nettleseren. Ingenting sendes noe sted med mindre du selv bruker en delingsfunksjon. Det er MQTT-feederen, Mapper, Kartopplasting, Kanalsøker og antall observatører i Min radio (beta). For antall observatører spør vi deg først. Da får serveren vår vite hvilken offentlig kanal du åpner, ikke hvilke meldinger radioen din hørte. Analyzer-oppslag bruker bare offentlige data og tar aldri med innholdet i meldingene dine.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Alt virket",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Først hørt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Første byte {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "For Comunidad de Madrid og delene av Castilla-La Mancha og Castilla y León mellom Sierra de Guadarrama og Montes de Toledo. Den lokale gruppen valgte es-centro som standardregion fra 1. desember 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Til listen spør vi serveren vår om akkurat denne meldingen, så den får vite hvilken du ser på.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Til når det vanlige nettet ikke er der: på tur, på vannet, på et arrangement eller under et strømbrudd. Bare tekst: ingen tale, bilder eller internett.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Forstått",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Graf",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Hørt som {hops} hopp, hvorav {lead} ikke passer. Stien passer først ved {entry}, det siste hoppet før observatøren.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Hørt tilbake fra 1 repeater",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Hørt tilbake fra {n} repeatere",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Hørt tidligere, men svarte ikke på scope-forespørselen.",
@@ -12330,6 +12368,11 @@
     "value": "Skjul mobile noder",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Skjul antall observatører",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Skjul frakoblede/utdaterte",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Sist var det {old}. Hver radio har sine egne meldinger og kontakter, så nå ser du en annen liste.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Forrige gang {v} dBm. Du kommer nærmere.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Slår opp antallet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Slår opp avsenderen",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Koblet via ID og mottak, ikke signert. Siste ramme {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Matchet på avsender, tekst og tid.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Treff: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Ikke noe antall ennå. Det lastes av seg selv når du er på nett.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Ingen talte FUOTA-rammer i dette tidsvinduet",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Ikke noe bilde akkurat nå. Lenken er kopiert.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Ikke noe internett",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Ikke noe kjent navn",
@@ -19365,6 +19433,11 @@
     "value": "Ingen observatør (en node som laster opp det den hører) og ingen telefon har hørt denne repeateren direkte ennå, så Live tegner ingen sone for den.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Ikke noe antall observatører for denne meldingen. Ingen observatør rapporterte den, eller den er eldre enn meldingene vi så gjennom.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Ingen observatør har hørt den ennå.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Ikke nå",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Var ikke på listen 7 dager før",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Ikke lagret. Prøv igjen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Ikke sendt ennå",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Ikke sendt ennå: {n}. Det går til kartet så snart det kan nås.",
@@ -22965,6 +23048,11 @@
     "value": "Åpne observatør",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Åpne på kartet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Åpne på kartet →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Fjern den",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Fjern stjerne",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Repeatere som observatører hørte, per strømforsyning, {from} til {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Repeatere som sendte den videre",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Repeatere som videresendte floodet fra dette paret først, innenfor 300 km fra observatørene som hører det med færrest hopp. Avsenderen er innenfor radiorekkevidde av dem.",
@@ -27965,6 +28063,11 @@
     "value": "Ruteplanlegger",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Rute til radioen min",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Rute til {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Send den",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Send meg en kode",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Sendt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Sendt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Sendt på nytt av en annen node",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Vis antall",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Vis detaljer",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Vis i listen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Vis den",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Vis noder",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Vis antall observatører",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Vise antall observatører?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Vis frakoblede/utdaterte",
@@ -30320,6 +30453,11 @@
     "value": "Vis kartlagene",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Vis observatørene",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Vis pakkene fra de siste 15 min etter hvert som de kommer.",
@@ -30820,6 +30958,11 @@
     "value": "Signal, aktivitet og naboer er tomme de siste {range}. De kommer tilbake når den høres igjen, eller når du velger en periode der den fortsatt sendte.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Signal, siste hopp",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Signatur",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Trykk på en melding for å se hvem som sendte den.",
+    "value": "Trykk på en melding for å se ruten og hvem som sendte den.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Trykk på en node på kartet",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Denne kanalen er ikke lenger på radioen din, så meldingen kan ikke sendes. Kopier teksten hvis du fortsatt trenger den.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Dette diagrammet teller hele dager, så den korteste perioden er 24 t",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Denne meldingen hører til en spamkampanje teamet har sett på. Ikke spam? Si fra i meldingsdetaljene.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Denne meldingen kom via en fast rute. Radioen din oppgir ikke hvilke repeatere som er med i den.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Denne meldingen er kryptert, og ingen av nøklene dine passer til kanalen",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Venter på radioen din",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Venter til radioen din er tilbake",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Gå eller kjør, og det radioen din hører, fyller dekningskartet.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Vi kunne ikke laste antallet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Vi kunne ikke laste rangeringen. Prøv igjen.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Vi kjenner ikke det postnummeret i {country}. Sjekk det, eller prøv et postnummer i nærheten.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Vi slår ikke opp dette, fordi det er privat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Vi slår ikke opp dette. Denne kanalen er ikke i den offentlige listen vår, og hvis vi spurte etter den, ville serveren vår få vite navnet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Vi slettet passordet da teamet avslo tilbudet ditt. Fyll det inn på nytt. La feltet stå tomt hvis denne brokeren ikke har noe.",
@@ -38371,6 +38548,11 @@
     "value": "Det du trenger",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Det du skrev for {old}, venter til du kobler til den radioen igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Det noden din sier",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Du kan fortsatt lese meldingene dine. Det du sender nå, venter her. Når du er koblet til igjen, velger du om det skal sendes.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Du kan fortsatt sende tilbudet.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Da ser du hvor mange observatører (noder som sender videre det de hører, over MQTT) som hørte hver melding. Til det ber vi serveren vår om meldingene i den offentlige kanalen du åpner. Serveren får vite hvilken kanal det er, ikke hvilke meldinger radioen din hørte.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Du skrev",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Endringen din venter på teamet. Vi leser videre med den gamle tilkoblingen før det.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Chattene dine fortsetter via radioen din. Antall observatører og kartet venter til du er på nett.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Sjekkene dine teller for Rangering.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Radioen din oppgir antall hopp, ikke hvilke repeatere det var. Dem kjenner vi bare for meldinger som kom inn etter at du åpnet denne siden.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Radioen din har ikke hørt noen repeater sende denne meldingen videre.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Radioen din har ikke rapportert nøkkelen sin ennå. Vent litt, og start så på nytt.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Radioen din hørte ingenting i denne økten.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Radioen din hørte avsenderen direkte.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Radioen din hørte {n} pakker, og telefonen din hadde ingen posisjon for dem.",
@@ -40211,6 +40423,11 @@
     "value": "Radioen din er full",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Radioen din er ikke koblet til",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Radioen din signerer turen din.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "tilbake fra {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "tilbake {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "etter mottak · topp 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "av {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "byte",
@@ -43821,6 +44048,11 @@
     "value": "én gang",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "én gang",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "én kanal per område",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "{name} er koblet til",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name} blir hørt av 1 observatør færre per dag enn {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "{n} ulike",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} forskjellige avsendernavn",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} meldinger",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "{n} meldinger er ikke sendt ennå. Send dem eller fjern dem.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} meldinger fra kanal {hash} står nå i køen.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "{n} repeatere har denne ID-en, så vi kan ikke si hvilken det var.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "{n} repeatere hørte deg",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n} ganger",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} ganger",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} to-byte-prefikser deles av mer enn én node ({m} noder berørt).",

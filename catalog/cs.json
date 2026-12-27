@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 zpráva zatím není odeslaná. Odešli ji, nebo ji odstraň.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 minuta",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Znovu připojit",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Připoj observer",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Připojeno",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Znovu připojeno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Připojeno přes {brokers}, ale za poslední hodinu nic nezachytil.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Vše, co tato aplikace přečte z tvého rádia, zůstává na tomto zařízení a v tomto prohlížeči. Připojením synchronizuješ zprávy čekající v rádiu a ODSTRANÍŠ je z rádia. Zůstanou jen na tomto zařízení, takže je na jiném zařízení pak nezískáš. Nic se nikam jinam neposílá, dokud nezapneš funkci sdílení (MQTT feeder se ptá zvlášť). Pro vlastní zálohu použij Export.",
+    "value": "Vše, co tato aplikace přečte z tvého rádia, zůstává na tomto zařízení a v tomto prohlížeči. Připojením synchronizuješ zprávy čekající v rádiu a ODSTRANÍŠ je z rádia. Zůstanou jen na tomto zařízení, takže je na jiném zařízení pak nezískáš. Nic se nikam jinam neposílá, pokud ty nepoužiješ některou funkci sdílení: MQTT feeder, Mapper, Nahrávání na mapu, Hledač kanálů nebo počty observerů na stránce Moje rádio (beta). Pro vlastní zálohu použij Export.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Vše, co tato aplikace přečte z tvého rádia, včetně zpráv, kontaktů, kanálů a nastavení, zůstává na tomto zařízení a v tomto prohlížeči. Nic se nikam neposílá, dokud výslovně nezapneš funkci sdílení. Jediná funkce sdílení je dnes MQTT feeder. Ten se tě před zveřejněním čehokoli zvlášť zeptá na souhlas. Dotazy do Analyzeru používají jen veřejná data a nikdy neobsahují obsah tvých zpráv.",
+    "value": "Vše, co tato aplikace přečte z tvého rádia, včetně zpráv, kontaktů, kanálů a nastavení, zůstává na tomto zařízení a v tomto prohlížeči. Nic se nikam neposílá, pokud ty nepoužiješ některou funkci sdílení. Jsou to MQTT feeder, Mapper, Nahrávání na mapu, Hledač kanálů a počty observerů na stránce Moje rádio (beta). U počtů observerů se tě nejdřív zeptáme. Náš server se z nich dozví, který veřejný kanál otevíráš, ne které zprávy slyšelo tvoje rádio. Dotazy do Analyzeru používají jen veřejná data a nikdy neobsahují obsah tvých zpráv.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Vše fungovalo",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Poprvé",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "První bajt {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "Pro Comunidad de Madrid a části Kastilie-La Manchy a Kastilie a Leónu mezi Sierra de Guadarrama a Montes de Toledo. Místní skupina zvolila es-centro jako výchozí region od 1. prosince 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Kvůli seznamu se ptáme našeho serveru na tuto jednu zprávu, takže se dozví, kterou si prohlížíš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Pro chvíle, kdy běžná síť není: na túře, na vodě, na akci nebo při výpadku proudu. Posílá jen text: žádný hlas, fotky ani internet.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Rozumím",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Graf",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Slyšeno jako {hops} skoků, z toho {lead} nesedí. Cesta sedí až u {entry}, posledního skoku před observerem.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Slyšeno zpět od 1 repeateru",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Slyšeno zpět od {n} repeaterů",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Dřív slyšený, ale na dotaz na rozsah neodpověděl.",
@@ -12330,6 +12368,11 @@
     "value": "Skrýt mobilní uzly",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Skrýt počty observerů",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Skrýt offline/neaktuální",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Minule to bylo rádio {old}. Každé rádio má vlastní zprávy a kontakty, proto teď vidíš jiný seznam.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Minule {v} dBm. Blížíš se.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Zjišťujeme počet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Hledám odesílatele",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Spárováno podle ID a příjmu, nepodepsáno. Poslední rámec {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Spárováno podle odesílatele, textu a času.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Shody: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Počet zatím není. Načte se sám, až budeš online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "V tomto okně žádné započtené FUOTA rámce",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Obrázek teď není k dispozici. Odkaz zkopírován.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Bez internetu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Bez známého názvu",
@@ -19365,6 +19433,11 @@
     "value": "Žádný observer (uzel, který nahrává, co slyší) a žádný telefon tento repeater zatím neslyšel přímo, takže mu Live nekreslí zónu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "U této zprávy není počet observerů. Žádný observer ji nenahlásil, nebo je starší než zprávy, které jsme prošli.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Zatím ho neslyšel žádný observer.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Teď ne",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Před 7 dny nebyl v žebříčku",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Neuloženo. Zkus to znovu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Zatím neodesláno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Ještě neodesláno: {n}. Na mapu to půjde, jakmile bude dostupná.",
@@ -22965,6 +23048,11 @@
     "value": "Otevřít observer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Otevřít na mapě",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Otevřít na mapě →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Odstranit",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Odebrat hvězdičku",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Repeatery, které slyšely observery, podle zdroje napájení, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Repeatery, které ji předaly dál",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Repeatery, které flood této dvojice přeposlaly jako první, do 300 km od observerů, kteří ho slyší s nejmenším počtem skoků. Odesílatel je v jejich rádiovém dosahu.",
@@ -27965,6 +28063,11 @@
     "value": "Plánovač tras",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Trasa k mému rádiu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Trasa k {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Odeslat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Pošlete mi kód",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Odesláno",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Odesláno",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Znovu odeslal jiný uzel",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Zobrazit počty",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Zobrazit podrobnosti",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Zobrazit v seznamu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Zobrazit",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Zobrazit uzly",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Zobrazit počty observerů",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Zobrazovat počty observerů?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Zobrazit offline/neaktuální",
@@ -30320,6 +30453,11 @@
     "value": "Zobrazit vrstvy mapy",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Zobrazit observery",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Zobraz pakety z posledních 15 min, jak přicházejí.",
@@ -30820,6 +30958,11 @@
     "value": "Signál, aktivita a sousedé jsou za posledních {range} prázdné. Vrátí se, až ho někdo zase uslyší, nebo když vybereš období, kdy ještě vysílal.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Signál, poslední skok",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Podpis",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Klepni na zprávu a uvidíš, kdo ji poslal.",
+    "value": "Klepni na zprávu a uvidíš její trasu a kdo ji poslal.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Klepni na uzel na mapě",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Tento kanál už v tvém rádiu není, takže tuto zprávu nejde odeslat. Zkopíruj si text, pokud ho ještě potřebuješ.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Tento graf počítá celé dny, takže nejkratší období je 24 h",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Tato zpráva patří ke spamové kampani, kterou tým prověřil. Není to spam? Dej nám vědět v podrobnostech zprávy.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Tato zpráva přišla po předem nastavené trase. Tvoje rádio neuvádí, které repeatery na ní jsou.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Tato zpráva je šifrovaná a žádný z tvých klíčů nepasuje na její kanál",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Čeká na tvoje rádio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Počká, až bude tvoje rádio zpátky",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Choď nebo jezdi a to, co tvé rádio zachytí, doplní mapu pokrytí.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Počet se nám nepodařilo načíst.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Pořadí se nám nepodařilo načíst. Zkus to znovu.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Toto PSČ v zemi {country} neznáme. Zkontroluj ho nebo zkus PSČ poblíž.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Tohle nezjišťujeme, protože je to soukromé.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Tohle nezjišťujeme. Tento kanál není v našem veřejném seznamu a dotaz na něj by našemu serveru prozradil název kanálu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Heslo jsme smazali, když tým tvou nabídku zamítl. Vyplň ho znovu. Nech prázdné, pokud tento broker žádné nemá.",
@@ -38371,6 +38548,11 @@
     "value": "Co potřebuješ",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Text napsaný pro rádio {old} počká, dokud toto rádio znovu nepřipojíš.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Co tvůj uzel říká",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Svoje zprávy můžeš číst dál. Co teď pošleš, počká tady. Až budeš znovu připojení, vybereš si, jestli se to odešle.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Nabídku můžeš poslat i tak.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Pak uvidíš, kolik observerů (uzlů, které přes MQTT předávají, co slyší) slyšelo každou zprávu. Kvůli tomu žádáme náš server o zprávy veřejného kanálu, který otevřeš. Server se dozví, který kanál to je, ne které zprávy slyšelo tvoje rádio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Napsal jsi",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Tvoje změna čeká na tým. Do té doby čteme dál přes staré připojení.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Tvoje konverzace běží dál přes rádio. Počty observerů a mapa počkají, až budeš online.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Tvoje kontroly se počítají do Žebříčku.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Tvoje rádio udává počet skoků, ne repeatery. Ty známe jen u zpráv, které přišly po otevření této stránky.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Tvoje rádio neslyšelo žádný repeater předat tuto zprávu dál.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Tvoje rádio zatím nenahlásilo svůj klíč. Chvíli počkej a pak to spusť znovu.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Tvoje rádio v této relaci nic nezachytilo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Tvoje rádio slyšelo přímo odesílatele.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Tvoje rádio zachytilo {n} paketů, ale tvůj telefon k nim neměl polohu.",
@@ -40211,6 +40423,11 @@
     "value": "Tvé rádio je plné",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Tvoje rádio není připojené",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Tvoje rádio podepisuje tvou cestu.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "zpět od {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "zpět {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "podle příjmů · top 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "observery: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "bajtů",
@@ -43821,6 +44048,11 @@
     "value": "jednou",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "jednou",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "jeden kanál podle oblasti",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Připojené rádio: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name}: denně ho slyší o 1 observera méně než {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "různé: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "Různá jména odesílatele: {n}",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "Zprávy: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "Zatím neodeslané zprávy: {n}. Odešli je, nebo je odstraň.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "Ve frontě je teď {n} zpráv z kanálu {hash}.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "Toto ID má víc repeaterů ({n}), takže nemůžeme říct, který to byl.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "Repeatery, které tě slyšely: {n}",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n}×",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n}krát",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} dvoubajtových prefixů sdílí víc než jeden uzel (týká se {m} uzlů).",

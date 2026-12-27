@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 ziņa vēl nav nosūtīta. Nosūti vai noņem to.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 minūte",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Pieslēgt vēlreiz",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Pieslēgt novērotāju",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Savienots",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Radio atkal pieslēgts",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Savienots caur {brokers}, bet pēdējā stundā nekas nav dzirdēts.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Viss, ko šī lietotne nolasa no tava radio, paliek šajā ierīcē un šajā pārlūkā. Kad pievienosies, lietotne sinhronizēs ziņas, kas gaida tavā radio, un DZĒSĪS tās no radio. Tās paliks tikai šajā ierīcē, tāpēc vēlāk citā ierīcē tās vairs nevar iegūt. Nekas netiek sūtīts nekur citur, ja vien tu neieslēdz kopīgošanas funkciju (MQTT feeder prasa atsevišķi). Izmanto Eksportēt, lai saglabātu savu rezerves kopiju.",
+    "value": "Viss, ko šī lietotne nolasa no tava radio, paliek šajā ierīcē un šajā pārlūkā. Kad pieslēgsi radio, lietotne sinhronizēs ziņas, kas gaida tavā radio, un DZĒSĪS tās no radio. Tās paliks tikai šajā ierīcē, tāpēc vēlāk citā ierīcē tās vairs nevar iegūt. Nekas netiek sūtīts nekur citur, ja vien tu pats neizmanto kopīgošanas funkciju: MQTT padevēju, Kartētāju, Kartes augšupielādi, Kanālu meklētāju vai novērotāju skaitu lapā Mans radio (beta). Izmanto Eksportēt, lai saglabātu savu rezerves kopiju.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Viss, ko šī lietotne nolasa no tava radio, arī ziņas, kontakti, kanāli un iestatījumi, paliek šajā ierīcē un šajā pārlūkā. Nekas netiek nekur sūtīts, ja vien tu pats neieslēdz kopīgošanas funkciju. Pašlaik vienīgā kopīgošanas funkcija ir MQTT feeder, un tā atsevišķi prasa tavu piekrišanu, pirms kaut ko publicē. Analyzer vaicājumi izmanto tikai publiskus datus un nekad neietver tavu ziņu saturu.",
+    "value": "Viss, ko šī lietotne nolasa no tava radio, arī ziņas, kontakti, kanāli un iestatījumi, paliek šajā ierīcē un šajā pārlūkā. Nekas netiek nekur sūtīts, ja vien tu pats neizmanto kopīgošanas funkciju. Tās ir MQTT padevējs, Kartētājs, Kartes augšupielāde, Kanālu meklētājs un novērotāju skaits lapā Mans radio (beta). Pirms novērotāju skaita rādīšanas mēs pajautājam tev. Tad mūsu serveris uzzina, kuru publisko kanālu tu atver, nevis to, kuras ziņas dzirdēja tavs radio. Analyzer vaicājumi izmanto tikai publiskus datus un nekad neietver tavu ziņu saturu.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Viss darbojās",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Pirmoreiz",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Pirmais baits {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "Madrides kopienai un tām Kastīlijas-La Mančas un Kastīlijas un Leonas daļām, kas atrodas starp Sierra de Guadarrama un Montes de Toledo. Vietējā grupa izvēlējās es-centro kā noklusējuma reģionu no 2026. gada 1. decembra.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Lai iegūtu sarakstu, mēs jautājam savam serverim par šo vienu ziņu, tāpēc tas uzzina, kuru ziņu tu skaties.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Brīžiem, kad parastā tīkla nav: pārgājienā, uz ūdens, pasākumā vai elektrības pārrāvumā. Tikai teksts: bez balss, fotoattēliem un interneta.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Skaidrs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Grafs",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Dzirdēts kā {hops} lēcieni, no kuriem {lead} neiederas. Ceļš iederas tikai pie {entry}, pēdējā lēciena pirms novērotāja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Dzirdēta atpakaļ no 1 retranslatora",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Dzirdēta atpakaļ, retranslatori: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Dzirdēts agrāk, bet neatbildēja uz tvēruma vaicājumu.",
@@ -12330,6 +12368,11 @@
     "value": "Paslēpt mobilos mezglus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Slēpt novērotāju skaitu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Slēpt bezsaistes/novecojušos",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Iepriekšējā reizē tas bija {old}. Katram radio ir savas ziņas un kontakti, tāpēc tagad tu redzi citu sarakstu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Iepriekšējā reizē {v} dBm. Tu tuvojies.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Ielādē skaitu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Meklē sūtītāju",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Atpazīts pēc ID un uztveršanas, nav parakstīts. Pēdējais kadrs {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Atrasta pēc sūtītāja, teksta un laika.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Atbilstības: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Skaita vēl nav. Tas ielādēsies pats, tiklīdz būsi tiešsaistē.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Šajā logā nav skaitītu FUOTA kadru",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Pašlaik attēla nav. Saite nokopēta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Nav interneta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Nav zināma nosaukuma",
@@ -19365,6 +19433,11 @@
     "value": "Neviens novērotājs (mezgls, kas augšupielādē dzirdēto) un neviens tālrunis vēl nav dzirdējis šo retranslatoru tieši, tāpēc Live tam nezīmē zonu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Šai ziņai nav novērotāju skaita. Neviens novērotājs par to neziņoja, vai arī tā ir vecāka par ziņām, ko pārlūkojām.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Neviens novērotājs to vēl nav dzirdējis.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Ne tagad",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Pirms 7 dienām nebija tabulā",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Nav saglabāts. Mēģini vēlreiz.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Vēl nav nosūtīta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Vēl nav nosūtīts: {n}. Tas nonāks kartē, tiklīdz tā būs sasniedzama.",
@@ -22965,6 +23048,11 @@
     "value": "Atvērt novērotāju",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Atvērt kartē",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Atvērt kartē →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Noņemt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Noņemt zvaigznīti",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Retranslatori, ko dzirdēja novērotāji, pēc barošanas, no {from} līdz {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Retranslatori, kas to nodeva tālāk",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Retranslatori, kas pirmie pārraidīja šī pāra flood, 300 km rādiusā no novērotājiem, kas to dzird ar vismazāk lēcieniem. Sūtītājs ir to radio sasniedzamībā.",
@@ -27965,6 +28063,11 @@
     "value": "Maršruta plānotājs",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Maršruts līdz manam radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Maršruts līdz {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Nosūtīt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Sūtīt man kodu",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Nosūtīts",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Nosūtīta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Atkārtoti nosūtījis cits mezgls",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Rādīt skaitu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Rādīt detaļas",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Rādīt sarakstā",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Parādīt",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Rādīt mezglus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Rādīt novērotāju skaitu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Vai rādīt novērotāju skaitu?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Rādīt bezsaistes/novecojušos",
@@ -30320,6 +30453,11 @@
     "value": "Rādīt kartes slāņus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Rādīt novērotājus",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Rāda pēdējo 15 min paketes, tiklīdz tās pienāk.",
@@ -30820,6 +30958,11 @@
     "value": "Signāls, aktivitāte un kaimiņi pēdējās {range} ir tukši. Tie atgriezīsies, kad to atkal dzirdēs vai kad izvēlēsies periodu, kurā tas vēl raidīja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Signāls, pēdējais lēciens",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Paraksts",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Pieskaries ziņai, lai redzētu, kas to nosūtīja.",
+    "value": "Pieskaries ziņai, lai redzētu tās maršrutu un to, kas to nosūtīja.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Pieskaries mezglam kartē",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Šī kanāla vairs nav tavā radio, tāpēc šo ziņu nevar nosūtīt. Nokopē tekstu, ja tas tev vēl ir vajadzīgs.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Šī diagramma skaita veselas dienas, tāpēc īsākais periods ir 24 h",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Šī ziņa pieder surogātpasta kampaņai, ko komanda pārskatīja. Tas nav surogātpasts? Pastāsti mums ziņas detaļās.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Šī ziņa nāca pa iepriekš iestatītu maršrutu. Tavs radio nenorāda, kuri retranslatori tajā ir.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Šī ziņa ir šifrēta, un neviena no tavām atslēgām neder tās kanālam",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Gaida tavu radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Gaida, līdz tavs radio atkal būs pieslēgts",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Ej kājām vai brauc, un tas, ko dzird tavs radio, aizpilda pārklājuma karti.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Mums neizdevās ielādēt skaitu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Mēs nevarējām ielādēt rangu. Mēģini vēlreiz.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Mēs nezinām šo pasta indeksu valstī {country}. Pārbaudi to vai izmēģini kādu indeksu tuvumā.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Mēs to nemeklējam, jo tas ir privāts.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Mēs to nemeklējam. Šī kanāla nav mūsu publiskajā sarakstā, un, ja mēs par to jautātu, mūsu serveris uzzinātu kanāla nosaukumu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Mēs izdzēsām paroli, kad komanda noraidīja tavu piedāvājumu. Ievadi to vēlreiz. Atstāj tukšu, ja šim brokerim paroles nav.",
@@ -38371,6 +38548,11 @@
     "value": "Kas tev vajadzīgs",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Tas, ko uzrakstīji sūtīšanai ar radio {old}, gaida, līdz šo radio atkal pieslēgsi.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Ko saka tavs mezgls",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Tu joprojām vari lasīt savas ziņas. Tas, ko sūtīsi tagad, gaidīs šeit. Kad radio atkal būs pieslēgts, tu izvēlēsies, vai to nosūtīt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Tu tomēr vari nosūtīt piedāvājumu.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Tad tu redzēsi, cik novērotāju (mezglu, kas dzirdēto pārsūta tālāk pa MQTT) dzirdēja katru ziņu. Šim nolūkam mēs prasām savam serverim tā publiskā kanāla ziņas, kuru tu atver. Serveris uzzina, kurš kanāls tas ir, nevis to, kuras ziņas dzirdēja tavs radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Tu rakstīji",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Tavas izmaiņas gaida komandu. Līdz tam mēs lasām ar veco savienojumu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Tavas sarunas turpinās caur tavu radio. Novērotāju skaits un karte gaida, līdz būsi tiešsaistē.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Tavas pārbaudes tiek ieskaitītas sadaļā Reitings.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Tavs radio norāda lēcienu skaitu, nevis retranslatorus. Tos mēs zinām tikai tām ziņām, kas pienāca pēc šīs lapas atvēršanas.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Tavs radio nav dzirdējis, ka kāds retranslators būtu nodevis šo ziņu tālāk.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Tavs radio vēl nav paziņojis savu atslēgu. Pagaidi mirkli un sāc no jauna.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Tavs radio šajā sesijā neko nedzirdēja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Tavs radio dzirdēja sūtītāju tieši.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Tavs radio dzirdēja {n} paketes, bet tavam telefonam tām nebija atrašanās vietas.",
@@ -40211,6 +40423,11 @@
     "value": "Tavs radio ir pilns",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Tavs radio nav pieslēgts",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Tavs radio paraksta tavu maršrutu.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "atpakaļ no {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "atpakaļ {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "pēc uztveršanām · top 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "dzirdēja {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "baiti",
@@ -43821,6 +44048,11 @@
     "value": "vienreiz",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "vienreiz",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "viens kanāls pa apgabaliem",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Radio {name} ir pieslēgts",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name}: dienā to dzird par 1 novērotāju mazāk nekā {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "dažādi: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} dažādi sūtītāju vārdi",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} ziņas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "Vēl nenosūtītas ziņas: {n}. Nosūti vai noņem tās.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} ziņas no kanāla {hash} tagad ir rindā.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "Retranslatoru ar šo ID ir {n}, tāpēc mēs nevaram pateikt, kurš no tiem tas bija.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "Retranslatori, kas tevi dzirdēja: {n}",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n} reizes",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n}×",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} divu baitu prefiksi ir kopīgi vairākiem mezgliem (iesaistīti {m} mezgli).",
