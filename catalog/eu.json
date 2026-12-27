@@ -264,6 +264,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "1 change.": {
+    "value": "Aldaketa 1.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 channel heard in {country}.": {
     "value": "{country}: kanal 1 entzunda.",
     "_ai": true,
@@ -949,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A change goes over the air and is read back.": {
+    "value": "Aldaketa irrati bidez bidaltzen da, eta gero nodotik berriro irakurtzen dugu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "Kanal-hash bat byte 1 da. Kanal pribatu batzuek hash bera izan dezakete, beraz errenkada honek kanal bat baino gehiago izan ditzake.",
     "_ai": true,
@@ -1003,6 +1013,11 @@
     "value": "Klub bat, hackerspace bat edo erakutsi nahi duzun izen bat",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "A command that only reads goes out at once. Any other asks first. We hide passwords here.": {
+    "value": "Irakurri besterik egiten ez duen komandoa berehala bidaltzen da. Beste edozein bidali aurretik, lehenbizi galdetzen dizugu. Pasahitzak ezkutatzen ditugu hemen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A companion does not relay, so it is not in the path.": {
     "value": "Companion batek ez du birbidaltzen, beraz ez dago bidean.",
@@ -1113,6 +1128,11 @@
     "value": "Nodo osasuntsu batek hash tamaina egonkor bakarra iragartzen du; hainbat tamainak firmware ezarpenak aldatu direla esan ohi du.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "A key has 64 characters: 0 to 9 and a to f.": {
+    "value": "Gako batek 64 karaktere ditu: 0tik 9ra eta a-tik f-ra.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A library's default agent is blocked. Do not ask for an answer more often than the cache time we send along: asking faster gets you the same answer. Name the source where you show the data, \"Data: EU MeshCore Analyzer\", with a link. And tell us in Discord what you build.": {
     "value": "Liburutegi baten agente lehenetsia blokeatuta dago. Ez eskatu erantzunik bidaltzen dugun cache-denbora baino maizago: azkarrago eskatuta erantzun bera jasoko duzu. Aipatu iturria datuak erakusten dituzun lekuan, \"Data: EU MeshCore Analyzer\", esteka batekin. Eta kontatu Discord-en zer eraikitzen duzun.",
@@ -1429,6 +1449,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "A region limits how far a flood packet travels. Here you choose which regions this repeater passes on.": {
+    "value": "Eskualde batek flood pakete bat noraino iristen den mugatzen du. Hemen aukeratzen duzu zein eskualde birbidaltzen dituen errepikagailu honek.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A relay that forwards many small frames can still trail one that forwards a few large ones: the gap between the grey count dot and the coloured airtime dot is that difference.": {
     "value": "Frame txiki asko birbidaltzen dituen birbidaltzaile bat frame handi gutxi birbidaltzen dituen baten atzetik egon daiteke: puntu grisaren (kopurua) eta koloretako puntuaren (aireko denbora) arteko tartea da alde hori.",
     "_ai": true,
@@ -1499,6 +1524,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "A repeater takes every message as a command. To send one, use the tab Console.": {
+    "value": "Errepikagailu batek mezu guztiak komandotzat hartzen ditu. Komando bat bidaltzeko, erabili «Kontsola» fitxa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater with its adverts off no longer shows up when others search for nodes.": {
     "value": "Iragarkiak itzalita dituen errepikagailua ez da gehiago agertzen besteek nodoak bilatzean.",
     "_ai": true,
@@ -1533,6 +1563,11 @@
     "value": "Eraztun bat paketea hasten den lekuan",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "A room only names its admins.": {
+    "value": "Gela batek bere administratzaileak soilik ematen ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A row is the repeater that asked, a column the repeater it asked. Each cell shows how many of the asked fragments an observer heard. Tap a cell for its history, a name to open the repeater.": {
     "value": "Errenkada bat eskatu duen errepikagailua da, zutabe bat eskatu dion errepikagailua. Gelaxka bakoitzak behatzaile batek eskatutako zatietatik zenbat entzun dituen erakusten du. Ukitu gelaxka bat bere historiarako, izen bat errepikagailua irekitzeko.",
@@ -1729,6 +1764,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "About the owner": {
+    "value": "Jabeari buruz",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "About this number": {
     "value": "Zenbaki honi buruz",
     "_ai": true,
@@ -1918,6 +1958,16 @@
     "value": "Gehitu bilera honi buruzko orri publiko bat.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Add a radio": {
+    "value": "Gehitu irrati bat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Add a region": {
+    "value": "Gehitu eskualde bat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Add an observer": {
     "value": "Gehitu behatzaile bat",
@@ -2164,6 +2214,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Admin\u0004nx_rbt_w_admin": {
+    "value": "Administratzailea",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Admin\u0004tool_repeater_acl_lvl_admin": {
     "value": "Administratzailea",
     "_ai": true,
@@ -2393,6 +2448,11 @@
     "value": "Berrabiaraztearen ondoren, egiaztatu konexioa honekin:",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "After the restart it uses {value}. With other settings on your radio you cannot reach it over the air. Then you can only change it back with a cable.": {
+    "value": "Berrabiarazi ondoren hau erabiltzen du: {value}. Zure irratiak beste ezarpen batzuk baditu, ezin zara harengana irrati bidez iritsi. Orduan kable batekin soilik alda dezakezu atzera.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "After the upload": {
     "value": "Igoeraren ondoren",
@@ -2994,6 +3054,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "An answer holds 160 characters, so this list stops early. The node knows more regions.": {
+    "value": "Erantzun batean 160 karaktere sartzen dira, beraz zerrenda hau lehenago mozten da. Nodoak eskualde gehiago ezagutzen ditu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "An empty place on the map means we have no measurement there, not that nothing can be heard. For a prediction from the terrain, see pd0dp.nl/range.": {
     "value": "Mapako leku huts batek esan nahi du ez dugula han neurketarik. Horrek ez du esan nahi han ezer ez dela entzuten. Lurrean oinarritutako iragarpen baterako, ikusi pd0dp.nl/range.",
     "_ai": true,
@@ -3244,6 +3309,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Another key": {
+    "value": "Beste gako bat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Another node": {
     "value": "Beste nodo bat",
     "_ai": true,
@@ -3283,6 +3353,11 @@
     "value": "Taldearen erantzuna",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Answer: {reply}": {
+    "value": "Erantzuna: {reply}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Answered": {
     "value": "Erantzunda",
@@ -3389,10 +3464,20 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Anyone can ask the node for this text. A | starts a new line.": {
+    "value": "Edonork eska diezaioke testu hau nodoari. | batek lerro berria hasten du.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
     "value": "Edonor etor daiteke topaketa honetara, gonbidapenik gabe. Aurretik izena ematea ere ondo dago.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Anyone can log in and read the posts. Writing still takes a password.": {
+    "value": "Edonork has dezake saioa eta irakur ditzake argitalpenak. Idazteko pasahitza behar da oraindik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Edonork irakur ditzake kanal publikoko eta #privacy bezalako traola-kanaletako mezuak. Traola-kanal batean izena da gakoa: izena dakienak irakurtzen du, bere irratian eta hemen. Pentsa ezazu foro publiko bat dela, edo egunkari inprimatu bateko irakurleen gutun bat.",
@@ -3773,6 +3858,11 @@
     "value": "Gehienez 60 kontsulta orduko; galdera batek bi edo gehiago behar ditu. Zure laguntzailearen bidez iritzia ere bidal diezagukezu: lehenik testua erakusten dizu. Gehiago {join} orrian.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "At most {n} characters. Accents and emoji count for more.": {
+    "value": "Gehienez {n} karaktere. Azentuek eta emojiek gehiago balio dute.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "At other repeaters": {
     "value": "Beste errepikagailu batzuetan",
@@ -4418,6 +4508,11 @@
     "value": "Blokeatuta",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Blocked. You do not see new messages from this contact.": {
+    "value": "Blokeatuta. Ez duzu kontaktu honen mezu berririk ikusten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Blocklist": {
     "value": "Blokeo zerrenda",
@@ -5149,6 +5244,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Change": {
+    "value": "Aldatu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Aldaketa",
     "_ai": true,
@@ -5169,6 +5269,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Change password": {
+    "value": "Aldatu pasahitza",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Change the address, topic or username": {
     "value": "Aldatu helbidea, gaia edo erabiltzaile-izena",
     "_ai": true,
@@ -5183,6 +5288,11 @@
     "value": "Aldatu hitzak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Change {name}?": {
+    "value": "{name} nodoa aldatu?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Changed from MeshCore's defaults": {
     "value": "MeshCoreren balio lehenetsietatik aldatua",
@@ -6159,6 +6269,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Commands": {
+    "value": "Komandoak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Commands for your broker": {
     "value": "Zure brokerraren komandoak",
     "_ai": true,
@@ -6708,6 +6823,11 @@
     "value": "Kontsola",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Contact": {
+    "value": "Kontaktua",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Contact / notes": {
     "value": "Kontaktua / oharrak",
@@ -8639,6 +8759,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Duty cycle, percent": {
+    "value": "Duty cycle, ehunekotan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "E": {
     "value": "E",
     "_ai": true,
@@ -8678,6 +8803,11 @@
     "value": "Taula bakoitzak neurri bat zenbatzen du. Errepikagailu baten postu orokorra beste errepikagailu-tauletako postuen batez bestekoa da. Zenbaki bera duten errenkadek postua partekatzen dute.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Each button sends a command over the air.": {
+    "value": "Botoi bakoitzak komando bat bidaltzen du irrati bidez.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Each cell of about 500 m is a place where someone heard the mesh.": {
     "value": "500 m inguruko gelaxka bakoitza norbaitek mesh sarea entzun duen lekua da.",
@@ -8938,6 +9068,11 @@
     "value": "Idatzi mezu bat bidali aurretik.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Enter a number from {min} to {max}.": {
+    "value": "Idatzi zenbaki bat, {min} eta {max} artekoa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Sartu baliozko ws:// edo wss:// URL bat.",
@@ -9439,6 +9574,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Every repeater that hears the advert passes it on, so it costs airtime across the mesh.": {
+    "value": "Iragarkia entzuten duen errepikagailu bakoitzak birbidaltzen du, beraz aireko denbora kontsumitzen du mesh sare osoan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Every setting": {
     "value": "Ezarpen guztiak",
     "_ai": true,
@@ -9903,6 +10043,11 @@
     "value": "Bete lehenik {value} goiko komandoetan.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Fill this in.": {
+    "value": "Bete hau.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Filled dot: a data frame": {
     "value": "Puntu betea: datu-trama bat",
@@ -10484,6 +10629,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Flood advert, hours in between": {
+    "value": "Flood iragarkia, tarteko orduak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Flood adverts": {
     "value": "Flood iragarkiak",
     "_ai": true,
@@ -10644,6 +10794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "For a number of minutes. After that the node goes back by itself.": {
+    "value": "Minutu batzuetarako. Gero nodoa bere kabuz itzultzen da lehengo ezarpenetara.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "For an observer at a fixed spot": {
     "value": "Leku finko bateko behatzaile baterako",
     "_ai": true,
@@ -10703,6 +10858,11 @@
     "value": "Zure telefono, ordenagailu edo nabigatzailerako",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For {n} minutes it uses {value}. It then only hears radios with the same settings, so nodes around it lose it for that time. After that it goes back by itself.": {
+    "value": "{n} minutuz hau erabiltzen du: {value}. Orduan ezarpen berberak dituzten irratiak soilik entzuten ditu, beraz inguruko nodoek galdu egiten dute denbora horretan. Gero bere kabuz itzultzen da lehengo ezarpenetara.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Force verify (admin)": {
     "value": "Behartu egiaztapena (admin)",
@@ -10973,6 +11133,11 @@
     "value": "Maiztasuna, banda-zabalera, hedapen-faktorea eta kodetze-tasa batera. Bi nodok elkar entzuten dute preset berean daudenean bakarrik; ezarpenen orriak zure eremuak erabiltzen duena erakusten du.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Frequency, bandwidth, spreading factor and coding rate. They start after a restart.": {
+    "value": "Frekuentzia, banda-zabalera, hedapen-faktorea eta kodetze-tasa. Berrabiarazi ondoren hasten dira balio izaten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Fresh install: for a new board or one with other firmware. Wipes the board, keys included.": {
     "value": "Instalazio berria: plaka berri batentzat edo beste firmware bat duenarentzat. Plaka ezabatzen du, gakoak barne.",
@@ -12549,6 +12714,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Home\u0004nx_rbt_g_home": {
+    "value": "Etxekoa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Home Assistant integration that exposes MeshCore nodes, messages and telemetry as entities for monitoring and automations.": {
     "value": "Home Assistant integrazioa, MeshCore nodoak, mezuak eta telemetria entitate gisa ematen dituena monitorizaziorako eta automatizazioetarako.",
     "_ai": true,
@@ -12978,6 +13148,11 @@
     "value": "Zenbateraino da pribatua kanal pribatu bat?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How soon it stops a packet that came past here before.": {
+    "value": "Zein azkar gelditzen duen lehendik hemendik pasatutako pakete bat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "How strong are the signals?": {
     "value": "Zein indartsuak dira seinaleak?",
@@ -13924,6 +14099,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It does not pass on a flood packet with this many hops.": {
+    "value": "Ez du birbidaltzen hainbeste jauzi dituen flood paketerik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "Ez dabil MeshMonitor-en nodo birtualaren bidez, horrek ez baitu gakoa pasatzen.",
     "_ai": true,
@@ -13968,6 +14148,11 @@
     "value": "Bi norabideetan lotzen diren auzokide gehiago behar ditu gora egiteko.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "It passes nothing on until it is back, and its counters start at 0. Its settings stay. You cannot stop a restart.": {
+    "value": "Ez du ezer birbidaltzen berriro martxan egon arte, eta haren kontagailuak 0tik hasten dira. Ezarpenak gorde egiten dira. Ezin duzu berrabiarazte bat gelditu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "It takes little work": {
     "value": "Lan gutxi eskatzen du",
@@ -14868,6 +15053,11 @@
     "value": "Luzera bi nodoek iragarritako kokapenen arteko zirkulu handiko distantzia da. Kokapenik gabeko muturra duten loturak distantzietatik kanpo geratzen dira.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Length of IDs in a route": {
+    "value": "IDen luzera ibilbide batean",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Lengths 7 and 8 take days per message, because they run on the processor of your device. Hits that long are often wrong, so check each one.": {
     "value": "7 eta 8 luzerek egunak behar dituzte mezu bakoitzeko, zure gailuaren prozesadorean exekutatzen direlako. Hain luzeak diren emaitzak askotan okerrak dira, beraz egiaztatu bakoitza.",
@@ -15954,6 +16144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Loop detection": {
+    "value": "Begizta-detekzioa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Loud": {
     "value": "Ozena",
     "_ai": true,
@@ -16198,6 +16393,11 @@
     "value": "Sortu spam profil bat",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Make home": {
+    "value": "Ezarri etxeko gisa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Make it yours, then publish": {
     "value": "Egin zurea, gero argitaratu",
@@ -16628,6 +16828,21 @@
     "value": "Geh. mezu/ordu @ 1% duty",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Maximum hops": {
+    "value": "Gehieneko jauziak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Maximum hops, adverts": {
+    "value": "Gehieneko jauziak, iragarkiak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Maximum hops, without a region": {
+    "value": "Gehieneko jauziak, eskualderik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Mean of every observer's live noise floor. Placeholder readings (above -40 dBm) are left out.": {
     "value": "Behatzaile guztien zuzeneko zarata-mailen batez bestekoa. Ordezko neurketak (-40 dBm-tik gora) kanpo geratzen dira.",
@@ -17414,10 +17629,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Minimal": {
+    "value": "Minimoa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Minute": {
     "value": "Minutua",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Minutes": {
+    "value": "Minutuak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Missing": {
     "value": "Falta da",
@@ -17571,6 +17796,11 @@
   },
   "More for My radio": {
     "value": "Nire irratia: aukera gehiago",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "More for this node": {
+    "value": "Gehiago nodo honetarako",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -17929,6 +18159,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Name and place": {
+    "value": "Izena eta kokapena",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Name changed: {was} → {name}": {
     "value": "Izena aldatu da: {was} → {name}",
     "_ai": true,
@@ -17953,6 +18188,11 @@
     "value": "Profil berriaren izena",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Name of the region": {
+    "value": "Eskualdearen izena",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Name of your community": {
     "value": "Zure komunitatearen izena",
@@ -18324,6 +18564,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New password again": {
+    "value": "Pasahitz berria berriro",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "New profile…": {
     "value": "Profil berria…",
     "_ai": true,
@@ -18538,6 +18783,16 @@
     "value": "Oraindik ez dago erantzunik. Iritziak geroago irakurtzen ditugu, beraz begiratu hemen berriro.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No answer, so we do not know whether it changed. Read it again before you send it again.": {
+    "value": "Ez dago erantzunik, beraz ez dakigu aldatu den. Irakurri berriro, berriro bidali aurretik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No answer, so we do not know which password it has now. Log out, and try the new one and the old one.": {
+    "value": "Ez dago erantzunik, beraz ez dakigu zein pasahitz duen orain. Amaitu saioa, eta probatu berria eta zaharra.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No beacons heard in this window.": {
     "value": "Ez da beacon-ik entzun leiho honetan.",
@@ -20994,6 +21249,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not read yet": {
+    "value": "Oraindik irakurri gabe",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not replaceable": {
     "value": "Ordezkaezina",
     "_ai": true,
@@ -21713,6 +21973,11 @@
     "value": "Lehenespenez desaktibatuta. Aktibatuta badago, txat-historia nabigatzaile honetan bakarrik gordetzen da, inoiz ez zerbitzari batean.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Off means that it no longer works as a repeater.": {
+    "value": "Itzalita badago, ez du jada errepikagailu gisa funtzionatzen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Off since {time}.": {
     "value": "Itzalita {time} geroztik.",
@@ -22699,6 +22964,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Only nodes in range hear this advert. No repeater passes it on.": {
+    "value": "Irismenean dauden nodoek soilik entzuten dute iragarki hau. Errepikagailu batek ere ez du birbidaltzen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only nodes on {radio} show. A node whose radio setting we do not know is hidden too.": {
     "value": "{radio} erabiltzen duten nodoak soilik agertzen dira. Irrati-ezarpen ezezaguna duen nodoa ere ezkutatuta dago.",
     "_ai": true,
@@ -23424,6 +23694,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Others see it in their contacts after the next advert.": {
+    "value": "Besteek hurrengo iragarkiaren ondoren ikusten dute beren kontaktuetan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Others see its name, its public key, its kind and its position if you share it. Your direct messages stay encrypted. Messages on Public and on hashtag channels are readable for anyone, the Analyzer included.": {
     "value": "Besteek haren izena, gako publikoa, mota eta, partekatzen baduzu, kokapena ikusten dituzte. Zure mezu zuzenak zifratuta geratzen dira. Public kanaleko eta hashtag kanaletako mezuak edonork irakur ditzake, Analyzer-ek barne.",
     "_ai": true,
@@ -23758,6 +24033,11 @@
     "value": "Paketeak eta erroreak, irratia abiarazi zenetik kontagailuak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packets and signal": {
+    "value": "Paketeak eta seinalea",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Packets as they happen": {
     "value": "Paketeak gertatu ahala",
@@ -24124,6 +24404,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Pass on packets": {
+    "value": "Birbidali paketeak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Pass on {region}": {
+    "value": "Birbidali: {region}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Passed on per neighbour": {
     "value": "Aurrera bidalia bizilagun bakoitzeko",
     "_ai": true,
@@ -24154,6 +24444,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Passing on packets": {
+    "value": "Paketeen birbidalketa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Passing on: off": {
     "value": "Pasatzea: itzalita",
     "_ai": true,
@@ -24183,6 +24478,11 @@
     "value": "Pasahitza (aukerakoa)",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Passwords": {
+    "value": "Pasahitzak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
     "value": "Itsatsi 32 karaktereko kanal-gako bat edo meshcore://channel/add esteka bat. Gakoak nabigatzaile honetan geratzen dira.",
@@ -25099,6 +25399,11 @@
     "_ai": true,
     "_seeded": "2026-12-19"
   },
+  "Posts\u0004nx_rbt_p_posts": {
+    "value": "Argitalpenak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Posts a message in the room as the room server itself. Everyone in the room receives it like any other post.": {
     "value": "Mezu bat argitaratzen du gelan, gela-zerbitzaria bera egile dela. Gelako guztiek beste edozein argitalpen bezala jasotzen dute.",
     "_ai": true,
@@ -25493,6 +25798,11 @@
     "value": "Gako publikoa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Public key, 64 characters": {
+    "value": "Gako publikoa, 64 karaktere",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Public keys starting with 00 or FF are reserved by the MeshCore protocol. The generator refuses those prefixes and skips any matching key it happens to find.": {
     "value": "00 edo FF-rekin hasten diren gako publikoak MeshCore protokoloak erreserbatzen ditu. Sorgailuak aurrizki horiek baztertzen ditu, eta aurkitzen duen bat datorren edozein gako saltatzen du.",
@@ -26179,6 +26489,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Read\u0004nx_rbt_p_read": {
+    "value": "Irakurri",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read MQTT (live feed)": {
     "value": "Irakurri MQTT (zuzeneko jarioa)",
     "_ai": true,
@@ -26198,6 +26513,16 @@
     "value": "Irakurri gehiago",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Read neighbours": {
+    "value": "Irakurri auzokideak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Read status": {
+    "value": "Irakurri egoera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Read the English version": {
     "value": "Irakurri ingelesezko bertsioa",
@@ -26219,15 +26544,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Read without a password": {
+    "value": "Irakurri pasahitzik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read your radio's configuration, change it, and write it back. Nothing is written until you press Write.": {
     "value": "Irakurri zure irratiaren konfigurazioa, aldatu, eta idatzi berriro. Ez da ezer idazten Idatzi sakatu arte.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Read {ago}": {
+    "value": "Irakurrita: {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read-only": {
     "value": "Irakurtzeko soilik",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Read-only\u0004nx_rbt_w_ro": {
+    "value": "Irakurtzeko soilik",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Read-write": {
     "value": "Irakurri eta idatzi",
@@ -27024,6 +27364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Remove {name}?": {
+    "value": "{name} kontaktua kendu?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Eskualde bat bere izen zehatzaren bidez kentzen du, seme-alaba eskualderik geratzen ez zaionean. Exekutatu gero region save kentzeak berrabiarazi ondoren iraun dezan.",
     "_ai": true,
@@ -27724,10 +28069,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Restart": {
+    "value": "Berrabiarazi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Restart needed": {
+    "value": "Berrabiarazi egin behar da",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Restart your repeater": {
     "value": "Berrabiarazi zure errepikagailua",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Restart {name}?": {
+    "value": "{name} nodoa berrabiarazi?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Restart, reset and update": {
     "value": "Berrabiarazi, berrezarri eta eguneratu",
@@ -28934,6 +29294,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send\u0004nx_rbt_p_send": {
+    "value": "Bidali",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send KiekR some hearts": {
     "value": "Bidali bihotz batzuk KiekR-i",
     "_ai": true,
@@ -28968,6 +29333,11 @@
     "value": "Bidali iritzia",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Send flood advert": {
+    "value": "Bidali flood iragarkia",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Send it": {
     "value": "Bidali",
@@ -29034,6 +29404,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send this to {name}?": {
+    "value": "Hau {name} nodoari bidali?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send to": {
     "value": "Nori bidali",
     "_ai": true,
@@ -29058,6 +29433,11 @@
     "value": "Bidali zure flood iragarkia 24 orduro.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "Send zero hop advert": {
+    "value": "Bidali zero jauziko iragarkia",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sender": {
     "value": "Igorlea",
@@ -29279,6 +29659,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sent and read back.": {
+    "value": "Bidalita eta berriro irakurrita.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Sent as a flood in the last {window}: {flood} of {frames}.": {
     "value": "Flood gisa bidaliak azken {window} tartean: {flood} / {frames}.",
     "_ai": true,
@@ -29318,6 +29703,11 @@
     "value": "Bidalita, baina zure errepikagailuak komando batzuk ukatu ditu edo ez du erantzun. Egiaztatu erantzunak.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Sent. The node does not answer this command.": {
+    "value": "Bidalita. Nodoak ez dio komando honi erantzuten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent. Your repeater accepted every command.": {
     "value": "Bidalita. Zure errepikagailuak komando guztiak onartu ditu.",
@@ -29393,6 +29783,11 @@
     "value": "Ezarri zuregandik hurbilen dagoen aireportua zure behatzailearen ezarpenetan.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Set the clock": {
+    "value": "Jarri erlojua orduan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Set the default path hash size to 3 bytes.": {
     "value": "Ezarri bide-hasharen tamaina lehenetsia 3 bytetan.",
@@ -31374,6 +31769,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sort by hops": {
+    "value": "Ordenatu jauzien arabera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Sort by last heard": {
+    "value": "Ordenatu azken entzunaldiaren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Sort by name": {
+    "value": "Ordenatu izenaren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Sort by {col}": {
     "value": "Ordenatu {col} arabera",
     "_ai": true,
@@ -31804,6 +32214,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Starts at once.": {
+    "value": "Berehala hasten da balio izaten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Starts bulk input of a region tree, one region per line, indented with spaces. Add F to allow flooding, and send a blank line to finish.": {
     "value": "Eskualde-zuhaitz baten sarrera masiboa hasten du, eskualde bat lerro bakoitzean, zuriuneekin koskatuta. Gehitu F flood baimentzeko, eta bidali lerro huts bat amaitzeko.",
     "_ai": true,
@@ -32008,6 +32423,11 @@
     "value": "Ikusten duzunera egokitua: ikuspegiko punturik isilenetik ozenenera. Sakatu puntu bat bere balioa ikusteko.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Strict": {
+    "value": "Zorrotza",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Strike altitude": {
     "value": "Tximistaren altuera",
@@ -32749,6 +33169,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "The ID each repeater adds to packets from this node. Longer mixes up fewer repeaters, but leaves room for fewer hops.": {
+    "value": "Errepikagailu bakoitzak nodo honen paketeei gehitzen dien IDa. Luzeagoak errepikagailu gutxiago nahasten ditu, baina jauzi gutxiagorako tokia uzten du.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
     "value": "ID tamaina paketean dago, eta igorleak aukeratzen du. ID luzeagoak gutxiagotan datoz bat bi errepikagailurekin.",
     "_ai": true,
@@ -32963,6 +33388,11 @@
     "value": "Erantzuna ez da kargatu. Saiatu berriro.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The answer is empty.": {
+    "value": "Erantzuna hutsik dago.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The app lists these European presets too, without naming an area for them. A 433 MHz preset needs a board with a 433 MHz radio.": {
     "value": "Aplikazioak Europako aurrezarpen hauek ere zerrendatzen ditu, haientzat eremurik izendatu gabe. 433 MHz aurrezarpen batek 433 MHz irratia duen plaka behar du.",
@@ -33479,6 +33909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The first {n} of {total}.": {
+    "value": "Lehenengo {n}, guztira {total}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The flasher needs JavaScript. Without it, {link} have every file.": {
     "value": "Flasherrak JavaScript behar du. Hura gabe, fitxategi guztiak hemen dituzu: {link}.",
     "_ai": true,
@@ -33613,6 +34048,11 @@
     "value": "Errepikagailu batek iragarki bat bidaltzeko erabili duen ID handiena, orain ezagutzen dugun bezala, aurreko egunetarako ere bai.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The largest share of the time it may transmit.": {
+    "value": "Igortzen eman dezakeen denboraren gehieneko zatia.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Bideko azken jauzia behatzaileak berak entzun zuen errepikagailua da. Errepikagailu bati baino gehiagori dagokion ID laburra kode gisa agertzen da.",
@@ -33819,6 +34259,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The message that says it exists, passed on by every repeater. 3 to 168, or 0 for off.": {
+    "value": "Existitzen dela esaten duen mezua, errepikagailu guztiek birbidaltzen dutena. 3tik 168ra, edo 0 itzaltzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The messages did not load. We try again in a moment.": {
     "value": "Mezuak ez dira kargatu. Berehala saiatuko gara berriro.",
     "_ai": true,
@@ -33979,6 +34424,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The node still says {value}.": {
+    "value": "Nodoak hau dio oraindik: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The node switches off. Someone has to go there to switch it on again.": {
+    "value": "Nodoa itzali egiten da. Norbaitek hara joan behar du berriro pizteko.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The nodes list has no entry for this key. There is no node page to open.": {
     "value": "Nodoen zerrendak ez du gako honetarako sarrerarik. Ez dago nodo-orririk irekitzeko.",
     "_ai": true,
@@ -34098,6 +34553,26 @@
     "value": "Bertsio-ohar ofizialak",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "The old password stops working at once. With both fields empty, anyone can log in as a guest.": {
+    "value": "Pasahitz zaharrak berehala uzten dio funtzionatzeari. Bi eremuak hutsik badaude, edonork has dezake saioa gonbidatu gisa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. With both fields empty, anyone can read and write here.": {
+    "value": "Pasahitz zaharrak berehala uzten dio funtzionatzeari. Bi eremuak hutsik badaude, edonork irakur eta idatz dezake hemen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. With both fields empty, this login is off.": {
+    "value": "Pasahitz zaharrak berehala uzten dio funtzionatzeari. Bi eremuak hutsik badaude, sarbide hau itzalita dago.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. Write the new one down first: if you lose it, you may need a cable to set another one.": {
+    "value": "Pasahitz zaharrak berehala uzten dio funtzionatzeari. Idatzi berria nonbait lehenbizi: galtzen baduzu, baliteke kable bat behar izatea beste bat ezartzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The one known repeater with this ID is out of reach of this connection.": {
     "value": "ID hau duen errepikagailu ezagun bakarra konexio honen irismenetik kanpo dago.",
@@ -34234,6 +34709,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The password goes over the air, encrypted for this node. We do not keep it. If you are on its list of people who may log in, leave the field empty.": {
+    "value": "Pasahitza irrati bidez doa, nodo honentzat zifratuta. Guk ez dugu gordetzen. Nodoak saioa has dezaketenen zerrenda bat du: bertan bazaude, utzi eremua hutsik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The path did not load. Try again in a moment.": {
     "value": "Bidea ez da kargatu. Saiatu berriro une batean.",
     "_ai": true,
@@ -34308,6 +34788,11 @@
     "value": "Nodo honen posizioa oraindik baieztatu gabe dago, beraz distantzia guztiak biribilduak dira.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The position the node reports in its advert, in degrees.": {
+    "value": "Nodoak bere iragarkian ematen duen kokapena, gradutan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The positions could not be loaded.": {
     "value": "Ezin izan dira kokapenak kargatu.",
@@ -34408,6 +34893,11 @@
     "value": "Nodoen irrati-ezarpenak ez dira kargatu, beraz irratiak ez du nodorik iragazten. Aukeratu berriro Irratia goiko barran saiatzeko.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The radio settings start after a restart. {name} then only hears radios with the same settings. With other settings on your radio you can only change it back with a cable.": {
+    "value": "Irrati-ezarpenak berrabiarazi ondoren hasten dira balio izaten. Orduan {name} nodoak ezarpen berberak dituzten irratiak soilik entzuten ditu. Zure irratiak beste ezarpen batzuk baditu, kable batekin soilik alda dezakezu atzera.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The radio you message from. Pair it with your phone or laptop, or pick one with its own screen and keyboard that works on its own.": {
     "value": "Mezuak bidaltzeko erabiltzen duzun irratia. Parekatu zure telefonoarekin edo eramangarriarekin, edo aukeratu bere pantaila eta teklatua dituen bat, bere kabuz dabilena.",
@@ -34514,6 +35004,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The repeaters it heard directly, from their adverts (the message a node sends to say it exists).": {
+    "value": "Zuzenean entzun dituen errepikagailuak, haien iragarkietatik (nodo batek existitzen dela esateko bidaltzen duen mezua).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Lehenik entzun zuten errepikagailuak ia lerro bakarrean daude. Nodoa lerroaren edozein aldetan egon daiteke, beraz zirkulua handia da.",
     "_ai": true,
@@ -34539,10 +35034,20 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The restart is sent. The node does not answer it. Read the status in a minute: the uptime then starts again.": {
+    "value": "Berrabiarazteko agindua bidali da. Nodoak ez dio erantzuten. Irakurri egoera minutu bat barru: martxan daraman denbora berriro hasten da orduan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The rollup is written once per night; the window sets how many days it covers (at least 7).": {
     "value": "Laburpena gauean behin idazten da. Tarteak zehazten du zenbat egun hartzen dituen (7 gutxienez).",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The room sends you its posts once you are logged in.": {
+    "value": "Gelak bere argitalpenak bidaliko dizkizu saioa hasi ondoren.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The route names who passed it on first. No position is known, so the map shows no marker.": {
     "value": "Ibilbideak izendatzen du nork birbidali zuen lehenik. Ez da kokapenik ezagutzen, beraz mapak ez du markatzailerik erakusten.",
@@ -34563,6 +35068,21 @@
     "value": "Goiko barrako Irratia aukera bera da. Kanaletan ere aplikatzen da.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The same message, only for nodes in range. 60 to 240, or 0 for off.": {
+    "value": "Mezu bera, irismenean dauden nodoentzat soilik. 60tik 240ra, edo 0 itzaltzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The same, for adverts of other nodes.": {
+    "value": "Gauza bera, beste nodoen iragarkientzat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The same, for packets that carry no region.": {
+    "value": "Gauza bera, eskualderik ez daramaten paketeentzat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The scan tunes your radio to every combination in turn, and the radio saves each change. While it scans it does not hear your own mesh. Your current settings are {params}. They are written back when you stop the scan or leave this page. If the tab closes or the radio disconnects mid-scan they cannot be written back: reconnect and press Restore on this page, or enter them in Radio Setup.": {
     "value": "Eskaneatzeak zure irratia konbinazio bakoitzera doitzen du txandaka, eta irratiak aldaketa bakoitza gordetzen du. Eskaneatzen duen bitartean, ez du zure mesh sarea entzuten. Zure uneko ezarpenak {params} dira. Eskaneatzea gelditzen duzunean edo orri hau uzten duzunean berridazten dira. Eskaneatzearen erdian fitxa ixten bada edo irratia deskonektatzen bada, ezin dira berridatzi: konektatu berriro eta sakatu Leheneratu orri honetan, edo sartu Irratiaren konfigurazioan.",
@@ -34643,6 +35163,11 @@
     "value": "Zerbitzaria oraindik bere nodo-direktorioa eraikitzen ari da. Saiatu berriro segundo batzuk barru.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The set route has IDs of {n} bytes. We can only trace routes with IDs of 1 byte.": {
+    "value": "Aurrez ezarritako ibilbideak {n} byteko IDak ditu. Byte 1eko IDak dituzten ibilbideak soilik jarrai ditzakegu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The setting of the observers that heard it directly.": {
     "value": "Zuzenean entzun zuten behatzaileen ezarpena.",
@@ -34879,6 +35404,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The two passwords are different.": {
+    "value": "Bi pasahitzak desberdinak dira.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "{name}(r)en bi norabideko proportzioa {d} ehuneko puntu {word} izan zen {other}(r)ena baino.",
     "_ai": true,
@@ -35084,6 +35614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "There is no repeater in between, so there is nothing to trace.": {
+    "value": "Ez dago errepikagailurik tartean, beraz ez dago zer jarraiturik.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "There were too many checks in a short time. Try again later.": {
     "value": "Egiaztapen gehiegi egon dira denbora laburrean. Saiatu berriro geroago.",
     "_ai": true,
@@ -35133,6 +35668,11 @@
     "value": "Irrati-ezarpen hauek erabakitzen dute zein irratik hitz egin dezaketen zurearekin.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "These radios get in without a password. Who logs in with the admin password lands here too.": {
+    "value": "Irrati hauek pasahitzik gabe sartzen dira. Administratzailearen pasahitzarekin saioa hasten duena ere zerrenda honetara gehitzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "These repeaters have no known position, so the map shows no marker.": {
     "value": "Errepikagailu hauek ez dute kokapen ezagunik, beraz mapak ez du markatzailerik erakusten.",
@@ -35279,6 +35819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This command can change {name}. We do not know whether you can undo it.": {
+    "value": "Komando honek {name} nodoa alda dezake. Ez dakigu desegin dezakezun.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This command will be sent to the repeater over the mesh:": {
     "value": "Komando hau errepikagailura bidaliko da mesh sarearen bidez:",
     "_ai": true,
@@ -35369,6 +35914,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This is your own radio. You are logged out at once and only get back in with the password.": {
+    "value": "Hau zure irratia da. Zure saioa berehala amaitzen da, eta pasahitzarekin soilik sar zaitezke berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This is your repeater's private key. Anyone who has it can act as your repeater, so keep it to yourself. Your browser made it, and this page sends it nowhere.": {
     "value": "Hau zure errepikagailuaren gako pribatua da. Gako hau duen edonork zure errepikagailuaren izenean joka dezake, beraz gorde zeuretzat. Zure nabigatzaileak sortu du, eta orri honek ez du inora bidaltzen.",
     "_ai": true,
@@ -35433,6 +35983,11 @@
     "value": "Nodo honek jasotzen dituen paketeak sarera igotzen ditu, behatzaile gisa.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This node does not have this setting. Newer firmware may have it.": {
+    "value": "Nodo honek ez du ezarpen hau. Baliteke firmware berriago batek izatea.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This node has direct neighbours, but none with a map position.": {
     "value": "Nodo honek bizilagun zuzenak ditu, baina bat ere ez mapako kokapenarekin.",
@@ -36454,6 +37009,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Transmit power, dBm": {
+    "value": "Igorpen-potentzia, dBm",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Transmits up to 30 dBm, above the European limit: the repeater guide shows how to stay within it. Each version runs either on a battery or on 5 V, check the label.": {
     "value": "30 dBm arte igortzen du, Europako mugatik gora: errepikagailuen gidak erakusten du muga barruan nola geratu. Bertsio bakoitza bateriarekin edo 5 V-rekin dabil, begiratu etiketa.",
     "_ai": true,
@@ -36529,6 +37089,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Try": {
+    "value": "Probatu",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Try My radio (beta)": {
     "value": "Probatu Nire irratia (beta)",
     "_ai": true,
@@ -36568,6 +37133,16 @@
     "value": "Probatu Data lab-en",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Try radio settings": {
+    "value": "Probatu irrati-ezarpenak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Try this on {name}?": {
+    "value": "Hau {name} nodoan probatu?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Trying keys: {n} so far.": {
     "value": "Gakoak probatzen: {n} orain arte.",
@@ -36883,6 +37458,11 @@
     "value": "Ulertu trafikoa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Undo\u0004nx_rbt_p_undo": {
+    "value": "Desegin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Unfold the list": {
     "value": "Zabaldu zerrenda",
@@ -37274,6 +37854,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Use letters, digits, - and #, at most 30 characters.": {
+    "value": "Erabili letrak, digituak, - eta #, gehienez 30 karaktere.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Use my location": {
     "value": "Erabili nire kokapena",
     "_ai": true,
@@ -37549,6 +38134,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Waiting for the answer": {
+    "value": "Erantzunaren zain",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Waiting for the team": {
     "value": "Taldearen zain",
     "_ai": true,
@@ -37688,6 +38278,11 @@
     "value": "Orri hau eraikitzen ari gara oraindik.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
+    "value": "Ezarpen bakoitza irrati bidez eskatzen dugu, beraz sakatu «Irakurri» behar duzun txartelean. Zure aldaketak zain geratzen dira bidali arte.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We build the mesh graph from packet paths. No node is known yet.": {
     "value": "Pakete-bideetatik eraikitzen dugu mesh sarearen grafoa. Oraindik ez da nodorik ezagutzen.",
@@ -39014,6 +39609,26 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who has it can change everything.": {
+    "value": "Pasahitz hau duenak dena alda dezake.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read and write posts.": {
+    "value": "Pasahitz hau duenak argitalpenak irakur eta idatz ditzake.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read more than a guest, and change nothing.": {
+    "value": "Pasahitz hau duenak gonbidatu batek baino gehiago irakur dezake, eta ezin du ezer aldatu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read the status, not change anything.": {
+    "value": "Pasahitz hau duenak egoera irakur dezake, baina ezin du ezer aldatu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Mezu bat nork entzun zuen {n} egunez gordetzen da. Hau zaharragoa da, beraz ez dago maparik.",
     "_ai": true,
@@ -39083,6 +39698,11 @@
     "value": "Nork mapatzen du zure eskualdea #wardriving bidez?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Who may log in": {
+    "value": "Nork has dezakeen saioa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Who passes the packets on": {
     "value": "Nork pasatzen ditu paketeak",
@@ -39333,6 +39953,11 @@
     "value": "Erantzunarekin",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "With less power {name} reaches less far. If it no longer reaches your radio, you do not see its answer.": {
+    "value": "Potentzia txikiagoarekin {name} nodoa ez da hain urrun iristen. Zure irratira jada iristen ez bada, ez duzu haren erantzuna ikusten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "With music": {
     "value": "Musikarekin",
@@ -39679,6 +40304,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "You are logged in without a password, so you can only read. To write, log out and log in with a password.": {
+    "value": "Saioa pasahitzik gabe hasi duzu, beraz irakurri baino ezin duzu egin. Idazteko, amaitu saioa eta hasi saioa pasahitz batekin.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Jakinarazitako posiziotik 250 m baino urrunago zaude. Orriak gutxi gorabeherakoa dela esango du, distantziarik gabe.",
     "_ai": true,
@@ -39803,6 +40433,11 @@
     "value": "Behar duzu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "You need the admin password for this. Log out, and log in with that password.": {
+    "value": "Horretarako administratzailearen pasahitza behar duzu. Amaitu saioa, eta hasi saioa pasahitz horrekin.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "You no longer manage the broker {broker}": {
     "value": "Jada ez duzu {broker} brokerra kudeatzen",
@@ -40344,6 +40979,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your radio did not confirm this, so {name} may still be in its contacts. Try again.": {
+    "value": "Zure irratiak ez du hau berretsi, beraz {name} kontaktua haren kontaktuetan egon daiteke oraindik. Saiatu berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio did not remove {name}. Try again.": {
     "value": "Zure irratiak ez du {name} kendu. Saiatu berriro.",
     "_ai": true,
@@ -40399,6 +41039,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your radio is busy or not connected. Try again in a moment.": {
+    "value": "Zure irratia lanpetuta dago edo ez dago konektatuta. Saiatu berriro une batean.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio is full": {
     "value": "Zure irratia beteta dago",
     "_ai": true,
@@ -40413,6 +41058,11 @@
     "value": "Zure irratia zure ibilaldia sinatzen ari da.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio lost its connection, so we do not know whether this arrived.": {
+    "value": "Zure irratiak konexioa galdu du, beraz ez dakigu hau iritsi den.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio preset": {
     "value": "Zure irratiaren preseta",
@@ -40603,6 +41253,11 @@
     "value": "Zero jauziko iragarkia bidalita.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Zero hop advert, minutes in between": {
+    "value": "Zero jauziko iragarkia, tarteko minutuak",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Zoom in": {
     "value": "Handiagotu",
@@ -43393,6 +44048,11 @@
     "value": "jakinarazitako kokapenik ez",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "no set route": {
+    "value": "aurrez ezarritako ibilbiderik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "no signal": {
     "value": "seinalerik ez",
@@ -47249,6 +47909,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} did not answer. It is out of reach, or you are no longer logged in. Try again, or log out and in.": {
+    "value": "{name} nodoak ez du erantzun. Irismenetik kanpo dago, edo zure saioa ez dago jada irekita. Saiatu berriro, edo amaitu saioa eta hasi berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} did not answer. The password is wrong, or the node is out of reach. Check the password and try again.": {
+    "value": "{name} nodoak ez du erantzun. Pasahitza okerra da, edo nodoa irismenetik kanpo dago. Egiaztatu pasahitza eta saiatu berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} did not map in this period.": {
     "value": "{name}(e)k ez zuen maparik egin aldi honetan.",
     "_ai": true,
@@ -47258,6 +47928,21 @@
     "value": "{name} ez zen berrabiarazi.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} gets the region {region}. You can remove it again.": {
+    "value": "{name} nodoak {region} eskualdea jasotzen du. Berriro ken dezakezu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} gets the time of this computer or phone. A clock can only go forward: you cannot turn it back over the air.": {
+    "value": "{name} nodoak ordenagailu edo telefono honen ordua hartzen du. Erlojua aurrera soilik joan daiteke: ezin duzu irrati bidez atzeratu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} goes from the contacts on your radio. The messages stay in this browser. You can add the contact again later.": {
+    "value": "{name} kontaktua zure irratiko kontaktuetatik kenduko da. Mezuak nabigatzaile honetan geratzen dira. Kontaktua berriro gehi dezakezu geroago.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} had 1 neighbour on an average day.": {
     "value": "{name}(e)k auzokide 1 izan zuen egun arrunt batean.",
@@ -47594,6 +48279,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} keeps its old radio settings until it restarts.": {
+    "value": "{name} nodoak irrati-ezarpen zaharrak mantentzen ditu berrabiarazi arte.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} logo": {
     "value": "{name} logoa",
     "_ai": true,
@@ -47603,6 +48293,11 @@
     "value": "{name}-k kontu bat sortu du zure gonbidapenaren bidez",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} no longer knows the region {region} and stops passing on its packets. You can add it again.": {
+    "value": "{name} nodoak ez du jada {region} eskualdea ezagutzen, eta haren paketeak birbidaltzeari uzten dio. Berriro gehi dezakezu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} not heard for {days} days": {
     "value": "{name} ez da entzun {days} egunez",
@@ -47648,6 +48343,11 @@
     "value": "{name}(e)k bere auzokideek bidalitakoaren {v} igorri zuen aurrera egun arrunt batean.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} passes on flood packets for: {region}. You can switch it off again.": {
+    "value": "{name} nodoak honen flood paketeak birbidaltzen ditu: {region}. Berriro itzal dezakezu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} passes on the most from {top}: {v}.": {
     "value": "{name}(e)k {top}(r)engandik igortzen du aurrera gehien: {v}.",
@@ -47953,6 +48653,21 @@
     "value": "{name} {n} nodotan mantendu zen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} stops passing on every flood packet without a region. Nodes that send without one no longer get through here. If your own radio sends without a region, you may only get back in from close by.": {
+    "value": "{name} nodoak eskualderik gabeko flood pakete guztiak birbidaltzeari uzten dio. Eskualderik gabe bidaltzen duten nodoak ez dira jada hemendik pasatzen. Zure irratiak eskualderik gabe bidaltzen badu, baliteke gertutik soilik sartu ahal izatea berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} stops passing on flood packets for {region}. You can switch it on again.": {
+    "value": "{name} nodoak {region} eskualdeko flood paketeak birbidaltzeari uzten dio. Berriro aktiba dezakezu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} stops passing on packets. Nodes that depend on it lose their connection. If you reach it directly, you can switch it on again here.": {
+    "value": "{name} nodoak paketeak birbidaltzeari uzten dio. Haren mende dauden nodoek konexioa galtzen dute. Harengana zuzenean iristen bazara, hemen berriro aktiba dezakezu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} visited 1 hex cell on an average day on the road.": {
     "value": "{name}(e)k hex gelaxka 1 bisitatu zuen bidean egun arrunt batean.",
@@ -48633,6 +49348,11 @@
     "value": "{n} aldaketa erregistratuta",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} changes.": {
+    "value": "{n} aldaketa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} channels heard in {country}, most messages first.": {
     "value": "{country}: {n} kanal entzunda, mezu gehien dituztenak lehenengo.",
@@ -49654,6 +50374,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} questions over the air": {
+    "value": "{n} galdera irrati bidez",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} radios in {level}": {
     "value": "{n} irrati {level}(e)n",
     "_ai": true,
@@ -50354,6 +51079,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{region} becomes the home region of {name}. You can choose another one later.": {
+    "value": "{region} eskualdea {name} nodoaren etxeko eskualde bihurtzen da. Beste bat aukera dezakezu geroago.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{region} carries the most mapping traffic: {messages} messages from {senders} senders caused {repeats} repeats.": {
     "value": "{region} eskualdeak du mapatze-trafiko gehiena: {senders} igorleren {messages} mezuk {repeats} errepikapen eragin zituzten.",
     "_ai": true,
@@ -50694,6 +51424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{what}: from {from} to {to}": {
+    "value": "{what}: {from} → {to}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{when}, one hour": {
     "value": "{when}, ordu bat",
     "_ai": true,
@@ -50874,6 +51609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{who} gets in without a password, as {level}. You can remove them again here.": {
+    "value": "{who} irratia pasahitzik gabe sartzen da, maila honekin: {level}. Hemen berriro ken dezakezu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{who} in {channel}": {
     "value": "{who} {channel} kanalean",
     "_ai": true,
@@ -50883,6 +51623,11 @@
     "value": "{who} {channel} kanalean: {text}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{who} is logged out and needs a password from now on. To put them back, you add them again.": {
+    "value": "{who} irratiaren saioa amaitu egiten da, eta hemendik aurrera pasahitza behar du. Berriro sartzen uzteko, berriz gehitu behar duzu.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{who} now reports {pages} of {total} pages.": {
     "value": "{who}(e)k orain {total} orritik {pages} jakinarazten ditu.",

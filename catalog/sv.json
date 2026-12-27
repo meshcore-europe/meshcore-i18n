@@ -264,6 +264,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "1 change.": {
+    "value": "1 ändring.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 channel heard in {country}.": {
     "value": "1 kanal hörd i {country}.",
     "_ai": true,
@@ -949,6 +954,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A change goes over the air and is read back.": {
+    "value": "En ändring skickas via radio och läses sedan av.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A channel hash is 1 byte. Several private channels can share one, so this row can hold more than one channel.": {
     "value": "En kanal-hash är 1 byte. Flera privata kanaler kan dela samma, så raden kan rymma mer än en kanal.",
     "_ai": true,
@@ -1003,6 +1013,11 @@
     "value": "En klubb, ett hackerspace eller ett namn du vill visa",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "A command that only reads goes out at once. Any other asks first. We hide passwords here.": {
+    "value": "Ett kommando som bara läser skickas direkt. För alla andra frågar vi först. Vi döljer lösenord här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A companion does not relay, so it is not in the path.": {
     "value": "En companion vidarebefordrar inte, så den finns inte i vägen.",
@@ -1113,6 +1128,11 @@
     "value": "En frisk nod annonserar en stabil hashstorlek; flera storlekar betyder oftast ändrade firmware-inställningar.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A key has 64 characters: 0 to 9 and a to f.": {
+    "value": "En nyckel har 64 tecken: 0 till 9 och a till f.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A library's default agent is blocked. Do not ask for an answer more often than the cache time we send along: asking faster gets you the same answer. Name the source where you show the data, \"Data: EU MeshCore Analyzer\", with a link. And tell us in Discord what you build.": {
     "value": "Ett biblioteks standardagent blockeras. Fråga inte efter svar oftare än den cachetid vi skickar med: frågar du snabbare får du samma svar. Ange källan där du visar datan, \"Data: EU MeshCore Analyzer\", med en länk. Och berätta för oss på Discord vad du bygger.",
@@ -1429,6 +1449,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "A region limits how far a flood packet travels. Here you choose which regions this repeater passes on.": {
+    "value": "En region begränsar hur långt ett flood-paket når. Här väljer du vilka regioner den här repeatern skickar vidare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A relay that forwards many small frames can still trail one that forwards a few large ones: the gap between the grey count dot and the coloured airtime dot is that difference.": {
     "value": "Ett relä som vidarebefordrar många små ramar kan ändå ligga efter ett som vidarebefordrar några stora: avståndet mellan den grå antalspricken och den färgade sändtidspricken är den skillnaden.",
     "_ai": true,
@@ -1499,6 +1524,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "A repeater takes every message as a command. To send one, use the tab Console.": {
+    "value": "En repeater tar varje meddelande som ett kommando. Använd fliken Konsol för att skicka ett.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "A repeater with its adverts off no longer shows up when others search for nodes.": {
     "value": "En repeater med adverts avstängda syns inte längre när andra söker efter noder.",
     "_ai": true,
@@ -1533,6 +1563,11 @@
     "value": "En ring där ett paket startar",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A room only names its admins.": {
+    "value": "Ett rum anger bara sina administratörer.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "A row is the repeater that asked, a column the repeater it asked. Each cell shows how many of the asked fragments an observer heard. Tap a cell for its history, a name to open the repeater.": {
     "value": "En rad är repeatern som frågade, en kolumn repeatern den frågade. Varje cell visar hur många av de efterfrågade fragmenten en observer hörde. Tryck på en cell för dess historik, på ett namn för att öppna repeatern.",
@@ -1729,6 +1764,11 @@
     "_ai": true,
     "_seeded": "2026-11-10"
   },
+  "About the owner": {
+    "value": "Om ägaren",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "About this number": {
     "value": "Om den här siffran",
     "_ai": true,
@@ -1918,6 +1958,16 @@
     "value": "Lägg till en offentlig sida om träffen.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Add a radio": {
+    "value": "Lägg till en radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Add a region": {
+    "value": "Lägg till en region",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Add an observer": {
     "value": "Lägg till en observer",
@@ -2164,6 +2214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Admin\u0004nx_rbt_w_admin": {
+    "value": "Admin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Admin\u0004tool_repeater_acl_lvl_admin": {
     "value": "Admin",
     "_ai": true,
@@ -2393,6 +2448,11 @@
     "value": "Kontrollera anslutningen efter omstarten med:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "After the restart it uses {value}. With other settings on your radio you cannot reach it over the air. Then you can only change it back with a cable.": {
+    "value": "Efter omstarten använder noden {value}. Med andra inställningar i din radio når du den inte via radio. Då kan du bara ändra tillbaka med en kabel.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "After the upload": {
     "value": "Efter uppladdningen",
@@ -2994,6 +3054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An answer holds 160 characters, so this list stops early. The node knows more regions.": {
+    "value": "Ett svar rymmer 160 tecken, så den här listan slutar i förtid. Noden känner till fler regioner.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "An empty place on the map means we have no measurement there, not that nothing can be heard. For a prediction from the terrain, see pd0dp.nl/range.": {
     "value": "En tom plats på kartan betyder att vi saknar mätningar där. Det betyder inte att inget kan höras. En förutsägelse utifrån terrängen hittar du på pd0dp.nl/range.",
     "_ai": true,
@@ -3244,6 +3309,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Another key": {
+    "value": "En annan nyckel",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Another node": {
     "value": "En annan nod",
     "_ai": true,
@@ -3283,6 +3353,11 @@
     "value": "Svar från teamet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Answer: {reply}": {
+    "value": "Svar: {reply}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Answered": {
     "value": "Besvarad",
@@ -3389,10 +3464,20 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Anyone can ask the node for this text. A | starts a new line.": {
+    "value": "Vem som helst kan fråga noden efter den här texten. Ett | börjar en ny rad.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Anyone can join this meeting, without an invite. Signing up first is fine.": {
     "value": "Vem som helst får komma till den här träffen, utan inbjudan. Det går bra att anmäla sig först.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Anyone can log in and read the posts. Writing still takes a password.": {
+    "value": "Vem som helst kan logga in och läsa inläggen. För att skriva krävs fortfarande ett lösenord.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Anyone can read messages in the public channel and in hashtag channels such as #privacy. In a hashtag channel the name is the key: whoever knows the name reads along, on their own radio and here. Think of it as a public forum, or a letter to the editor in a printed newspaper.": {
     "value": "Vem som helst kan läsa meddelanden i den offentliga kanalen och i hashtag-kanaler som #privacy. I en hashtag-kanal är namnet nyckeln: den som känner till namnet läser med, på sin egen radio och här. Se det som ett offentligt forum, eller en insändare i en tryckt tidning.",
@@ -3773,6 +3858,11 @@
     "value": "Högst 60 uppslag per timme. En fråga kräver två eller fler. Du kan också skicka feedback till oss via din assistent: den visar dig texten först. Mer på {join}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "At most {n} characters. Accents and emoji count for more.": {
+    "value": "Högst {n} tecken. Accenter och emojier räknas som fler.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "At other repeaters": {
     "value": "Hos andra repeaters",
@@ -4418,6 +4508,11 @@
     "value": "Blockerad",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Blocked. You do not see new messages from this contact.": {
+    "value": "Blockerad. Du ser inga nya meddelanden från den här kontakten.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Blocklist": {
     "value": "Blocklista",
@@ -5149,6 +5244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change": {
+    "value": "Ändra",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Förändring",
     "_ai": true,
@@ -5169,6 +5269,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change password": {
+    "value": "Ändra lösenord",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Change the address, topic or username": {
     "value": "Ändra adressen, topicen eller användarnamnet",
     "_ai": true,
@@ -5183,6 +5288,11 @@
     "value": "Ändra orden",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Change {name}?": {
+    "value": "Ändra {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Changed from MeshCore's defaults": {
     "value": "Ändrat från MeshCores standardvärden",
@@ -6159,6 +6269,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Commands": {
+    "value": "Kommandon",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Commands for your broker": {
     "value": "Kommandon för din broker",
     "_ai": true,
@@ -6713,6 +6828,11 @@
     "value": "Konsol",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Contact": {
+    "value": "Kontakt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Contact / notes": {
     "value": "Kontakt / anteckningar",
@@ -8644,6 +8764,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Duty cycle, percent": {
+    "value": "Duty cycle, procent",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "E": {
     "value": "O",
     "_ai": true,
@@ -8683,6 +8808,11 @@
     "value": "Varje lista räknar ett mått. En repeaters totala plats är genomsnittet av dess platser på de andra repeaterlistorna. Rader med samma nummer delar plats.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Each button sends a command over the air.": {
+    "value": "Varje knapp skickar ett kommando via radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Each cell of about 500 m is a place where someone heard the mesh.": {
     "value": "Varje ruta på cirka 500 m är en plats där någon hörde meshen.",
@@ -8943,6 +9073,11 @@
     "value": "Skriv ett meddelande innan du skickar.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Enter a number from {min} to {max}.": {
+    "value": "Ange ett tal från {min} till {max}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Ange en giltig ws://- eller wss://-URL.",
@@ -9444,6 +9579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Every repeater that hears the advert passes it on, so it costs airtime across the mesh.": {
+    "value": "Varje repeater som hör adverten skickar den vidare, så den kostar sändtid i hela meshen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Every setting": {
     "value": "Varje inställning",
     "_ai": true,
@@ -9908,6 +10048,11 @@
     "value": "Fyll först i {value} i kommandona ovan.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Fill this in.": {
+    "value": "Fyll i det här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Filled dot: a data frame": {
     "value": "Fylld punkt: en dataram",
@@ -10489,6 +10634,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Flood advert, hours in between": {
+    "value": "Flood-advert, timmar emellan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Flood adverts": {
     "value": "Flood-adverts",
     "_ai": true,
@@ -10649,6 +10799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "For a number of minutes. After that the node goes back by itself.": {
+    "value": "I ett antal minuter. Sedan går noden tillbaka av sig själv.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "For an observer at a fixed spot": {
     "value": "För en observer på en fast plats",
     "_ai": true,
@@ -10708,6 +10863,11 @@
     "value": "För din telefon, dator eller webbläsare",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For {n} minutes it uses {value}. It then only hears radios with the same settings, so nodes around it lose it for that time. After that it goes back by itself.": {
+    "value": "I {n} minuter använder noden {value}. Den hör då bara radior med samma inställningar, så noder runt den tappar den under tiden. Sedan går den tillbaka av sig själv.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Force verify (admin)": {
     "value": "Tvinga verifiering (admin)",
@@ -10978,6 +11138,11 @@
     "value": "Frekvens, bandbredd, spreading factor och coding rate tillsammans. Två noder hör bara varandra med samma förinställning. Sidan med inställningar visar den som ditt område använder.",
     "_ai": true,
     "_seeded": "2026-11-30"
+  },
+  "Frequency, bandwidth, spreading factor and coding rate. They start after a restart.": {
+    "value": "Frekvens, bandbredd, spridningsfaktor och kodningsgrad. De börjar gälla efter en omstart.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Fresh install: for a new board or one with other firmware. Wipes the board, keys included.": {
     "value": "Ny installation: för ett nytt kort eller ett med annan firmware. Raderar kortet, nycklarna inräknade.",
@@ -12554,6 +12719,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Home\u0004nx_rbt_g_home": {
+    "value": "Hemregion",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Home Assistant integration that exposes MeshCore nodes, messages and telemetry as entities for monitoring and automations.": {
     "value": "Home Assistant-integration som exponerar MeshCore-noder, meddelanden och telemetri som entiteter för övervakning och automationer.",
     "_ai": true,
@@ -12983,6 +13153,11 @@
     "value": "Hur privat är en privat kanal?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How soon it stops a packet that came past here before.": {
+    "value": "Hur snabbt noden stoppar ett paket som redan har passerat här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "How strong are the signals?": {
     "value": "Hur starka är signalerna?",
@@ -13929,6 +14104,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "It does not pass on a flood packet with this many hops.": {
+    "value": "Noden skickar inte vidare ett flood-paket med så här många hopp.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "It does not work through MeshMonitor's virtual node, because that does not pass the key on.": {
     "value": "Det fungerar inte via MeshMonitors virtuella nod, eftersom den inte skickar vidare nyckeln.",
     "_ai": true,
@@ -13973,6 +14153,11 @@
     "value": "Den behöver fler grannar som länkar åt båda hållen för att klättra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "It passes nothing on until it is back, and its counters start at 0. Its settings stay. You cannot stop a restart.": {
+    "value": "Noden skickar inget vidare förrän den är igång igen, och dess räknare börjar på 0. Inställningarna finns kvar. Du kan inte stoppa en omstart.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "It takes little work": {
     "value": "Det kräver lite arbete",
@@ -14873,6 +15058,11 @@
     "value": "Längden är storcirkelavståndet mellan nodernas annonserade positioner. Länkar där en ände saknar position räknas inte med i avstånden.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Length of IDs in a route": {
+    "value": "Längd på ID:n i en rutt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Lengths 7 and 8 take days per message, because they run on the processor of your device. Hits that long are often wrong, so check each one.": {
     "value": "Längd 7 och 8 tar dagar per meddelande, eftersom de körs på processorn i din enhet. Så långa träffar är ofta fel, så kontrollera varje träff.",
@@ -15959,6 +16149,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Loop detection": {
+    "value": "Loop-detektering",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Loud": {
     "value": "Starkt",
     "_ai": true,
@@ -16203,6 +16398,11 @@
     "value": "Skapa en spamprofil",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Make home": {
+    "value": "Gör till hemregion",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Make it yours, then publish": {
     "value": "Gör den till din och publicera",
@@ -16633,6 +16833,21 @@
     "value": "Max meddelanden/timme @ 1% duty",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Maximum hops": {
+    "value": "Max hopp",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Maximum hops, adverts": {
+    "value": "Max hopp, adverts",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Maximum hops, without a region": {
+    "value": "Max hopp, utan region",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Mean of every observer's live noise floor. Placeholder readings (above -40 dBm) are left out.": {
     "value": "Medelvärdet av varje observers aktuella brusgolv. Platshållarvärden (över -40 dBm) räknas inte med.",
@@ -17419,10 +17634,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Minimal": {
+    "value": "Minimal",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Minute": {
     "value": "Minut",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Minutes": {
+    "value": "Minuter",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Missing": {
     "value": "Saknas",
@@ -17576,6 +17801,11 @@
   },
   "More for My radio": {
     "value": "Mer för Min radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "More for this node": {
+    "value": "Mer för den här noden",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -17934,6 +18164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Name and place": {
+    "value": "Namn och plats",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Name changed: {was} → {name}": {
     "value": "Namnet ändrat: {was} → {name}",
     "_ai": true,
@@ -17958,6 +18193,11 @@
     "value": "Namn på den nya profilen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Name of the region": {
+    "value": "Regionens namn",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Name of your community": {
     "value": "Namn på din grupp",
@@ -18329,6 +18569,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New password again": {
+    "value": "Nytt lösenord igen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "New profile…": {
     "value": "Ny profil…",
     "_ai": true,
@@ -18543,6 +18788,16 @@
     "value": "Inget svar än. Vi läser feedback senare, så titta in här igen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No answer, so we do not know whether it changed. Read it again before you send it again.": {
+    "value": "Inget svar, så vi vet inte om det ändrades. Läs av igen innan du skickar på nytt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "No answer, so we do not know which password it has now. Log out, and try the new one and the old one.": {
+    "value": "Inget svar, så vi vet inte vilket lösenord noden har nu. Logga ut och prova både det nya och det gamla.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No beacons heard in this window.": {
     "value": "Inga beacons hörda i det här tidsfönstret.",
@@ -20999,6 +21254,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Not read yet": {
+    "value": "Inte avläst än",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not replaceable": {
     "value": "Inte utbytbar",
     "_ai": true,
@@ -21718,6 +21978,11 @@
     "value": "Av som standard. När det är på sparas chatthistoriken bara i den här webbläsaren, aldrig på en server.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Off means that it no longer works as a repeater.": {
+    "value": "Av betyder att noden inte längre fungerar som repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Off since {time}.": {
     "value": "Av sedan {time}.",
@@ -22704,6 +22969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Only nodes in range hear this advert. No repeater passes it on.": {
+    "value": "Bara noder inom räckvidd hör den här adverten. Ingen repeater skickar den vidare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Only nodes on {radio} show. A node whose radio setting we do not know is hidden too.": {
     "value": "Bara noder på {radio} visas. En nod vars radioinställning vi inte känner till är också dold.",
     "_ai": true,
@@ -23429,6 +23699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Others see it in their contacts after the next advert.": {
+    "value": "Andra ser det i sina kontakter efter nästa advert.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Others see its name, its public key, its kind and its position if you share it. Your direct messages stay encrypted. Messages on Public and on hashtag channels are readable for anyone, the Analyzer included.": {
     "value": "Andra ser dess namn, dess offentliga nyckel, dess typ och dess position om du delar den. Dina direktmeddelanden förblir krypterade. Meddelanden på Public och på hashtag-kanaler kan läsas av vem som helst, inklusive Analyzer.",
     "_ai": true,
@@ -23763,6 +24038,11 @@
     "value": "Paket och fel, räknare sedan radion startade",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets and signal": {
+    "value": "Paket och signal",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Packets as they happen": {
     "value": "Paket i realtid",
@@ -24129,6 +24409,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Pass on packets": {
+    "value": "Skicka vidare paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Pass on {region}": {
+    "value": "Skicka vidare {region}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Passed on per neighbour": {
     "value": "Vidareskickat per granne",
     "_ai": true,
@@ -24159,6 +24449,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Passing on packets": {
+    "value": "Vidaresändning av paket",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Passing on: off": {
     "value": "Vidareskickning: av",
     "_ai": true,
@@ -24188,6 +24483,11 @@
     "value": "Lösenord (valfritt)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Passwords": {
+    "value": "Lösenord",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
     "value": "Klistra in en kanalnyckel på 32 tecken eller en meshcore://channel/add-länk. Nycklarna stannar i den här webbläsaren.",
@@ -25104,6 +25404,11 @@
     "_ai": true,
     "_seeded": "2026-12-19"
   },
+  "Posts\u0004nx_rbt_p_posts": {
+    "value": "Inlägg",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Posts a message in the room as the room server itself. Everyone in the room receives it like any other post.": {
     "value": "Postar ett meddelande i rummet som rumsservern själv. Alla i rummet får det som vilket annat inlägg som helst.",
     "_ai": true,
@@ -25498,6 +25803,11 @@
     "value": "Offentlig nyckel",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Public key, 64 characters": {
+    "value": "Offentlig nyckel, 64 tecken",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Public keys starting with 00 or FF are reserved by the MeshCore protocol. The generator refuses those prefixes and skips any matching key it happens to find.": {
     "value": "Offentliga nycklar som börjar med 00 eller FF är reserverade av MeshCore-protokollet. Generatorn vägrar de prefixen och hoppar över alla matchande nycklar den råkar hitta.",
@@ -26184,6 +26494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Read\u0004nx_rbt_p_read": {
+    "value": "Läs av",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read MQTT (live feed)": {
     "value": "Läs MQTT (live-flöde)",
     "_ai": true,
@@ -26203,6 +26518,16 @@
     "value": "Läs mer",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Read neighbours": {
+    "value": "Läs av grannar",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Read status": {
+    "value": "Läs av status",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Read the English version": {
     "value": "Läs den engelska versionen",
@@ -26224,15 +26549,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Read without a password": {
+    "value": "Läsa utan lösenord",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read your radio's configuration, change it, and write it back. Nothing is written until you press Write.": {
     "value": "Läs din radios konfiguration, ändra den och skriv tillbaka den. Inget skrivs förrän du trycker Skriv.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Read {ago}": {
+    "value": "Avläst {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Read-only": {
     "value": "Endast läsning",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Read-only\u0004nx_rbt_w_ro": {
+    "value": "Endast läsning",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Read-write": {
     "value": "Läsa och skriva",
@@ -27029,6 +27369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove {name}?": {
+    "value": "Ta bort {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Tar bort en region genom dess exakta namn, när den inte har några barnregioner kvar. Kör region save efteråt så att borttagningen överlever en omstart.",
     "_ai": true,
@@ -27729,10 +28074,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Restart": {
+    "value": "Starta om",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Restart needed": {
+    "value": "Omstart behövs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Restart your repeater": {
     "value": "Starta om din repeater",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Restart {name}?": {
+    "value": "Starta om {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Restart, reset and update": {
     "value": "Starta om, återställ och uppdatera",
@@ -28939,6 +29299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_rbt_p_send": {
+    "value": "Skicka",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send KiekR some hearts": {
     "value": "Skicka några hjärtan till KiekR",
     "_ai": true,
@@ -28973,6 +29338,11 @@
     "value": "Skicka feedback",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Send flood advert": {
+    "value": "Skicka flood-advert",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Send it": {
     "value": "Skicka det",
@@ -29039,6 +29409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send this to {name}?": {
+    "value": "Skicka det här till {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send to": {
     "value": "Skicka till",
     "_ai": true,
@@ -29063,6 +29438,11 @@
     "value": "Skicka ditt eget flood-advert var 24:e timme.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Send zero hop advert": {
+    "value": "Skicka zero-hop-advert",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sender": {
     "value": "Avsändare",
@@ -29284,6 +29664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sent and read back.": {
+    "value": "Skickat och avläst.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Sent as a flood in the last {window}: {flood} of {frames}.": {
     "value": "Skickade som flood under de senaste {window}: {flood} av {frames}.",
     "_ai": true,
@@ -29323,6 +29708,11 @@
     "value": "Skickat, men din repeater vägrade några kommandon eller svarade inte. Kontrollera svaren.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Sent. The node does not answer this command.": {
+    "value": "Skickat. Noden svarar inte på det här kommandot.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent. Your repeater accepted every command.": {
     "value": "Skickat. Din repeater accepterade varje kommando.",
@@ -29398,6 +29788,11 @@
     "value": "Ange flygplatsen närmast dig i observerns inställningar.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set the clock": {
+    "value": "Ställ klockan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Set the default path hash size to 3 bytes.": {
     "value": "Ställ in standardstorleken för path hash på 3 byte.",
@@ -31379,6 +31774,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sort by hops": {
+    "value": "Sortera efter hopp",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Sort by last heard": {
+    "value": "Sortera efter senast hörd",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Sort by name": {
+    "value": "Sortera efter namn",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Sort by {col}": {
     "value": "Sortera efter {col}",
     "_ai": true,
@@ -31809,6 +32219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Starts at once.": {
+    "value": "Börjar gälla direkt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Starts bulk input of a region tree, one region per line, indented with spaces. Add F to allow flooding, and send a blank line to finish.": {
     "value": "Startar massinmatning av ett regionträd, en region per rad, indragen med mellanslag. Lägg till F för att tillåta flooding, och skicka en tom rad för att avsluta.",
     "_ai": true,
@@ -32013,6 +32428,11 @@
     "value": "Utsträckt över det du ser: från den tystaste till den starkaste punkten i vyn. Tryck på en punkt för dess värde.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Strict": {
+    "value": "Strikt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Strike altitude": {
     "value": "Höjd för nedslag",
@@ -32754,6 +33174,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "The ID each repeater adds to packets from this node. Longer mixes up fewer repeaters, but leaves room for fewer hops.": {
+    "value": "Det ID som varje repeater lägger till i paket från den här noden. Ett längre ID gör att färre repeatrar förväxlas, men ger plats för färre hopp.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The ID size is in the packet and is the choice of the sender. Longer IDs fit two repeaters less often.": {
     "value": "ID-storleken står i paketet och väljs av avsändaren. Längre ID:n passar mer sällan två repeaters.",
     "_ai": true,
@@ -32968,6 +33393,11 @@
     "value": "Svaret laddades inte. Försök igen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The answer is empty.": {
+    "value": "Svaret är tomt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The app lists these European presets too, without naming an area for them. A 433 MHz preset needs a board with a 433 MHz radio.": {
     "value": "Appen listar även dessa europeiska förinställningar, utan att namnge ett område för dem. En förinställning för 433 MHz behöver ett kort med en 433 MHz-radio.",
@@ -33484,6 +33914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The first {n} of {total}.": {
+    "value": "De första {n} av {total}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The flasher needs JavaScript. Without it, {link} have every file.": {
     "value": "Flashern kräver JavaScript. Utan det har {link} alla filer.",
     "_ai": true,
@@ -33618,6 +34053,11 @@
     "value": "Det största ID som en repeater har skickat en advert med, så som vi känner det nu, även för dagarna före.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The largest share of the time it may transmit.": {
+    "value": "Den största andel av tiden som noden får sända.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Det sista hoppet i vägen är den repeater som observern själv hörde. Ett kort ID som passar flera repeaters visas som en kod.",
@@ -33824,6 +34264,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The message that says it exists, passed on by every repeater. 3 to 168, or 0 for off.": {
+    "value": "Meddelandet som säger att noden finns, skickat vidare av varje repeater. 3 till 168, eller 0 för av.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The messages did not load. We try again in a moment.": {
     "value": "Meddelandena laddades inte. Vi försöker igen om en stund.",
     "_ai": true,
@@ -33984,6 +34429,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The node still says {value}.": {
+    "value": "Noden svarar fortfarande {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The node switches off. Someone has to go there to switch it on again.": {
+    "value": "Noden stängs av. Någon måste åka dit för att slå på den igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The nodes list has no entry for this key. There is no node page to open.": {
     "value": "Nodlistan har ingen post för den här nyckeln. Det finns ingen nodsida att öppna.",
     "_ai": true,
@@ -34103,6 +34558,26 @@
     "value": "De officiella versionsanteckningarna",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "The old password stops working at once. With both fields empty, anyone can log in as a guest.": {
+    "value": "Det gamla lösenordet slutar fungera direkt. Om båda fälten är tomma kan vem som helst logga in som gäst.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. With both fields empty, anyone can read and write here.": {
+    "value": "Det gamla lösenordet slutar fungera direkt. Om båda fälten är tomma kan vem som helst läsa och skriva här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. With both fields empty, this login is off.": {
+    "value": "Det gamla lösenordet slutar fungera direkt. Om båda fälten är tomma är den här inloggningen avstängd.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The old password stops working at once. Write the new one down first: if you lose it, you may need a cable to set another one.": {
+    "value": "Det gamla lösenordet slutar fungera direkt. Skriv upp det nya först: om du tappar bort det kan du behöva en kabel för att ställa in ett annat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The one known repeater with this ID is out of reach of this connection.": {
     "value": "Den enda kända repeatern med detta ID är utom räckhåll för den här förbindelsen.",
@@ -34239,6 +34714,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The password goes over the air, encrypted for this node. We do not keep it. If you are on its list of people who may log in, leave the field empty.": {
+    "value": "Lösenordet skickas via radio, krypterat för den här noden. Vi sparar det inte. Om du finns på nodens lista över dem som får logga in lämnar du fältet tomt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The path did not load. Try again in a moment.": {
     "value": "Vägen laddades inte. Försök igen om en stund.",
     "_ai": true,
@@ -34313,6 +34793,11 @@
     "value": "Den här nodens position är inte bekräftad än, så alla avstånd är avrundade.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The position the node reports in its advert, in degrees.": {
+    "value": "Positionen som noden anger i sin advert, i grader.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The positions could not be loaded.": {
     "value": "Positionerna kunde inte laddas.",
@@ -34413,6 +34898,11 @@
     "value": "Nodernas radioinställningar lästes inte in, så ingen nod filtreras bort efter radio. Välj Radio i den övre raden igen för att försöka på nytt.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The radio settings start after a restart. {name} then only hears radios with the same settings. With other settings on your radio you can only change it back with a cable.": {
+    "value": "Radioinställningarna börjar gälla efter en omstart. {name} hör då bara radior med samma inställningar. Med andra inställningar i din radio kan du bara ändra tillbaka med en kabel.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The radio you message from. Pair it with your phone or laptop, or pick one with its own screen and keyboard that works on its own.": {
     "value": "Radion du skriver meddelanden från. Parkoppla den med din telefon eller laptop, eller välj en med egen skärm och tangentbord som fungerar på egen hand.",
@@ -34519,6 +35009,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The repeaters it heard directly, from their adverts (the message a node sends to say it exists).": {
+    "value": "Repeatrarna som noden hörde direkt, utifrån deras adverts (meddelandet som en nod skickar för att tala om att den finns).",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "De repeatrar som hörde den först står nästan på en linje. Noden kan stå på vilken sida som helst av den, så cirkeln är stor.",
     "_ai": true,
@@ -34544,10 +35039,20 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The restart is sent. The node does not answer it. Read the status in a minute: the uptime then starts again.": {
+    "value": "Omstarten är skickad. Noden svarar inte på den. Läs av status om en minut: drifttiden börjar då om.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The rollup is written once per night; the window sets how many days it covers (at least 7).": {
     "value": "Sammanställningen skrivs en gång per natt. Fönstret anger hur många dagar den täcker (minst 7).",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The room sends you its posts once you are logged in.": {
+    "value": "Rummet skickar sina inlägg till dig när du är inloggad.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The route names who passed it on first. No position is known, so the map shows no marker.": {
     "value": "Rutten nämner vem som skickade det vidare först. Ingen position är känd, så kartan visar ingen markör.",
@@ -34568,6 +35073,21 @@
     "value": "Samma val som Radio i toppfältet. Det gäller även Kanaler.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The same message, only for nodes in range. 60 to 240, or 0 for off.": {
+    "value": "Samma meddelande, bara för noder inom räckvidd. 60 till 240, eller 0 för av.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The same, for adverts of other nodes.": {
+    "value": "Samma sak, för adverts från andra noder.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "The same, for packets that carry no region.": {
+    "value": "Samma sak, för paket som saknar region.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The scan tunes your radio to every combination in turn, and the radio saves each change. While it scans it does not hear your own mesh. Your current settings are {params}. They are written back when you stop the scan or leave this page. If the tab closes or the radio disconnects mid-scan they cannot be written back: reconnect and press Restore on this page, or enter them in Radio Setup.": {
     "value": "Skanningen ställer in radion på varje kombination i tur och ordning, och radion sparar varje ändring. Under skanningen hör radion inte din egen mesh. Dina nuvarande inställningar är {params}. De skrivs tillbaka när du stoppar skanningen eller lämnar sidan. Om fliken stängs eller radion kopplas från mitt i skanningen kan de inte skrivas tillbaka: anslut igen och tryck på Återställ på den här sidan, eller ange dem i Radio Setup.",
@@ -34648,6 +35168,11 @@
     "value": "Servern bygger fortfarande sin nodkatalog. Försök igen om några sekunder.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The set route has IDs of {n} bytes. We can only trace routes with IDs of 1 byte.": {
+    "value": "Den fasta rutten har ID:n på {n} byte. Vi kan bara spåra rutter med ID:n på 1 byte.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "The setting of the observers that heard it directly.": {
     "value": "Inställningen hos de observers som hörde den direkt.",
@@ -34884,6 +35409,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The two passwords are different.": {
+    "value": "De två lösenorden är olika.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "The two-way share of {name} was {d} percentage points {word} than that of {other}.": {
     "value": "Andelen tvåvägsgrannar för {name} var {d} procentenheter {word} än för {other}.",
     "_ai": true,
@@ -35089,6 +35619,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "There is no repeater in between, so there is nothing to trace.": {
+    "value": "Det finns ingen repeater emellan, så det finns inget att spåra.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "There were too many checks in a short time. Try again later.": {
     "value": "Det gjordes för många kontroller på kort tid. Försök igen senare.",
     "_ai": true,
@@ -35138,6 +35673,11 @@
     "value": "De här radioinställningarna avgör vilka radioapparater som kan prata med din.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "These radios get in without a password. Who logs in with the admin password lands here too.": {
+    "value": "De här radiorna kommer in utan lösenord. Den som loggar in med adminlösenordet hamnar också här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "These repeaters have no known position, so the map shows no marker.": {
     "value": "De här repeatrarna har ingen känd position, så kartan visar ingen markör.",
@@ -35284,6 +35824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This command can change {name}. We do not know whether you can undo it.": {
+    "value": "Det här kommandot kan ändra {name}. Vi vet inte om du kan ångra det.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This command will be sent to the repeater over the mesh:": {
     "value": "Det här kommandot skickas till repeatern via meshen:",
     "_ai": true,
@@ -35374,6 +35919,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This is your own radio. You are logged out at once and only get back in with the password.": {
+    "value": "Det här är din egen radio. Du loggas ut direkt och kommer bara in igen med lösenordet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This is your repeater's private key. Anyone who has it can act as your repeater, so keep it to yourself. Your browser made it, and this page sends it nowhere.": {
     "value": "Det här är din repeaters privata nyckel. Vem som helst som har den kan agera som din repeater, så håll den för dig själv. Din webbläsare skapade den, och den här sidan skickar den ingenstans.",
     "_ai": true,
@@ -35438,6 +35988,11 @@
     "value": "Den här noden laddar också upp paketen den tar emot till nätverket som observer.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This node does not have this setting. Newer firmware may have it.": {
+    "value": "Den här noden har inte den här inställningen. Nyare firmware kan ha den.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This node has direct neighbours, but none with a map position.": {
     "value": "Den här noden har direkta grannar, men ingen med en position på kartan.",
@@ -36459,6 +37014,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Transmit power, dBm": {
+    "value": "Sändeffekt, dBm",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Transmits up to 30 dBm, above the European limit: the repeater guide shows how to stay within it. Each version runs either on a battery or on 5 V, check the label.": {
     "value": "Sänder upp till 30 dBm, över den europeiska gränsen: repeaterguiden visar hur du håller dig inom den. Varje version går antingen på batteri eller på 5 V, kontrollera etiketten.",
     "_ai": true,
@@ -36534,6 +37094,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Try": {
+    "value": "Prova",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Try My radio (beta)": {
     "value": "Prova Min radio (beta)",
     "_ai": true,
@@ -36573,6 +37138,16 @@
     "value": "Prova i Datalabbet",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Try radio settings": {
+    "value": "Prova radioinställningar",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Try this on {name}?": {
+    "value": "Prova det här på {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Trying keys: {n} so far.": {
     "value": "Provar nycklar: {n} hittills.",
@@ -36888,6 +37463,11 @@
     "value": "Förstå trafiken",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Undo\u0004nx_rbt_p_undo": {
+    "value": "Ångra",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Unfold the list": {
     "value": "Fäll ut listan",
@@ -37279,6 +37859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Use letters, digits, - and #, at most 30 characters.": {
+    "value": "Använd bokstäver, siffror, - och #, högst 30 tecken.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Use my location": {
     "value": "Använd min plats",
     "_ai": true,
@@ -37554,6 +38139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waiting for the answer": {
+    "value": "Väntar på svaret",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Waiting for the team": {
     "value": "Väntar på teamet",
     "_ai": true,
@@ -37693,6 +38283,11 @@
     "value": "Vi bygger fortfarande den här sidan.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "We ask for each setting over the air, so press Read on the card you need. Your changes wait until you send them.": {
+    "value": "Vi frågar efter varje inställning via radio, så tryck på Läs av på det kort du behöver. Dina ändringar väntar tills du skickar dem.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We build the mesh graph from packet paths. No node is known yet.": {
     "value": "Vi bygger mesh-grafen från paketens vägar. Ingen nod är känd än.",
@@ -39019,6 +39614,26 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Who has it can change everything.": {
+    "value": "Den som har det kan ändra allt.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read and write posts.": {
+    "value": "Den som har det kan läsa och skriva inlägg.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read more than a guest, and change nothing.": {
+    "value": "Den som har det kan läsa mer än en gäst men inte ändra något.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Who has it can read the status, not change anything.": {
+    "value": "Den som har det kan läsa status men inte ändra något.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Who heard a message is kept for {n} days. This one is older, so there is no map.": {
     "value": "Vem som hörde ett meddelande sparas i {n} dagar. Det här är äldre, så det finns ingen karta.",
     "_ai": true,
@@ -39088,6 +39703,11 @@
     "value": "Vem kartlägger din region via #wardriving?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Who may log in": {
+    "value": "Vem som får logga in",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Who passes the packets on": {
     "value": "Vem för paketen vidare",
@@ -39338,6 +39958,11 @@
     "value": "Med svar",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "With less power {name} reaches less far. If it no longer reaches your radio, you do not see its answer.": {
+    "value": "Med lägre effekt når {name} kortare. Om noden inte längre når din radio ser du inte dess svar.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "With music": {
     "value": "Med musik",
@@ -39684,6 +40309,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "You are logged in without a password, so you can only read. To write, log out and log in with a password.": {
+    "value": "Du är inloggad utan lösenord, så du kan bara läsa. Om du vill skriva loggar du ut och loggar in med ett lösenord.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You are more than 250 m from the reported position. The page will say that it is approximate, without a distance.": {
     "value": "Du är mer än 250 m från den rapporterade positionen. Sidan kommer att visa att den är ungefärlig, utan avstånd.",
     "_ai": true,
@@ -39808,6 +40438,11 @@
     "value": "Du behöver",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You need the admin password for this. Log out, and log in with that password.": {
+    "value": "Du behöver adminlösenordet för det här. Logga ut och logga in med det lösenordet.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "You no longer manage the broker {broker}": {
     "value": "Du hanterar inte längre brokern {broker}",
@@ -40349,6 +40984,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio did not confirm this, so {name} may still be in its contacts. Try again.": {
+    "value": "Din radio bekräftade inte detta, så {name} kan finnas kvar bland dess kontakter. Försök igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio did not remove {name}. Try again.": {
     "value": "Din radio tog inte bort {name}. Försök igen.",
     "_ai": true,
@@ -40404,6 +41044,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is busy or not connected. Try again in a moment.": {
+    "value": "Din radio är upptagen eller inte ansluten. Försök igen om en stund.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio is full": {
     "value": "Din radio är full",
     "_ai": true,
@@ -40418,6 +41063,11 @@
     "value": "Din radio signerar din tur.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio lost its connection, so we do not know whether this arrived.": {
+    "value": "Din radio tappade anslutningen, så vi vet inte om det här kom fram.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio preset": {
     "value": "Din radioförinställning",
@@ -40608,6 +41258,11 @@
     "value": "Zero-hop-advert skickat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Zero hop advert, minutes in between": {
+    "value": "Zero-hop-advert, minuter emellan",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Zoom in": {
     "value": "Zooma in",
@@ -43398,6 +44053,11 @@
     "value": "ingen rapporterad position",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "no set route": {
+    "value": "ingen fast rutt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "no signal": {
     "value": "ingen signal",
@@ -47254,6 +47914,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} did not answer. It is out of reach, or you are no longer logged in. Try again, or log out and in.": {
+    "value": "{name} svarade inte. Noden är utom räckhåll, eller så är du inte längre inloggad. Försök igen, eller logga ut och in.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} did not answer. The password is wrong, or the node is out of reach. Check the password and try again.": {
+    "value": "{name} svarade inte. Lösenordet är fel, eller så är noden utom räckhåll. Kontrollera lösenordet och försök igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} did not map in this period.": {
     "value": "{name} kartlade inte under den här perioden.",
     "_ai": true,
@@ -47263,6 +47933,21 @@
     "value": "{name} startade inte om.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} gets the region {region}. You can remove it again.": {
+    "value": "{name} får regionen {region}. Du kan ta bort den igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} gets the time of this computer or phone. A clock can only go forward: you cannot turn it back over the air.": {
+    "value": "{name} får tiden från den här datorn eller telefonen. En klocka kan bara ställas framåt: du kan inte ställa tillbaka den via radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} goes from the contacts on your radio. The messages stay in this browser. You can add the contact again later.": {
+    "value": "{name} tas bort från kontakterna i din radio. Meddelandena stannar i den här webbläsaren. Du kan lägga till kontakten igen senare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} had 1 neighbour on an average day.": {
     "value": "{name} hade 1 granne en genomsnittlig dag.",
@@ -47599,6 +48284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} keeps its old radio settings until it restarts.": {
+    "value": "{name} behåller sina gamla radioinställningar fram till nästa omstart.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} logo": {
     "value": "{name}-logotyp",
     "_ai": true,
@@ -47608,6 +48298,11 @@
     "value": "{name} skapade ett konto via din inbjudan",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} no longer knows the region {region} and stops passing on its packets. You can add it again.": {
+    "value": "{name} känner inte längre till regionen {region} och slutar skicka vidare dess paket. Du kan lägga till den igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} not heard for {days} days": {
     "value": "{name} inte hörd på {days} dagar",
@@ -47653,6 +48348,11 @@
     "value": "{name} skickade vidare {v} av det grannarna skickade en genomsnittlig dag.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} passes on flood packets for: {region}. You can switch it off again.": {
+    "value": "{name} skickar vidare flood-paket för: {region}. Du kan slå av det igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} passes on the most from {top}: {v}.": {
     "value": "{name} skickar vidare mest från {top}: {v}.",
@@ -47958,6 +48658,21 @@
     "value": "{name} låg kvar på {n} noder.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} stops passing on every flood packet without a region. Nodes that send without one no longer get through here. If your own radio sends without a region, you may only get back in from close by.": {
+    "value": "{name} skickar inte längre vidare något flood-paket utan region. Noder som sänder utan region kommer inte längre fram här. Om din egen radio sänder utan region kan du kanske bara komma in igen på nära håll.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} stops passing on flood packets for {region}. You can switch it on again.": {
+    "value": "{name} slutar skicka vidare flood-paket för {region}. Du kan slå på det igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "{name} stops passing on packets. Nodes that depend on it lose their connection. If you reach it directly, you can switch it on again here.": {
+    "value": "{name} slutar skicka vidare paket. Noder som är beroende av den tappar sin anslutning. Om du når noden direkt kan du slå på det igen här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{name} visited 1 hex cell on an average day on the road.": {
     "value": "{name} besökte 1 hexcell på vägen en genomsnittlig dag.",
@@ -48638,6 +49353,11 @@
     "value": "{n} ändringar registrerade",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} changes.": {
+    "value": "{n} ändringar.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} channels heard in {country}, most messages first.": {
     "value": "{n} kanaler hörda i {country}, flest meddelanden först.",
@@ -49659,6 +50379,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} questions over the air": {
+    "value": "{n} frågor via radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} radios in {level}": {
     "value": "{n} radioapparater i {level}",
     "_ai": true,
@@ -50359,6 +51084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{region} becomes the home region of {name}. You can choose another one later.": {
+    "value": "{region} blir hemregion för {name}. Du kan välja en annan senare.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{region} carries the most mapping traffic: {messages} messages from {senders} senders caused {repeats} repeats.": {
     "value": "{region} har mest karteringstrafik: {messages} meddelanden från {senders} avsändare gav {repeats} upprepningar.",
     "_ai": true,
@@ -50699,6 +51429,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{what}: from {from} to {to}": {
+    "value": "{what}: från {from} till {to}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{when}, one hour": {
     "value": "{when}, en timme",
     "_ai": true,
@@ -50879,6 +51614,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{who} gets in without a password, as {level}. You can remove them again here.": {
+    "value": "{who} kommer in utan lösenord, med nivån {level}. Du kan ta bort radion igen här.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{who} in {channel}": {
     "value": "{who} i {channel}",
     "_ai": true,
@@ -50888,6 +51628,11 @@
     "value": "{who} i {channel}: {text}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{who} is logged out and needs a password from now on. To put them back, you add them again.": {
+    "value": "{who} loggas ut och behöver ett lösenord från och med nu. Vill du ge tillbaka åtkomsten lägger du till radion igen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{who} now reports {pages} of {total} pages.": {
     "value": "{who} rapporterar nu {pages} av {total} sidor.",
