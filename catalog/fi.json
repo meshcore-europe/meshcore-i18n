@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 viesti on vielä lähettämättä. Lähetä tai poista se.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 minuutti",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Yhdistä uudelleen",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Yhdistä tarkkailija",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Yhdistetty",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Taas yhteydessä",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Yhteydessä välittäjien {brokers} kautta, mutta viimeisen tunnin aikana ei kuulunut mitään.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Kaikki, mitä tämä sovellus lukee radiostasi, pysyy tällä laitteella ja tässä selaimessa. Kun yhdistät, radiollasi odottavat viestit synkronoidaan ja POISTETAAN radiolta. Ne säilyvät vain tällä laitteella, eikä niitä voi enää hakea toiselle laitteelle. Mitään ei lähetetä muualle, ellet ota jakotoimintoa käyttöön (MQTT-syöttäjä kysyy erikseen). Pidä oma varmuuskopiosi Vie-toiminnolla.",
+    "value": "Kaikki, mitä tämä sovellus lukee radiostasi, pysyy tällä laitteella ja tässä selaimessa. Kun yhdistät, radiollasi odottavat viestit synkronoidaan ja POISTETAAN radiolta. Ne säilyvät vain tällä laitteella, eikä niitä voi enää hakea toiselle laitteelle. Mitään ei lähetetä muualle, ellet itse käytä jakotoimintoa: MQTT-syöttäjä, Kartoittaja, Karttalataus, Kanavanetsin tai tarkkailijoiden määrät sivulla Oma radio (beta). Pidä oma varmuuskopiosi Vie-toiminnolla.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Kaikki, mitä tämä sovellus lukee radiostasi, pysyy tällä laitteella ja tässä selaimessa. Tähän kuuluvat viestit, yhteystiedot, kanavat ja asetukset. Mitään ei lähetetä minnekään, ellet itse ota jakotoimintoa käyttöön. Ainoa jakotoiminto on nyt MQTT-syöttäjä, joka pyytää suostumuksesi erikseen ennen kuin se julkaisee mitään. Analyzerin haut käyttävät vain julkista dataa, eivätkä ne koskaan sisällä viestiesi sisältöä.",
+    "value": "Kaikki, mitä tämä sovellus lukee radiostasi, pysyy tällä laitteella ja tässä selaimessa. Tähän kuuluvat myös viestit, yhteystiedot, kanavat ja asetukset. Mitään ei lähetetä minnekään, ellet itse käytä jakotoimintoa. Jakotoimintoja ovat MQTT-syöttäjä, Kartoittaja, Karttalataus, Kanavanetsin ja tarkkailijoiden määrät sivulla Oma radio (beta). Tarkkailijoiden määristä kysymme sinulta ensin. Silloin palvelimemme saa tietää, minkä julkisen kanavan avaat, mutta ei sitä, mitkä viestit radiosi kuuli. Analyzerin haut käyttävät vain julkista dataa, eivätkä ne koskaan sisällä viestiesi sisältöä.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Kaikki toimi",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Kuultu ensin",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Ensimmäinen tavu {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "Comunidad de Madridille sekä Castilla-La Manchan ja Castilla y Leónin osille Sierra de Guadarraman ja Montes de Toledon välissä. Paikallinen ryhmä valitsi es-centron oletusalueeksi 1. joulukuuta 2026 alkaen.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Listaa varten kysymme palvelimeltamme juuri tästä viestistä, joten se saa tietää, mitä viestiä katsot.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Tilanteisiin, joissa tavallista verkkoa ei ole: vaelluksella, vesillä, tapahtumassa tai sähkökatkossa. Vain tekstiä: ei puhetta, kuvia eikä internetiä.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Selvä",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Graafi",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Kuultu {hops} hypyllä, joista {lead} ei sovi. Reitti sopii vasta kohdassa {entry}, viimeisessä hypyssä ennen tarkkailijaa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Kuului takaisin 1 toistimelta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Kuului takaisin {n} toistimelta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Kuultu aiemmin, mutta ei vastannut rajauskyselyyn.",
@@ -12330,6 +12368,11 @@
     "value": "Piilota liikkuvat solmut",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Piilota tarkkailijoiden määrät",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Piilota offline/vanhentuneet",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Viimeksi se oli {old}. Jokaisella radiolla on omat viestinsä ja yhteystietonsa, joten näet nyt toisen listan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Viimeksi {v} dBm. Olet tulossa lähemmäs.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Haetaan määrää",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Haetaan lähettäjää",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Tunnistettu tunnuksen ja vastaanoton perusteella, ei allekirjoitettu. Viimeisin kehys {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Tunnistettu lähettäjän, tekstin ja ajan perusteella.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Osumia: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Määrää ei ole vielä. Se latautuu itsestään, kun olet verkossa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Ei laskettuja FUOTA-kehyksiä tällä aikavälillä",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Kuvaa ei ole juuri nyt. Linkki kopioitu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Ei internetyhteyttä",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Ei tunnettua nimeä",
@@ -19365,6 +19433,11 @@
     "value": "Yksikään tarkkailija (solmu, joka lähettää kuulemansa verkkoon) tai puhelin ei ole vielä kuullut tätä toistinta suoraan, joten Live ei piirrä sille aluetta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Tälle viestille ei ole tarkkailijoiden määrää. Yksikään tarkkailija ei ilmoittanut sitä, tai se on vanhempi kuin läpikäymämme viestit.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Yksikään tarkkailija ei ole vielä kuullut sitä.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Ei nyt",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Ei ollut taululla 7 päivää aiemmin",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Ei tallennettu. Yritä uudelleen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Ei vielä lähetetty",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Ei vielä lähetetty: {n}. Se menee kartalle heti, kun kartta on tavoitettavissa.",
@@ -22965,6 +23048,11 @@
     "value": "Avaa tarkkailija",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Avaa kartalla",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Avaa kartalla →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Poista",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Poista tähti",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Tarkkailijoiden kuulemat toistimet virtalähteen mukaan, {from}–{to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Viestin välittäneet toistimet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Toistimet, jotka välittivät tämän parin floodin ensimmäisinä, enintään 300 km:n päässä tarkkailijoista, jotka kuulevat sen vähimmillä hypyillä. Lähettäjä on niiden radiokantaman sisällä.",
@@ -27965,6 +28063,11 @@
     "value": "Reittisuunnittelija",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Reitti omaan radioon",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Reitti kohteeseen {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Lähetä",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Lähetä minulle koodi",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Lähetetty",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Lähetetty",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Toinen solmu lähetti uudelleen",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Näytä määrät",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Näytä tiedot",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Näytä listassa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Näytä",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Näytä solmut",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Näytä tarkkailijoiden määrät",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Näytetäänkö tarkkailijoiden määrät?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Näytä offline/vanhentuneet",
@@ -30320,6 +30453,11 @@
     "value": "Näytä kartan tasot",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Näytä tarkkailijat",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Näytä viimeisen 15 min paketit sitä mukaa kuin ne saapuvat.",
@@ -30820,6 +30958,11 @@
     "value": "Signaali, aktiivisuus ja naapurit ovat tyhjiä viimeisen {range} ajalta. Ne palaavat, kun solmu kuullaan taas tai kun valitset jakson, jolloin se vielä lähetti.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Signaali, viimeinen hyppy",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Allekirjoitus",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Napauta viestiä, niin näet, kuka sen lähetti.",
+    "value": "Napauta viestiä, niin näet sen reitin ja kuka sen lähetti.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Napauta solmua kartalla",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Tätä kanavaa ei enää ole radiossasi, joten tätä viestiä ei voi lähettää. Kopioi teksti, jos tarvitset sitä vielä.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Tämä kaavio laskee kokonaisia päiviä, joten lyhin jakso on 24 h",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Tämä viesti kuuluu roskaviestikampanjaan, jonka tiimi on tarkistanut. Eikö se ole roskaviesti? Kerro meille viestin tiedoissa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Tämä viesti tuli ennalta asetettua reittiä pitkin. Radiosi ei kerro, mitkä toistimet reitillä ovat.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Tämä viesti on salattu, eikä mikään avaimistasi sovi sen kanavaan",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Odottaa radiotasi",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Odottaa, kunnes radiosi on taas yhteydessä",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Kävele tai aja, niin se, mitä radiosi kuulee, täyttää kuuluvuuskarttaa.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Emme voineet ladata määrää.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Sijoituksia ei voitu ladata. Yritä uudelleen.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Emme tunne tätä postinumeroa maassa {country}. Tarkista se tai kokeile lähellä olevaa postinumeroa.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Emme hae tätä, koska se on yksityinen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Emme hae tätä. Tämä kanava ei ole julkisella listallamme, ja kysyminen paljastaisi kanavan nimen palvelimellemme.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Poistimme salasanan, kun tiimi hylkäsi tarjouksesi. Täytä se uudelleen. Jätä tyhjäksi, jos tällä välittäjällä ei ole salasanaa.",
@@ -38371,6 +38548,11 @@
     "value": "Mitä tarvitset",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Se, minkä kirjoitit radiolle {old}, odottaa, kunnes yhdistät sen radion uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Mitä solmusi sanoo",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Voit yhä lukea viestejäsi. Se, minkä lähetät nyt, odottaa täällä. Kun yhteys on taas päällä, sinä valitset, lähteekö se.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Voit silti lähettää tarjouksen.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Silloin näet, kuinka moni tarkkailija (solmu, joka välittää kuulemansa MQTT:n kautta) kuuli kunkin viestin. Sitä varten pyydämme palvelimeltamme avaamasi julkisen kanavan viestit. Palvelin saa tietää, mikä kanava se on, mutta ei sitä, mitkä viestit radiosi kuuli.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Kirjoitit",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Muutoksesi odottaa tiimiä. Siihen asti luemme vanhan yhteyden kautta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Keskustelusi jatkuvat radiosi kautta. Tarkkailijoiden määrät ja kartta odottavat, kunnes olet verkossa.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Tarkistuksesi lasketaan Ranking-sivulle.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Radiosi kertoo hyppyjen määrän, ei toistimia. Tiedämme toistimet vain viesteistä, jotka tulivat sen jälkeen, kun avasit tämän sivun.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Radiosi ei ole kuullut minkään toistimen välittävän tätä viestiä.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Radiosi ei ole vielä ilmoittanut avaintaan. Odota hetki ja aloita sitten uudelleen.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Radiosi ei kuullut mitään tämän istunnon aikana.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Radiosi kuuli lähettäjän suoraan.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Radiosi kuuli {n} pakettia, eikä puhelimellasi ollut niille sijaintia.",
@@ -40211,6 +40423,11 @@
     "value": "Radiosi on täynnä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Radiosi ei ole yhteydessä",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Radiosi allekirjoittaa retkeäsi.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "{n} toistimelta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "paluu {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "vastaanottojen mukaan · top 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "{n} kuuli",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "tavua",
@@ -43821,6 +44048,11 @@
     "value": "kerran",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "kerran",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "yksi kanava alueittain",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "{name} on yhdistetty",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name} kuullaan 1 harvemmalla tarkkailijalla päivässä kuin {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "{n} eri toistinta",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} eri lähettäjän nimeä",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} viestiä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "{n} viestiä on vielä lähettämättä. Lähetä tai poista ne.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} viestiä kanavalta {hash} on nyt jonossa.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "{n} toistimella on tämä tunnus, joten emme voi sanoa, mikä niistä se oli.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "{n} toistinta kuuli sinut",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n} kertaa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} kertaa",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} kahden tavun etuliitettä on useamman kuin yhden solmun käytössä ({m} solmua mukana).",

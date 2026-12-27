@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 съобщение още не е изпратено. Изпрати го или го премахни.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 минута",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Свържи се отново",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Свържи наблюдател",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Свързано",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Отново има връзка",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Свързан през {brokers}, но за последния час не е чул нищо.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Всичко, което това приложение чете от радиото ти, остава на това устройство и в този браузър. Когато се свържеш, синхронизираш чакащите на радиото съобщения и ги ИЗТРИВАШ от радиото. Те остават само на това устройство и после не можеш да ги изтеглиш на друго. Нищо не се изпраща другаде, освен ако не включиш функция за споделяне (MQTT feeder иска съгласие отделно). С Експортирай си правиш собствено резервно копие.",
+    "value": "Всичко, което това приложение чете от радиото ти, остава на това устройство и в този браузър. Когато се свържеш, синхронизираш чакащите на радиото съобщения и ги ИЗТРИВАШ от радиото. Те остават само на това устройство и после не можеш да ги изтеглиш на друго. Нищо не се изпраща другаде, освен ако ти не използваш функция за споделяне: MQTT подавач, Картограф, Качване на карта, Търсачка на канали или броя на наблюдателите в страницата Моето радио (бета). С Експортирай си правиш собствено резервно копие.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Всичко, което това приложение чете от радиото ти, остава на това устройство и в този браузър. Това включва съобщения, контакти, канали и настройки. Нищо не се изпраща никъде, освен ако изрично не включиш функция за споделяне. Днес единствената такава функция е MQTT feeder. Той иска съгласието ти отделно, преди да публикува каквото и да е. Справките в Analyzer използват само публични данни и никога не включват съдържанието на съобщенията ти.",
+    "value": "Всичко, което това приложение чете от радиото ти, остава на това устройство и в този браузър. Това включва съобщения, контакти, канали и настройки. Нищо не се изпраща никъде, освен ако ти не използваш функция за споделяне. Тези функции са MQTT подавач, Картограф, Качване на карта, Търсачка на канали и броят на наблюдателите в страницата Моето радио (бета). За броя на наблюдателите първо те питаме. От него сървърът ни научава кой публичен канал отваряш, а не кои съобщения е чуло радиото ти. Справките в Analyzer използват само публични данни и никога не включват съдържанието на съобщенията ти.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Всичко работеше",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "За първи път",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Първи байт {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "За Comunidad de Madrid и частите на Кастилия-Ла Манча и Кастилия и Леон между Сиера де Гуадарама и Монтес де Толедо. Местната група избра es-centro за регион по подразбиране от 1 декември 2026.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "За списъка питаме сървъра си за това едно съобщение, така че той научава кое гледаш.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "За случаите, когато обичайната мрежа я няма: на поход, във водата, на събитие или при спиране на тока. Изпраща само текст: без глас, снимки и интернет.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Разбрах",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Граф",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Чут като {hops} hop, от които {lead} не пасват. Пътят пасва едва при {entry}, последния hop преди наблюдателя.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Чуто обратно от 1 ретранслатор",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Чуто обратно от {n} ретранслатора",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Чуван е преди, но не отговори на заявката за обхват.",
@@ -12330,6 +12368,11 @@
     "value": "Скрий мобилните възли",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Скрий броя на наблюдателите",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Скрий офлайн/остарели",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Миналия път беше радиото {old}. Всяко радио има свои съобщения и контакти, затова сега виждаш друг списък.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Миналия път {v} dBm. Приближаваш се.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Проверяваме броя",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Търсене на подателя",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Разпознат по ID и приемане, без подпис. Последна рамка {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Съпоставено по подател, текст и час.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Съвпадения: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Още няма брой. Ще се зареди сам, когато си онлайн.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Няма преброени FUOTA кадри в този период",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "В момента няма изображение. Връзката е копирана.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Няма интернет",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Няма известно име",
@@ -19365,6 +19433,11 @@
     "value": "Още нито един наблюдател (възел, който качва това, което чува) и нито един телефон не е чул този ретранслатор директно, затова Live не чертае зона за него.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Няма брой на наблюдателите за това съобщение. Никой наблюдател не го е докладвал или е по-старо от съобщенията, които прегледахме.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Още никой наблюдател не го е чул.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Не сега",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Не беше в класацията 7 дни по-рано",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Не е запазено. Опитай отново.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Още не е изпратено",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Още не е изпратено: {n}. Отива към картата, щом тя стане достъпна.",
@@ -22965,6 +23048,11 @@
     "value": "Отвори наблюдателя",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Отвори на картата",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Отвори на картата →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Премахни",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Премахни звездата",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Ретранслатори, които наблюдателите чуха, според захранването, от {from} до {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Ретранслатори, които са го препредали",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Ретранслатори, които първи са препратили flood на тази двойка, до 300 km от наблюдателите, които го чуват с най-малко hop. Подателят е в радиообхвата им.",
@@ -27965,6 +28063,11 @@
     "value": "Планиране на маршрут",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Маршрут до моето радио",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Маршрут до {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Изпрати",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Изпрати ми код",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Изпратени",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Изпратено",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Пратено отново от друг възел",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Покажи броя",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Покажи подробности",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Покажи в списъка",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Покажи",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Покажи възлите",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Покажи броя на наблюдателите",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Да показваме ли броя на наблюдателите?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Покажи офлайн/остарели",
@@ -30320,6 +30453,11 @@
     "value": "Покажи слоевете на картата",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Покажи наблюдателите",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Покажи пакетите от последните 15 мин, докато пристигат.",
@@ -30820,6 +30958,11 @@
     "value": "Сигнал, активност и съседи са празни за последните {range}. Те се връщат, щом той бъде чут отново или щом избереш период, в който още е предавал.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Сигнал, последен hop",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Подпис",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Докосни съобщение, за да видиш кой го е изпратил.",
+    "value": "Докосни съобщение, за да видиш маршрута му и кой го е изпратил.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Докосни възел на картата",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Този канал вече не е в радиото ти, затова това съобщение не може да се изпрати. Копирай текста, ако още ти трябва.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Тази графика брои цели дни, затова най-краткият период е 24 h",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Това съобщение е от спам кампания, прегледана от екипа. Не е спам? Кажи ни в подробностите за съобщението.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Това съобщение дойде по предварително зададен маршрут. Радиото ти не посочва кои ретранслатори са в него.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Това съобщение е шифровано и нито един от твоите ключове не пасва на канала му",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Чака радиото ти",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Чака радиото ти да се върне",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Върви пеша или карай, а това, което радиото ти чува, попълва картата на покритието.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Не успяхме да заредим броя.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Не успяхме да заредим класацията. Опитай отново.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Не познаваме този пощенски код в {country}. Провери го или опитай близък пощенски код.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Не проверяваме това, защото е частно.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Не проверяваме това. Този канал не е в публичния ни списък и запитване за него би издало името му на сървъра ни.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Изтрихме паролата, когато екипът отказа предложението ти. Попълни я отново. Остави празно, ако брокерът няма парола.",
@@ -38371,6 +38548,11 @@
     "value": "Какво ти трябва",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Написаното за радиото {old} чака да свържеш отново това радио.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Какво казва възелът ти",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Все още можеш да четеш съобщенията си. Това, което изпратиш сега, чака тук. Когато се свържеш отново, избираш дали да се изпрати.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Пак можеш да изпратиш предложението.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Тогава виждаш колко наблюдатели (възли, които препращат чутото през MQTT) са чули всяко съобщение. За целта искаме от сървъра си съобщенията от публичния канал, който отваряш. Той научава кой е този канал, а не кои съобщения е чуло радиото ти.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Ти написа",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Промяната ти чака екипа. Дотогава четем през старата връзка.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Разговорите ти продължават през радиото. Броят на наблюдателите и картата чакат да си онлайн.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Проверките ти се броят за Класация.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Радиото ти дава броя на hop-овете, а не ретранслаторите. Тях знаем само за съобщения, получени след отварянето на тази страница.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Радиото ти не е чуло ретранслатор да препредава това съобщение.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Радиото ти още не е съобщило ключа си. Изчакай малко, после започни отново.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Радиото ти не чу нищо в тази сесия.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Радиото ти е чуло подателя директно.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Радиото ти чу {n} пакета, а телефонът ти нямаше позиция за тях.",
@@ -40211,6 +40423,11 @@
     "value": "Радиото ти е пълно",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Радиото ти не е свързано",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Радиото ти подписва пътуването ти.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "обратно от {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "обратно {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "по приемания · топ 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "от {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "байта",
@@ -43821,6 +44048,11 @@
     "value": "веднъж",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "веднъж",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "един канал по области",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Свързано радио: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name} се чува от 1 наблюдател по-малко на ден от {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "{n} различни",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} различни имена на подател",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} съобщения",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "{n} съобщения още не са изпратени. Изпрати ги или ги премахни.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} съобщения от канал {hash} вече са в опашката.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "{n} ретранслатора имат този ID, затова не можем да кажем кой е бил.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "{n} ретранслатора те чуха",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "{n} пъти",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} пъти",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} двубайтови префикса се споделят от повече от един възел ({m} засегнати възела).",

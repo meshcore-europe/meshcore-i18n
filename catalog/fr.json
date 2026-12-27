@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 message n'est pas encore envoyé. Envoie-le ou supprime-le.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 minute",
     "_ai": true,
@@ -6514,6 +6519,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Se reconnecter",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Connecter un observateur",
     "_ai": true,
@@ -6608,6 +6618,11 @@
     "value": "Connecté",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Connexion rétablie",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Connecté via {brokers}, mais rien entendu dans la dernière heure.",
@@ -9495,16 +9510,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Tout ce que cette app lit sur ta radio reste sur cet appareil et dans ce navigateur. À la connexion, les messages qui attendent sur ta radio sont synchronisés et SUPPRIMÉS de la radio. Ils restent uniquement sur cet appareil et tu ne peux plus les récupérer sur un autre appareil. Rien n'est envoyé ailleurs sauf si tu actives une fonction de partage (le MQTT feeder demande à part). Utilise Exporter pour garder ta propre sauvegarde.",
+    "value": "Tout ce que cette app lit sur ta radio reste sur cet appareil et dans ce navigateur. À la connexion, les messages qui attendent sur ta radio sont synchronisés et SUPPRIMÉS de la radio. Ils restent uniquement sur cet appareil et tu ne peux plus les récupérer sur un autre appareil. Rien n'est envoyé ailleurs sauf si tu utilises toi-même une fonction de partage : le Relais MQTT, le Cartographe, l'Envoi vers la carte, la Recherche de canaux ou le nombre d'observateurs dans Ma radio (bêta). Utilise Exporter pour garder ta propre sauvegarde.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Tout ce que cette app lit sur ta radio, y compris messages, contacts, canaux et réglages, reste sur cet appareil et dans ce navigateur. Rien n'est envoyé nulle part sauf si tu actives toi-même une fonction de partage. La seule fonction de partage actuelle est le MQTT feeder, qui te demande ton accord à part avant de publier quoi que ce soit. Les recherches de l'Analyzer utilisent uniquement des données publiques et n'incluent jamais le contenu de tes messages.",
+    "value": "Tout ce que cette app lit sur ta radio, y compris messages, contacts, canaux et réglages, reste sur cet appareil et dans ce navigateur. Rien n'est envoyé nulle part sauf si tu utilises toi-même une fonction de partage. Ces fonctions sont le Relais MQTT, le Cartographe, l'Envoi vers la carte, la Recherche de canaux et le nombre d'observateurs dans Ma radio (bêta). Pour le nombre d'observateurs, l'app te demande d'abord ton accord. Notre serveur apprend alors quel canal public tu ouvres, pas quels messages ta radio a entendus. Les recherches de l'Analyzer utilisent uniquement des données publiques et n'incluent jamais le contenu de tes messages.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Tout a fonctionné",
@@ -10291,6 +10304,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Première fois",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Premier octet {byte}",
     "_ai": true,
@@ -10700,6 +10718,11 @@
     "value": "Pour la Comunidad de Madrid et les parties de Castilla-La Mancha et de Castilla y León entre la Sierra de Guadarrama et les Montes de Toledo. Le groupe local a choisi es-centro comme région par défaut à partir du 1er décembre 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Pour la liste, nous interrogeons notre serveur sur ce seul message. Il apprend donc lequel tu regardes.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Pour quand le réseau habituel n'est pas là : en randonnée, sur l'eau, lors d'un événement ou pendant une coupure de courant. Du texte seulement : ni voix, ni photos, ni internet.",
@@ -11681,6 +11704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Compris",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Graphe",
     "_ai": true,
@@ -12010,6 +12038,16 @@
     "value": "Entendu avec {hops} sauts, dont {lead} ne collent pas. Le chemin ne colle qu'à {entry}, le dernier saut avant l'observateur.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Entendu en retour de 1 répéteur",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Entendu en retour de {n} répéteurs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Entendu auparavant, mais n'a pas répondu à la requête de portée.",
@@ -12360,6 +12398,11 @@
     "value": "Masquer les nœuds mobiles",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Masquer le nombre d'observateurs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Masquer hors ligne/inactifs",
@@ -14656,6 +14699,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "La dernière fois, c'était {old}. Chaque radio a ses propres messages et contacts, tu vois donc une autre liste maintenant.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "La dernière fois {v} dBm. Tu te rapproches.",
     "_ai": true,
@@ -15961,6 +16009,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Recherche du nombre",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Recherche de l'expéditeur",
     "_ai": true,
@@ -16585,6 +16638,11 @@
     "value": "Identifié par ID et réception, non signé. Dernière trame {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Reconnu d'après l'expéditeur, le texte et l'heure.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Résultats : {n}",
@@ -18781,6 +18839,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Pas encore de nombre. Il se charge tout seul dès que tu es en ligne.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Aucune trame FUOTA comptée dans cette période",
     "_ai": true,
@@ -19035,6 +19098,11 @@
     "value": "Pas d'image pour l'instant. Lien copié.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Pas d'internet",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Aucun nom connu",
@@ -19420,6 +19488,11 @@
     "value": "Aucun observateur (un nœud qui envoie en ligne ce qu'il capte) et aucun téléphone n'a encore capté ce répéteur directement, donc Live ne trace aucune zone pour lui.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Pas de nombre d'observateurs pour ce message. Aucun observateur ne l'a signalé, ou il est plus ancien que les messages que nous avons parcourus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Aucun observateur ne l'a encore entendu.",
@@ -20951,6 +21024,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Pas maintenant",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "Absent du classement 7 jours plus tôt",
     "_ai": true,
@@ -21020,6 +21098,11 @@
     "value": "Pas enregistré. Réessaie.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Pas encore envoyé",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Pas encore envoyé : {n}. Cela part vers la carte dès qu'elle est joignable.",
@@ -23020,6 +23103,11 @@
     "value": "Ouvrir l'observateur",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Ouvrir sur la carte",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Ouvrir sur la carte →",
@@ -26936,6 +27024,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Supprimer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Retirer l'étoile",
     "_ai": true,
@@ -27290,6 +27383,11 @@
     "value": "Répéteurs que des observateurs ont entendus, par alimentation, du {from} au {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Répéteurs qui l'ont relayé",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Répéteurs qui ont relayé en premier la diffusion de cette paire, à moins de 300 km des observateurs qui l'entendent avec le moins de sauts. L'expéditeur est à portée radio de ces répéteurs.",
@@ -28025,6 +28123,11 @@
     "value": "Planificateur d'itinéraire",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Route vers ma radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Route vers {name}",
@@ -28946,6 +29049,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Envoyer",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Envoie-moi un code",
     "_ai": true,
@@ -29235,6 +29343,11 @@
     "value": "Envoyés",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Envoyé",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Renvoyé par un autre nœud",
@@ -30121,6 +30234,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Afficher le nombre",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Afficher les détails",
     "_ai": true,
@@ -30158,6 +30276,11 @@
   },
   "Show in the list": {
     "value": "Afficher dans la liste",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Afficher",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30200,6 +30323,16 @@
     "value": "Afficher les nœuds",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Afficher le nombre d'observateurs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Afficher le nombre d'observateurs ?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Afficher hors ligne/inactifs",
@@ -30380,6 +30513,11 @@
     "value": "Afficher les couches de la carte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Afficher les observateurs",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Affiche les paquets des 15 dernières min à leur arrivée.",
@@ -30885,6 +31023,11 @@
     "value": "Signal, activité et voisins sont vides sur les derniers {range}. Ils reviennent dès qu'il est de nouveau entendu, ou quand tu choisis une période où il émettait encore.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Signal, dernier saut",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Signature",
@@ -32287,10 +32430,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Touche un message pour voir qui l'a envoyé.",
+    "value": "Touche un message pour voir sa route et qui l'a envoyé.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Touche un nœud sur la carte",
@@ -35232,6 +35374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Ce canal n'est plus sur ta radio, ce message ne peut donc pas partir. Copie le texte si tu en as encore besoin.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Ce graphique compte des jours entiers, donc la période la plus courte est 24 h",
     "_ai": true,
@@ -35356,6 +35503,11 @@
     "value": "Ce message fait partie d'une campagne de spam examinée par l'équipe. Ce n'est pas du spam ? Dis-le-nous dans les détails du message.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Ce message est arrivé par une route prédéfinie. Ta radio n'indique pas quels répéteurs en font partie.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Ce message est chiffré et aucune de tes clés ne correspond à son canal",
@@ -37537,6 +37689,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Attend ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Attend le retour de ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Marche ou roule : ce que ta radio entend remplit la carte de couverture.",
     "_ai": true,
@@ -37732,6 +37894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Nous n'avons pas pu charger le nombre.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Nous n'avons pas pu charger le classement. Réessaie.",
     "_ai": true,
@@ -37816,6 +37983,16 @@
     "value": "Nous ne connaissons pas ce code postal en {country}. Vérifie-le ou essaie un code postal voisin.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Nous ne cherchons pas ce nombre, car c'est privé.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Nous ne cherchons pas ce nombre. Ce canal n'est pas dans notre liste publique, et interroger notre serveur lui révélerait le nom du canal.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Nous avons effacé le mot de passe quand l'équipe a refusé ton offre. Saisis-le à nouveau. Laisse vide si ce broker n'en a pas.",
@@ -38461,6 +38638,11 @@
     "value": "Ce qu'il te faut",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Ce que tu as écrit pour {old} attend que tu reconnectes cette radio.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Ce que dit ton nœud",
@@ -39687,6 +39869,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Tu peux toujours lire tes messages. Ce que tu envoies maintenant attend ici. Une fois la connexion rétablie, tu choisis si ça part.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Tu peux quand même envoyer l'offre.",
     "_ai": true,
@@ -39792,6 +39979,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Tu vois alors combien d'observateurs (des nœuds qui transmettent par MQTT ce qu'ils entendent) ont entendu chaque message. Pour cela, nous demandons à notre serveur les messages du canal public que tu ouvres. Il apprend de quel canal il s'agit, pas quels messages ta radio a entendus.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Tu as écrit",
     "_ai": true,
@@ -39886,6 +40078,11 @@
     "value": "Ta modification attend l'équipe. D'ici là, nous continuons à lire avec l'ancienne connexion.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Tes conversations continuent par ta radio. Le nombre d'observateurs et la carte attendent que tu sois en ligne.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Tes vérifications comptent pour « Classement ».",
@@ -40277,6 +40474,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Ta radio donne le nombre de sauts, pas les répéteurs. Nous ne les connaissons que pour les messages arrivés après l'ouverture de cette page.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Ta radio n'a entendu aucun répéteur relayer ce message.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Ta radio n'a pas encore communiqué sa clé. Attends un instant, puis relance.",
     "_ai": true,
@@ -40286,6 +40493,11 @@
     "value": "Ta radio n'a rien entendu pendant cette session.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Ta radio a entendu l'expéditeur directement.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Ta radio a entendu {n} paquets, et ton téléphone n'avait pas de position pour eux.",
@@ -40301,6 +40513,11 @@
     "value": "Ta radio est pleine",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Ta radio n'est pas connectée",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Ta radio signe ton trajet.",
@@ -40937,6 +41154,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "en retour de {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "retour {v} dB",
     "_ai": true,
@@ -41101,6 +41323,11 @@
     "value": "par réceptions · top 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "par {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "octets",
@@ -43911,6 +44138,11 @@
     "value": "une fois",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "une fois",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "un canal par zone",
@@ -47397,6 +47629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Radio connectée : {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name} est entendu par 1 observateur de moins par jour que {other}.",
     "_ai": true,
@@ -48597,6 +48834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "{n} différents",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "{n} noms d'expéditeur différents",
     "_ai": true,
@@ -48806,6 +49048,11 @@
     "value": "{n} messages",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "{n} messages ne sont pas encore envoyés. Envoie-les ou supprime-les.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} messages du canal {hash} sont maintenant dans la file.",
@@ -49627,6 +49874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "{n} répéteurs ont cet ID, nous ne pouvons donc pas dire lequel c'était.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "{n} répéteurs t'ont entendu",
     "_ai": true,
@@ -49831,6 +50083,11 @@
     "value": "{n} fois",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "{n} fois",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} préfixes de deux octets sont partagés par plusieurs nœuds ({m} nœuds concernés).",

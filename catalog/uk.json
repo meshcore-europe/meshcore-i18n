@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 message is not sent yet. Send it or remove it.": {
+    "value": "1 повідомлення ще не надіслано. Надішли його або видали.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "1 minute": {
     "value": "1 хвилина",
     "_ai": true,
@@ -6504,6 +6509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect again": {
+    "value": "Підключитися знову",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Connect an observer": {
     "value": "Підключити спостерігача",
     "_ai": true,
@@ -6598,6 +6608,11 @@
     "value": "Підключено",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connected again": {
+    "value": "Знову підключено",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Connected through {brokers}, but nothing heard in the last hour.": {
     "value": "Під'єднано через {brokers}, але за останню годину нічого не почуто.",
@@ -9465,16 +9480,14 @@
     "_seeded": "2026-12-23"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder or the observer counts in My radio (beta). Use Export to keep your own backup.": {
-    "value": "Усе, що застосунок зчитує з твого радіо, залишається на цьому пристрої та в цьому браузері. Під час підключення повідомлення, що чекають на радіо, синхронізуються й ВИДАЛЯЮТЬСЯ з радіо. Вони зберігаються лише на цьому пристрої, тож на іншому пристрої їх потім не отримати. Більше нічого нікуди не надсилається, якщо ти не ввімкнеш функцію поширення (MQTT feeder питає окремо). Скористайся Експортом, щоб мати власну резервну копію.",
+    "value": "Усе, що застосунок зчитує з твого радіо, залишається на цьому пристрої та в цьому браузері. Під час підключення повідомлення, що чекають на радіо, синхронізуються й ВИДАЛЯЮТЬСЯ з радіо. Вони зберігаються лише на цьому пристрої, тож на іншому пристрої їх потім не отримати. Більше нічого нікуди не надсилається, якщо ти не скористаєшся функцією поширення: MQTT-фідер, Картограф, Завантаження на мапу, Пошук каналів або кількість спостерігачів на сторінці Моє радіо (бета). Скористайся Експортом, щоб мати власну резервну копію.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "3e7996a3"
+    "_seeded": "2026-12-27"
   },
   "Everything this app reads from your radio, including messages, contacts, channels and settings, stays on this device and in this browser. Nothing is sent anywhere unless you use a sharing feature yourself. Those are the MQTT feeder, the Mapper, Map upload, the Channel Finder and the observer counts in My radio (beta). The observer counts ask you first. They tell our server which public channel you open, not which messages your radio heard. Analyzer lookups use only public data and never include your message content.": {
-    "value": "Усе, що застосунок зчитує з твого радіо (повідомлення, контакти, канали й налаштування), залишається на цьому пристрої та в цьому браузері. Нічого нікуди не надсилається, якщо ти сам явно не ввімкнеш функцію поширення. Наразі єдина така функція: MQTT feeder, який окремо просить твоєї згоди, перш ніж щось публікувати. Запити до Analyzer використовують лише публічні дані й ніколи не містять вмісту твоїх повідомлень.",
+    "value": "Усе, що застосунок зчитує з твого радіо (зокрема повідомлення, контакти, канали й налаштування), залишається на цьому пристрої та в цьому браузері. Нічого нікуди не надсилається, якщо ти не скористаєшся функцією поширення. Це MQTT-фідер, Картограф, Завантаження на мапу, Пошук каналів і кількість спостерігачів на сторінці Моє радіо (бета). Щодо кількості спостерігачів ми спершу питаємо тебе. З неї наш сервер дізнається, який публічний канал ти відкриваєш, а не які повідомлення почуло твоє радіо. Запити до Analyzer використовують лише публічні дані й ніколи не містять вмісту твоїх повідомлень.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "cdde9afe"
+    "_seeded": "2026-12-27"
   },
   "Everything worked": {
     "value": "Усе працювало",
@@ -10261,6 +10274,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "First at": {
+    "value": "Уперше",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "First byte {byte}": {
     "value": "Перший байт {byte}",
     "_ai": true,
@@ -10670,6 +10688,11 @@
     "value": "Для Comunidad de Madrid і частин Кастилії-Ла-Манчі та Кастилії і Леону між Сьєрра-де-Гуадаррама і Монтес-де-Толедо. Місцева група обрала es-centro регіоном за замовчуванням із 1 грудня 2026.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "For the list we ask our server about this one message, so it learns which one you look at.": {
+    "value": "Для списку ми запитуємо в нашого сервера про це одне повідомлення, тож він дізнається, яке ти переглядаєш.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "For when the usual network is not there: on a hike, on the water, at an event or in a power cut. It sends text only: no voice, photos or internet.": {
     "value": "Для моментів, коли звичної мережі немає: у поході, на воді, на заході чи під час відключення світла. Лише текст: без голосу, фото та інтернету.",
@@ -11651,6 +11674,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Got it": {
+    "value": "Зрозуміло",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Graph": {
     "value": "Граф",
     "_ai": true,
@@ -11980,6 +12008,16 @@
     "value": "Почуто як {hops} hop, з них {lead} не збігаються. Шлях збігається лише на {entry}, останньому hop перед спостерігачем.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard back from 1 repeater": {
+    "value": "Почуто назад від 1 ретранслятора",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Heard back from {n} repeaters": {
+    "value": "Почуто назад від ретрансляторів: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Heard before, but did not answer the scope query.": {
     "value": "Його чули раніше, але він не відповів на запит області.",
@@ -12330,6 +12368,11 @@
     "value": "Приховати мобільні вузли",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Hide observer counts": {
+    "value": "Приховати кількість спостерігачів",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Hide offline/stale": {
     "value": "Приховати офлайн/застарілі",
@@ -14611,6 +14654,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last time it was {old}. Each radio has its own messages and contacts, so you see another list now.": {
+    "value": "Минулого разу це було радіо {old}. Кожне радіо має власні повідомлення й контакти, тож зараз ти бачиш інший список.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Last time {v} dBm. You are getting closer.": {
     "value": "Минулого разу {v} dBm. Ти наближаєшся.",
     "_ai": true,
@@ -15906,6 +15954,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Looking up the count": {
+    "value": "Перевіряємо кількість",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Looking up the sender": {
     "value": "Шукаємо відправника",
     "_ai": true,
@@ -16530,6 +16583,11 @@
     "value": "Збіг за ID і прийомом, без підпису. Останній кадр {when}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Matched on sender, text and time.": {
+    "value": "Зіставлено за відправником, текстом і часом.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Matches: {n}": {
     "value": "Збігів: {n}",
@@ -18726,6 +18784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No count yet. It loads by itself once you are online.": {
+    "value": "Кількості ще немає. Вона завантажиться сама, коли ти будеш онлайн.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "No counted FUOTA frames in this window": {
     "value": "Немає врахованих кадрів FUOTA в цьому вікні",
     "_ai": true,
@@ -18980,6 +19043,11 @@
     "value": "Зараз зображення немає. Посилання скопійовано.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No internet": {
+    "value": "Немає інтернету",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No known name": {
     "value": "Назва невідома",
@@ -19365,6 +19433,11 @@
     "value": "Жоден спостерігач (вузол, який вивантажує те, що чує) і жоден телефон ще не чув цей ретранслятор напряму, тому Live не малює для нього зону.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No observer count for this message. No observer reported it, or it is older than the messages we looked through.": {
+    "value": "Немає кількості спостерігачів для цього повідомлення. Жоден спостерігач про нього не повідомив, або воно старіше за повідомлення, які ми переглянули.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "No observer has heard it yet.": {
     "value": "Ще жоден спостерігач його не чув.",
@@ -20896,6 +20969,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not now": {
+    "value": "Не зараз",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Not on the board 7 days earlier": {
     "value": "7 днів тому не було на дошці",
     "_ai": true,
@@ -20965,6 +21043,11 @@
     "value": "Не збережено. Спробуй ще раз.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not sent yet": {
+    "value": "Ще не надіслано",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Not sent yet: {n}. It goes to the map once it is reachable.": {
     "value": "Ще не надіслано: {n}. Це піде на карту, щойно вона стане доступною.",
@@ -22965,6 +23048,11 @@
     "value": "Відкрити спостерігача",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open on the map": {
+    "value": "Відкрити на карті",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Open on the map →": {
     "value": "Відкрити на карті →",
@@ -26876,6 +26964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Remove it": {
+    "value": "Видалити",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Remove star": {
     "value": "Прибрати зірочку",
     "_ai": true,
@@ -27230,6 +27323,11 @@
     "value": "Ретранслятори, які почули спостерігачі, за джерелом живлення, з {from} по {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Repeaters that passed it on": {
+    "value": "Ретранслятори, які передали його далі",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Repeaters that relayed this pair's flood first, within 300 km of the observers that hear it at the fewest hops. The sender is within radio range of them.": {
     "value": "Ретранслятори, що першими ретранслювали flood цієї пари, у межах 300 km від спостерігачів, які чують його з найменшою кількістю hop. Відправник у зоні радіодосяжності цих ретрансляторів.",
@@ -27965,6 +28063,11 @@
     "value": "Планувальник маршруту",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Route to my radio": {
+    "value": "Маршрут до мого радіо",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Route to {name}": {
     "value": "Маршрут до {name}",
@@ -28886,6 +28989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send it": {
+    "value": "Надіслати",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Send me a code": {
     "value": "Надіслати мені код",
     "_ai": true,
@@ -29175,6 +29283,11 @@
     "value": "Надіслано",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent\u0004nx_rbt_sent": {
+    "value": "Надіслано",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Sent again by another node": {
     "value": "Повторно надіслав інший вузол",
@@ -30061,6 +30174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Show counts": {
+    "value": "Показати кількість",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Show details": {
     "value": "Показати деталі",
     "_ai": true,
@@ -30098,6 +30216,11 @@
   },
   "Show in the list": {
     "value": "Показати в списку",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show it": {
+    "value": "Показати",
     "_ai": true,
     "_seeded": "2026-12-27"
   },
@@ -30140,6 +30263,16 @@
     "value": "Показати вузли",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show observer counts": {
+    "value": "Показати кількість спостерігачів",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Show observer counts?": {
+    "value": "Показувати кількість спостерігачів?",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show offline/stale": {
     "value": "Показати офлайн/застарілі",
@@ -30320,6 +30453,11 @@
     "value": "Показати шари карти",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Show the observers": {
+    "value": "Показати спостерігачів",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Show the packets of the last 15 min as they arrive.": {
     "value": "Показуй пакети за останні 15 хв у міру надходження.",
@@ -30820,6 +30958,11 @@
     "value": "Сигнал, активність і сусіди порожні за останні {range}. Вони повернуться, коли його знову почують. Або вибери період, коли він ще передавав.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Signal, last hop": {
+    "value": "Сигнал, останній hop",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Signature": {
     "value": "Підпис",
@@ -32207,10 +32350,9 @@
     "_seeded": "2026-12-23"
   },
   "Tap a message to see its route and who sent it.": {
-    "value": "Торкнися повідомлення, щоб побачити, хто його надіслав.",
+    "value": "Торкнися повідомлення, щоб побачити його маршрут і хто його надіслав.",
     "_ai": true,
-    "_seeded": "2026-12-27",
-    "_source": "8fe650d5"
+    "_seeded": "2026-12-27"
   },
   "Tap a node on the map": {
     "value": "Торкнися вузла на карті",
@@ -35142,6 +35284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This channel is no longer on your radio, so this message cannot go out. Copy the text if you still need it.": {
+    "value": "Цього каналу більше немає у твоєму радіо, тож це повідомлення не можна надіслати. Скопіюй текст, якщо він тобі ще потрібен.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "This chart counts whole days, so the shortest period is 24 h": {
     "value": "Цей графік рахує цілі дні, тож найкоротший період 24 h",
     "_ai": true,
@@ -35266,6 +35413,11 @@
     "value": "Це повідомлення належить до спам-кампанії, яку переглянула команда. Це не спам? Повідом нам у деталях повідомлення.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This message came over a set route. Your radio does not say which repeaters are in it.": {
+    "value": "Це повідомлення надійшло заздалегідь заданим маршрутом. Твоє радіо не вказує, які ретранслятори в ньому є.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "This message is encrypted and none of your keys fits its channel": {
     "value": "Це повідомлення зашифроване, і жоден із твоїх ключів не підходить до його каналу",
@@ -37447,6 +37599,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Waits for your radio": {
+    "value": "Чекає на твоє радіо",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Waits until your radio is back": {
+    "value": "Чекає, доки твоє радіо не повернеться",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Walk or drive, and what your radio hears fills the coverage map.": {
     "value": "Іди пішки або їдь, і те, що чує твоє радіо, заповнює карту покриття.",
     "_ai": true,
@@ -37642,6 +37804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We could not load the count.": {
+    "value": "Нам не вдалося завантажити кількість.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "We could not load the ranking. Try again.": {
     "value": "Ми не змогли завантажити рейтинг. Спробуй ще раз.",
     "_ai": true,
@@ -37726,6 +37893,16 @@
     "value": "Ми не знаємо такого поштового індексу для країни {country}. Перевір його або спробуй сусідній індекс.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We do not look this up, because it is private.": {
+    "value": "Ми цього не перевіряємо, бо це приватне.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "We do not look this up. This channel is not in our public list, and asking for it would tell our server its name.": {
+    "value": "Ми цього не перевіряємо. Цього каналу немає в нашому публічному списку, а запит про нього розкрив би нашому серверу назву каналу.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "We erased the password when the team declined your offer. Fill it in again. Leave it empty if this broker has none.": {
     "value": "Ми стерли пароль, коли команда відхилила твою пропозицію. Введи його знову. Залиш порожнім, якщо в цього брокера пароля немає.",
@@ -38371,6 +38548,11 @@
     "value": "Що тобі потрібно",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "What you typed for {old} waits until you connect it again.": {
+    "value": "Текст, написаний для радіо {old}, чекає, доки ти знову не підключиш це радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "What your node says": {
     "value": "Що каже твій вузол",
@@ -39597,6 +39779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
+    "value": "Ти й далі можеш читати свої повідомлення. Те, що ти надішлеш зараз, чекає тут. Після повторного підключення ти вибираєш, чи його надсилати.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You can still send the offer.": {
     "value": "Ти все одно можеш надіслати пропозицію.",
     "_ai": true,
@@ -39702,6 +39889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You then see how many observers (nodes that forward what they hear over MQTT) heard each message. For that we ask our server for the messages of the public channel you open. It learns which channel that is, not which messages your radio heard.": {
+    "value": "Тоді ти бачиш, скільки спостерігачів (вузлів, які передають через MQTT те, що чують) почули кожне повідомлення. Для цього ми запитуємо в нашого сервера повідомлення публічного каналу, який ти відкриваєш. Він дізнається, який це канал, а не які повідомлення почуло твоє радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "You wrote": {
     "value": "Ти написав",
     "_ai": true,
@@ -39796,6 +39988,11 @@
     "value": "Твоя зміна чекає на команду. До того ми читаємо далі через старе з'єднання.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your chats go on through your radio. Observer counts and the map wait until you are online.": {
+    "value": "Твої розмови тривають через радіо. Кількість спостерігачів і карта чекають, доки ти не будеш онлайн.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your checks count for Ranking.": {
     "value": "Твої перевірки зараховуються в Рейтинг.",
@@ -40187,6 +40384,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio gives the number of hops, not the repeaters. We know those only for messages that came in after you opened this page.": {
+    "value": "Твоє радіо повідомляє кількість hop, а не ретранслятори. Їх ми знаємо лише для повідомлень, які надійшли після відкриття цієї сторінки.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
+  "Your radio has not heard a repeater pass this message on.": {
+    "value": "Твоє радіо не чуло, щоб якийсь ретранслятор передав це повідомлення далі.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "Your radio has not reported its key yet. Wait a moment, then start again.": {
     "value": "Твоє радіо ще не повідомило свій ключ. Зачекай трохи, потім почни знову.",
     "_ai": true,
@@ -40196,6 +40403,11 @@
     "value": "Твоє радіо нічого не почуло за цей сеанс.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio heard the sender itself.": {
+    "value": "Твоє радіо почуло відправника напряму.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio heard {n} packets, and your phone had no position for them.": {
     "value": "Твоє радіо почуло {n} пакетів, а телефон не мав для них позиції.",
@@ -40211,6 +40423,11 @@
     "value": "Твоє радіо заповнене",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio is not connected": {
+    "value": "Твоє радіо не підключене",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "Your radio is signing your trip.": {
     "value": "Твоє радіо підписує твою подорож.",
@@ -40847,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "back from {n}": {
+    "value": "назад від {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "back {v} dB": {
     "value": "назад {v} dB",
     "_ai": true,
@@ -41011,6 +41233,11 @@
     "value": "за прийомами · топ 15",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "by {n}": {
+    "value": "спостерігачі: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "bytes": {
     "value": "байти",
@@ -43821,6 +44048,11 @@
     "value": "один раз",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "once\u0004nx_rbt_heard_once": {
+    "value": "один раз",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "one channel per area": {
     "value": "один канал за областю",
@@ -47307,6 +47539,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is connected": {
+    "value": "Підключене радіо: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{name} is heard by 1 fewer observer a day than {other}.": {
     "value": "{name}: на день його чують на 1 спостерігача менше, ніж {other}.",
     "_ai": true,
@@ -48507,6 +48744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} different": {
+    "value": "різні: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} different sender names": {
     "value": "Різних імен відправника: {n}",
     "_ai": true,
@@ -48716,6 +48958,11 @@
     "value": "{n} повідомлень",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} messages are not sent yet. Send or remove them.": {
+    "value": "Ще не надіслані повідомлення: {n}. Надішли їх або видали.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} messages from channel {hash} are now in the queue.": {
     "value": "{n} повідомлень із каналу {hash} тепер у черзі.",
@@ -49537,6 +49784,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters have this ID, so we cannot say which one it was.": {
+    "value": "Цей ID має більше ніж один ретранслятор ({n}), тож ми не можемо сказати, який це був.",
+    "_ai": true,
+    "_seeded": "2026-12-27"
+  },
   "{n} repeaters heard you": {
     "value": "Ретранслятори, які тебе почули: {n}",
     "_ai": true,
@@ -49741,6 +49993,11 @@
     "value": "разів: {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} times\u0004nx_rbt_heard_times": {
+    "value": "разів: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-27"
   },
   "{n} two-byte prefixes are shared by more than one node ({m} nodes involved).": {
     "value": "{n} двобайтових префіксів мають більше ніж один вузол (задіяно {m} вузлів).",
