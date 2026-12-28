@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Mesh sare osorako bakarrik. Orain isilik dauden nodoak ere zenbatzen dira.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Nodo bat kontatzen da, han dagoen behatzaile batek 30 egun horietan gutxienez behin entzun badu. 32 egunez gordetzen da.",
     "_ai": true,
@@ -9768,6 +9774,12 @@
     "value": "Nodo honek bidalitako irakurketa guztiak, grafiko gisa bere orrian.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira, zuzenean eta errepikagailuen bidez.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Harrera bakoitza zenbatzen da, zuzenean eta errepikagailuen bidez. SNR azken jauziarena da.",
@@ -18884,6 +18896,12 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Mesh sare osorako bakarrik. Berria gure behatzaileentzat berria da: errepikagailua lehenagotik egon daiteke piztuta.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Taldearen mezu berria {site}-rentzat",
     "_ai": true,
@@ -23264,11 +23282,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Mesh sare osorako bakarrik. Herrialde edo eremu batek neurrien zerrenda irekitzen du.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Mesh sare osorako bakarrik. Pakete bat entzun zuen behatzaile bakoitzean zenbatzen da. Mesh sare osotik igarotzen diren eskaerak bakarrik, eta horien erantzunak.",
     "_ai": true,
@@ -23281,16 +23294,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Mesh sare osorako bakarrik. Berria gure behatzaileentzat berria da: errepikagailua lehenagotik egon daiteke piztuta.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Mesh sare osorako bakarrik. Orain isilik dauden nodoak ere zenbatzen dira.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39113,6 +39116,12 @@
     "value": "Gauero zenbatzen dugu sailkapena azken 7 egun osoetatik. Itzuli bihar.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Mesh sare osorako bakarrik. Herrialde edo eremu batek neurrien zerrenda irekitzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Gehienez 10 gune berri sortzen ditugu 24 h-tan, eta muga horretara iritsi gara. Saiatu berriro geroago, edo galdetu iezaguzu Discord-en.",

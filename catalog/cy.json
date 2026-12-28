@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae nodau sy'n dawel nawr yn cyfrif hefyd.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Mae nod yn cyfrif pan glywodd arsylwr yno ef o leiaf unwaith yn y 30 diwrnod hynny. Yn cael ei gadw 32 diwrnod.",
     "_ai": true,
@@ -9768,6 +9774,12 @@
     "value": "Pob darlleniad a anfonodd y nod hwn, fel siartiau ar ei dudalen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif, yn uniongyrchol a thros ailadroddyddion.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Mae pob derbyniad yn cyfrif, yn uniongyrchol a thrwy ailadroddwyr. SNR y naid olaf yw hwn.",
@@ -18884,6 +18896,12 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae newydd yn golygu newydd i'n harsylwyr: efallai fod yr ailadroddydd ymlaen ers mwy o amser.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Neges newydd gan y tîm i {site}",
     "_ai": true,
@@ -23264,11 +23282,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae gwlad neu ardal yn agor y rhestr o fesurau.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pecyn yn cyfrif wrth bob arsylwr a'i clywodd. Dim ond ceisiadau sy'n mynd drwy'r rhwyll gyfan, a'r atebion iddynt.",
     "_ai": true,
@@ -23281,16 +23294,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae newydd yn golygu newydd i'n harsylwyr: efallai fod yr ailadroddydd ymlaen ers mwy o amser.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae nodau sy'n dawel nawr yn cyfrif hefyd.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39113,6 +39116,12 @@
     "value": "Rydyn ni'n cyfrif y safle bob nos o'r 7 diwrnod cyfan diwethaf. Dere'n ôl yfory.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae gwlad neu ardal yn agor y rhestr o fesurau.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Rydyn ni'n creu 10 safle newydd ar y mwyaf mewn 24 awr, ac mae'r terfyn wedi'i gyrraedd. Rho gynnig arall arni wedyn, neu gofyn i ni ar Discord.",

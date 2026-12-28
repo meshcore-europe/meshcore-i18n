@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Bara för hela meshen. Noder som är tysta nu räknas också.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "En nod räknas när en observer där hörde den minst en gång under de 30 dagarna. Sparas 32 dagar.",
     "_ai": true,
@@ -9773,6 +9779,12 @@
     "value": "Varje mätvärde som den här noden skickat, som diagram på dess sida.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Bara för hela meshen. Varje mottagning av en observer räknas, direkt och via repeaters.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Varje mottagning räknas, direkt och genom repeaters. SNR gäller det sista hoppet.",
@@ -18889,6 +18901,12 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Bara för hela meshen. Ny betyder ny för våra observers: repeatern kan ha varit igång längre.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Nytt meddelande från teamet till {site}",
     "_ai": true,
@@ -23269,11 +23287,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Bara för hela meshen. Ett land eller område öppnar listan med mått.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Bara för hela meshen. Ett paket räknas hos varje observer som hörde det. Bara förfrågningar som går genom hela meshen, och svaren på dem.",
     "_ai": true,
@@ -23286,16 +23299,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Bara för hela meshen. Varje mottagning av en observer räknas.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Bara för hela meshen. Ny betyder ny för våra observers: repeatern kan ha varit igång längre.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Bara för hela meshen. Noder som är tysta nu räknas också.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39118,6 +39121,12 @@
     "value": "Vi räknar rankningen varje natt utifrån de senaste 7 hela dagarna. Kom tillbaka i morgon.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Bara för hela meshen. Ett land eller område öppnar listan med mått.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Vi skapar högst 10 nya webbplatser per 24 h, och den gränsen är nådd. Försök igen senare, eller fråga oss på Discord.",

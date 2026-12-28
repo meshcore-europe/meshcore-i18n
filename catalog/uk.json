@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Лише для всієї мережі. Вузли, які зараз мовчать, теж рахуються.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Вузол рахується, коли тамтешній спостерігач почув його хоча б раз за ці 30 днів. Зберігається 32 дні.",
     "_ai": true,
@@ -9773,6 +9779,12 @@
     "value": "Кожне показання, яке надіслав цей вузол, у вигляді графіків на його сторінці.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Лише для всієї мережі. Рахується кожне отримання спостерігачем, напряму і через ретранслятори.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Рахується кожне отримання, напряму і через ретранслятори. SNR стосується останнього hop.",
@@ -18889,6 +18901,12 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Лише для всієї мережі. Новий означає новий для наших спостерігачів: ретранслятор міг працювати й довше.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Нове повідомлення від команди для {site}",
     "_ai": true,
@@ -23269,11 +23287,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Лише для всієї мережі. Країна чи область відкриває список показників.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Лише для всієї мережі. Пакет рахується в кожного спостерігача, який його почув. Лише запити, що проходять через усю мережу, і відповіді на них.",
     "_ai": true,
@@ -23286,16 +23299,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Лише для всієї мережі. Рахується кожне отримання спостерігачем.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Лише для всієї мережі. Новий означає новий для наших спостерігачів: ретранслятор міг працювати й довше.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Лише для всієї мережі. Вузли, які зараз мовчать, теж рахуються.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39118,6 +39121,12 @@
     "value": "Ми рахуємо рейтинг щоночі за останні 7 повних днів. Повертайся завтра.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Лише для всієї мережі. Країна чи область відкриває список показників.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Ми створюємо щонайбільше 10 нових сайтів за 24 h, і цей ліміт вичерпано. Спробуй пізніше або запитай нас у Discord.",

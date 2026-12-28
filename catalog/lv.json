@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Tikai visam mesh tīklam. Tiek skaitīti arī mezgli, kas tagad klusē.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Mezgls skaitās, ja tur esošs novērotājs to dzirdēja vismaz vienreiz tajās 30 dienās. Glabā 32 dienas.",
     "_ai": true,
@@ -9773,6 +9779,12 @@
     "value": "Katrs šī mezgla nosūtītais rādījums, kā grafiki tā lapā.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana, tieši un caur retranslatoriem.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Skaita katru uztveršanu, tieši un caur retranslatoriem. SNR ir no pēdējā lēciena.",
@@ -18889,6 +18901,12 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Tikai visam mesh tīklam. Jauns nozīmē jauns mūsu novērotājiem: retranslators var būt ieslēgts ilgāk.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Jauna ziņa no komandas vietnei {site}",
     "_ai": true,
@@ -23269,11 +23287,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Tikai visam mesh tīklam. Valsts vai apgabals atver mērījumu sarakstu.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Tikai visam mesh tīklam. Pakete tiek skaitīta pie katra novērotāja, kas to dzirdēja. Tikai pieprasījumi, kas iet caur visu mesh tīklu, un atbildes uz tiem.",
     "_ai": true,
@@ -23286,16 +23299,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Tikai visam mesh tīklam. Jauns nozīmē jauns mūsu novērotājiem: retranslators var būt ieslēgts ilgāk.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Tikai visam mesh tīklam. Tiek skaitīti arī mezgli, kas tagad klusē.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39118,6 +39121,12 @@
     "value": "Mēs katru nakti saskaitām rangu no pēdējām 7 pilnajām dienām. Atgriezies rīt.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Tikai visam mesh tīklam. Valsts vai apgabals atver mērījumu sarakstu.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Mēs 24 h laikā izveidojam ne vairāk kā 10 jaunas vietnes, un šis limits ir sasniegts. Mēģini vēlāk vai jautā mums Discord.",

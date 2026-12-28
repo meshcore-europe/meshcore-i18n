@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Doar pentru tot mesh-ul. Contează și nodurile care tac acum.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Un nod contează când un observator de acolo l-a auzit cel puțin o dată în acele 30 de zile. Păstrat 32 de zile.",
     "_ai": true,
@@ -9773,6 +9779,12 @@
     "value": "Fiecare citire trimisă de acest nod, ca grafice pe pagina lui.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator, direct și prin repetoare.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Contează fiecare recepție, directă sau prin repetoare. SNR-ul este cel al ultimului salt.",
@@ -18889,6 +18901,12 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Doar pentru tot mesh-ul. Nou înseamnă nou pentru observatorii noștri: repetorul poate funcționa de mai mult timp.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Mesaj nou de la echipă pentru {site}",
     "_ai": true,
@@ -23269,11 +23287,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Doar pentru tot mesh-ul. O țară sau o zonă deschide lista de măsuri.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Doar pentru tot mesh-ul. Un pachet contează la fiecare observator care l-a auzit. Doar cererile care trec prin tot mesh-ul și răspunsurile la ele.",
     "_ai": true,
@@ -23286,16 +23299,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Doar pentru tot mesh-ul. Nou înseamnă nou pentru observatorii noștri: repetorul poate funcționa de mai mult timp.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Doar pentru tot mesh-ul. Contează și nodurile care tac acum.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39118,6 +39121,12 @@
     "value": "Calculăm clasamentul în fiecare noapte din ultimele 7 zile întregi. Revino mâine.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Doar pentru tot mesh-ul. O țară sau o zonă deschide lista de măsuri.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Creăm cel mult 10 site-uri noi în 24 h, iar limita a fost atinsă. Încearcă mai târziu sau întreabă-ne pe Discord.",

@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Samo za celotno mrežo. Štejejo tudi vozlišča, ki so zdaj tiho.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Vozlišče šteje, ko ga je tamkajšnji opazovalec v teh 30 dneh slišal vsaj enkrat. Hranjeno 32 dni.",
     "_ai": true,
@@ -9773,6 +9779,12 @@
     "value": "Vse meritve, ki jih je poslalo to vozlišče, kot grafi na njegovi strani.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Samo za celotno mrežo. Šteje vsak prejem opazovalca, neposredno in prek repetitorjev.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Šteje vsak prejem, neposredno in prek repetitorjev. SNR je od zadnjega skoka.",
@@ -18889,6 +18901,12 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Samo za celotno mrežo. Nov pomeni nov za naše opazovalce: repetitor je morda vklopljen že dlje.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Novo sporočilo ekipe za {site}",
     "_ai": true,
@@ -23269,11 +23287,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Samo za celotno mrežo. Država ali območje odpre seznam meril.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Samo za celotno mrežo. Paket šteje pri vsakem opazovalcu, ki ga je slišal. Samo zahteve, ki gredo skozi celotno mrežo, in odgovori nanje.",
     "_ai": true,
@@ -23286,16 +23299,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Samo za celotno mrežo. Šteje vsak prejem opazovalca.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Samo za celotno mrežo. Nov pomeni nov za naše opazovalce: repetitor je morda vklopljen že dlje.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Samo za celotno mrežo. Štejejo tudi vozlišča, ki so zdaj tiho.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39118,6 +39121,12 @@
     "value": "Razvrstitev preštejemo vsako noč iz zadnjih 7 celih dni. Vrni se jutri.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Samo za celotno mrežo. Država ali območje odpre seznam meril.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "V 24 h ustvarimo največ 10 novih strani in ta omejitev je dosežena. Poskusi znova pozneje ali nas vprašaj na Discord.",

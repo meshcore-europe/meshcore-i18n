@@ -1309,6 +1309,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A node counts from the day any observer first heard it, also when it is silent now.": {
+    "value": "Seulement pour tout le maillage. Les nœuds silencieux aujourd'hui comptent aussi.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "76685f27"
+  },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Un nœud compte quand un observateur de la zone l'a reçu au moins une fois sur ces 30 jours. Conservé 32 jours.",
     "_ai": true,
@@ -9798,6 +9804,12 @@
     "value": "Chaque relevé envoyé par ce nœud, en graphiques sur sa page.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every reception by an observer counts, directly and over repeaters.": {
+    "value": "Seulement pour tout le maillage. Chaque réception par un observateur compte, en direct et via des répéteurs.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Chaque réception compte, directe ou par des répéteurs. Le SNR est celui du dernier saut.",
@@ -18939,6 +18951,12 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "New means new to our observers: the repeater may have been on for longer.": {
+    "value": "Seulement pour tout le maillage. Nouveau veut dire nouveau pour nos observateurs : le répéteur était peut-être allumé depuis plus longtemps.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "e7676e8e"
+  },
   "New message from the team for {site}": {
     "value": "Nouveau message de l'équipe pour {site}",
     "_ai": true,
@@ -23319,11 +23337,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Only for the whole mesh. A country or area opens the list of measures.": {
-    "value": "Seulement pour tout le maillage. Un pays ou une zone ouvre la liste des mesures.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
     "value": "Seulement pour tout le maillage. Un paquet compte chez chaque observateur qui l'a entendu. Seulement les requêtes qui traversent tout le maillage, et leurs réponses.",
     "_ai": true,
@@ -23336,16 +23349,6 @@
   },
   "Only for the whole mesh. Every reception by an observer counts.": {
     "value": "Seulement pour tout le maillage. Chaque réception par un observateur compte.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Seulement pour tout le maillage. Nouveau veut dire nouveau pour nos observateurs : le répéteur était peut-être allumé depuis plus longtemps.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Nodes that are silent now count too.": {
-    "value": "Seulement pour tout le maillage. Les nœuds silencieux aujourd'hui comptent aussi.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -39198,6 +39201,12 @@
     "value": "Nous calculons le classement chaque nuit à partir des 7 derniers jours complets. Reviens demain.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We count this for the whole mesh only, not per country or area.": {
+    "value": "Seulement pour tout le maillage. Un pays ou une zone ouvre la liste des mesures.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "946c0471"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "Nous créons au maximum 10 nouveaux sites en 24 h, et cette limite est atteinte. Réessaie plus tard, ou demande-nous sur Discord.",
