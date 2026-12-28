@@ -20,9 +20,15 @@ and the receive errors.
 get radio
 ```
 
-The 4 values, frequency, bandwidth, spreading factor and coding rate, must
-match the preset in the [settings for your area](/guides/settings/). If one
-differs, the repeater hears nothing.
+The 4 values, frequency, bandwidth, spreading factor and coding rate, should
+match the preset in the [settings for your area](/guides/settings/). If the
+frequency, the bandwidth or the spreading factor differs, the repeater hears
+nothing.
+
+The coding rate is the exception. Every packet names its own coding rate in
+its header, so a repeater also receives packets sent with another one. Set
+the coding rate of your area all the same: a higher one makes every packet
+your repeater sends longer.
 
 ## 3. The boosted receive gain is on {#rxgain}
 
@@ -77,6 +83,28 @@ set agc.reset.interval 4
 
 The value is in seconds, rounded down to a multiple of 4; `0` switches it off,
 which is the default.
+
+## 7. It hangs or restarts {#restarts}
+
+Log in and ask for its status. A short uptime means the repeater restarted.
+`get pwrmgt.bootreason` shows why it last reset: the watchdog, the reset
+pin, or a restart you asked for.
+
+Does a repeater on solar restart at night or in winter? Look at its power
+first: the battery voltage in its status, and the
+[size of the panel and the battery](/repeater-guide/#power).
+
+## 8. Read the receive errors {#errors}
+
+`stats-packets`, over USB, shows `recv` and `recv_errors`. A receive error
+is a packet the radio started to receive and could not read: the check at
+the end failed, or the header was damaged. That happens when 2 nodes send
+at once, and with signals at the edge of what the radio hears.
+
+Read the errors as a share of the packets received. A share that keeps
+growing points to collisions or to interference. Go back to
+[the noise floor](#noise), and see
+[keep traffic down](/guides/settings/#traffic).
 
 **Still stuck?** Ask your [local group](/community/), or see the other
 [problems](/support/).

@@ -32,10 +32,19 @@ a repeater that reports what it hears over MQTT.
   [MQTT on your observer](/guides/mqtt/) shows how to make your own repeater
   one.
 
+**Is the repeater yours?** Open its page on the
+[MeshCore Analyzer](https://meshcore-analyzer.eu/) and claim it. The page
+takes you through the steps, and you need an account there. People who look
+for the person behind a repeater then find one.
+
 ## Every map needs a location {#location}
 
 A node without a location has no place on any map. On a companion, set it in
-the app. On a repeater or room server, set it with:
+the app. A companion with GPS takes its own position once you switch the
+receiver on: `gps on` in Command Line, in the settings of the app. Its advert
+carries the position only when sharing it is on in the app's settings.
+
+On a repeater or room server, set it with:
 
 ```
 set lat 52.0907
