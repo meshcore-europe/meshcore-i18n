@@ -3374,6 +3374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Another account already uses this address.\u0004ms_add_taken": {
+    "value": "حساب آخر يستخدم هذا العنوان بالفعل.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Another app adds cells too, when it sends your position with each packet your radio hears. It needs to publish to mqtt.meshcore-analyzer.eu under meshcore/hunter/ or meshcore/wardriver/. The map shows only the cell. We keep the position you send next to it.": {
     "value": "يضيف تطبيق آخر خلايا أيضًا، إذا أرسل موقعك مع كل حزمة يسمعها جهازك. يجب أن ينشر إلى mqtt.meshcore-analyzer.eu تحت meshcore/hunter/ أو meshcore/wardriver/. تعرض الخريطة الخلية فقط. ونحفظ الموقع الذي ترسله بجانبها.",
     "_ai": true,
@@ -7551,11 +7556,6 @@
   },
   "Could not set the radio back, so it may still be on a scan setting. Its own settings are {params}: reconnect and press Restore, or enter them in Radio Setup.": {
     "value": "تعذّرت إعادة الراديو، لذلك قد يكون ما زال على أحد إعدادات المسح. إعداداته الأصلية هي {params}: أعد الاتصال واضغط Restore، أو أدخلها في Radio Setup.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Could not sign in. Try again in a moment.": {
-    "value": "تعذّر تسجيل الدخول. حاول مرة أخرى بعد لحظة.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31859,16 +31859,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Sign in with a code by mail": {
-    "value": "سجّل الدخول برمز عبر البريد",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Sign in with a password": {
-    "value": "سجّل الدخول بكلمة مرور",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Sign in with your account to administer this site.": {
     "value": "سجّل الدخول بحسابك لإدارة هذا الموقع.",
     "_ai": true,
@@ -33701,11 +33691,6 @@
   },
   "That is not hex.": {
     "value": "هذه ليست قيمة hex.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "That login and password do not match.": {
-    "value": "اسم الدخول وكلمة المرور غير متطابقين.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

@@ -3374,6 +3374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Another account already uses this address.\u0004ms_add_taken": {
+    "value": "Un autre compte utilise déjà cette adresse.",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Another app adds cells too, when it sends your position with each packet your radio hears. It needs to publish to mqtt.meshcore-analyzer.eu under meshcore/hunter/ or meshcore/wardriver/. The map shows only the cell. We keep the position you send next to it.": {
     "value": "Une autre app ajoute aussi des cellules quand elle envoie ta position avec chaque paquet que ta radio entend. Elle doit publier sur mqtt.meshcore-analyzer.eu sous meshcore/hunter/ ou meshcore/wardriver/. La carte montre seulement la cellule. Nous gardons à côté la position que tu envoies.",
     "_ai": true,
@@ -7551,11 +7556,6 @@
   },
   "Could not set the radio back, so it may still be on a scan setting. Its own settings are {params}: reconnect and press Restore, or enter them in Radio Setup.": {
     "value": "Impossible de remettre la radio en état, elle est peut-être encore sur un réglage de scan. Ses réglages d'origine sont {params} : reconnecte-la et appuie sur Restaurer, ou saisis-les dans Radio Setup.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Could not sign in. Try again in a moment.": {
-    "value": "Connexion impossible. Réessaie dans un instant.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -31859,16 +31859,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Sign in with a code by mail": {
-    "value": "Se connecter avec un code par mail",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "Sign in with a password": {
-    "value": "Se connecter avec un mot de passe",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Sign in with your account to administer this site.": {
     "value": "Connecte-toi avec ton compte pour administrer ce site.",
     "_ai": true,
@@ -33701,11 +33691,6 @@
   },
   "That is not hex.": {
     "value": "Ce n'est pas de l'hexadécimal.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "That login and password do not match.": {
-    "value": "Cet identifiant et ce mot de passe ne correspondent pas.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
