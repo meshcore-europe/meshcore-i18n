@@ -16,13 +16,13 @@ Deze pagina volgt MeshCore-firmware 1.19.0. Menunamen kunnen per versie van de a
 
 ## Hoort iemand mij, en waarom hoor ik niets? {#hear-me}
 
-Open eerst de RX-log in de app. Daar staat elk pakket dat je node ontvangt terwijl de app verbonden is. Blijft de log leeg: je node hoort de mesh niet. Loopt de log vol en antwoordt niemand: de mesh hoort jou niet. Dat zijn 2 verschillende problemen.
+Kijk eerst in de RX-log van de app. Daarin zie je elk pakket dat je node ontvangt zolang de app verbonden is. Blijft de log leeg, dan hoort je node de mesh niet. Komen er wel pakketten binnen maar krijg je nergens antwoord op, dan hoort de mesh jou niet. Dat zijn 2 verschillende problemen.
 
-Hoor je niets, controleer dan eerst de preset: de frequentie, bandbreedte, spreading factor en coding rate. Wijkt een van de eerste 3 af van de nodes om je heen, dan hoor je niets, hoe dichtbij ze ook zijn. Stuur daarna een flood-advert en geef het tijd. Een repeater stuurt zijn eigen advert standaard maar elke 47 uur, dus een lege lijst op de eerste dag is normaal. Zit je binnen, ga dan naar buiten of naar een hoog raam.
+Hoor je niets, kijk dan eerst naar je preset: de frequentie, de bandbreedte, de spreading factor en de coding rate. Staat een van de eerste 3 anders dan bij de nodes om je heen, dan hoor je niets, ook al staan ze vlak naast je. Klopt de preset, stuur dan een flood-advert en heb wat geduld. Een repeater stuurt zijn eigen advert standaard maar eens in de 47 uur, dus het is normaal dat je lijst de eerste dag leeg blijft. Zit je binnen, probeer het dan buiten of bij een hoog raam.
 
-Hoort niemand jou, dan klopt je preset: met de verkeerde zou je de anderen niet lezen. Controleer eerst je regio. Een nieuwe companion heeft er geen, en waar repeaters een bericht zonder regio laten vallen, stopt het jouwe daar. Stel de regio van je gebied in. Helpt dat niet, dan bereikt een repeater jou wel en jij hem niet. Ga hoger of naar buiten, en controleer of de antenne vastgeschroefd zit.
+Hoort niemand jou, dan zit je preset goed, want anders zou je de anderen ook niet kunnen lezen. Kijk dan eerst naar je regio. Een nieuwe companion heeft er nog geen, en in een gebied waar repeaters berichten zonder regio niet doorgeven, komt jouw bericht daar niet verder. Stel de regio van je gebied in. Helpt dat niet, dan hoor jij de repeater wel, maar hij jou niet. Zoek een hogere plek of ga naar buiten, en kijk of je antenne goed vastgedraaid zit.
 
-Stuur om te testen een bericht in het kanaal `#test`. Zoek het daarna op bij Kanalen op meshcore-analyzer.eu. Daar zie je hoeveel observers het hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Een bericht dat er na 2 minuten niet staat, heeft geen observer bereikt.
+Testen doe je met een bericht in het kanaal `#test`. Zoek het daarna op bij Kanalen op meshcore-analyzer.eu. Daar zie je hoeveel observers je bericht hebben gehoord en welke repeaters het hebben doorgegeven. Een observer is een node die via MQTT doorstuurt wat hij hoort. Staat je bericht er na 2 minuten nog niet, dan heeft geen enkele observer het gehoord.
 
 Lees meer: [je bericht komt niet weg](/support/messages/#reach) en [er verschijnen geen nodes of contacten](/support/no-nodes/).
 

@@ -16,21 +16,21 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Is er iemand actief bij mij in de buurt, en is er dekking? {#around-me}
 
-Open een dekkingskaart en kijk naar je eigen omgeving. Op de kaartenpagina staan de kaarten voor Europa en per land. Ze tonen de nodes om je heen en waar de mesh komt.
+Open een dekkingskaart en zoek je eigen omgeving op. Op de kaartenpagina vind je de kaarten voor heel Europa en per land. Daarop zie je welke nodes er bij jou in de buurt staan en tot waar de mesh reikt.
 
-Geen kaart is compleet. Een node staat er alleen op als de eigenaar hem heeft gepubliceerd, of als een observer hem heeft gehoord: een node die via internet meldt wat hij hoort. Een lege plek op de kaart bewijst dus niet dat er niemand is.
+Geen enkele kaart is compleet. Een node staat er pas op als de eigenaar hem heeft gepubliceerd, of als een observer hem heeft gehoord. Een observer is een node die via internet doorgeeft wat hij hoort. Een lege plek op de kaart betekent dus niet dat daar niemand zit.
 
-Je lokale groep weet waar de repeaters staan en welke kanalen druk zijn. Heb je al een node? Stuur een bericht in een testkanaal en kijk wie er antwoordt.
+Je lokale groep weet waar de repeaters staan en in welke kanalen het druk is. Heb je al een node? Stuur dan een bericht in een testkanaal en kijk wie er reageert.
 
 Lees meer: [dekkingskaarten](/map/).
 
 ## Van wie is deze repeater, en is hij nog in de lucht? {#who-runs-repeater}
 
-Zoek de repeater op naam op meshcore-analyzer.eu. Op zijn pagina staat wanneer de repeater voor het laatst is gehoord, dus je ziet of hij in de lucht is. Heeft de eigenaar de repeater daar geclaimd, dan staat dat er ook. Anders staat er dat de repeater niet geclaimd is.
+Zoek de repeater op naam op meshcore-analyzer.eu. Op zijn pagina zie je wanneer hij voor het laatst is gehoord, en dus of hij nog in de lucht is. Heeft de eigenaar de repeater daar geclaimd, dan staat dat er ook bij. Zo niet, dan staat er dat hij niet geclaimd is.
 
-Geen eigenaar op de pagina? Vraag het de lokale groep van het gebied, en noem de repeater. Vanaf je eigen companion kun je een repeater zelf controleren: log in als gast, en een antwoord betekent dat hij in de lucht is.
+Staat er geen eigenaar bij? Vraag het dan in de lokale groep van dat gebied en noem de naam van de repeater. Met je eigen companion kun je ook zelf kijken of een repeater het doet. Log in als gast: krijg je antwoord, dan is hij in de lucht.
 
-Beheer je zelf een repeater? Zet in `set owner.info` hoe je te bereiken bent, en claim hem op de Analyzer. Dan hoeft niemand je te zoeken.
+Heb je zelf een repeater staan? Zet dan in `set owner.info` hoe mensen je kunnen bereiken en claim hem op de Analyzer. Dan hoeft niemand naar je te zoeken.
 
 Lees meer: [van wie is een repeater](/support/reach-repeater/#owner).
 

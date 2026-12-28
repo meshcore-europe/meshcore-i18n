@@ -16,11 +16,11 @@ Deze pagina volgt MeshCore-firmware 1.19.0.
 
 ## Welke regio stel ik in, en ook op mijn companion? {#which-region}
 
-Stel de regio in die jouw gebied gebruikt, op je companion en op je repeater. Bij Aanbevolen instellingen staan de regio's per gebied, en je lokale groep kent ze ook. Gebruikt niemand om je heen regio's? Laat het veld dan leeg.
+Stel de regio in die ze in jouw gebied gebruiken, op je companion en ook op je repeater. Welke dat is, staat per gebied bij Aanbevolen instellingen, en je lokale groep weet het ook. Gebruikt niemand bij jou in de buurt regio's? Laat het veld dan leeg.
 
-Een nieuwe companion heeft geen regio. Stel er 1 standaardregio op in: die komt op elk kanaalbericht dat je stuurt, op je flood-adverts en op je eerste bericht aan een contact. Op een repeater voeg je elke regio toe die hij bedient, en geen andere.
+Een nieuwe companion heeft nog geen regio. Stel er 1 standaardregio op in. Die gaat dan mee met elk kanaalbericht dat je stuurt, met je flood-adverts en met je eerste bericht aan een contact. Op een repeater zet je elke regio die hij bedient, en verder geen.
 
-Zonder regio leest je companion nog steeds alles. In een gebied waar repeaters berichten zonder regio laten vallen, hoort niemand jou.
+Zonder regio kan je companion nog steeds alles lezen. Maar in een gebied waar repeaters berichten zonder regio niet doorgeven, hoort niemand jou.
 
 Lees meer: [welke regio je instelt](/guides/regions/#which).
 
