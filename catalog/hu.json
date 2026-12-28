@@ -1310,10 +1310,9 @@
     "_seeded": "2026-12-23"
   },
   "A node counts from the day any observer first heard it, also when it is silent now.": {
-    "value": "Csak a teljes meshre. A most hallgató csomópontok is számítanak.",
+    "value": "Egy csomópont attól a naptól számít, amikor egy megfigyelő először hallotta, akkor is, ha most hallgat.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "76685f27"
+    "_seeded": "2026-12-28"
   },
   "A node counts when an observer there heard it at least once in those 30 days. Kept 32 days.": {
     "value": "Egy csomópont akkor számít, ha egy ottani megfigyelő legalább egyszer hallotta abban a 30 napban. 32 napig őrizzük.",
@@ -9781,10 +9780,9 @@
     "_seeded": "2026-12-23"
   },
   "Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít, közvetlenül és átjátszókon át is.",
+    "value": "Egy megfigyelő minden vétele számít, közvetlenül és átjátszókon át is.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-28"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Minden vétel számít, közvetlenül és átjátszón át is. Az SNR az utolsó ugrásé.",
@@ -18902,10 +18900,9 @@
     "_seeded": "2026-10-27"
   },
   "New means new to our observers: the repeater may have been on for longer.": {
-    "value": "Csak a teljes meshre. Az új azt jelenti, hogy új a megfigyelőinknek: az átjátszó lehet, hogy régebb óta be van kapcsolva.",
+    "value": "Az új azt jelenti, hogy új a megfigyelőinknek: az átjátszó lehet, hogy régebb óta be van kapcsolva.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "e7676e8e"
+    "_seeded": "2026-12-28"
   },
   "New message from the team for {site}": {
     "value": "Új üzenet a csapattól ennek: {site}",
@@ -39123,10 +39120,9 @@
     "_seeded": "2026-12-23"
   },
   "We count this for the whole mesh only, not per country or area.": {
-    "value": "Csak a teljes meshre. Egy ország vagy terület megnyitja a mérőszámok listáját.",
+    "value": "Ezt csak a teljes meshre számoljuk, országonként vagy területenként nem.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "946c0471"
+    "_seeded": "2026-12-28"
   },
   "We create at most 10 new sites in 24 h, and that limit is reached. Try again later, or ask us on Discord.": {
     "value": "24 h alatt legfeljebb 10 új oldalt hozunk létre, és ez a korlát betelt. Próbáld újra később, vagy kérdezz minket Discordon.",
