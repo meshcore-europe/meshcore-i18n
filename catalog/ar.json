@@ -269,6 +269,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 cell\u0004nx_mapper_tune_cells_one": {
+    "value": "1 خلية",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 cell mapped": {
     "value": "خلية 1 مرسومة",
     "_ai": true,
@@ -2586,6 +2591,11 @@
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "بعد 2 دقيقة لم يسمع أي مراقب رسالتك. نراجع 3 أمور، الأرجح أولًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "After Stop it goes back to {own}.": {
+    "value": "بعد الإيقاف يعود إلى {own}.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -14674,6 +14684,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In use on 1 radio in this area": {
+    "value": "مستخدم على جهاز راديو 1 في هذه المنطقة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In use on {n} radios in this area": {
+    "value": "مستخدم على {n} من أجهزة الراديو في هذه المنطقة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In view": {
     "value": "في العرض",
     "_ai": true,
@@ -22469,6 +22489,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Not on other settings either. Your radio is back on {own}.": {
+    "value": "ولا على إعدادات أخرى. عاد جهازك إلى {own}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Not on the board 7 days earlier": {
     "value": "لم يكن على اللوحة قبل 7 أيام",
     "_ai": true,
@@ -22668,6 +22693,11 @@
     "value": "لم يُسمع شيء",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing heard for {n} min on {set}": {
+    "value": "لم يُسمع شيء منذ {n} د على {set}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing heard in this period.": {
     "value": "لم يُسمع شيء في هذه الفترة.",
@@ -23771,6 +23801,11 @@
   },
   "On this device": {
     "value": "على هذا الجهاز",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "On this frequency your radio only listens.": {
+    "value": "على هذا التردد يستمع جهازك فقط.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -34464,6 +34499,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Switch my radio when I hear nothing": {
+    "value": "بدّل إعدادات جهازي عندما لا أسمع شيئًا",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Switch on Coverage upload": {
     "value": "شغّل رفع التغطية",
     "_ai": true,
@@ -34478,6 +34518,11 @@
     "value": "بدّل التقرير",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Switched to {set}": {
+    "value": "تم التبديل إلى {set}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Switches Wi-Fi on with 1 or off with 0, after a reboot. Without a network name, the companion does not start Wi-Fi.": {
     "value": "يشغّل Wi-Fi بالقيمة 1 أو يوقفه بالقيمة 0، بعد إعادة التشغيل. دون اسم شبكة، لا يشغّل المرافق Wi-Fi.",
@@ -35658,6 +35703,11 @@
     "value": "تعذّر تحميل أجهزة المرافق عبر هذا المكرّر.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The connection dropped before we could put it back. Connect it again and we set it back to {own}.": {
+    "value": "انقطع الاتصال قبل أن نتمكن من إعادته. وصّله من جديد وسنعيده إلى {own}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
     "value": "انقطع الاتصال أثناء الضبط. لا نعرف ما الذي وصل. اتصل من جديد وسنقرأ الراديو الخاص بك مرة أخرى.",
@@ -40199,6 +40249,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Used a lot in Europe": {
+    "value": "يُستخدم كثيرًا في أوروبا",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Used for message times and for date-and-time display. Empty: {empty}.": {
     "value": "تُستخدم لأوقات الرسائل ولعرض التاريخ والوقت. إن كان فارغًا: {empty}.",
     "_ai": true,
@@ -41734,6 +41789,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "When you hear nothing for 2 minutes, the Mapper tries the settings in use there. After Stop your radio gets its own settings back.": {
+    "value": "عندما لا تسمع شيئًا لمدة 2 دقيقة، يجرّب Mapper الإعدادات المستخدمة هناك. بعد الإيقاف يستعيد جهازك إعداداته الأصلية.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "أين يُسمع مكرّر، بلون إعدادات الراديو الخاصة به",
     "_ai": true,
@@ -43089,6 +43149,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You hear nothing here": {
+    "value": "لا تسمع شيئًا هنا",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You mapped 1 cell": {
     "value": "رسمت 1 خلية",
     "_ai": true,
@@ -43609,6 +43674,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "Your own setting": {
+    "value": "إعدادك الأصلي",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your period hides {n} nodes": {
     "value": "الفترة التي اخترتها تخفي {n} من العقد",
     "_ai": true,
@@ -43749,6 +43819,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio did not say whether it passes on packets of others. A scan could turn that off, so it was not started.": {
+    "value": "لم يُفد جهاز الراديو لديك إن كان يمرّر حزم الآخرين. قد يوقف المسح ذلك، لذلك لم يبدأ.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Your radio did not say whether it passes on packets of others. Switching could turn that off, so your radio stays on its own settings.": {
+    "value": "لم يُفد جهاز الراديو لديك إن كان يمرّر حزم الآخرين. قد يوقف التبديل ذلك، لذلك يبقى جهازك على إعداداته الأصلية.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio did not sign this check. Try again, or turn off counting and save.": {
     "value": "لم يوقّع راديوك هذا التحقق. حاول مجددًا، أو أوقف الاحتساب واحفظ.",
     "_ai": true,
@@ -43824,6 +43904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on its own settings": {
+    "value": "عاد جهازك إلى إعداداته الأصلية",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is back on what it had.": {
     "value": "عاد الراديو الخاص بك إلى ما كان عليه.",
     "_ai": true,
@@ -43839,10 +43924,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is getting its own settings back": {
+    "value": "جهازك يستعيد إعداداته الأصلية",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is not connected": {
     "value": "الراديو الخاص بك غير متصل",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Your radio is on {set} now": {
+    "value": "جهازك الآن على {set}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Your radio is searching": {
+    "value": "جهازك يبحث",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio is set up right.": {
     "value": "الراديو الخاص بك مضبوط بشكل صحيح.",
@@ -43856,6 +43956,11 @@
   },
   "Your radio is still loading its contacts and messages": {
     "value": "ما زال الراديو الخاص بك يحمّل جهات الاتصال والرسائل",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Your radio is still on {set}": {
+    "value": "ما زال جهازك على {set}",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -43874,6 +43979,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio now": {
+    "value": "جهازك الآن",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio only repeats for others on: {list} MHz.": {
     "value": "لا يكرّر الراديو الخاص بك للآخرين إلا على: {list} MHz.",
     "_ai": true,
@@ -43888,6 +43998,16 @@
     "value": "يمرّر الراديو الخاص بك كل حزمة يستطيع تمريرها. يستهلك ذلك البطارية، وزمن البث لكل من حولك. يمكنك إيقافه هنا.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Your radio passes on packets of others. A scan would turn that off, so it was not started.": {
+    "value": "جهاز الراديو لديك يمرّر حزم الآخرين. المسح يوقف ذلك، لذلك لم يبدأ.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Your radio passes on packets of others. Switching would turn that off, so your radio stays on its own settings.": {
+    "value": "جهاز الراديو لديك يمرّر حزم الآخرين. التبديل يوقف ذلك، لذلك يبقى جهازك على إعداداته الأصلية.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio preset": {
     "value": "إعدادك المسبق للراديو",
@@ -52659,6 +52779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} cells\u0004nx_mapper_tune_cells": {
+    "value": "{n} خلايا",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} cells mapped": {
     "value": "الخلايا المرسومة: {n}",
     "_ai": true,
@@ -54048,6 +54173,11 @@
     "value": "قبل {n} ث",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} s left": {
+    "value": "بقي {n} ث",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} saved questions passed their limit": {
     "value": "تجاوزت أسئلة محفوظة حدودها: {n}",
