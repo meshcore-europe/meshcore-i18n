@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Iba pre celý mesh. Paket sa počíta pri každom observeri, ktorý ho počul. Iba požiadavky, ktoré idú cez celý mesh, a odpovede na ne.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Paket sa počíta raz, bez ohľadu na to, koľko observerov ho počulo. Pre krajinu alebo oblasť počítame príjmy, lebo paket môže byť počuť vo viacerých oblastiach.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Len pre repeatery, ktoré sú zároveň observer. Jeho vlastné počítadlo zahŕňa aj jeho vlastné adverty. Počítajú sa len hodiny, v ktorých sa sám hlásil. Uchováva sa 30 dní.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Iba pre celý mesh. Paket sa počíta pri každom observeri, ktorý ho počul. Iba požiadavky, ktoré idú cez celý mesh, a odpovede na ne.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Len pre celú sieť. Uzol sa počíta v každej krajine, kde ho počul observer, takže pri hraniciach niekedy v dvoch krajinách.",

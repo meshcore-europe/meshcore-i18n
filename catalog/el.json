@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Μόνο για όλο το mesh. Ένα πακέτο μετράει σε κάθε παρατηρητή που το άκουσε. Μόνο αιτήματα που περνούν από όλο το mesh, και οι απαντήσεις τους.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Ένα πακέτο μετράει μία φορά, όσοι παρατηρητές κι αν το άκουσαν. Για μια χώρα ή περιοχή μετράμε λήψεις, γιατί ένα πακέτο μπορεί να ακουστεί σε πολλές περιοχές.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Μόνο για αναμεταδότες που είναι και παρατηρητές. Ο δικός του μετρητής περιλαμβάνει και τα δικά του advert. Μετρούν μόνο οι ώρες που αναφέρθηκε ο ίδιος. Τα κρατάμε 30 ημέρες.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Μόνο για όλο το mesh. Ένα πακέτο μετράει σε κάθε παρατηρητή που το άκουσε. Μόνο αιτήματα που περνούν από όλο το mesh, και οι απαντήσεις τους.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Μόνο για όλο το δίκτυο. Ένας κόμβος μετρά σε κάθε χώρα όπου τον άκουσε παρατηρητής, άρα κοντά σε σύνορα μερικές φορές σε δύο χώρες.",

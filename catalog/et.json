@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Ainult kogu võrgu kohta. Pakett loeb iga vaatleja juures, kes seda kuulis. Ainult päringud, mis lähevad läbi kogu võrgu, ja vastused neile.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakett loeb üks kord, olenemata sellest, mitu vaatlejat seda kuulis. Riigi või ala puhul loeme vastuvõtte, sest paketti võidakse kuulda mitmes alas.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Ainult repiitritele, mis on ka vaatlejad. Tema enda loendur sisaldab tema enda kuulutusi. Arvesse lähevad ainult tunnid, mil ta ise teatas. Säilitatakse 30 päeva.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Ainult kogu võrgu kohta. Pakett loeb iga vaatleja juures, kes seda kuulis. Ainult päringud, mis lähevad läbi kogu võrgu, ja vastused neile.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Ainult kogu võrgu kohta. Sõlm läheb arvesse igas riigis, kus mõni vaatleja seda kuulis, seega piiri lähedal vahel kahes riigis.",

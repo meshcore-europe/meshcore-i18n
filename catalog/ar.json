@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "للشبكة كلها فقط. تُحسب الحزمة عند كل مراقب سمعها. فقط الطلبات التي تمر عبر الشبكة كلها، والردود عليها.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "تُحسب الحزمة مرة واحدة، مهما كان عدد المراقبين الذين سمعوها. في البلد أو المنطقة نحسب عمليات الاستقبال، لأن الحزمة قد تُسمع في أكثر من منطقة.",
     "_ai": true,
@@ -24415,11 +24421,6 @@
     "value": "فقط للمكرّرات التي هي مراقبون أيضًا. عدّاده الخاص يشمل إشعاراته هو. تُحسب فقط الساعات التي أبلغ فيها عن نفسه. تُحفظ 30 يومًا.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "للشبكة كلها فقط. تُحسب الحزمة عند كل مراقب سمعها. فقط الطلبات التي تمر عبر الشبكة كلها، والردود عليها.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "للشبكة كلها فقط. تُحسب العقدة في كل بلد سمعها فيه مراقب، لذا قد تُحسب قرب الحدود في بلدين.",

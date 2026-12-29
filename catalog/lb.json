@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Nëmme fir de ganze Mesh. E Paket zielt bei all Observer, deen en héieren huet. Nëmmen Ufroen, déi duerch de ganze Mesh ginn, an d'Äntwerten drop.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "E Paket zielt eemol, egal wéi vill Observeren en héieren hunn. Fir e Land oder Gebitt ziele mir Empfäng, well e Paket a méi wéi engem Gebitt héieren ka ginn.",
     "_ai": true,
@@ -24358,11 +24364,6 @@
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Nëmme fir Repeater, déi och Observer sinn. Säin eegene Zieler enthält seng eegen Adverts. Nëmmen Stonnen, an deenen e sech gemellt huet, zielen. 30 Deeg gespäichert.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Nëmme fir de ganze Mesh. E Paket zielt bei all Observer, deen en héieren huet. Nëmmen Ufroen, déi duerch de ganze Mesh ginn, an d'Äntwerten drop.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

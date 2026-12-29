@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Mesh sare osorako bakarrik. Pakete bat entzun zuen behatzaile bakoitzean zenbatzen da. Mesh sare osotik igarotzen diren eskaerak bakarrik, eta horien erantzunak.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakete bat behin zenbatzen da, zenbat behatzailek entzun duten kontuan hartu gabe. Herrialde edo eremu baterako harrerak zenbatzen ditugu, pakete bat eremu batean baino gehiagotan entzun daitekeelako.",
     "_ai": true,
@@ -24358,11 +24364,6 @@
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Behatzaile ere badiren errepikagailuentzat bakarrik. Bere kontagailuak bere iragarkiak ere barne hartzen ditu. Bere burua eman zuen orduak bakarrik kontatzen dira. 30 egunez gordetzen da.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Mesh sare osorako bakarrik. Pakete bat entzun zuen behatzaile bakoitzean zenbatzen da. Mesh sare osotik igarotzen diren eskaerak bakarrik, eta horien erantzunak.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

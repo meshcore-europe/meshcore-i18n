@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pecyn yn cyfrif wrth bob arsylwr a'i clywodd. Dim ond ceisiadau sy'n mynd drwy'r rhwyll gyfan, a'r atebion iddynt.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Mae pecyn yn cyfrif unwaith, faint bynnag o arsylwyr a'i clywodd. Ar gyfer gwlad neu ardal rydym yn cyfrif derbyniadau, oherwydd gall pecyn gael ei glywed mewn mwy nag un ardal.",
     "_ai": true,
@@ -24358,11 +24364,6 @@
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Dim ond ar gyfer ailadroddyddion sydd hefyd yn arsylwr. Mae ei gownter ei hun yn cynnwys ei adverts ei hun. Dim ond oriau pan adroddodd ei hun sy'n cyfrif. Yn cael ei gadw 30 diwrnod.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pecyn yn cyfrif wrth bob arsylwr a'i clywodd. Dim ond ceisiadau sy'n mynd drwy'r rhwyll gyfan, a'r atebion iddynt.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

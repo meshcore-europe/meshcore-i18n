@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Għall-mesh kollu biss. Pakkett jgħodd għand kull observer li semgħu. Talbiet li jgħaddu mill-mesh kollu biss, u t-tweġibiet għalihom.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakkett jgħodd darba, ikun kemm ikun in-numru ta' observers li semgħuh. Għal pajjiż jew żona ngħoddu r-riċevimenti, għax pakkett jista' jinstema' f'aktar minn żona waħda.",
     "_ai": true,
@@ -24358,11 +24364,6 @@
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Biss għal repeaters li huma wkoll observer. Il-counter tiegħu jinkludi l-adverts tiegħu stess. Jgħoddu biss is-sigħat li fihom irrapporta hu stess. Jinżamm 30 jum.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Għall-mesh kollu biss. Pakkett jgħodd għand kull observer li semgħu. Talbiet li jgħaddu mill-mesh kollu biss, u t-tweġibiet għalihom.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

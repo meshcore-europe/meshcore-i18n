@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Solo per tutta la mesh. Un pacchetto conta presso ogni observer che l'ha sentito. Solo le richieste che attraversano tutta la mesh e le relative risposte.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Un pacchetto conta una volta, indipendentemente da quanti observer l'hanno sentito. Per un paese o una zona contiamo le ricezioni, perché un pacchetto può essere sentito in più zone.",
     "_ai": true,
@@ -24361,11 +24367,6 @@
     "value": "Solo per i ripetitori che sono anche observer. Il suo contatore include i suoi annunci. Contano solo le ore in cui ha comunicato i propri dati. Conservato 30 giorni.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Solo per tutta la mesh. Un pacchetto conta presso ogni observer che l'ha sentito. Solo le richieste che attraversano tutta la mesh e le relative risposte.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Solo per tutta la rete. Un nodo conta in ogni paese dove un observer lo ha sentito, quindi vicino a un confine a volte in due paesi.",

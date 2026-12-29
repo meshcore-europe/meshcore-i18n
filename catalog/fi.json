@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Vain koko meshille. Paketti lasketaan jokaisella sen kuulleella tarkkailijalla. Vain koko meshin läpi kulkevat pyynnöt ja niiden vastaukset.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Paketti lasketaan kerran, kuulipa sen kuinka moni tarkkailija tahansa. Maalle tai alueelle laskemme vastaanotot, koska paketti voi kuulua useammalla alueella.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Vain toistimille, jotka ovat myös tarkkailijoita. Sen oma laskuri sisältää sen omat ilmoitukset. Vain tunnit, joina se ilmoitti itsestään, lasketaan. Säilytetään 30 päivää.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Vain koko meshille. Paketti lasketaan jokaisella sen kuulleella tarkkailijalla. Vain koko meshin läpi kulkevat pyynnöt ja niiden vastaukset.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Vain koko verkolle. Solmu lasketaan jokaisessa maassa, jossa tarkkailija kuuli sen, joten rajan lähellä joskus kahdessa maassa.",

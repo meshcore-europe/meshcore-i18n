@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Samo za cijeli mesh. Paket se broji kod svakog observera koji ga je čuo. Samo zahtjevi koji idu kroz cijeli mesh i odgovori na njih.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Paket se broji jednom, bez obzira koliko ga je observera čulo. Za državu ili područje brojimo prijeme, jer se paket može čuti u više područja.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Samo za repetitore koji su ujedno observer. Njegov vlastiti brojač uključuje i njegove adverte. Broje se samo sati u kojima se sam javio. Čuva se 30 dana.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Samo za cijeli mesh. Paket se broji kod svakog observera koji ga je čuo. Samo zahtjevi koji idu kroz cijeli mesh i odgovori na njih.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Samo za cijelu mrežu. Čvor se broji u svakoj zemlji u kojoj ga je čuo observer, pa blizu granice ponekad u dvije zemlje.",

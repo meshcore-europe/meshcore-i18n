@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Samo za celotno mrežo. Paket šteje pri vsakem opazovalcu, ki ga je slišal. Samo zahteve, ki gredo skozi celotno mrežo, in odgovori nanje.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Paket šteje enkrat, ne glede na to, koliko opazovalcev ga je slišalo. Za državo ali območje štejemo prejeme, ker je paket lahko slišan v več območjih.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Samo za repetitorje, ki so tudi opazovalci. Njegov lastni števec vključuje njegove lastne najave. Štejejo samo ure, v katerih se je sam javil. Hranjeno 30 dni.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Samo za celotno mrežo. Paket šteje pri vsakem opazovalcu, ki ga je slišal. Samo zahteve, ki gredo skozi celotno mrežo, in odgovori nanje.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Samo za celotno omrežje. Vozlišče šteje v vsaki državi, kjer ga je slišal opazovalec, zato ob meji včasih v dveh državah.",

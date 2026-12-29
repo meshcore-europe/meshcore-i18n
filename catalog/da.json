@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Kun for hele meshet. En pakke tæller hos hver observer, der hørte den. Kun forespørgsler, der går gennem hele meshet, og svarene på dem.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "En pakke tæller én gang, uanset hvor mange observers der hørte den. For et land eller område tæller vi modtagelser, fordi en pakke kan høres i mere end ét område.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Kun for repeatere, der også er observer. Dens egen tæller tæller dens egne adverts med. Kun timer, hvor den selv rapporterede, tæller. Gemmes i 30 dage.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Kun for hele meshet. En pakke tæller hos hver observer, der hørte den. Kun forespørgsler, der går gennem hele meshet, og svarene på dem.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Kun for hele netværket. En node tæller i hvert land, hvor en observer hørte den, så nær en grænse nogle gange i to lande.",

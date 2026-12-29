@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Tik visam mesh tinklui. Paketas skaičiuojamas prie kiekvieno jį girdėjusio stebėtojo. Tik užklausos, einančios per visą mesh tinklą, ir atsakymai į jas.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Paketas skaičiuojamas kartą, kad ir kiek stebėtojų jį girdėjo. Šaliai ar sričiai skaičiuojame priėmimus, nes paketą gali girdėti daugiau nei vienoje srityje.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Tik retransliatoriams, kurie kartu yra ir stebėtojai. Jo paties skaitiklis apima ir jo paties skelbimus. Skaičiuojamos tik valandos, kai jis pats pranešė. Saugoma 30 dienų.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Tik visam mesh tinklui. Paketas skaičiuojamas prie kiekvieno jį girdėjusio stebėtojo. Tik užklausos, einančios per visą mesh tinklą, ir atsakymai į jas.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Tik visam tinklui. Mazgas skaičiuojamas kiekvienoje šalyje, kurioje jį girdėjo stebėtojas, todėl prie sienos kartais dviejose šalyse.",

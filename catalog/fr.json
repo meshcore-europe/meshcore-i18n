@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Seulement pour tout le maillage. Un paquet compte chez chaque observateur qui l'a entendu. Seulement les requêtes qui traversent tout le maillage, et leurs réponses.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Un paquet compte une fois, quel que soit le nombre d'observateurs qui l'ont entendu. Pour un pays ou une zone, nous comptons les réceptions, car un paquet peut être entendu dans plusieurs zones.",
     "_ai": true,
@@ -24415,11 +24421,6 @@
     "value": "Seulement pour les répéteurs qui sont aussi observateurs. Son propre compteur inclut ses propres annonces. Seules comptent les heures où il a transmis ses données. Conservé 30 jours.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Seulement pour tout le maillage. Un paquet compte chez chaque observateur qui l'a entendu. Seulement les requêtes qui traversent tout le maillage, et leurs réponses.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Seulement pour tout le réseau. Un nœud compte dans chaque pays où un observateur l'a entendu, donc près d'une frontière parfois dans deux pays.",

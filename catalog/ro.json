@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Doar pentru tot mesh-ul. Un pachet contează la fiecare observator care l-a auzit. Doar cererile care trec prin tot mesh-ul și răspunsurile la ele.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Un pachet contează o dată, oricâți observatori l-ar fi auzit. Pentru o țară sau o zonă numărăm recepțiile, pentru că un pachet se poate auzi în mai multe zone.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Doar pentru repetoarele care sunt și observator. Contorul propriu include propriile anunțuri. Contează doar orele în care s-a raportat singur. Păstrat 30 de zile.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Doar pentru tot mesh-ul. Un pachet contează la fiecare observator care l-a auzit. Doar cererile care trec prin tot mesh-ul și răspunsurile la ele.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Doar pentru toată rețeaua. Un nod contează în fiecare țară unde l-a auzit un observator, deci lângă o graniță uneori în două țări.",

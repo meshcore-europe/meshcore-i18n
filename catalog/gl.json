@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Só para toda a malla. Un paquete conta en cada observador que o escoitou. Só as peticións que percorren toda a malla e as súas respostas.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Un paquete conta unha vez, sen importar cantos observadores o escoitasen. Nun país ou zona contamos recepcións, porque un paquete pode escoitarse en máis dunha zona.",
     "_ai": true,
@@ -24358,11 +24364,6 @@
   },
   "Only for repeaters that are also an observer. Its own counter includes its own adverts. Only hours in which it reported itself count. Kept 30 days.": {
     "value": "Só para repetidores que tamén son observador. O seu propio contador inclúe os seus propios anuncios. Só contan as horas nas que se comunicou. Gárdase 30 días.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Só para toda a malla. Un paquete conta en cada observador que o escoitou. Só as peticións que percorren toda a malla e as súas respostas.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },

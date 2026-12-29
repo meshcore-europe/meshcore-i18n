@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Tikai visam mesh tīklam. Pakete tiek skaitīta pie katra novērotāja, kas to dzirdēja. Tikai pieprasījumi, kas iet caur visu mesh tīklu, un atbildes uz tiem.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakete tiek skaitīta vienreiz, lai cik novērotāju to dzirdēja. Valstij vai apgabalam mēs skaitām uztveršanas, jo paketi var dzirdēt vairāk nekā vienā apgabalā.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Tikai retranslatoriem, kas ir arī novērotāji. Tā skaitītājā ir arī paša adverti. Skaitās tikai stundas, kurās tas pats ziņoja. Glabājam 30 dienas.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Tikai visam mesh tīklam. Pakete tiek skaitīta pie katra novērotāja, kas to dzirdēja. Tikai pieprasījumi, kas iet caur visu mesh tīklu, un atbildes uz tiem.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Tikai visam tīklam. Mezglu skaita katrā valstī, kur to dzirdēja novērotājs, tāpēc pie robežas dažreiz divās valstīs.",

@@ -1459,6 +1459,12 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
+    "value": "Només per a tota la malla. Un paquet compta a cada observador que l'ha sentit. Només sol·licituds que recorren tota la malla, i les seves respostes.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "7991fa22"
+  },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Un paquet compta una vegada, tant se val quants observadors l'hagin sentit. En un país o una zona comptem recepcions, perquè un paquet es pot sentir en més d'una zona.",
     "_ai": true,
@@ -24365,11 +24371,6 @@
     "value": "Només per a repetidors que també són observador. El seu propi comptador inclou els seus anuncis. Només compten les hores en què ha informat. Es conserva 30 dies.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.": {
-    "value": "Només per a tota la malla. Un paquet compta a cada observador que l'ha sentit. Només sol·licituds que recorren tota la malla, i les seves respostes.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Només per a tota la xarxa. Un node compta a cada país on el va sentir un observador, així que prop d'una frontera de vegades compta en dos països.",
