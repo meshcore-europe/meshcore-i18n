@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Yhdistä radio tiliin",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Yhdistä toinen radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Linkkibudjetti",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Yhteysikkuna",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Yhdistä radiosi tiliisi. Sen jälkeen voit kirjautua myös sillä, ilman sähköpostia, ja radion solmu on heti sinun.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Yhteyslaadun tutka",
@@ -23048,6 +23063,11 @@
     "value": "Varattu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "Tiliisi yhdistämästäsi radiosta säilytämme nimen ja julkisen avaimen, kunnes poistat yhteyden tai tilisi poistetaan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "Toistimesta, jonka sijaintia ei tiedetä, tiedämme vain, että kuulit sen matkalla. Se voi olla muualla.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Kirjaudu sisään radiollasi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Ilmoittaudu ensin",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Se ei onnistunut. Yritä uudelleen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Se ei onnistunut. Yritä uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Tiedostoa ei voitu lukea.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Tämä selain ei voi muodostaa yhteyttä radioon. Käytä Chromea tai Edgeä tietokoneella tai Androidissa.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Tämä selain ei voi kopioida kuvaa. Lataa se sen sijaan.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Tämä radio kuuluu toiselle tilille. Poista yhteys ensin siellä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Tämä radio ei osaa allekirjoittaa välittäjien tunnisteita laitteessa, joten selaimen täytyy lukea sen yksityinen avain paikallisesti allekirjoitusta varten. Avain pysyy tässä selaimessa, sitä ei lähetetä minnekään, ja se pyyhitään muistista heti allekirjoituksen jälkeen. Sallitaanko tämä?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Tämä radio ei voi allekirjoittaa itse. Siksi selaimesi täytyy lukea sen yksityinen avain allekirjoittaakseen Ranking-sivua varten. Avain pysyy tässä selaimessa, sitä ei lähetetä minnekään, ja se pyyhitään muistista heti sen jälkeen. Sallitaanko tämä?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Tämä radio ei voi allekirjoittaa. Päivitä sen laiteohjelmisto ja yritä uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Tätä radiota ei ole vielä yhdistetty tiliin. Kirjaudu sähköpostiosoitteellasi ja yhdistä se sitten Asetuksissa.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Tällä toistimella oli jo voimassa oleva tarkistus. Tarkistuksesi tallennetaan, mutta sitä ei lasketa Ranking-sivulle.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Poista yhteys tiliin",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Nimetön lähettäjä",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Odotetaan sijaintiasi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Odotetaan radiotasi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Odottaa taukoa enintään",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Toimii, jos olet aiemmin yhdistänyt sen tiliisi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Toimii Chromium-selaimessa (Chrome tai Edge). Pidä tämä välilehti auki ja tietokone hereillä syötön ajan.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Et voi enää kirjautua radiolla {name}. Solmu pysyy sinun.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Voit julkaista, kun sivustollasi on logo ja alue. Asetat molemmat konsolissa.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Voit tallentaa 24 kysymystä. Vanhin poistettiin.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Näillä radioilla kirjaudut ilman sähköpostia.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Voit yhä lukea viestejäsi. Se, minkä lähetät nyt, odottaa täällä. Kun yhteys on taas päällä, sinä valitset, lähteekö se.",
@@ -43493,6 +43568,11 @@
     "value": "Radioasetuksesi ratkaisevat, mitkä radiot voivat puhua sinun radiosi kanssa. Asetukset-sivu näyttää, mitä käyttää.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Radiosi allekirjoittaa koodin. Avain pysyy radiossa.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Radiosi aloittaa alusta, ikään kuin se olisi uusi.",
@@ -46173,6 +46253,11 @@
     "value": "yhteys",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "yhdistetty {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "linkit",
@@ -51053,6 +51138,16 @@
     "value": "{name} kuuluu tunnissa {d} tarkkailijalle enemmän kuin {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} on yhdistetty.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} on yhdistetty. Sen solmu kuuluu jollekulle, joka todisti sen aiemmin.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} ei ole tarkkailija. Vain tarkkailijat ilmoittavat tämän.",

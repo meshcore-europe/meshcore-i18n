@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Poveži radio sa nalogom",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Poveži još jedan radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Link budžet",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Vremenski prozor veza",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Poveži svoj radio sa nalogom. Tada možeš da se prijaviš i njime, bez imejla, a čvor tog radija je odmah tvoj.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Radar kvaliteta veze",
@@ -23048,6 +23063,11 @@
     "value": "Zauzeto",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "Za radio koji povežeš sa svojim nalogom čuvamo ime i javni ključ, dok ne prekineš vezu ili dok se tvoj nalog ne obriše.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "O repetitoru bez poznatog položaja znamo samo da se čuo na tvom putu. Može da stoji negde drugde.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Prijavi se svojim radiom",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Prvo se prijavi",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Nije uspelo. Pokušaj ponovo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Nije uspelo. Pokušaj ponovo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Taj fajl nije mogao da se pročita.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Ovaj pregledač ne može da se poveže sa radiom. Koristi Chrome ili Edge na računaru ili na Androidu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Ovaj pregledač ne može da kopira sliku. Umesto toga je preuzmi.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Ovaj radio pripada drugom nalogu. Prvo tamo prekini vezu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Ovaj radio ne može da potpisuje tokene brokera na uređaju, pa pregledač mora lokalno da pročita njegov privatni ključ da bi ih potpisao. Ključ ostaje u ovom pregledaču, nikada se nigde ne šalje i briše se iz memorije odmah posle potpisivanja. Dozvoljavaš li ovo?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Ovaj radio ne može sam da potpisuje. Zato tvoj pregledač mora da pročita njegov privatni ključ da bi potpisao za Rang listu. Ključ ostaje u ovom pregledaču, nikad se nigde ne šalje i odmah posle se briše iz memorije. Dozvoljavaš li ovo?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Ovaj radio ne može da potpisuje. Ažuriraj mu firmver i pokušaj ponovo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Ovaj radio još nije povezan sa nalogom. Prijavi se imejl adresom, pa ga poveži u Podešavanjima.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Ovaj repetitor je već imao važeću proveru. Tvoja provera je sačuvana, ali se ne računa za Rang listu.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Prekini vezu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Neimenovani pošiljalac",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Čekamo tvoju lokaciju",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Čeka se tvoj radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Čeka pauzu najviše",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Radi ako je radio već povezan sa tvojim nalogom.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Radi u Chromium pregledaču (Chrome ili Edge). Dok šalje podatke, drži ovu karticu otvorenom i računar budnim.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Više nećeš moći da se prijaviš radiom {name}. Čvor ostaje tvoj.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Možeš da objaviš kad tvoj sajt ima logo i region. Oba podešavaš u konzoli.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Možeš sačuvati 24 pitanja. Najstarije je uklonjeno.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Ovim radijima se prijavljuješ bez imejla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "I dalje možeš da čitaš svoje poruke. Ono što sada pošalješ čeka ovde. Kad se ponovo povežeš, biraš da li će se poslati.",
@@ -43493,6 +43568,11 @@
     "value": "Tvoje radio postavke određuju koji radiji mogu da razgovaraju s tvojim. Podešavanje prikazuje koje da koristiš.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Tvoj radio potpisuje kod. Ključ ostaje na radiju.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Tvoj radio kreće ispočetka, kao da je nov.",
@@ -46173,6 +46253,11 @@
     "value": "veza",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "povezano {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "linkovi",
@@ -51053,6 +51138,16 @@
     "value": "{name}: na sat ga čuje {d} observera više nego {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} je povezan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} je povezan. Njegov čvor pripada nekome ko je to ranije dokazao.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} nije observer. Ovo prijavljuju samo observeri.",

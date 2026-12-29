@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Σύνδεσε ένα ραδιόφωνο με τον λογαριασμό",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Σύνδεσε άλλο ένα ραδιόφωνο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Προϋπολογισμός ζεύξης",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Παράθυρο συνδέσεων",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Σύνδεσε το ραδιόφωνό σου με τον λογαριασμό σου. Τότε μπορείς να μπαίνεις και με αυτό, χωρίς email, και ο κόμβος του γίνεται αμέσως δικός σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Ραντάρ ποιότητας σύνδεσης",
@@ -23048,6 +23063,11 @@
     "value": "Κατειλημμένο",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "Για ένα ραδιόφωνο που συνδέεις με τον λογαριασμό σου κρατάμε το όνομα και το δημόσιο κλειδί, μέχρι να το αποσυνδέσεις ή να διαγραφεί ο λογαριασμός σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "Για έναν αναμεταδότη χωρίς γνωστή θέση ξέρουμε μόνο ότι τον άκουσες στη διαδρομή. Μπορεί να βρίσκεται αλλού.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Σύνδεση με το ραδιόφωνό σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Κάνε πρώτα εγγραφή",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Αυτό δεν πέτυχε. Δοκίμασε ξανά.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Αυτό δεν πέτυχε. Δοκίμασε ξανά.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Δεν ήταν δυνατή η ανάγνωση του αρχείου.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Αυτός ο browser δεν μπορεί να συνδεθεί με ραδιόφωνο. Χρησιμοποίησε Chrome ή Edge σε υπολογιστή ή σε Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Αυτός ο browser δεν μπορεί να αντιγράψει την εικόνα. Κατέβασέ τη αντί γι' αυτό.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Αυτό το ραδιόφωνο ανήκει σε άλλον λογαριασμό. Αποσύνδεσέ το πρώτα εκεί.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Αυτός ο ασύρματος δεν μπορεί να υπογράψει tokens broker στη συσκευή, οπότε ο browser πρέπει να διαβάσει τοπικά το ιδιωτικό κλειδί του για να τα υπογράψει. Το κλειδί μένει σε αυτόν τον browser και δεν στέλνεται πουθενά. Διαγράφεται από τη μνήμη αμέσως μετά την υπογραφή. Να επιτραπεί;",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Αυτός ο ασύρματος δεν μπορεί να υπογράψει μόνος του. Γι' αυτό ο browser σου πρέπει να διαβάσει το ιδιωτικό κλειδί του για να υπογράψει για την Κατάταξη. Το κλειδί μένει σε αυτόν τον browser, δεν στέλνεται πουθενά και σβήνεται από τη μνήμη αμέσως μετά. Το επιτρέπεις;",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Αυτό το ραδιόφωνο δεν μπορεί να υπογράψει. Ενημέρωσε το firmware του και δοκίμασε ξανά.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Αυτό το ραδιόφωνο δεν είναι ακόμα συνδεδεμένο με λογαριασμό. Μπες με τη διεύθυνση email σου και μετά σύνδεσέ το στις Ρυθμίσεις.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Αυτός ο αναμεταδότης είχε ήδη έλεγχο που ισχύει. Ο έλεγχός σου αποθηκεύτηκε, αλλά δεν μετράει για την Κατάταξη.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Αποσύνδεση ραδιοφώνου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Αποστολέας χωρίς όνομα",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Αναμονή για την τοποθεσία σου",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Αναμονή για το ραδιόφωνό σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Περιμένει κενό το πολύ",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Λειτουργεί αν το έχεις ήδη συνδέσει με τον λογαριασμό σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Λειτουργεί σε περιηγητή Chromium (Chrome ή Edge). Κράτα αυτή την καρτέλα ανοιχτή και τον υπολογιστή ξύπνιο όσο στέλνει δεδομένα.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Δεν θα μπορείς πια να μπαίνεις με το {name}. Ο κόμβος μένει δικός σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Μπορείς να δημοσιεύσεις μόλις ο ιστότοπός σου έχει λογότυπο και περιοχή. Ορίζεις και τα δύο στην κονσόλα.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Μπορείς να αποθηκεύσεις 24 ερωτήσεις. Η παλαιότερη αφαιρέθηκε.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Με αυτά τα ραδιόφωνα μπαίνεις χωρίς email.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Μπορείς ακόμη να διαβάζεις τα μηνύματά σου. Ό,τι στέλνεις τώρα περιμένει εδώ. Μόλις συνδεθείς ξανά, επιλέγεις εσύ αν θα σταλεί.",
@@ -43493,6 +43568,11 @@
     "value": "Οι ρυθμίσεις του ραδιοφώνου σου καθορίζουν ποια ραδιόφωνα μιλούν με το δικό σου. Η Ρύθμιση δείχνει ποιες να χρησιμοποιήσεις.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Το ραδιόφωνό σου υπογράφει έναν κωδικό. Το κλειδί μένει στο ραδιόφωνο.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Ο πομποδέκτης σου ξεκινά από την αρχή, σαν να ήταν καινούργιος.",
@@ -46173,6 +46253,11 @@
     "value": "σύνδεση",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "συνδέθηκε στις {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "συνδέσεις",
@@ -51053,6 +51138,16 @@
     "value": "Τον {name} τον ακούν {d} περισσότεροι παρατηρητές την ώρα από τον {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "Το {name} συνδέθηκε με τον λογαριασμό.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "Το {name} συνδέθηκε με τον λογαριασμό. Ο κόμβος του ανήκει σε κάποιον που το απέδειξε νωρίτερα.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "Ο {name} δεν είναι παρατηρητής. Μόνο οι παρατηρητές το αναφέρουν αυτό.",

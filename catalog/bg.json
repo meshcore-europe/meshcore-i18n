@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Свържи радио с профила",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Свържи още едно радио",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Бюджет на връзката",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Период на връзките",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Свържи радиото си с профила си. Тогава можеш да влизаш и с него, без имейл, а възелът на това радио веднага става твой.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Радар на качеството на връзките",
@@ -23048,6 +23063,11 @@
     "value": "Зает",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "За радио, което свързваш с профила си, пазим името и публичния ключ, докато не прекратиш връзката или профилът ти не бъде изтрит.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "За ретранслатор без известна позиция знаем само, че се е чул по пътя ти. Може да се намира другаде.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Влез с твоето радио",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Първо се запиши",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Не се получи. Опитай отново.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Не се получи. Опитай отново.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Този файл не можа да бъде прочетен.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Този браузър не може да се свърже с радио. Използвай Chrome или Edge на компютър или на Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Този браузър не може да копира изображението. Изтегли го вместо това.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Това радио принадлежи на друг профил. Първо прекрати връзката там.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Това радио не може да подписва токени за брокери на устройството, затова браузърът трябва да прочете локално частния му ключ, за да ги подпише. Ключът остава в този браузър, никога не се изпраща никъде и се изтрива от паметта веднага след подписването. Разрешаваш ли това?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Тази радиостанция не може да подписва сама. Затова браузърът ти трябва да прочете частния ѝ ключ, за да подпише за Класация. Ключът остава в този браузър, никога не се изпраща никъде и се изтрива от паметта веднага след това. Разрешаваш ли?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Това радио не може да подписва. Обнови фърмуера му и опитай отново.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Това радио още не е свързано с профил. Влез с имейл адреса си и после го свържи в Настройки.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Този ретранслатор вече има валидна проверка. Проверката ти е записана, но не се брои за Класация.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Прекрати връзката",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Подател без име",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Изчакване на местоположението ти",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Изчаква се твоето радио",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Чака празнина най-много",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Работи, ако преди това си го свързал с профила си.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Работи в браузър на Chromium (Chrome или Edge). Дръж този раздел отворен и компютъра буден, докато подава данни.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Вече няма да можеш да влизаш с {name}. Възелът остава твой.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Можеш да публикуваш, щом сайтът ти има лого и регион. Задаваш и двете в конзолата.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Можеш да запазиш 24 въпроса. Най-старият беше премахнат.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "С тези радиа можеш да влизаш без имейл.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Все още можеш да четеш съобщенията си. Това, което изпратиш сега, чака тук. Когато се свържеш отново, избираш дали да се изпрати.",
@@ -43493,6 +43568,11 @@
     "value": "Радионастройките ти решават кои радиа могат да говорят с твоето. Настройка показва кои да използваш.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Радиото ти подписва код. Ключът остава в радиото.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Радиото ти започва отначало, все едно е ново.",
@@ -46173,6 +46253,11 @@
     "value": "връзка",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "свързано на {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "връзки",
@@ -51053,6 +51138,16 @@
     "value": "{name} се чува от {d} наблюдатели повече на час от {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} е свързано.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} е свързано. Възелът му е на някого, който го е доказал по-рано.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} не е наблюдател. Само наблюдателите отчитат това.",

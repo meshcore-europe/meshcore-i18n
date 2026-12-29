@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Koppla en radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Koppla en radio till",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Länkbudget",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Länkfönster",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Koppla din radio till ditt konto. Sedan kan du logga in med den också, utan mejl, och radions nod är din direkt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Radar för länkkvalitet",
@@ -23048,6 +23063,11 @@
     "value": "Upptaget",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "För en radio som du kopplar till ditt konto sparar vi namnet och den publika nyckeln, tills du kopplar bort den eller ditt konto raderas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "Om en repeater utan känd position vet vi bara att du hörde den på vägen. Den kan stå någon annanstans.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Logga in med din radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Anmäl dig först",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Det fungerade inte. Försök igen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Det fungerade inte. Försök igen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Den filen gick inte att läsa.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Den här webbläsaren kan inte ansluta till en radio. Använd Chrome eller Edge på en dator eller på Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Den här webbläsaren kan inte kopiera bilden. Ladda ner den i stället.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Den här radion hör till ett annat konto. Koppla bort den där först.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Den här radion kan inte signera brokertokens på enheten, så webbläsaren måste läsa dess privata nyckel lokalt för att signera dem. Nyckeln stannar i den här webbläsaren, skickas aldrig någonstans och raderas ur minnet direkt efter signeringen. Tillåta detta?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Den här radion kan inte signera själv. Därför måste webbläsaren läsa dess privata nyckel för att signera för Ranking. Nyckeln stannar i den här webbläsaren, skickas aldrig någonstans och raderas ur minnet direkt efteråt. Tillåta detta?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Den här radion kan inte signera. Uppdatera dess firmware och försök igen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Den här radion är inte kopplad till ett konto än. Logga in med din mejladress och koppla den sedan under Inställningar.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Den här repeatern hade redan en kontroll som gäller. Din kontroll är sparad men räknas inte för Ranking.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Koppla bort",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Namnlös avsändare",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Väntar på din position",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Väntar på din radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Väntar högst på en lucka",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Fungerar om du har kopplat den till ditt konto tidigare.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Fungerar i en Chromium-webbläsare (Chrome eller Edge). Håll fliken öppen och datorn vaken medan den skickar data.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Du kan då inte längre logga in med {name}. Noden är fortfarande din.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Du kan publicera när din webbplats har en logotyp och en region. Du ställer in båda i konsolen.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Du kan spara 24 frågor. Den äldsta togs bort.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Med de här radioapparaterna loggar du in utan mejl.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Du kan fortfarande läsa dina meddelanden. Det du skickar nu väntar här. När du är ansluten igen väljer du om det ska skickas.",
@@ -43493,6 +43568,11 @@
     "value": "Dina radioinställningar avgör vilka radioapparater som kan prata med din. Inställning visar vilka du ska använda.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Din radio signerar en kod. Nyckeln stannar på radion.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Din radio börjar om, som om den vore ny.",
@@ -46173,6 +46253,11 @@
     "value": "länk",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "kopplad {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "länkar",
@@ -51053,6 +51138,16 @@
     "value": "{name} hörs av {d} fler observers per timme än {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} är kopplad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} är kopplad. Dess nod tillhör någon som bevisade det tidigare.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} är ingen observer. Bara observers rapporterar detta.",
