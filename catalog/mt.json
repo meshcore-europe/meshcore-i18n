@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Wara 2 minuti l-ebda observer ma sema' l-messaġġ tiegħek. Ngħaddu minn 4 affarijiet, l-aktar probabbli l-ewwel.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Wara l-messaġġ {after}: {missing} neqsin, {dropped} miżmuma lura mir-repeater, {lost} mitlufa fit-triq.",
@@ -4038,11 +4039,6 @@
     "value": "Fl-istess post",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "At this place": {
-    "value": "F'dan il-post",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Il-valur ta' {name} kien {d} °C {word} minn dak ta' {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Choose another place": {
-    "value": "Agħżel post ieħor",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Agħżel kif dan il-kanal jagħmel flood: illimitah għal reġjun MeshCore, ibagħtu dejjem mingħajr skop, jew uża s-setting globali tar-radju tiegħek.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Agħżel postok",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Agħżel postok, u tara x'jużaw ir-repeaters ta' madwarek.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8456,11 +8442,6 @@
   },
   "Did you send an advert?": {
     "value": "Bgħatt advert?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Issettjajt ir-reġjun taż-żona tiegħek?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13779,16 +13760,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Kif tissettja reġjun",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Kif tissettjahom",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Kif turih",
     "_ai": true,
@@ -14629,10 +14600,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Ir-radju tiegħek għandu l-istess settings?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Isle of Man",
@@ -17234,6 +17206,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Mappa tas-settings tar-radju u tar-reġjuni. Tektek fejn qiegħed ir-radju tiegħek. Bit-tastiera: mexxi l-mappa bil-vleġeġ u agħfas Enter biex tieħu ċ-ċentru tagħha.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Mappa tal-Ewropa: radjijiet mismugħa fl-aħħar 24 siegħa u observers mismugħa fl-aħħar siegħa, kif kien fi {time}.",
     "_ai": true,
@@ -17258,11 +17236,6 @@
     "value": "Mappa tal-observers li semgħuh direttament",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Mappa tas-settings tar-radju u tar-reġjuni. Tektek fejn qiegħed ir-radju tiegħek. Bit-tastiera: mexxi l-mappa bil-vleġeġ u agħfas Enter biex tieħu ċ-ċentru tagħha.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Mappa tar-repeaters u l-konnessjonijiet tagħhom",
@@ -20664,11 +20637,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Għadu ma ntgħażel l-ebda post.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "L-ebda pożizzjoni",
     "_ai": true,
@@ -21829,10 +21797,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Mhux kull messaġġ f'#test jieħu tweġiba, għalhekk is-skiet mhux bilfors ħsara. Il-kanali l-oħra siekta wkoll? Mela għaddi minn dawn l-4 affarijiet.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Mhux kull ringiela hi bridge tal-internet. Room server jew bot ħdejn l-observer jidher l-istess. Ir-ringieli mmarkati \"Bridge tal-internet, ikkonfermat\" biss huma magħrufa li huma bridge.",
@@ -29119,6 +29088,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Riżultat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Results from {span}.": {
     "value": "Riżultati minn {span}.",
     "_ai": true,
@@ -32759,11 +32733,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Xi repeaters jgħaddu biss messaġġi li għandhom reġjun. Mingħajr ir-reġjun taż-żona tiegħek, jarmu tiegħek.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Xi ħadd ieħor diġà offra dan il-broker. Itlob lit-tim ir-rwol tal-broker għalih.",
     "_ai": true,
@@ -33383,11 +33352,6 @@
     "value": "Pass (MHz)",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Step {n} of 3": {
-    "value": "Pass {n} minn 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Pass {n} minn {m}",
@@ -36209,16 +36173,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Ir-repeaters qrib tiegħek ma jużawx kollha l-istess settings: {a} jew {b}. Ir-radju tiegħek jisma' biss ir-repeaters bl-istess numri.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Ir-repeaters qrib tiegħek jużaw {values}. Jekk 1 numru jkun differenti, ma tisma' xejn u ħadd ma jisimgħek.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Ir-repeaters li semgħuh l-ewwel huma kważi fuq linja waħda. In-node jista' jkun fuq kull naħa tagħha, għalhekk iċ-ċirku huwa kbir.",
     "_ai": true,
@@ -36398,11 +36352,6 @@
     "value": "Is-setting tal-observers li semgħuh direttament.",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Is-settings ivarjaw minn żona għal oħra. Agħżel postok, u tara x'jużaw ir-repeaters ta' madwarek.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Is-sehem huwa l-ġirien f'żewġ direzzjonijiet minn fost il-ġirien kollha, imqarreb għal persentaġġ sħiħ. Repeater jeħtieġ 10 ġirien jew aktar biex ikun fuq din it-tabella, għax taħt dan 2 minn 2 jidher bħala 100 %. B'ftit ġirien, link 1 aktar jew inqas iċaqlaq is-sehem ħafna. Għalhekk it-tabella tikklassifika sehem bħal dan aktar 'l isfel: 19 minn 20 (95 %) jiġi fuq 11 minn 11 (100 %). Repeater bl-istess għadd jaqsmu post. Insibu kull link fil-path ta' pakkett li sema' observer (node li jgħaddi dak li jisma' fuq MQTT). Fejn hop jaqbel ma' aktar minn node 1, link jista' jispiċċa fuq dak żbaljat.",

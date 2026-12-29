@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Nakon 2 minute nijedan observer nije čuo tvoju poruku. Prolazimo 4 stvari, najvjerojatniju prvo.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Nakon poruke {after}: {missing} nedostaje, {dropped} zadržao repetitor, {lost} izgubljeno putem.",
@@ -4038,11 +4039,6 @@
     "value": "Na istom mjestu",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "At this place": {
-    "value": "Na ovom mjestu",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Temperatura kod {name} bila je {d} °C {word} nego kod {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Choose another place": {
-    "value": "Odaberi drugo mjesto",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Odaberi kako ovaj kanal radi flood: ograniči ga na MeshCore regiju, uvijek ga šalji bez opsega ili koristi globalnu postavku svog radija.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Odaberi svoje mjesto",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Odaberi svoje mjesto i vidjet ćeš što koriste repetitori oko tebe.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8461,11 +8447,6 @@
   },
   "Did you send an advert?": {
     "value": "Je li advert poslan?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Je li regija tvojeg kraja postavljena?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13784,16 +13765,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Kako postaviti regiju",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Kako ih postaviti",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Kako prikazati",
     "_ai": true,
@@ -14634,10 +14605,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Ima li tvoj radio iste postavke?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Otok Man",
@@ -17239,6 +17211,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Karta radijskih postavki i regija. Dodirni gdje je tvoj radio. Tipkovnicom: pomiči kartu strelicama i pritisni Enter da uzmeš njezino središte.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Karta Europe: radiji čuti u zadnja 24 sata i observeri čuti u zadnjih sat vremena, stanje od {time}.",
     "_ai": true,
@@ -17263,11 +17241,6 @@
     "value": "Karta observera koji su ga čuli izravno",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Karta radijskih postavki i regija. Dodirni gdje je tvoj radio. Tipkovnicom: pomiči kartu strelicama i pritisni Enter da uzmeš njezino središte.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Karta repetitora i njihovih veza",
@@ -20669,11 +20642,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Još nije odabrano mjesto.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Bez položaja",
     "_ai": true,
@@ -21834,10 +21802,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Ne dobije svaka poruka u #test odgovor, pa tišina ne mora značiti kvar. Šute li i drugi kanali? Onda prođi ove 4 stvari.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Nije svaki redak internetski most. Room server ili bot pokraj observera izgleda isto. Samo za retke označene \"Internetski most, potvrđeno\" zna se da su most.",
@@ -29124,6 +29093,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Rezultat",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Results from {span}.": {
     "value": "Rezultati za {span}.",
     "_ai": true,
@@ -32764,11 +32738,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Neki repetitori prosljeđuju samo poruke koje nose regiju. Bez regije tvojeg kraja tvoju odbacuju.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Netko drugi je već ponudio ovaj broker. Zatraži od tima ulogu brokera za njega.",
     "_ai": true,
@@ -33388,11 +33357,6 @@
     "value": "Korak (MHz)",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Step {n} of 3": {
-    "value": "Korak {n} od 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Korak {n} od {m}",
@@ -36214,16 +36178,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Repetitori u tvojoj blizini ne koriste svi iste postavke: {a} ili {b}. Tvoj radio čuje samo repetitore s istim brojevima.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Repetitori u tvojoj blizini koriste {values}. Ako se 1 broj razlikuje, ne čuješ ništa i nitko ne čuje tebe.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Repetitori koji su ga prvi čuli stoje gotovo na jednoj liniji. Čvor može biti s bilo koje strane te linije, pa je krug velik.",
     "_ai": true,
@@ -36403,11 +36357,6 @@
     "value": "Postavka observera koji su ga čuli izravno.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Postavke se razlikuju od kraja do kraja. Odaberi svoje mjesto i vidjet ćeš što koriste repetitori oko tebe.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Udio je broj dvosmjernih susjeda od svih susjeda, zaokružen na cijeli postotak. Repetitor treba 10 ili više susjeda za ovu ploču, jer bi ispod toga 2 od 2 značilo 100 %. S malo susjeda 1 veza više ili manje jako pomiče udio. Zato ploča takav udio rangira niže: 19 od 20 (95 %) ide iznad 11 od 11 (100 %). Repetitori s istim brojevima dijele mjesto. Svaku vezu nalazimo u putu paketa koji je čuo observer (čvor koji ono što čuje prosljeđuje preko MQTT-a). Gdje skok odgovara više od 1 čvoru, veza može pasti na pogrešan čvor.",

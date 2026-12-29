@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Ar ôl 2 funud does dim un arsylwr wedi clywed dy neges. Awn drwy 4 peth, y mwyaf tebygol yn gyntaf.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Ar ôl neges {after}: {missing} ar goll, {dropped} wedi'u dal yn ôl gan yr ailadroddydd, {lost} wedi'u colli ar y ffordd.",
@@ -4038,11 +4039,6 @@
     "value": "Yn yr un man",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "At this place": {
-    "value": "Yn y lle hwn",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Roedd y tymheredd wrth {name} {d} °C yn {word} nag wrth {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Choose another place": {
-    "value": "Dewis lle arall",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Dewisa sut mae'r sianel hon yn gorlifo: cyfynga hi i ranbarth MeshCore, anfona hi heb gwmpas bob tro, neu defnyddia osodiad byd-eang dy radio.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Dewisa dy le",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Dewisa dy le, ac fe weli di beth mae'r ailadroddyddion o dy gwmpas yn ei ddefnyddio.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8456,11 +8442,6 @@
   },
   "Did you send an advert?": {
     "value": "Wnest ti anfon advert?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Wnest ti osod rhanbarth dy ardal?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13779,16 +13760,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Sut i osod rhanbarth",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Sut i'w gosod",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Sut i'w ddangos",
     "_ai": true,
@@ -14629,10 +14600,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Ydy dy radio ar yr un gosodiadau?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Ynys Manaw",
@@ -17234,6 +17206,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Map o'r gosodiadau radio a'r rhanbarthau. Tapia lle mae dy radio. Gyda bysellfwrdd: symuda'r map gyda'r bysellau saeth a gwasga Enter i gymryd ei ganol.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Map o Ewrop: radios a glywyd yn y 24 awr diwethaf ac arsylwyr a glywyd yn yr awr ddiwethaf, ar {time}.",
     "_ai": true,
@@ -17258,11 +17236,6 @@
     "value": "Map o'r arsylwyr a'i clywodd yn uniongyrchol",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Map o'r gosodiadau radio a'r rhanbarthau. Tapia lle mae dy radio. Gyda bysellfwrdd: symuda'r map gyda'r bysellau saeth a gwasga Enter i gymryd ei ganol.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Map o'r ailadroddyddion a'u cysylltiadau",
@@ -20664,11 +20637,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Dim lle wedi'i ddewis eto.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Dim safle",
     "_ai": true,
@@ -21829,10 +21797,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Nid yw pob neges yn #test yn cael ateb, felly nid nam yw tawelwch o reidrwydd. Ydy sianeli eraill yn dawel hefyd? Yna dos drwy'r 4 peth hyn.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Nid pont rhyngrwyd yw pob rhes. Mae gweinydd ystafell neu bot wrth ymyl yr arsylwr yn edrych yr un fath. Dim ond rhesi wedi'u marcio \"Pont rhyngrwyd, wedi'i chadarnhau\" sy'n hysbys fel pont.",
@@ -29119,6 +29088,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Canlyniad",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Results from {span}.": {
     "value": "Canlyniadau o {span}.",
     "_ai": true,
@@ -32759,11 +32733,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Mae rhai ailadroddyddion yn pasio ymlaen dim ond negeseuon sydd â rhanbarth. Heb ranbarth dy ardal, maen nhw'n gollwng dy un di.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Mae rhywun arall wedi cynnig y brocer hwn yn barod. Gofyn i'r tîm am y rôl brocer ar ei gyfer.",
     "_ai": true,
@@ -33383,11 +33352,6 @@
     "value": "Cam (MHz)",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Step {n} of 3": {
-    "value": "Cam {n} o 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Cam {n} o {m}",
@@ -36209,16 +36173,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Nid yw'r ailadroddyddion yn dy ymyl i gyd yn defnyddio'r un gosodiadau: {a} neu {b}. Dim ond yr ailadroddyddion â'r un rhifau y mae dy radio yn eu clywed.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Mae'r ailadroddyddion yn dy ymyl yn defnyddio {values}. Os yw 1 rhif yn wahanol, dwyt ti'n clywed dim byd a does neb yn dy glywed di.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Mae'r ailadroddyddion a'i clywodd gyntaf bron ar un llinell. Gall fod ar y naill ochr neu'r llall iddi, felly mae'r cylch yn fawr.",
     "_ai": true,
@@ -36398,11 +36352,6 @@
     "value": "Gosodiad yr arsylwyr a'i clywodd yn uniongyrchol.",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Mae'r gosodiadau'n amrywio o ardal i ardal. Dewisa dy le, ac fe weli di beth mae'r ailadroddyddion o dy gwmpas yn ei ddefnyddio.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Y gyfran yw'r cymdogion dwyffordd allan o'r holl gymdogion, wedi'i thalgrynnu i ganran gyfan. Mae angen 10 cymydog neu fwy ar ailadroddydd i fod ar y bwrdd hwn, oherwydd o dan hynny mae 2 o 2 yn dangos 100 %. Gydag ychydig o gymdogion, mae 1 cysylltiad yn fwy neu'n llai yn symud y gyfran yn fawr. Felly mae'r bwrdd yn rhoi cyfran felly yn is: mae 19 o 20 (95 %) yn mynd uwchben 11 o 11 (100 %). Mae ailadroddyddion gyda'r un cyfrifon yn rhannu safle. Rydyn ni'n dod o hyd i bob cysylltiad yn llwybr pecyn a glywodd arsylwr (nod sy'n anfon yr hyn mae'n ei glywed ymlaen dros MQTT). Lle mae naid yn ffitio mwy nag 1 nod, gall cysylltiad lanio ar yr un anghywir.",

@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Tar éis 2 nóiméad, níor chuala aon bhreathnóir do theachtaireacht. Téimid trí 4 rud, an ceann is dóichí ar dtús.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Tar éis teachtaireacht {after}: {missing} ar iarraidh, {dropped} coinnithe siar ag an athsheoltóir, {lost} caillte ar an mbealach.",
@@ -4038,11 +4039,6 @@
     "value": "San áit chéanna",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "At this place": {
-    "value": "San áit seo",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Bhí an teocht ag {name} {d} °C {word} ná ag {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Choose another place": {
-    "value": "Roghnaigh áit eile",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Roghnaigh conas a dhéanann an cainéal seo tuile: cuir scóip réigiúin MeshCore air, seol gan scóip i gcónaí é, nó úsáid socrú domhanda do raidió.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Roghnaigh d'áit",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Roghnaigh d'áit, agus feicfidh tú céard a úsáideann na hathsheoltóirí thart ort.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8456,11 +8442,6 @@
   },
   "Did you send an advert?": {
     "value": "Ar sheol tú fógra?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Ar shocraigh tú réigiún do cheantair?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13779,16 +13760,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Conas réigiún a shocrú",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Conas iad a shocrú",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Conas é a thaispeáint",
     "_ai": true,
@@ -14629,10 +14600,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "An bhfuil na socruithe céanna ar do raidió?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Oileán Mhanann",
@@ -17234,6 +17206,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Léarscáil de na socruithe raidió agus na réigiúin. Tapáil san áit a bhfuil do raidió. Le méarchlár: bog an léarscáil leis na saigheadeochracha agus brúigh Enter chun a lár a ghlacadh.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Léarscáil na hEorpa: raidiónna a chualathas sna 24 uair deiridh agus breathnóirí a chualathas san uair dheireanach, ó {time}.",
     "_ai": true,
@@ -17258,11 +17236,6 @@
     "value": "Léarscáil de na breathnóirí a chuala go díreach é",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Léarscáil de na socruithe raidió agus na réigiúin. Tapáil san áit a bhfuil do raidió. Le méarchlár: bog an léarscáil leis na saigheadeochracha agus brúigh Enter chun a lár a ghlacadh.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Léarscáil de na hathsheoltóirí agus a naisc",
@@ -20664,11 +20637,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Níl áit roghnaithe fós.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Gan suíomh",
     "_ai": true,
@@ -21829,10 +21797,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Ní fhaigheann gach teachtaireacht in #test freagra, mar sin ní gá gur locht é an ciúnas. An bhfuil cainéil eile ciúin freisin? Téigh trí na 4 rud seo mar sin.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ní droichead idirlín gach ró. Breathnaíonn freastalaí seomra nó bota in aice leis an mbreathnóir mar an gcéanna. Ní fios gur droichead iad ach na róanna atá marcáilte \"Droichead idirlín, deimhnithe\".",
@@ -29119,6 +29088,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Toradh",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Results from {span}.": {
     "value": "Torthaí ó {span}.",
     "_ai": true,
@@ -32759,11 +32733,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Ní chuireann roinnt athsheoltóirí ar aghaidh ach teachtaireachtaí a bhfuil réigiún orthu. Gan réigiún do cheantair, scaoileann siad uathu do cheannsa.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Thairg duine éigin eile an bróicéir seo cheana. Iarr ról an bhróicéara air ar an bhfoireann.",
     "_ai": true,
@@ -33383,11 +33352,6 @@
     "value": "Céim (MHz)",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Step {n} of 3": {
-    "value": "Céim {n} de 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Céim {n} as {m}",
@@ -36209,16 +36173,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Ní úsáideann na hathsheoltóirí in aice leat na socruithe céanna ar fad: {a} nó {b}. Ní chloiseann do raidió ach na hathsheoltóirí a bhfuil na huimhreacha céanna acu.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Úsáideann na hathsheoltóirí in aice leat {values}. Má tá 1 uimhir difriúil, ní chloiseann tú aon rud agus ní chloiseann aon duine thú.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Tá na hathsheoltóirí a chuala ar dtús é beagnach ar aon líne amháin. D'fhéadfadh sé a bheith ar cheachtar taobh di, mar sin tá an ciorcal mór.",
     "_ai": true,
@@ -36398,11 +36352,6 @@
     "value": "Socrú na mbreathnóirí a chuala go díreach é.",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Athraíonn na socruithe ó cheantar go ceantar. Roghnaigh d'áit, agus feicfidh tú céard a úsáideann na hathsheoltóirí thart ort.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Is é an sciar na comharsana dhá bhealach as na comharsana go léir, slánaithe go céatadán iomlán. Teastaíonn 10 gcomharsa nó níos mó ó athsheoltóir le bheith ar an gclár seo, mar faoi sin léann 2 as 2 mar 100 %. Le beagán comharsan, athraíonn 1 nasc níos mó nó níos lú an sciar go mór. Mar sin rangaíonn an clár sciar den sórt sin níos ísle: téann 19 as 20 (95 %) os cionn 11 as 11 (100 %). Tá an áit chéanna ag athsheoltóirí leis na comhairimh chéanna. Aimsímid gach nasc i gconair paicéid a chuala breathnóir (nód a chuireann an méid a chloiseann sé ar aghaidh thar MQTT). Nuair a oireann léim do níos mó ná 1 nód, is féidir le nasc titim ar an gceann mícheart.",

@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Через 2 хвилини жоден спостерігач не почув твого повідомлення. Перевіряємо 4 речі, найімовірнішу спочатку.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Після повідомлення {after}: бракує {missing}, ретранслятор притримав {dropped}, загублено в дорозі {lost}.",
@@ -4038,11 +4039,6 @@
     "value": "В одному місці",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "At this place": {
-    "value": "У цьому місці",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "У {name} було на {d} °C {word}, ніж у {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Choose another place": {
-    "value": "Вибрати інше місце",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Вибери, як цей канал робить flood: обмеж його регіоном MeshCore, завжди надсилай без області або використовуй глобальне налаштування радіо.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Вибери своє місце",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Вибери своє місце, і побачиш, що використовують ретранслятори навколо тебе.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8461,11 +8447,6 @@
   },
   "Did you send an advert?": {
     "value": "Чи надіслано анонс?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Чи налаштовано регіон твоєї місцевості?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13784,16 +13765,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Як налаштувати регіон",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Як їх налаштувати",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Як показати",
     "_ai": true,
@@ -14634,10 +14605,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Чи має твоє радіо ті самі налаштування?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Острів Мен",
@@ -17239,6 +17211,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Карта налаштувань радіо та регіонів. Торкнися там, де стоїть твоє радіо. З клавіатури: рухай карту стрілками й натисни Enter, щоб узяти її центр.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Карта Європи: радіо, почуті за останні 24 години, і спостерігачі, почуті за останню годину, станом на {time}.",
     "_ai": true,
@@ -17263,11 +17241,6 @@
     "value": "Карта спостерігачів, які чули його напряму",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Карта налаштувань радіо та регіонів. Торкнися там, де стоїть твоє радіо. З клавіатури: рухай карту стрілками й натисни Enter, щоб узяти її центр.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Мапа ретрансляторів і їхніх з’єднань",
@@ -20669,11 +20642,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Місце ще не вибрано.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Без позиції",
     "_ai": true,
@@ -21834,10 +21802,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Не кожне повідомлення в #test отримує відповідь, тож тиша не обов'язково означає несправність. В інших каналах теж тихо? Тоді перевір ці 4 речі.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Не кожен рядок є інтернет-мостом. Кімнатний сервер або бот поруч зі спостерігачем виглядає так само. Відомо, що мостом є лише рядки з позначкою «Інтернет-міст, підтверджено».",
@@ -29124,6 +29093,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Результат",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Results from {span}.": {
     "value": "Результати за {span}.",
     "_ai": true,
@@ -32764,11 +32738,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Деякі ретранслятори передають далі лише повідомлення з регіоном. Без регіону твоєї місцевості вони відкидають твоє.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Хтось інший уже запропонував цей брокер. Попроси в команди роль брокера для нього.",
     "_ai": true,
@@ -33388,11 +33357,6 @@
     "value": "Крок (MHz)",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Step {n} of 3": {
-    "value": "Крок {n} з 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Крок {n} з {m}",
@@ -36214,16 +36178,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Ретранслятори поблизу тебе використовують не всі однакові налаштування: {a} або {b}. Твоє радіо чує лише ретранслятори з тими самими числами.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Ретранслятори поблизу тебе використовують {values}. Якщо 1 число відрізняється, ти нічого не чуєш і ніхто не чує тебе.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Ретранслятори, що почули його першими, стоять майже на одній лінії. Він може бути з будь-якого боку від неї, тому коло велике.",
     "_ai": true,
@@ -36403,11 +36357,6 @@
     "value": "Налаштування спостерігачів, які чули його напряму.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Налаштування різняться залежно від місцевості. Вибери своє місце, і побачиш, що використовують ретранслятори навколо тебе.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Частка: двобічні сусіди з усіх сусідів, округлено до цілого відсотка. Щоб бути на цій дошці, ретранслятору треба 10 або більше сусідів, бо менше дає 2 з 2 як 100 %. Коли сусідів мало, 1 зв'язок більше чи менше сильно змінює частку. Тож дошка ставить таку частку нижче: 19 з 20 (95 %) стоїть вище за 11 з 11 (100 %). Ретранслятори з однаковими числами ділять місце. Кожен зв'язок ми знаходимо у шляху пакета, який почув спостерігач (вузол, що пересилає почуте через MQTT). Якщо hop підходить до більш ніж 1 вузла, зв'язок може потрапити не на той.",

@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Pēc 2 minūtēm neviens novērotājs nav dzirdējis tavu ziņu. Pārbaudām 4 lietas, sākot ar ticamāko.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Pēc ziņas {after}: {missing} trūkst, {dropped} aizturēja retranslators, {lost} pazuda ceļā.",
@@ -4038,11 +4039,6 @@
     "value": "Vienā vietā",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "At this place": {
-    "value": "Šajā vietā",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "{name} rādītājs bija par {d} °C {word} nekā {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Choose another place": {
-    "value": "Izvēlēties citu vietu",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Izvēlies, kā šis kanāls izmanto flood: ierobežo tā tvērumu līdz MeshCore reģionam, vienmēr sūti bez tvēruma vai izmanto sava radio globālo iestatījumu.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Izvēlies savu vietu",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Izvēlies savu vietu, un redzēsi, ko izmanto retranslatori ap tevi.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8461,11 +8447,6 @@
   },
   "Did you send an advert?": {
     "value": "Vai nosūtīji advert?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Vai iestatīji sava apvidus reģionu?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13784,16 +13765,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Kā iestatīt reģionu",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Kā tos iestatīt",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Kā rādīt",
     "_ai": true,
@@ -14634,10 +14605,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Vai tavam radio ir tie paši iestatījumi?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Menas Sala",
@@ -17239,6 +17211,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Radio iestatījumu un reģionu karte. Pieskaries tur, kur atrodas tavs radio. Ar tastatūru: bīdi karti ar bulttaustiņiem un nospied Enter, lai ņemtu tās centru.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Eiropas karte: radio, kas dzirdēti pēdējās 24 stundās, un novērotāji, kas dzirdēti pēdējā stundā, uz {time}.",
     "_ai": true,
@@ -17263,11 +17241,6 @@
     "value": "Karte ar novērotājiem, kas to dzirdēja tieši",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Radio iestatījumu un reģionu karte. Pieskaries tur, kur atrodas tavs radio. Ar tastatūru: bīdi karti ar bulttaustiņiem un nospied Enter, lai ņemtu tās centru.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Retranslatoru un to savienojumu karte",
@@ -20669,11 +20642,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Vieta vēl nav izvēlēta.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Nav pozīcijas",
     "_ai": true,
@@ -21834,10 +21802,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Ne katra ziņa kanālā #test saņem atbildi, tāpēc klusums nenozīmē, ka kaut kas ir bojāts. Vai arī citi kanāli klusē? Tad pārbaudi šīs 4 lietas.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ne katra rinda ir interneta tilts. Room server vai bots blakus novērotājam izskatās tāpat. Tikai rindas ar atzīmi \"Interneta tilts, apstiprināts\" noteikti ir tilti.",
@@ -29124,6 +29093,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Rezultāts",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Results from {span}.": {
     "value": "Rezultāti no {span}.",
     "_ai": true,
@@ -32764,11 +32738,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Daži retranslatori pārsūta tālāk tikai ziņas, kurām ir reģions. Bez tava apvidus reģiona tie tavējo atmet.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Kāds cits jau piedāvāja šo brokeri. Palūdz komandai tā brokera lomu.",
     "_ai": true,
@@ -33388,11 +33357,6 @@
     "value": "Solis (MHz)",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Step {n} of 3": {
-    "value": "{n}. solis no 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "{n}. solis no {m}",
@@ -36214,16 +36178,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Retranslatori tavā tuvumā neizmanto visi vienus un tos pašus iestatījumus: {a} vai {b}. Tavs radio dzird tikai retranslatorus ar tādiem pašiem skaitļiem.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Retranslatori tavā tuvumā izmanto {values}. Ja 1 skaitlis atšķiras, tu neko nedzirdi un neviens nedzird tevi.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Retranslatori, kas to dzirdēja pirmie, atrodas gandrīz uz vienas līnijas. Mezgls var būt jebkurā tās pusē, tāpēc aplis ir liels.",
     "_ai": true,
@@ -36403,11 +36357,6 @@
     "value": "To novērotāju iestatījums, kas to dzirdēja tieši.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Iestatījumi atšķiras atkarībā no apvidus. Izvēlies savu vietu, un redzēsi, ko izmanto retranslatori ap tevi.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Daļa ir divvirzienu kaimiņi no visiem kaimiņiem, noapaļota līdz veselam procentam. Retranslatoram šajā tabulā vajag 10 vai vairāk kaimiņu, jo zem tā 2 no 2 izskatās kā 100 %. Ar maz kaimiņiem 1 savienojums vairāk vai mazāk daļu stipri maina. Tāpēc tabula šādu daļu ierindo zemāk: 19 no 20 (95 %) ir augstāk par 11 no 11 (100 %). Retranslatori ar vienādiem skaitiem dala vietu. Katru savienojumu mēs atrodam tās paketes ceļā, ko dzirdēja novērotājs (mezgls, kas pa MQTT pārsūta dzirdēto). Kur lēciens atbilst vairāk nekā 1 mezglam, savienojums var nonākt pie nepareizā.",

@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Després de 2 minuts, cap observador ha sentit el teu missatge. Repassem 4 coses, la més probable primer.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Després del missatge {after}: {missing} falten, {dropped} retinguts pel repetidor, {lost} perduts pel camí.",
@@ -4038,11 +4039,6 @@
     "value": "Al mateix lloc",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "At this place": {
-    "value": "En aquest lloc",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "A {name} el termòmetre estava {d} °C {word} que a {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Choose another place": {
-    "value": "Tria un altre lloc",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Tria com fa inundació aquest canal: limita'l a una regió de MeshCore, envia'l sempre sense àmbit o fes servir la configuració global de la teva ràdio.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Tria el teu lloc",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Tria el teu lloc i veuràs què fan servir els repetidors del teu voltant.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8461,11 +8447,6 @@
   },
   "Did you send an advert?": {
     "value": "Has enviat un anunci?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Has posat la regió de la teva zona?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13784,16 +13765,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Com posar una regió",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Com configurar-la",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Com mostrar-ho",
     "_ai": true,
@@ -14634,10 +14605,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "La teva ràdio té la mateixa configuració?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Illa de Man",
@@ -17239,6 +17211,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Mapa de la configuració de ràdio i de les regions. Toca on és la teva ràdio. Amb teclat: mou el mapa amb les fletxes i prem Retorn per agafar-ne el centre.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Mapa d'Europa: ràdios sentides en les últimes 24 hores i observadors sentits en l'última hora, a les {time}.",
     "_ai": true,
@@ -17263,11 +17241,6 @@
     "value": "Mapa dels observadors que l'han sentit directament",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Mapa de la configuració de ràdio i de les regions. Toca on és la teva ràdio. Amb teclat: mou el mapa amb les fletxes i prem Retorn per agafar-ne el centre.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Mapa dels repetidors i les seves connexions",
@@ -20669,11 +20642,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Encara no has triat cap lloc.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Sense posició",
     "_ai": true,
@@ -21834,10 +21802,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "No tots els missatges a #test reben resposta, així que el silenci no ha de ser cap avaria. Els altres canals també estan en silenci? Llavors repassa aquestes 4 coses.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "No totes les files són un pont d'internet. Un room server o un bot al costat de l'observador fa el mateix efecte. Només les files marcades «Pont d'internet, confirmat» se sap que ho són.",
@@ -29124,6 +29093,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Resultat",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Results from {span}.": {
     "value": "Resultats de {span}.",
     "_ai": true,
@@ -32764,11 +32738,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Alguns repetidors només retransmeten missatges que porten una regió. Sense la regió de la teva zona, descarten el teu.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Una altra persona ja ha ofert aquest broker. Demana a l'equip el rol de broker per a aquest.",
     "_ai": true,
@@ -33388,11 +33357,6 @@
     "value": "Pas (MHz)",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Step {n} of 3": {
-    "value": "Pas {n} de 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Pas {n} de {m}",
@@ -36214,16 +36178,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Els repetidors a prop teu no fan servir tots la mateixa configuració: {a} o {b}. La teva ràdio només sent els repetidors amb els mateixos números.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Els repetidors a prop teu fan servir {values}. Si 1 número és diferent, no sents res i ningú et sent.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Els repetidors que el van sentir primer estan gairebé en una línia. El node pot estar a qualsevol costat, així que el cercle és gran.",
     "_ai": true,
@@ -36403,11 +36357,6 @@
     "value": "La configuració dels observadors que l'han sentit directament.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "La configuració canvia segons la zona. Tria el teu lloc i veuràs què fan servir els repetidors del teu voltant.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "La proporció és els veïns bidireccionals sobre tots els veïns, arrodonida a un percentatge sencer. Un repetidor necessita 10 o més veïns per sortir en aquest tauler, perquè per sota 2 de 2 surt com a 100 %. Amb pocs veïns, 1 enllaç més o menys mou molt la proporció. Per això el tauler classifica més avall aquesta proporció: 19 de 20 (95 %) va per sobre d'11 d'11 (100 %). Els repetidors amb els mateixos recomptes comparteixen lloc. Trobem cada enllaç a la ruta d'un paquet que ha sentit un observador (un node que reenvia per MQTT el que sent). Quan un salt encaixa amb més d'1 node, un enllaç pot anar a parar al node equivocat.",

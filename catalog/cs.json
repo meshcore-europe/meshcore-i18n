@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Po 2 minutách tvou zprávu neslyšel žádný observer. Projdeme 4 věci, nejpravděpodobnější jako první.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Po zprávě {after}: {missing} chybí, {dropped} zadržel repeater, {lost} se ztratilo cestou.",
@@ -4038,11 +4039,6 @@
     "value": "Na stejném místě",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "At this place": {
-    "value": "Na tomto místě",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Údaj u {name} byl o {d} °C {word} než u {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Choose another place": {
-    "value": "Vybrat jiné místo",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Vyber, jak tento kanál floodne: omez jeho rozsah na region MeshCore, posílej ho vždy bez rozsahu, nebo použij globální nastavení svého rádia.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Vyber své místo",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Vyber své místo a uvidíš, co používají repeatery kolem tebe.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8461,11 +8447,6 @@
   },
   "Did you send an advert?": {
     "value": "Šel od tebe advert?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Je nastavený region tvé oblasti?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13784,16 +13765,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Jak nastavit region",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Jak je nastavit",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Jak to zobrazit",
     "_ai": true,
@@ -14634,10 +14605,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Má tvoje rádio stejné nastavení?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Ostrov Man",
@@ -17239,6 +17211,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Mapa nastavení rádia a regionů. Klepni tam, kde máš rádio. Z klávesnice: posouvej mapu šipkami a stiskni Enter pro výběr jejího středu.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Mapa Evropy: rádia slyšená za posledních 24 hodin a observery slyšené za poslední hodinu, ke {time}.",
     "_ai": true,
@@ -17263,11 +17241,6 @@
     "value": "Mapa observerů, které ho slyšely přímo",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Mapa nastavení rádia a regionů. Klepni tam, kde máš rádio. Z klávesnice: posouvej mapu šipkami a stiskni Enter pro výběr jejího středu.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Mapa repeaterů a jejich spojení",
@@ -20669,11 +20642,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Zatím není vybrané žádné místo.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Bez pozice",
     "_ai": true,
@@ -21834,10 +21802,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Ne každá zpráva v #test dostane odpověď, takže ticho nemusí znamenat závadu. Je ticho i v ostatních kanálech? Pak projdi tyhle 4 věci.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ne každý řádek je internetový most. Room server nebo bot vedle observeru vypadá stejně. Jen řádky označené \"Internetový most, potvrzený\" jsou jím prokazatelně.",
@@ -29124,6 +29093,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Výsledek",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Results from {span}.": {
     "value": "Výsledky za {span}.",
     "_ai": true,
@@ -32764,11 +32738,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Některé repeatery předávají dál jen zprávy s regionem. Bez regionu tvé oblasti tu tvoji zahodí.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Tento broker už nabídl někdo jiný. Požádej tým o roli brokeru pro něj.",
     "_ai": true,
@@ -33388,11 +33357,6 @@
     "value": "Krok (MHz)",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Step {n} of 3": {
-    "value": "Krok {n} ze 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Krok {n} z {m}",
@@ -36214,16 +36178,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Repeatery ve tvém okolí nepoužívají všechny stejné nastavení: {a} nebo {b}. Tvoje rádio slyší jen repeatery se stejnými čísly.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Repeatery ve tvém okolí používají {values}. Když se 1 číslo liší, nic neslyšíš a nikdo neslyší tebe.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Repeatery, které ho slyšely první, stojí skoro v jedné přímce. Uzel může být na kterékoli její straně, proto je kruh velký.",
     "_ai": true,
@@ -36403,11 +36357,6 @@
     "value": "Nastavení observerů, které ho slyšely přímo.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Nastavení se liší podle oblasti. Vyber své místo a uvidíš, co používají repeatery kolem tebe.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Podíl je počet obousměrných sousedů ze všech sousedů, zaokrouhlený na celé procento. Repeater potřebuje 10 nebo více sousedů, aby byl v tomto žebříčku, protože pod tím vychází 2 ze 2 jako 100 %. S málo sousedy hne 1 spojení navíc nebo méně podílem hodně. Proto žebříček takový podíl řadí níž: 19 z 20 (95 %) je nad 11 z 11 (100 %). Repeatery se stejnými počty sdílí místo. Každé spojení najdeme v cestě paketu, který slyšel observer (uzel, který přeposílá, co slyší, přes MQTT). Kde skok sedí na více než 1 uzel, může spojení připadnout špatnému uzlu.",

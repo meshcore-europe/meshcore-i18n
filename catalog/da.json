@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "Efter 2 minutter har ingen observer hørt din besked. Vi gennemgår 4 ting, den mest sandsynlige først.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Efter besked {after}: {missing} mangler, {dropped} holdt tilbage af repeateren, {lost} tabt undervejs.",
@@ -4038,11 +4039,6 @@
     "value": "Samme sted",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "At this place": {
-    "value": "På dette sted",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Hos {name} var temperaturen {d} °C {word} end hos {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Choose another place": {
-    "value": "Vælg et andet sted",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Vælg, hvordan denne kanal floodes: afgræns den til en MeshCore-region, send den altid uden scope, eller brug din radios globale indstilling.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Vælg dit sted",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Vælg dit sted, så ser du, hvad repeaterne omkring dig bruger.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8461,11 +8447,6 @@
   },
   "Did you send an advert?": {
     "value": "Har du sendt en advert?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Har du indstillet regionen for dit område?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13784,16 +13765,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Sådan indstiller du en region",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Sådan indstiller du dem",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Visning",
     "_ai": true,
@@ -14634,10 +14605,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Har din radio de samme indstillinger?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Isle of Man",
@@ -17239,6 +17211,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Kort over radioindstillinger og regioner. Tryk der, hvor din radio står. Med tastatur: flyt kortet med piletasterne, og tryk Enter for at tage dets midte.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Kort over Europa: radioer hørt de sidste 24 timer og observers hørt den sidste time, pr. {time}.",
     "_ai": true,
@@ -17263,11 +17241,6 @@
     "value": "Kort over de observers, der hørte den direkte",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Kort over radioindstillinger og regioner. Tryk der, hvor din radio står. Med tastatur: flyt kortet med piletasterne, og tryk Enter for at tage dets midte.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Kort over repeaterne og deres forbindelser",
@@ -20669,11 +20642,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Intet sted valgt endnu.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Ingen position",
     "_ai": true,
@@ -21834,10 +21802,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Ikke alle beskeder i #test får svar, så stilhed behøver ikke at betyde en fejl. Er der også stille i andre kanaler? Så gennemgå disse 4 ting.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ikke alle rækker er en internetbro. En room server eller en bot ved siden af observeren ser ens ud. Kun rækker markeret \"Internetbro, bekræftet\" er kendt som en.",
@@ -29124,6 +29093,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Resultat",
+    "_ai": true,
+    "_seeded": "2026-12-23"
+  },
   "Results from {span}.": {
     "value": "Resultater fra {span}.",
     "_ai": true,
@@ -32764,11 +32738,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "Nogle repeatere sender kun beskeder videre, der har en region. Uden regionen for dit område dropper de din.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "En anden har allerede tilbudt denne broker. Bed teamet om broker-rollen for den.",
     "_ai": true,
@@ -33388,11 +33357,6 @@
     "value": "Trin (MHz)",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Step {n} of 3": {
-    "value": "Trin {n} af 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Trin {n} af {m}",
@@ -36214,16 +36178,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "Repeaterne i nærheden af dig bruger ikke alle de samme indstillinger: {a} eller {b}. Din radio hører kun repeaterne med de samme tal.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "Repeaterne i nærheden af dig bruger {values}. Hvis 1 tal afviger, hører du intet, og ingen hører dig.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "De repeatere, der hørte den først, står næsten på én linje. Den kan stå på begge sider af linjen, så cirklen er stor.",
     "_ai": true,
@@ -36403,11 +36357,6 @@
     "value": "Indstillingen hos de observere, der hørte den direkte.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "Indstillingerne er forskellige fra område til område. Vælg dit sted, så ser du, hvad repeaterne omkring dig bruger.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Andelen er tovejsnaboerne ud af alle naboer, afrundet til en hel procent. En repeater skal have 10 eller flere naboer for at være på denne liste, for under det giver 2 af 2 hele 100 %. Med få naboer flytter 1 forbindelse mere eller mindre andelen meget. Derfor rangerer listen sådan en andel lavere: 19 af 20 (95 %) kommer over 11 af 11 (100 %). Repeatere med samme tal deler plads. Vi finder hver forbindelse i stien for en pakke, som en observer (en node, der videresender det, den hører, over MQTT) hørte. Hvor et hop passer på mere end 1 node, kan en forbindelse havne på den forkerte.",

@@ -2529,10 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
-  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+  "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
     "value": "No 2 Minutten huet keen Observer deng Message héieren. Mir gi 4 Saachen duerch, déi wahrscheinlechst fir d'éischt.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "15a5dd08"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "No Message {after}: {missing} feelend, {dropped} vum Repeater zréckgehalen, {lost} ënnerwee verluer.",
@@ -4038,11 +4039,6 @@
     "value": "Op der selwechter Plaz",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "At this place": {
-    "value": "Op dëser Plaz",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "At {name} it was {d} °C {word} than at {other}.": {
     "value": "Bei {name} war et {d} °C {word} wéi bei {other}.",
@@ -5934,11 +5930,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Choose another place": {
-    "value": "Eng aner Plaz wielen",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": {
     "value": "Wiel, wéi dëse Kanal floodt: begrenz e mat engem Scope op eng MeshCore-Regioun, schéck e ëmmer ouni Scope, oder benotz déi global Astellung vun dengem Radio.",
     "_ai": true,
@@ -5981,11 +5972,6 @@
   },
   "Choose your place": {
     "value": "Wiel deng Plaz",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Choose your place, and you see what the repeaters around you use.": {
-    "value": "Wiel deng Plaz, da gesäis du, wat d'Repeateren ronderëm dech benotzen.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -8456,11 +8442,6 @@
   },
   "Did you send an advert?": {
     "value": "Hues du en Advert geschéckt?",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "Did you set the region of your area?": {
-    "value": "Hues du d'Regioun vun denger Géigend agestallt?",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13779,16 +13760,6 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "How to set a region": {
-    "value": "Sou stells du eng Regioun an",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "How to set them": {
-    "value": "Sou stells du se an",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "How to show it": {
     "value": "Wéi weisen",
     "_ai": true,
@@ -14629,10 +14600,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Is your radio on the same settings?": {
+  "Is your radio set up right?": {
     "value": "Huet däi Radio déiselwecht Astellungen?",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "7ea3972c"
   },
   "Isle of Man": {
     "value": "Isle of Man",
@@ -17234,6 +17206,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
+    "value": "Kaart mat de Radio-Astellungen an de Regiounen. Tipp do, wou däi Radio steet. Mat der Tastatur: réckel d'Kaart mat de Feiltasten a dréck Enter, fir hir Mëtt ze huelen.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8906b1fd"
+  },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Kaart vun Europa: Radioen, déi an de leschte 24 Stonnen héieren goufen, an Observer, déi an der leschter Stonn héieren goufen, Stand {time}.",
     "_ai": true,
@@ -17258,11 +17236,6 @@
     "value": "Kaart vun den Observeren, déi en direkt héieren hunn",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Map of the radio settings and regions. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take its centre.": {
-    "value": "Kaart mat de Radio-Astellungen an de Regiounen. Tipp do, wou däi Radio steet. Mat der Tastatur: réckel d'Kaart mat de Feiltasten a dréck Enter, fir hir Mëtt ze huelen.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Map of the repeaters and their connections": {
     "value": "Kaart vun de Repeateren an hire Verbindungen",
@@ -20664,11 +20637,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "No place chosen yet.": {
-    "value": "Nach keng Plaz gewielt.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "No position": {
     "value": "Keng Positioun",
     "_ai": true,
@@ -21829,10 +21797,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
     "value": "Net all Message am #test kritt eng Äntwert, also muss Rou kee Feeler sinn. Sinn aner Kanäl och roueg? Da géi dës 4 Saachen duerch.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "cdbaeb39"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Net all Zeil ass eng Internet-Bréck. E Room Server oder e Bot nieft dem Observer gesäit gläich aus. Nëmmen Zeilen, déi als \"Internet-Bréck, bestätegt\" markéiert sinn, si bekannterweis eng.",
@@ -29119,6 +29088,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Result\u0004tool_channelfinder_col_result": {
+    "value": "Resultat",
+    "_ai": true,
+    "_seeded": "2026-12-24"
+  },
   "Results from {span}.": {
     "value": "Resultater aus {span}.",
     "_ai": true,
@@ -32759,11 +32733,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
-    "value": "E puer Repeatere ginn nëmme Messagë weider, déi eng Regioun hunn. Ouni d'Regioun vun denger Géigend loosse si deng falen.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Een aneren huet dëse Broker schonn ugebueden. Fro d'Team no der Broker-Roll dofir.",
     "_ai": true,
@@ -33383,11 +33352,6 @@
     "value": "Schrëtt (MHz)",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "Step {n} of 3": {
-    "value": "Schrëtt {n} vun 3",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Step {n} of {m}": {
     "value": "Schrëtt {n} vun {m}",
@@ -36209,16 +36173,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
-    "value": "D'Repeateren an denger Géigend benotzen net all déiselwecht Astellungen: {a} oder {b}. Däi Radio héiert nëmmen d'Repeatere mat deene selwechten Zuelen.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
-  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
-    "value": "D'Repeateren an denger Géigend benotzen {values}. Wann 1 Zuel ofwäicht, héiers du näischt a keen héiert dech.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "D'Repeateren, déi en als éischt héieren hunn, stinn bal op enger Linn. En ka op béide Säite stoen, dofir ass de Krees grouss.",
     "_ai": true,
@@ -36398,11 +36352,6 @@
     "value": "D'Astellung vun den Observer, déi en direkt héieren hunn.",
     "_ai": true,
     "_seeded": "2026-12-24"
-  },
-  "The settings differ per area. Choose your place, and you see what the repeaters around you use.": {
-    "value": "D'Astellungen ënnerscheede sech vu Géigend zu Géigend. Wiel deng Plaz, da gesäis du, wat d'Repeateren ronderëm dech benotzen.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Den Undeel sinn d'Noperen a béid Richtunge vun allen Noperen, op e ganze Prozentsaz geronnt. E Repeater brauch 10 oder méi Noperen fir op dëser Tabell ze sinn, well drënner 2 vun 2 als 100 % gëllt. Mat wéineg Noperen beweegt 1 Verbindung méi oder manner den Undeel staark. Dofir setzt d'Tabell sou en Undeel méi déif: 19 vun 20 (95 %) kënnt virun 11 vun 11 (100 %). Repeateren mat de selwechten Zuelen deelen eng Plaz. Mir fannen all Verbindung am Wee vun engem Paket, dat en Observer (en Node, deen iwwer MQTT weidergëtt, wat en héiert) héieren huet. Wou en Hop op méi wéi 1 Node passt, kann eng Verbindung beim falschen ukommen.",
