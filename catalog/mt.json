@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Għal din il-kolonna ma jinżammux 30 jum; turi 7 ijiem.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 jum",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Add your broker": {
+    "value": "Żid il-broker tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Żid iċ-ċelloli tiegħek",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Airtime saved per hour": {
+    "value": "Airtime iffrankat fis-siegħa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Airtime mibgħut u riċevut, sekondi minn meta beda r-radju",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "All reasons stacked": {
+    "value": "Ir-raġunijiet kollha flimkien",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Ir-reġjuni kollha",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Diġà tħaddem MeshMonitor, Remote Terminal jew Raspberry Pi ħdejn ir-radju tiegħek? Jista' jaqsam magħna dak li jisma' r-radju tiegħek.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Ukoll l-ewwel repeater għal pakkett 1 ta' oħrajn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Ukoll l-ewwel repeater għal {n} pakketti ta' oħrajn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Iżomm ukoll kull riċeviment f'ċellola ta' madwar 50 m, f'dan il-browser biss. Il-mappa tirċievi l-istess bħal qabel.",
@@ -4503,6 +4533,11 @@
     "value": "Bieb tal-batterija",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Battery guard": {
+    "value": "Protezzjoni tal-batterija",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Vultaġġ tal-batterija",
@@ -9084,6 +9119,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Dropped by reason since boot": {
+    "value": "Imwaqqgħin skont ir-raġuni mill-boot",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Imwaqqgħin skont ir-raġuni, fis-siegħa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Mwaqqgħa/siegħa",
     "_ai": true,
@@ -9654,6 +9699,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Airtime li l-filtru ffranka lill-mesh, stmat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Pożizzjoni stmata",
     "_ai": true,
@@ -9838,6 +9888,11 @@
     "value": "Kull kopja nstemgħet direttament, mingħajr repeater bejniethom.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Kull counter bħala grafika, miżmum fis-siegħa għal 90 jum.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Kuljum",
@@ -10078,6 +10133,11 @@
     "value": "Kollox biex taħdem b'radji, pakketti u links.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Everything the filter reports": {
+    "value": "Dak kollu li jirrapporta l-filtru",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Kull ma din l-app taqra mir-radju tiegħek jibqa' fuq dan l-apparat u f'dan il-browser. Meta tqabbad, l-app tissinkronizza l-messaġġi li qed jistennew fuq ir-radju tiegħek u TNEĦĦIHOM mir-radju. Iżżommhom fuq dan l-apparat biss, għalhekk ma tistax terġa' ġġibhom fuq apparat ieħor wara. Xejn ma jintbagħat imkien ieħor sakemm ma tużax int stess funzjoni ta' qsim: il-Feeder MQTT, il-Mapper, it-Tlugħ fuq il-mappa, iċ-Channel Finder, jew l-għadd ta' observers u l-paraguni fil-paġna Ir-radju tiegħi (beta). Uża Esporta biex iżżomm backup tiegħek.",
@@ -10604,6 +10664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Filtered by reason": {
+    "value": "Iffiltrati skont ir-raġuni",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "Iffiltrat għaż-żona ta' din il-komunità: {box}",
     "_ai": true,
@@ -10938,6 +11003,16 @@
     "value": "L-ewwel post f'{level}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "First repeater for 1 packet": {
+    "value": "L-ewwel repeater għal pakkett 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "L-ewwel repeater għal {n} pakketti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "L-ewwel repeater: {name}",
@@ -11779,6 +11854,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Mill-counters li l-observers jirrapportaw huma stess. Is-sigħat li fihom il-filtru għadd biss (prova) mhumiex inklużi. Jinżammu 90 jum.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "Mill-counters li l-observers jirrapportaw huma stess. Mhux kull observer jirrapporta kemm pakketti riċevuti kif ukoll miksura.",
     "_ai": true,
@@ -11808,6 +11888,11 @@
     "value": "Mill-counters li {name} jirrapporta hu stess, fuq {radio}. Il-jiem bil-filtru mitfi ma jgħoddux.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Mill-counters li jirrapporta {name} stess, fuq {radio}. Is-sigħat li fihom il-filtru għadd biss (prova) mhumiex inklużi. Jinżammu 90 jum.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "Mill-counters li {name} jirrapporta hu stess, fuq {radio}. Il-pakketti tiegħu u dawk li jgħaddi.",
@@ -13668,6 +13753,11 @@
     "value": "Kemm għandna minn kull rwol?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Kemm daħlu pakketti fil-mesh l-ewwel minn dan ir-repeater, fil-perjodu. Jgħoddu biss hops li jaqblu ma' repeater wieħed eżatt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Kemm repeaters irrappurtaw kull pass. Repeater jingħadd f'kull pass li rrapporta, għalhekk in-numri ma jgħoddux għat-total.",
@@ -15723,6 +15813,11 @@
     "value": "Ħalli l-adverts jivvjaġġaw l-aktar 8 hops, id-default tal-firmware. MeshCore France tippermetti aktar mit-3 hops li din il-paġna tirrakkomanda għal kull repeater.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Ħallina naqraw is-server MQTT tiegħek, u agħżel jekk oħrajn jistgħux jaqrawh ukoll.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Ħalli l-bord tiegħek, dejjem mixgħul, jirrapporta lill-MeshCore Analyzer dak li jisma'.",
@@ -19023,6 +19118,11 @@
     "value": "Qrib {place}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Nearest for": {
+    "value": "L-eqreb għal",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "L-eqreb repeater",
@@ -23584,6 +23684,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "Ringiela għal kull raġuni, ċella għal kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "Ringiela għal kull reġjun, ċellola għal kull jum, minn {from} sa {to}.",
     "_ai": true,
@@ -24989,6 +25094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets filtered by reason": {
+    "value": "Pakketti ffiltrati skont ir-raġuni",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Pakketti mismugħa",
     "_ai": true,
@@ -25043,6 +25153,11 @@
     "value": "Pakketti kull pajjiż",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packets per preset, per hour": {
+    "value": "Pakketti għal kull preset, fis-siegħa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Pakketti kull sekonda",
@@ -25524,6 +25639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Prefissi tal-path li jimblokka l-filtru",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Daqs tal-path",
     "_ai": true,
@@ -25553,6 +25673,11 @@
     "value": "Paths meħuda ({n})",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Paths that are dropped": {
+    "value": "Paths li jitwaqqgħu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Paths minn dan in-node",
@@ -26518,6 +26643,16 @@
     "value": "Preset fl-app",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Preset {n} received": {
+    "value": "Preset {n} riċevuti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "Preset {n} mibgħuta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Presets",
@@ -27673,6 +27808,11 @@
     "value": "Playback realistiku",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reasons": {
+    "value": "Raġunijiet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Erġa' ixgħel ir-Radju",
@@ -29549,6 +29689,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Rules that match": {
+    "value": "Regoli li jaqblu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Uża l-app KiekR",
     "_ai": true,
@@ -30174,6 +30319,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Second radio": {
+    "value": "It-tieni radju",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Settings tat-tieni radju",
     "_ai": true,
@@ -30588,6 +30738,11 @@
     "value": "Bytes ta' min jibgħat u min jirċievi",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Regoli tal-mittent u tat-test, skont il-pakketti mwaqqgħin",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Żona tal-mittent",
@@ -32419,6 +32574,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Sign in to add your broker.": {
+    "value": "Idħol biex iżżid il-broker tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Idħol biex taddotta observer li tħaddem int.",
     "_ai": true,
@@ -33054,6 +33214,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Sors: {sources} ġirien, kworum {quorum} · issinkronizzat {syncs} darbiet, {refused} irrifjutati",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Sorsi",
     "_ai": true,
@@ -33604,6 +33769,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Jieqaf taħt {cut}, ikompli fuq {resume} · waqaf {n} darbiet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Jieqaf jgħaddi taħt",
     "_ai": true,
@@ -33838,6 +34008,11 @@
     "value": "Issinkronizza ma' dan l-apparat",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Sinkronizzazzjonijiet mal-arloġġ tal-mesh, u ħinijiet irrifjutati",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "Sistema",
@@ -34714,6 +34889,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "Il-protezzjoni tal-batterija hija mitfija: l-apparat ikompli jgħaddi l-pakketti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "Il-batterija ta' {name} baqgħet fuq {n} V.",
     "_ai": true,
@@ -34974,6 +35154,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The counters of this device, {ago}": {
+    "value": "Il-counters ta' dan l-apparat, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "Il-kopertura tgħodd kuljum (UTC), għalhekk l-iqsar perjodu huwa 24 h: illum u lbieraħ",
     "_ai": true,
@@ -35138,6 +35323,21 @@
     "value": "Il-filtru ta' {name} waqqaf pakkett 1 {word} kull siegħa minn dak ta' {other}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "Il-filtru ta' {name} ma waqqaf l-ebda pakkett f'dawn il-{days} jiem.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "Il-filtru ta' {name} waqqaf pakketti għal raġuni 1 f'dawn il-{days} jiem: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "Il-filtru ta' {name} waqqaf pakketti għal {n} raġunijiet f'dawn il-{days} jiem, l-aktar {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "Il-filtru ta' {name} waqqaf {d} pakketti {word} kuljum minn dak ta' {other}.",
@@ -35428,6 +35628,11 @@
     "value": "Il-links ma llowdjawx. Nerġgħu nippruvaw fi żmien minuta.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "Il-lista ma setgħetx titgħabba. Erġa' pprova f'minuta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "Il-lista ssib gruppi b'observer f'tarf wieħed, u biss permezz tal-adverts tan-nodes. Bridge mingħajr observer mhuwiex fuqha.",
@@ -36833,6 +37038,11 @@
     "value": "Il-verżjoni li din il-kampanja tissostitwixxi u l-verżjoni li tinstalla. Il-verżjonijiet ġejjin min-noti tar-rilaxx tal-pakketti tal-firmware FUOTA.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "Il-vultaġġ, u meta l-apparat jieqaf jgħaddi l-pakketti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "Ir-rotta li għamel il-frame, l-observer li semgħu l-aħjar u l-SNR tiegħu fl-aħħar hop. Iftaħ ir-ringiela biex tara kull riċezzjoni.",
@@ -43389,6 +43599,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "allowed exception": {
+    "value": "eċċezzjoni permessa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "observer ukoll",
     "_ai": true,
@@ -43453,6 +43668,11 @@
     "value": "avviżi",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "another rule": {
+    "value": "regola oħra",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "kulħadd",
@@ -44610,10 +44830,9 @@
     "_seeded": "2026-12-24"
   },
   "hash size": {
-    "value": "hash",
+    "value": "daqs tal-hash",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "hashes",
@@ -47415,6 +47634,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "refused": {
+    "value": "irrifjutat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "reġjun",
     "_ai": true,
@@ -47439,6 +47663,11 @@
     "value": "reġjuni fil-veduta, l-aħħar {days} jiem",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "rejected": {
+    "value": "miċħud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "relay",
@@ -47660,6 +47889,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "resumes": {
+    "value": "ikompli",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "retract",
     "_ai": true,
@@ -47854,6 +48088,11 @@
     "value": "regola tal-mittent",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "sender {pattern}": {
+    "value": "mittent {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "mittenti",
@@ -48130,6 +48369,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "jieqaf",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "qawwi",
     "_ai": true,
@@ -48155,6 +48399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "synced": {
+    "value": "issinkronizzat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "mira {target}",
     "_ai": true,
@@ -48174,6 +48423,11 @@
     "value": "ittestjat f'direzzjoni waħda",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "test \"{pattern}\"",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "regola tat-test",
@@ -48631,10 +48885,9 @@
     "_seeded": "2026-12-24"
   },
   "too fast": {
-    "value": "rata",
+    "value": "mgħaġġel wisq",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "ftit wisq adverts iġorru skop",
@@ -48662,15 +48915,19 @@
     "_seeded": "2026-12-24"
   },
   "too many hops": {
-    "value": "hops",
+    "value": "wisq hops",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "qadim wisq",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "too weak (SNR)": {
+    "value": "dgħajjef wisq (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "dgħajjef wisq għal SF7",
@@ -49081,6 +49338,11 @@
     "value": "il-pakketti ta' min l-aktar jgħaddi",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "why the filter stops packets": {
+    "value": "għaliex il-filtru jwaqqaf pakketti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "b'reġjun, isem mhux magħruf",
@@ -53281,6 +53543,11 @@
     "value": "{pos}, instab fuq il-post",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "{p} % tal-pakketti mgħoddija ma setgħux jintrabtu ma' repeater wieħed.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "{p} tar-riċevimenti",

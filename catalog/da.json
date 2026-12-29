@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Der gemmes ikke 30 dage for denne kolonne; den viser 7 dage.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 dage",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Add your broker": {
+    "value": "Tilføj din broker",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Tilføj dine celler",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Airtime saved per hour": {
+    "value": "Sparet sendetid pr. time",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Sendetid sendt og modtaget, sekunder siden radioen startede",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All reasons stacked": {
+    "value": "Alle årsager stablet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Alle regioner",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Kører du allerede MeshMonitor, Remote Terminal eller en Raspberry Pi ved siden af din radio? Så kan du dele, hvad din radio hører, med os.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Også første repeater for 1 pakke fra andre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Også første repeater for {n} pakker fra andre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Gemmer også hver modtagelse i en celle på ca. 50 m, kun i denne browser. Kortet får det samme som før.",
@@ -4503,6 +4533,11 @@
     "value": "Batterigrænse",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Battery guard": {
+    "value": "Batteribeskyttelse",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Batterispænding",
@@ -9089,6 +9124,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dropped by reason since boot": {
+    "value": "Droppet efter årsag siden opstart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Droppet efter årsag, pr. time",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Droppet/t",
     "_ai": true,
@@ -9659,6 +9704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Sendetid, som filteret har sparet mesh'et for, anslået",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Anslået position",
     "_ai": true,
@@ -9843,6 +9893,11 @@
     "value": "Hver kopi blev hørt direkte, uden repeater imellem.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Hver tæller som en graf, gemt pr. time i 90 dage.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Hver dag",
@@ -10083,6 +10138,11 @@
     "value": "Alt til arbejdet med radioer, pakker og forbindelser.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Everything the filter reports": {
+    "value": "Alt, hvad filteret rapporterer",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Alt, hvad denne app læser fra din radio, bliver på denne enhed og i denne browser. Når du forbinder, synkroniserer du de ventende beskeder på din radio og FJERNER dem fra radioen, så de kun ligger på denne enhed og derefter ikke kan hentes på en anden enhed. Intet sendes andre steder hen, medmindre du selv bruger en delingsfunktion: MQTT-feederen, Mapper, Kortupload, Kanalfinder eller antal observere og sammenligninger i Min radio (beta). Brug Eksportér til at gemme din egen backup.",
@@ -10609,6 +10669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Filtered by reason": {
+    "value": "Filtreret efter årsag",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "Filtreret til dette fællesskabs område: {box}",
     "_ai": true,
@@ -10943,6 +11008,16 @@
     "value": "Førsteplads i {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "First repeater for 1 packet": {
+    "value": "Første repeater for 1 pakke",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "Første repeater for {n} pakker",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "Første repeater: {name}",
@@ -11784,6 +11859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Fra de tællere, observers selv rapporterer. Timer, hvor filteret kun talte (en prøvekørsel), er ikke med. Gemmes 90 dage.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "Ud fra de tællere, observere selv rapporterer. Ikke alle observere rapporterer både modtagne pakker og pakker i stykker.",
     "_ai": true,
@@ -11813,6 +11893,11 @@
     "value": "Fra de tællere, {name} selv rapporterer, på {radio}. Dage med filteret slået fra tæller ikke.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Fra de tællere, {name} selv rapporterer, på {radio}. Timer, hvor filteret kun talte (en prøvekørsel), er ikke med. Gemmes 90 dage.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "Fra de tællere, {name} selv rapporterer, på {radio}. Dens egne pakker og dem, den videresender.",
@@ -13673,6 +13758,11 @@
     "value": "Hvor mange har vi af hver rolle?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Hvor mange pakker der kom ind i mesh'et først via denne repeater, i perioden. Kun hop, der passer på præcis én repeater, tæller.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Hvor mange repeatere der rapporterede hvert trin. En repeater tæller ved hvert trin, den rapporterede, så tallene summer ikke op.",
@@ -15728,6 +15818,11 @@
     "value": "Lad adverts nå højst 8 hop, som er firmwarens standard. MeshCore France tillader flere end de 3 hop, som denne side anbefaler for alle repeatere.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Lad os læse din MQTT-server, og vælg, om andre også må læse med.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Lad dit altid-tændte board rapportere, hvad det hører, til MeshCore Analyzer.",
@@ -19028,6 +19123,11 @@
     "value": "Nær {place}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nearest for": {
+    "value": "Nærmest for",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "Nærmeste repeater",
@@ -23589,6 +23689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "En række pr. årsag, en celle pr. dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "En række pr. region, et felt pr. dag, {from} til {to}.",
     "_ai": true,
@@ -24994,6 +25099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets filtered by reason": {
+    "value": "Filtrerede pakker efter årsag",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Pakker hørt",
     "_ai": true,
@@ -25048,6 +25158,11 @@
     "value": "Pakker pr. land",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets per preset, per hour": {
+    "value": "Pakker pr. forudindstilling, pr. time",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Pakker pr. sekund",
@@ -25529,6 +25644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Sti-præfikser, som filteret blokerer",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Stiens størrelse",
     "_ai": true,
@@ -25558,6 +25678,11 @@
     "value": "Brugte stier ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Paths that are dropped": {
+    "value": "Stier, der droppes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Stier gennem denne node",
@@ -26523,6 +26648,16 @@
     "value": "Forvalg i appen",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "Preset {n} received": {
+    "value": "Forudindstilling {n} modtaget",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "Forudindstilling {n} sendt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Forudindstillinger",
@@ -27678,6 +27813,11 @@
     "value": "Realistisk afspilning",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reasons": {
+    "value": "Årsager",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Genstart radio",
@@ -29554,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rules that match": {
+    "value": "Regler, der rammer",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Brug KiekR-appen",
     "_ai": true,
@@ -30179,6 +30324,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Second radio": {
+    "value": "Anden radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Indstillinger for anden radio",
     "_ai": true,
@@ -30593,6 +30743,11 @@
     "value": "Afsender- og modtagerbytes",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Afsender- og tekstregler, efter droppede pakker",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Afsenderområde",
@@ -32424,6 +32579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in to add your broker.": {
+    "value": "Log ind for at tilføje din broker.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Log ind for at adoptere en observer, du driver.",
     "_ai": true,
@@ -33059,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Kilde: {sources} naboer, kvorum {quorum} · synkroniseret {syncs} gange, {refused} afvist",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Kilder",
     "_ai": true,
@@ -33609,6 +33774,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Stopper under {cut}, fortsætter over {resume} · stoppet {n} gange",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Stopper videresendelse under",
     "_ai": true,
@@ -33843,6 +34013,11 @@
     "value": "Synkronisér til denne enhed",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Synkroniseringer med mesh'ets ur, og afviste tider",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "System",
@@ -34719,6 +34894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "Batteribeskyttelsen er slået fra: enheden bliver ved med at sende videre.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "Batteriet i {name} blev på {n} V.",
     "_ai": true,
@@ -34979,6 +35159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The counters of this device, {ago}": {
+    "value": "Tællerne på denne enhed, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "Dækningen tælles pr. dag (UTC), så den korteste periode er 24 t: i dag og i går",
     "_ai": true,
@@ -35143,6 +35328,21 @@
     "value": "Filteret i {name} stoppede 1 {word} pakke i timen end filteret i {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "Filteret på {name} stoppede ingen pakker i disse {days} dage.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "Filteret på {name} stoppede pakker af 1 årsag i disse {days} dage: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "Filteret på {name} stoppede pakker af {n} årsager i disse {days} dage, oftest {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "Filteret i {name} stoppede {d} {word} pakker om dagen end filteret i {other}.",
@@ -35433,6 +35633,11 @@
     "value": "Forbindelserne blev ikke indlæst. Prøver igen om et minut.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "Listen kunne ikke hentes. Prøv igen om et minut.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "Listen finder grupper med en observer i den ene ende, og kun via nodernes adverts. En bro uden en observer er ikke med.",
@@ -36838,6 +37043,11 @@
     "value": "Den version, denne kampagne erstatter, og den version, den installerer. Versionerne kommer fra release notes for FUOTA-firmwarepakkerne.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "Spændingen, og hvornår enheden holder op med at sende videre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "Vejen rammen tog, den observer, der hørte den bedst, og dens SNR ved det sidste hop. Åbn rækken for at se hver modtagelse.",
@@ -43394,6 +43604,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "allowed exception": {
+    "value": "tilladt undtagelse",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "også en observer",
     "_ai": true,
@@ -43458,6 +43673,11 @@
     "value": "meddelelser",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "another rule": {
+    "value": "en anden regel",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "hvem som helst",
@@ -44615,10 +44835,9 @@
     "_seeded": "2026-12-23"
   },
   "hash size": {
-    "value": "hash",
+    "value": "hash-størrelse",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "hashes",
@@ -47420,6 +47639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "refused": {
+    "value": "afvist",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "region",
     "_ai": true,
@@ -47444,6 +47668,11 @@
     "value": "regioner i visningen, seneste {days} dage",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "rejected": {
+    "value": "forkastet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "relæ",
@@ -47665,6 +47894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "resumes": {
+    "value": "fortsætter",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "tilbagetrækning",
     "_ai": true,
@@ -47859,6 +48093,11 @@
     "value": "afsenderregel",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "sender {pattern}": {
+    "value": "afsender {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "afsendere",
@@ -48135,6 +48374,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "stopper",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "stærk",
     "_ai": true,
@@ -48160,6 +48404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "synced": {
+    "value": "synkroniseret",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "mål {target}",
     "_ai": true,
@@ -48179,6 +48428,11 @@
     "value": "testet i en retning",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "tekst \"{pattern}\"",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "tekstregel",
@@ -48636,10 +48890,9 @@
     "_seeded": "2026-12-23"
   },
   "too fast": {
-    "value": "rate",
+    "value": "for hurtigt",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "for få adverts har et scope",
@@ -48667,15 +48920,19 @@
     "_seeded": "2026-12-23"
   },
   "too many hops": {
-    "value": "hop",
+    "value": "for mange hop",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "for gammel",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "too weak (SNR)": {
+    "value": "for svag (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "for svag til SF7",
@@ -49086,6 +49343,11 @@
     "value": "hvis pakker den oftest sender videre",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "why the filter stops packets": {
+    "value": "hvorfor filteret stopper pakker",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "med en region, ukendt navn",
@@ -53286,6 +53548,11 @@
     "value": "{pos}, fundet på stedet",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "{p} % af de videresendte pakker kunne ikke placeres på én repeater.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "{p} af modtagelserne",

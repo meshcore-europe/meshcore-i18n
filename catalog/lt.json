@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Šiam stulpeliui 30 dienų nesaugoma; jis rodo 7 dienas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 diena",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Add your broker": {
+    "value": "Pridėk savo brokerį",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Pridėk savo langelius",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Airtime saved per hour": {
+    "value": "Sutaupytas eterio laikas per valandą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Išsiųsto ir priimto eterio laikas, sekundės nuo radijo paleidimo",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All reasons stacked": {
+    "value": "Visos priežastys kartu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Visi regionai",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Jau naudoji MeshMonitor, Remote Terminal ar Raspberry Pi šalia savo radijo? Jie gali dalintis su mumis tuo, ką girdi tavo radijas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Taip pat pirmas retransliatorius 1 kitų paketui",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Taip pat pirmas retransliatorius, kitų paketų: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Kiekvieną priėmimą taip pat išsaugo maždaug 50 m langelyje, tik šioje naršyklėje. Žemėlapis gauna tą patį kaip ir anksčiau.",
@@ -4503,6 +4533,11 @@
     "value": "Baterijos užtvara",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Battery guard": {
+    "value": "Baterijos apsauga",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Baterijos įtampa",
@@ -9089,6 +9124,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Dropped by reason since boot": {
+    "value": "Atmesta pagal priežastį nuo paleidimo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Atmesta pagal priežastį, per valandą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Atmesta/val.",
     "_ai": true,
@@ -9659,6 +9704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Eterio laikas, kurį filtras sutaupė mesh tinklui, apytiksliai",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Apskaičiuota vieta",
     "_ai": true,
@@ -9843,6 +9893,11 @@
     "value": "Kiekviena kopija girdėta tiesiogiai, be jokio retransliatoriaus tarp jų.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Kiekvienas skaitiklis kaip grafikas, saugomas kas valandą 90 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Kiekvieną dieną",
@@ -10083,6 +10138,11 @@
     "value": "Viskas darbui su radijais, paketais ir ryšiais.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Everything the filter reports": {
+    "value": "Viskas, ką praneša filtras",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Viskas, ką ši programėlė nuskaito iš tavo radijo, lieka šiame įrenginyje ir šioje naršyklėje. Prisijungus tavo radijuje laukiančios žinutės bus sinchronizuotos ir PAŠALINTOS iš radijo. Jos liks tik šiame įrenginyje, todėl vėliau kitame įrenginyje jų gauti nebegalėsi. Niekas kitur nesiunčiama, nebent pats naudoji bendrinimo funkciją: MQTT tiekėją, Žemėlapiuotoją, Įkėlimą į žemėlapį, Kanalų ieškiklį arba stebėtojų skaičių ir palyginimus su stebėtojais puslapyje „Mano radijas (beta)“. Naudok eksportą, kad turėtum savo atsarginę kopiją.",
@@ -10609,6 +10669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Filtered by reason": {
+    "value": "Filtruota pagal priežastį",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "Filtruota pagal šios bendruomenės zoną: {box}",
     "_ai": true,
@@ -10943,6 +11008,16 @@
     "value": "Pirma vieta regione {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "First repeater for 1 packet": {
+    "value": "Pirmas retransliatorius 1 paketui",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "Pirmas retransliatorius, paketų: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "Pirmasis retransliatorius: {name}",
@@ -11784,6 +11859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Pagal skaitiklius, kuriuos praneša patys stebėtojai. Valandos, kai filtras tik skaičiavo (bandomasis režimas), neįtrauktos. Saugoma 90 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "Pagal skaitiklius, kuriuos stebėtojai praneša patys. Ne kiekvienas stebėtojas praneša ir gautus, ir sugadintus paketus.",
     "_ai": true,
@@ -11813,6 +11893,11 @@
     "value": "Pagal skaitiklius, kuriuos {name} praneša pats, dažniu {radio}. Dienos su išjungtu filtru neskaičiuojamos.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Pagal skaitiklius, kuriuos praneša pats {name}, {radio}. Valandos, kai filtras tik skaičiavo (bandomasis režimas), neįtrauktos. Saugoma 90 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "Pagal skaitiklius, kuriuos {name} praneša pats, dažniu {radio}. Jo paties paketai ir tie, kuriuos jis retransliuoja.",
@@ -13673,6 +13758,11 @@
     "value": "Kiek turime kiekvieno vaidmens mazgų?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Kiek paketų į mesh tinklą pirmiausia pateko per šį retransliatorių per laikotarpį. Skaičiuojami tik šuoliai, atitinkantys lygiai vieną retransliatorių.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Kiek retransliatorių pranešė kiekvieną žingsnį. Retransliatorius skaičiuojamas kiekviename praneštame žingsnyje, todėl skaičiai nesusideda.",
@@ -15728,6 +15818,11 @@
     "value": "Leisk skelbimams keliauti daugiausia 8 šuolius, tiek numato programinė įranga. MeshCore France leidžia daugiau nei 3 šuolius, kuriuos šis puslapis pataria kiekvienam retransliatoriui.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Leisk mums skaityti tavo MQTT serverį ir pasirink, ar jį gali skaityti ir kiti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Tegul tavo visada įjungta plokštė praneša MeshCore Analyzer, ką girdi.",
@@ -19028,6 +19123,11 @@
     "value": "Netoli {place}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nearest for": {
+    "value": "Artimiausias",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "Artimiausias retransliatorius",
@@ -23589,6 +23689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "Viena eilutė priežasčiai, vienas langelis dienai, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "Viena eilutė regionui, vienas langelis dienai, nuo {from} iki {to}.",
     "_ai": true,
@@ -24994,6 +25099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets filtered by reason": {
+    "value": "Filtruoti paketai pagal priežastį",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Išgirsti paketai",
     "_ai": true,
@@ -25048,6 +25158,11 @@
     "value": "Paketai pagal šalį",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets per preset, per hour": {
+    "value": "Paketai pagal profilį, per valandą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Paketai per sekundę",
@@ -25529,6 +25644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Maršrutų priešdėliai, kuriuos filtras blokuoja",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Maršruto dydis",
     "_ai": true,
@@ -25558,6 +25678,11 @@
     "value": "Nueiti maršrutai ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Paths that are dropped": {
+    "value": "Atmetami maršrutai",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Maršrutai per šį mazgą",
@@ -26523,6 +26648,16 @@
     "value": "Rinkinys programėlėje",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Preset {n} received": {
+    "value": "Profilis {n}, gauta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "Profilis {n}, išsiųsta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Profiliai",
@@ -27678,6 +27813,11 @@
     "value": "Tikroviškas atkūrimas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reasons": {
+    "value": "Priežastys",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Perkrauti radiją",
@@ -29554,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rules that match": {
+    "value": "Atitinkančios taisyklės",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Naudok KiekR programėlę",
     "_ai": true,
@@ -30179,6 +30324,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Second radio": {
+    "value": "Antras radijas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Antrojo radijo nustatymai",
     "_ai": true,
@@ -30593,6 +30743,11 @@
     "value": "Siuntėjo ir gavėjo baitai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Siuntėjo ir teksto taisyklės pagal atmestus paketus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Siuntėjo sritis",
@@ -32424,6 +32579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in to add your broker.": {
+    "value": "Prisijunk, kad pridėtum savo brokerį.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Prisijunk, kad perimtum savo valdomą stebėtoją.",
     "_ai": true,
@@ -33059,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Šaltinis: kaimynai ({sources}), kvorumas {quorum} · sinchronizavimai: {syncs}, nepriimta: {refused}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Šaltiniai",
     "_ai": true,
@@ -33609,6 +33774,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Sustoja žemiau {cut}, tęsia virš {resume} · sustojimai: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Nustoja persiųsti žemiau",
     "_ai": true,
@@ -33843,6 +34013,11 @@
     "value": "Sinchronizuoti į šį įrenginį",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Sinchronizavimai su mesh tinklo laikrodžiu ir nepriimti laikai",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "Sistema",
@@ -34719,6 +34894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "Baterijos apsauga išjungta: įrenginys toliau persiunčia.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "{name} baterija liko ties {n} V.",
     "_ai": true,
@@ -34979,6 +35159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The counters of this device, {ago}": {
+    "value": "Šio įrenginio skaitikliai, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "Aprėptis skaičiuojama per dieną (UTC), todėl trumpiausias laikotarpis yra 24 h: šiandien ir vakar",
     "_ai": true,
@@ -35143,6 +35328,21 @@
     "value": "{name} filtras per valandą sustabdė 1 paketu {word} nei {other} filtras.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "{name} filtras per šias {days} dienas nesustabdė jokių paketų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "{name} filtras per šias {days} dienas stabdė paketus dėl 1 priežasties: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "{name} filtras per šias {days} dienas stabdė paketus, priežasčių: {n}, dažniausiai {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "{name} filtras per dieną sustabdė {d} paketų {word} nei {other} filtras.",
@@ -35433,6 +35633,11 @@
     "value": "Ryšiai neįsikėlė. Bandysime dar kartą po minutės.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "Sąrašo įkelti nepavyko. Bandyk dar kartą po minutės.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "Sąrašas randa grupes, kurių viename gale yra stebėtojas, ir tik pagal mazgų skelbimus. Tilto be stebėtojo sąraše nėra.",
@@ -36838,6 +37043,11 @@
     "value": "Versija, kurią ši kampanija pakeičia, ir versija, kurią ji įdiegia. Versijos paimtos iš FUOTA programinės įrangos paketų leidimo pastabų.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "Įtampa ir kada įrenginys nustoja persiųsti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "Kadro kelias, geriausiai jį girdėjęs stebėtojas ir jo SNR paskutiniame šuolyje. Atidaryk eilutę, kad pamatytum visus priėmimus.",
@@ -43394,6 +43604,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "allowed exception": {
+    "value": "leidžiama išimtis",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "taip pat stebėtojas",
     "_ai": true,
@@ -43458,6 +43673,11 @@
     "value": "skelbimai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "another rule": {
+    "value": "kita taisyklė",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "bet kas",
@@ -44615,10 +44835,9 @@
     "_seeded": "2026-12-23"
   },
   "hash size": {
-    "value": "hash",
+    "value": "maišos dydis",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "maišos",
@@ -47420,6 +47639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "refused": {
+    "value": "nepriimta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "regionas",
     "_ai": true,
@@ -47444,6 +47668,11 @@
     "value": "regionai matomoje srityje, paskutinės {days} d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "rejected": {
+    "value": "atmesta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "retransliatorius",
@@ -47665,6 +47894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "resumes": {
+    "value": "tęsia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "atšaukimas",
     "_ai": true,
@@ -47859,6 +48093,11 @@
     "value": "siuntėjo taisyklė",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "sender {pattern}": {
+    "value": "siuntėjas {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "siuntėjai",
@@ -48135,6 +48374,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "sustoja",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "stiprus",
     "_ai": true,
@@ -48160,6 +48404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "synced": {
+    "value": "sinchronizuota",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "paskirtis {target}",
     "_ai": true,
@@ -48179,6 +48428,11 @@
     "value": "išbandyta viena kryptimi",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "tekstas „{pattern}“",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "teksto taisyklė",
@@ -48636,10 +48890,9 @@
     "_seeded": "2026-12-23"
   },
   "too fast": {
-    "value": "dažnis",
+    "value": "per greitai",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "per mažai skelbimų turi sritį",
@@ -48667,15 +48920,19 @@
     "_seeded": "2026-12-23"
   },
   "too many hops": {
-    "value": "šuoliai",
+    "value": "per daug šuolių",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "per senas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "too weak (SNR)": {
+    "value": "per silpnas (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "per silpna SF7",
@@ -49086,6 +49343,11 @@
     "value": "kieno paketus jis perduoda dažniausiai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "why the filter stops packets": {
+    "value": "kodėl filtras stabdo paketus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "su regionu, pavadinimas nežinomas",
@@ -53286,6 +53548,11 @@
     "value": "{pos}, rasta vietoje",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "{p} % persiųstų paketų nepavyko priskirti vienam retransliatoriui.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "{p} priėmimų",

@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Esta coluna não guarda 30 dias; mostra 7 dias.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 dias",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Add your broker": {
+    "value": "Adiciona o teu broker",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Adiciona as tuas células",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Airtime saved per hour": {
+    "value": "Tempo de antena poupado por hora",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Tempo de antena enviado e recebido, segundos desde o arranque do rádio",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All reasons stacked": {
+    "value": "Todos os motivos empilhados",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Todas as regiões",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Já tens o MeshMonitor, o Remote Terminal ou um Raspberry Pi a correr ao lado do teu rádio? Podes partilhar connosco o que o teu rádio ouve.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Também primeiro repetidor de 1 pacote de outros",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Também primeiro repetidor de {n} pacotes de outros",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Também guarda cada receção numa célula de cerca de 50 m, só neste navegador. O mapa recebe o mesmo que antes.",
@@ -4503,6 +4533,11 @@
     "value": "Limite de bateria",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Battery guard": {
+    "value": "Proteção da bateria",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Tensão da bateria",
@@ -9089,6 +9124,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dropped by reason since boot": {
+    "value": "Descartados por motivo desde o arranque",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Descartados por motivo, por hora",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Descartados/h",
     "_ai": true,
@@ -9659,6 +9704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Tempo de antena que o filtro poupou à mesh, estimado",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Posição estimada",
     "_ai": true,
@@ -9843,6 +9893,11 @@
     "value": "Todas as cópias foram ouvidas diretamente, sem nenhum repetidor pelo meio.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Cada contador como gráfico, guardado por hora durante 90 dias.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Todos os dias",
@@ -10083,6 +10138,11 @@
     "value": "Tudo para trabalhar com rádios, pacotes e ligações.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Everything the filter reports": {
+    "value": "Tudo o que o filtro reporta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Tudo o que esta app lê do teu rádio fica neste dispositivo e neste browser. Ao ligares, sincronizas as mensagens à espera no teu rádio e REMOVE-LAS do rádio. Ficam só neste dispositivo, por isso não as podes recuperar noutro dispositivo. Nada é enviado para mais lado nenhum, a menos que uses tu uma funcionalidade de partilha: o Alimentador MQTT, o Mapper, o Envio para o mapa, o Localizador de canais, ou as contagens de observadores e as comparações com eles em O meu rádio (beta). Usa Exportar para guardares a tua própria cópia de segurança.",
@@ -10609,6 +10669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Filtered by reason": {
+    "value": "Filtrados por motivo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "Filtrado pela área desta comunidade: {box}",
     "_ai": true,
@@ -10943,6 +11008,16 @@
     "value": "Primeiro lugar em {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "First repeater for 1 packet": {
+    "value": "Primeiro repetidor de 1 pacote",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "Primeiro repetidor de {n} pacotes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "Primeiro repetidor: {name}",
@@ -11784,6 +11859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "A partir dos contadores que os próprios observadores reportam. As horas em que o filtro só contou (uma simulação) ficam de fora. Guardado 90 dias.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "A partir dos contadores que os próprios observadores indicam. Nem todos os observadores indicam os pacotes recebidos e os pacotes com erros.",
     "_ai": true,
@@ -11813,6 +11893,11 @@
     "value": "A partir dos contadores que o próprio {name} reporta, em {radio}. Os dias com o filtro desligado não contam.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "A partir dos contadores que {name} reporta, em {radio}. As horas em que o filtro só contou (uma simulação) ficam de fora. Guardado 90 dias.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "A partir dos contadores que o próprio {name} reporta, em {radio}. Os seus próprios pacotes e os que reencaminha.",
@@ -13673,6 +13758,11 @@
     "value": "Quantos temos de cada função?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Quantos pacotes entraram na mesh primeiro por este repetidor, no período. Só contam os saltos que correspondem a um único repetidor.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Quantos repetidores reportaram cada passo. Um repetidor conta em cada passo que reportou, por isso os números não somam.",
@@ -15728,6 +15818,11 @@
     "value": "Deixa os anúncios percorrer no máximo 8 saltos, o valor predefinido do firmware. A MeshCore France permite mais do que os 3 saltos que esta página aconselha para cada repetidor.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Deixa-nos ler o teu servidor MQTT e escolhe se outros também o podem ler.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Deixa a tua placa sempre ligada reportar o que ouve ao MeshCore Analyzer.",
@@ -19028,6 +19123,11 @@
     "value": "Perto de {place}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nearest for": {
+    "value": "Mais próximo para",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "Repetidor mais próximo",
@@ -23589,6 +23689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "Uma linha por motivo, uma célula por dia, de {from} a {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "Uma linha por região, uma célula por dia, de {from} a {to}.",
     "_ai": true,
@@ -24994,6 +25099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets filtered by reason": {
+    "value": "Pacotes filtrados por motivo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Pacotes ouvidos",
     "_ai": true,
@@ -25048,6 +25158,11 @@
     "value": "Pacotes por país",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets per preset, per hour": {
+    "value": "Pacotes por predefinição, por hora",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Pacotes por segundo",
@@ -25529,6 +25644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Prefixos de caminho que o filtro bloqueia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Tamanho do caminho",
     "_ai": true,
@@ -25558,6 +25678,11 @@
     "value": "Caminhos seguidos ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Paths that are dropped": {
+    "value": "Caminhos que são descartados",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Caminhos através deste nó",
@@ -26523,6 +26648,16 @@
     "value": "Predefinição na app",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "Preset {n} received": {
+    "value": "Predefinição {n} recebidos",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "Predefinição {n} enviados",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Predefinições",
@@ -27678,6 +27813,11 @@
     "value": "Reprodução realista",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reasons": {
+    "value": "Motivos",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Reiniciar o rádio",
@@ -29554,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rules that match": {
+    "value": "Regras que correspondem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Usa a app KiekR",
     "_ai": true,
@@ -30179,6 +30324,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Second radio": {
+    "value": "Segundo rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Definições do segundo rádio",
     "_ai": true,
@@ -30593,6 +30743,11 @@
     "value": "Bytes de remetente e destinatário",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Regras de remetente e de texto, por pacotes descartados",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Área do remetente",
@@ -32424,6 +32579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in to add your broker.": {
+    "value": "Inicia sessão para adicionar o teu broker.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Inicia sessão para adotar um observador que geres.",
     "_ai": true,
@@ -33059,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Fonte: {sources} vizinhos, quórum {quorum} · sincronizado {syncs} vezes, {refused} recusadas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Fontes",
     "_ai": true,
@@ -33609,6 +33774,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Para abaixo de {cut}, retoma acima de {resume} · parou {n} vezes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Deixa de reencaminhar abaixo de",
     "_ai": true,
@@ -33843,6 +34013,11 @@
     "value": "Sincronizar com este dispositivo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Sincronizações com o relógio da mesh, e horas recusadas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "Sistema",
@@ -34719,6 +34894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "A proteção da bateria está desligada: o dispositivo continua a retransmitir.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "A bateria de {name} manteve-se em {n} V.",
     "_ai": true,
@@ -34979,6 +35159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The counters of this device, {ago}": {
+    "value": "Os contadores deste dispositivo, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "A cobertura conta por dia (UTC), por isso o período mais curto é 24 h: hoje e ontem",
     "_ai": true,
@@ -35143,6 +35328,21 @@
     "value": "O filtro de {name} bloqueou 1 pacote {word} por hora do que o de {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "O filtro de {name} não travou nenhum pacote nestes {days} dias.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "O filtro de {name} travou pacotes por 1 motivo nestes {days} dias: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "O filtro de {name} travou pacotes por {n} motivos nestes {days} dias, na maioria das vezes {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "O filtro de {name} bloqueou {word} {d} pacotes por dia do que o de {other}.",
@@ -35433,6 +35633,11 @@
     "value": "As ligações não carregaram. Nova tentativa dentro de um minuto.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "Não foi possível carregar a lista. Tenta de novo daqui a um minuto.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "A lista encontra grupos com um observador numa ponta, e só através dos anúncios dos nós. Uma ponte sem observador não aparece nela.",
@@ -36838,6 +37043,11 @@
     "value": "A versão que esta campanha substitui e a versão que instala. As versões vêm das notas de lançamento dos pacotes de firmware FUOTA.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "A tensão, e quando o dispositivo deixa de retransmitir",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "O caminho que o frame percorreu, o observador que o ouviu melhor e o respetivo SNR no último salto. Abre a linha para veres todas as receções.",
@@ -43382,6 +43592,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "allowed exception": {
+    "value": "exceção permitida",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "também é observador",
     "_ai": true,
@@ -43446,6 +43661,11 @@
     "value": "anúncios",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "another rule": {
+    "value": "outra regra",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "qualquer um",
@@ -44603,10 +44823,9 @@
     "_seeded": "2026-12-23"
   },
   "hash size": {
-    "value": "hash",
+    "value": "tamanho do hash",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "hashes",
@@ -47408,6 +47627,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "refused": {
+    "value": "recusado",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "região",
     "_ai": true,
@@ -47432,6 +47656,11 @@
     "value": "regiões visíveis, últimos {days} dias",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "rejected": {
+    "value": "rejeitado",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "retransmissor",
@@ -47653,6 +47882,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "resumes": {
+    "value": "retoma",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "retirada",
     "_ai": true,
@@ -47847,6 +48081,11 @@
     "value": "regra de remetente",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "sender {pattern}": {
+    "value": "remetente {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "emissores",
@@ -48123,6 +48362,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "para",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "forte",
     "_ai": true,
@@ -48148,6 +48392,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "synced": {
+    "value": "sincronizado",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "destino {target}",
     "_ai": true,
@@ -48167,6 +48416,11 @@
     "value": "testada num só sentido",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "texto \"{pattern}\"",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "regra de texto",
@@ -48624,10 +48878,9 @@
     "_seeded": "2026-12-23"
   },
   "too fast": {
-    "value": "taxa",
+    "value": "demasiado rápido",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "poucos anúncios têm um âmbito",
@@ -48655,15 +48908,19 @@
     "_seeded": "2026-12-23"
   },
   "too many hops": {
-    "value": "saltos",
+    "value": "demasiados saltos",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "demasiado antigo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "too weak (SNR)": {
+    "value": "demasiado fraco (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "demasiado fraco para SF7",
@@ -49074,6 +49331,11 @@
     "value": "de quem retransmite mais pacotes",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "why the filter stops packets": {
+    "value": "porque é que o filtro trava pacotes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "com região, nome desconhecido",
@@ -53274,6 +53536,11 @@
     "value": "{pos}, encontrado no local",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "Não foi possível atribuir {p} % dos pacotes retransmitidos a um só repetidor.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "{p} das receções",
