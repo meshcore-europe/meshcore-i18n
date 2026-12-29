@@ -10249,6 +10249,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "للشبكة كلها فقط. يُحسب كل استقبال لدى مراقب، مباشرةً وعبر المكرّرات.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "للشبكة كلها فقط. يُحسب كل استقبال لدى مراقب.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "تُحسب كل عملية استقبال، مباشرة وعبر المكرّرات. SNR هو للقفزة الأخيرة.",
     "_ai": true,
@@ -24409,16 +24421,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "للشبكة كلها فقط. يُحسب كل استقبال لدى مراقب، مباشرةً وعبر المكرّرات.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "للشبكة كلها فقط. يُحسب كل استقبال لدى مراقب.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "للشبكة كلها فقط. تُحسب العقدة في كل بلد سمعها فيه مراقب، لذا قد تُحسب قرب الحدود في بلدين.",
     "_ai": true,
@@ -24428,11 +24430,6 @@
     "value": "لا تُعدّ هنا إلا الإطارات التي سمعها مراقبون في {where}. غيّر التصفية أو اختر فترة أطول.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "من الإشعارات فقط، للشبكة كلها. يُحسب كل استقبال لدى مراقب.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "من الإشعارات فقط.",
@@ -24448,6 +24445,12 @@
     "value": "من الإشعارات فقط. كل استقبال لدى مراقب يُحسب.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "من الإشعارات فقط، للشبكة كلها. يُحسب كل استقبال لدى مراقب.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "من الإشعارات فقط. يعود الوصول إلى {since}.",

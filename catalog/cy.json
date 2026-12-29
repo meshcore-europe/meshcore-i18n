@@ -10219,6 +10219,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif, yn uniongyrchol a thros ailadroddyddion.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Mae pob derbyniad yn cyfrif, yn uniongyrchol a thrwy ailadroddwyr. SNR y naid olaf yw hwn.",
     "_ai": true,
@@ -24354,16 +24366,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif, yn uniongyrchol a thros ailadroddyddion.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Dim ond ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Ar gyfer y rhwydwaith cyfan yn unig. Mae nod yn cyfrif ym mhob gwlad lle clywodd arsylwr ef, felly ger ffin weithiau mewn dwy wlad.",
     "_ai": true,
@@ -24371,11 +24373,6 @@
   },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Dim ond fframiau a glywodd arsylwyr yn {where} sy'n cyfrif yma. Newidia'r hidlydd neu dewis gyfnod hirach.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Dim ond o adverts, ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24393,6 +24390,12 @@
     "value": "O adverts yn unig. Mae pob derbyniad gan arsylwr yn cyfrif.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Dim ond o adverts, ar gyfer y rhwyll gyfan. Mae pob derbyniad gan arsylwr yn cyfrif.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "O adverts yn unig. Mae'r cyrhaeddiad yn mynd yn ôl i {since}.",

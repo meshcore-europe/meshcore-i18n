@@ -10249,6 +10249,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Seulement pour tout le maillage. Chaque réception par un observateur compte, en direct et via des répéteurs.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Seulement pour tout le maillage. Chaque réception par un observateur compte.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Chaque réception compte, directe ou par des répéteurs. Le SNR est celui du dernier saut.",
     "_ai": true,
@@ -24409,16 +24421,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Seulement pour tout le maillage. Chaque réception par un observateur compte, en direct et via des répéteurs.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Seulement pour tout le maillage. Chaque réception par un observateur compte.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Seulement pour tout le réseau. Un nœud compte dans chaque pays où un observateur l'a entendu, donc près d'une frontière parfois dans deux pays.",
     "_ai": true,
@@ -24428,11 +24430,6 @@
     "value": "Seules les trames entendues par les observateurs de {where} comptent ici. Change le filtre ou choisis une période plus longue.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Seulement à partir des annonces, pour tout le maillage. Chaque réception par un observateur compte.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Uniquement à partir des annonces.",
@@ -24448,6 +24445,12 @@
     "value": "Uniquement à partir des annonces. Chaque réception par un observateur compte.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Seulement à partir des annonces, pour tout le maillage. Chaque réception par un observateur compte.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Uniquement à partir des annonces. La portée remonte au {since}.",

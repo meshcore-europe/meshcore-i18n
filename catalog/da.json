@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Kun for hele meshet. Hver modtagelse hos en observer tæller, direkte og via repeaters.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Kun for hele meshet. Hver modtagelse hos en observer tæller.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Hver modtagelse tæller, direkte og gennem repeatere. SNR er fra det sidste hop.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Kun for hele meshet. Hver modtagelse hos en observer tæller, direkte og via repeaters.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Kun for hele meshet. Hver modtagelse hos en observer tæller.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Kun for hele netværket. En node tæller i hvert land, hvor en observer hørte den, så nær en grænse nogle gange i to lande.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Kun frames, som observere i {where} hørte, tæller her. Skift filteret, eller vælg et længere tidsvindue.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Kun fra adverts, for hele meshet. Hver modtagelse hos en observer tæller.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Kun fra adverts.",
@@ -24398,6 +24395,12 @@
     "value": "Kun fra adverts. Hver modtagelse hos en observer tæller.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Kun fra adverts, for hele meshet. Hver modtagelse hos en observer tæller.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Kun fra adverts. Rækkevidde går tilbage til {since}.",

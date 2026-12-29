@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Само за целия mesh. Брои се всяко приемане от наблюдател, директно и през ретранслатори.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Само за целия mesh. Брои се всяко приемане от наблюдател.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Брои се всяко приемане, директно и през ретранслатори. SNR е от последния hop.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Само за целия mesh. Брои се всяко приемане от наблюдател, директно и през ретранслатори.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Само за целия mesh. Брои се всяко приемане от наблюдател.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Само за цялата мрежа. Възелът се брои във всяка държава, където наблюдател го е чул, затова близо до граница понякога в две държави.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Тук се броят само кадри, чути от наблюдатели в {where}. Смени филтъра или избери по-дълъг период.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Само от обявления, за целия mesh. Брои се всяко приемане от наблюдател.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Само от обявления.",
@@ -24398,6 +24395,12 @@
     "value": "Само от обявления. Брои се всяко приемане от наблюдател.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Само от обявления, за целия mesh. Брои се всяко приемане от наблюдател.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Само от обявления. Данните за обхвата започват от {since}.",

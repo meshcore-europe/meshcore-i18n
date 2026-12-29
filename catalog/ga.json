@@ -10219,6 +10219,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Don mhogalra iomlán amháin. Áirítear gach glacadh ag breathnóir, go díreach agus trí athsheoltóirí.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Don mhogalra iomlán amháin. Áirítear gach glacadh ag breathnóir.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Áirítear gach glacadh, go díreach agus trí athsheoltóirí. Baineann an SNR leis an léim dheireanach.",
     "_ai": true,
@@ -24354,16 +24366,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Don mhogalra iomlán amháin. Áirítear gach glacadh ag breathnóir, go díreach agus trí athsheoltóirí.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Don mhogalra iomlán amháin. Áirítear gach glacadh ag breathnóir.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Don líonra iomlán amháin. Áirítear nód i ngach tír inar chuala breathnóir é, mar sin in aice le teorainn uaireanta in dhá thír.",
     "_ai": true,
@@ -24371,11 +24373,6 @@
   },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "Ní áirítear anseo ach frámaí a chuala breathnóirí in {where}. Athraigh an scagaire nó roghnaigh tréimhse níos faide.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Ó fhógraí amháin, don mhogalra iomlán. Áirítear gach glacadh ag breathnóir.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24393,6 +24390,12 @@
     "value": "Ó fhógraí amháin. Áirítear gach glacadh ag breathnóir.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Ó fhógraí amháin, don mhogalra iomlán. Áirítear gach glacadh ag breathnóir.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Ó fhógraí amháin. Téann an raon siar go {since}.",

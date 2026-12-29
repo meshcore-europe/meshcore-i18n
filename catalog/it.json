@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Solo per tutta la mesh. Conta ogni ricezione di un observer, diretta e tramite ripetitori.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Solo per tutta la mesh. Conta ogni ricezione di un observer.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Conta ogni ricezione, diretta o tramite ripetitori. Il SNR è quello dell'ultimo hop.",
     "_ai": true,
@@ -24355,16 +24367,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Solo per tutta la mesh. Conta ogni ricezione di un observer, diretta e tramite ripetitori.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Solo per tutta la mesh. Conta ogni ricezione di un observer.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Solo per tutta la rete. Un nodo conta in ogni paese dove un observer lo ha sentito, quindi vicino a un confine a volte in due paesi.",
     "_ai": true,
@@ -24374,11 +24376,6 @@
     "value": "Qui contano solo i frame ricevuti dagli observer in {where}. Cambia il filtro o scegli un intervallo più lungo.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Solo dagli annunci, per tutta la mesh. Conta ogni ricezione di un observer.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Solo dagli annunci.",
@@ -24394,6 +24391,12 @@
     "value": "Solo dagli annunci. Conta ogni ricezione da parte di un observer.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Solo dagli annunci, per tutta la mesh. Conta ogni ricezione di un observer.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Solo dagli annunci. La portata parte dal {since}.",

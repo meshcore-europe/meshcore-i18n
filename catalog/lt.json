@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Tik visam mesh tinklui. Skaičiuojamas kiekvienas stebėtojo priėmimas, tiesiogiai ir per retransliatorius.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Tik visam mesh tinklui. Skaičiuojamas kiekvienas stebėtojo priėmimas.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Skaičiuojamas kiekvienas priėmimas, tiesiogiai ir per retransliatorius. SNR yra paskutinio šuolio.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Tik visam mesh tinklui. Skaičiuojamas kiekvienas stebėtojo priėmimas, tiesiogiai ir per retransliatorius.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Tik visam mesh tinklui. Skaičiuojamas kiekvienas stebėtojo priėmimas.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Tik visam tinklui. Mazgas skaičiuojamas kiekvienoje šalyje, kurioje jį girdėjo stebėtojas, todėl prie sienos kartais dviejose šalyse.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Čia skaičiuojami tik kadrai, kuriuos girdėjo stebėtojai {where}. Pakeisk filtrą arba pasirink ilgesnį langą.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Tik iš skelbimų, visam mesh tinklui. Skaičiuojamas kiekvienas stebėtojo priėmimas.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Tik iš skelbimų.",
@@ -24398,6 +24395,12 @@
     "value": "Tik iš skelbimų. Skaičiuojamas kiekvienas stebėtojo priėmimas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Tik iš skelbimų, visam mesh tinklui. Skaičiuojamas kiekvienas stebėtojo priėmimas.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Tik iš skelbimų. Aprėpties duomenys siekia {since}.",

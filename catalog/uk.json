@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Лише для всієї мережі. Рахується кожне отримання спостерігачем, напряму і через ретранслятори.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Лише для всієї мережі. Рахується кожне отримання спостерігачем.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Рахується кожне отримання, напряму і через ретранслятори. SNR стосується останнього hop.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Лише для всієї мережі. Рахується кожне отримання спостерігачем, напряму і через ретранслятори.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Лише для всієї мережі. Рахується кожне отримання спостерігачем.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Лише для всієї мережі. Вузол рахується в кожній країні, де його почув спостерігач, тож біля кордону інколи у двох країнах.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Тут рахуються лише кадри, які почули спостерігачі в {where}. Зміни фільтр або вибери довше вікно.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Лише з анонсів, для всієї мережі. Рахується кожне отримання спостерігачем.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Лише з анонсів.",
@@ -24398,6 +24395,12 @@
     "value": "Лише з анонсів. Рахується кожен прийом спостерігачем.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Лише з анонсів, для всієї мережі. Рахується кожне отримання спостерігачем.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Лише з анонсів. Дані про охоплення є від {since}.",

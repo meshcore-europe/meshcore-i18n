@@ -10219,6 +10219,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira, zuzenean eta errepikagailuen bidez.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Harrera bakoitza zenbatzen da, zuzenean eta errepikagailuen bidez. SNR azken jauziarena da.",
     "_ai": true,
@@ -24354,16 +24366,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira, zuzenean eta errepikagailuen bidez.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Sare osorako bakarrik. Nodo bat behatzaile batek entzun zuen herrialde bakoitzean zenbatzen da, beraz mugatik gertu batzuetan bi herrialdetan.",
     "_ai": true,
@@ -24371,11 +24373,6 @@
   },
   "Only frames that observers in {where} heard count here. Change the filter or pick a longer window.": {
     "value": "{where} lekuko behatzaileek entzundako frameak bakarrik zenbatzen dira hemen. Aldatu iragazkia edo hautatu leiho luzeagoa.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Iragarkietatik bakarrik, mesh sare osorako. Behatzaile baten harrera guztiak zenbatzen dira.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
@@ -24393,6 +24390,12 @@
     "value": "Iragarkietatik bakarrik. Behatzaile batek egindako harrera bakoitza zenbatzen da.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Iragarkietatik bakarrik, mesh sare osorako. Behatzaile baten harrera guztiak zenbatzen dira.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Iragarkietatik bakarrik. Irismena {since} arte doa atzera.",

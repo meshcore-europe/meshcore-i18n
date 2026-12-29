@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Iba pre celý mesh. Počíta sa každý príjem observerom, priamo aj cez repeatery.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Iba pre celý mesh. Počíta sa každý príjem observerom.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Počíta sa každý príjem, priamo aj cez repeatery. SNR je z posledného hopu.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Iba pre celý mesh. Počíta sa každý príjem observerom, priamo aj cez repeatery.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Iba pre celý mesh. Počíta sa každý príjem observerom.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Len pre celú sieť. Uzol sa počíta v každej krajine, kde ho počul observer, takže pri hraniciach niekedy v dvoch krajinách.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Počítajú sa tu iba rámce, ktoré zachytili observery v {where}. Zmeň filter alebo vyber dlhšie okno.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Iba z advertov, pre celý mesh. Počíta sa každý príjem observerom.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Len z advertov.",
@@ -24398,6 +24395,12 @@
     "value": "Len z advertov. Počíta sa každý príjem observerom.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Iba z advertov, pre celý mesh. Počíta sa každý príjem observerom.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Len z advertov. Dosah siaha späť do {since}.",

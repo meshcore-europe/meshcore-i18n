@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana, tieši un caur retranslatoriem.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Skaita katru uztveršanu, tieši un caur retranslatoriem. SNR ir no pēdējā lēciena.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana, tieši un caur retranslatoriem.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Tikai visam tīklam. Mezglu skaita katrā valstī, kur to dzirdēja novērotājs, tāpēc pie robežas dažreiz divās valstīs.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Šeit skaitās tikai kadri, ko dzirdēja novērotāji {where}. Maini filtru vai izvēlies garāku logu.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Tikai no advertiem, visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Tikai no advertiem.",
@@ -24398,6 +24395,12 @@
     "value": "Tikai no advertiem. Skaitās katra novērotāja uztveršana.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Tikai no advertiem, visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Tikai no advertiem. Sniedzamības dati ir kopš {since}.",

@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít, közvetlenül és átjátszókon át is.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Minden vétel számít, közvetlenül és átjátszón át is. Az SNR az utolsó ugrásé.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít, közvetlenül és átjátszókon át is.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Csak a teljes meshre. Egy megfigyelő minden vétele számít.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Csak a teljes hálózatra. Egy csomópont minden országban számít, ahol egy megfigyelő hallotta, így határ közelében néha két országban is.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Itt csak a {where} megfigyelői által hallott keretek számítanak. Módosítsd a szűrőt, vagy válassz hosszabb időablakot.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Csak advertekből, a teljes meshre. Egy megfigyelő minden vétele számít.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Csak advertekből.",
@@ -24398,6 +24395,12 @@
     "value": "Csak advertekből. Egy megfigyelő minden vétele számít.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Csak advertekből, a teljes meshre. Egy megfigyelő minden vétele számít.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Csak advertekből. A hatótávolság adatai {since} óta vannak meg.",

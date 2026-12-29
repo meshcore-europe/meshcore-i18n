@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Samo za celotno mrežo. Šteje vsak prejem opazovalca, neposredno in prek repetitorjev.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Samo za celotno mrežo. Šteje vsak prejem opazovalca.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Šteje vsak prejem, neposredno in prek repetitorjev. SNR je od zadnjega skoka.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Samo za celotno mrežo. Šteje vsak prejem opazovalca, neposredno in prek repetitorjev.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Samo za celotno mrežo. Šteje vsak prejem opazovalca.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Samo za celotno omrežje. Vozlišče šteje v vsaki državi, kjer ga je slišal opazovalec, zato ob meji včasih v dveh državah.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Tu štejejo samo okvirji, ki so jih slišali opazovalci v {where}. Spremeni filter ali izberi daljše okno.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Samo iz najav, za celotno mrežo. Šteje vsak prejem opazovalca.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Samo iz najav.",
@@ -24398,6 +24395,12 @@
     "value": "Samo iz najav. Šteje vsak sprejem pri opazovalcu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Samo iz najav, za celotno mrežo. Šteje vsak prejem opazovalca.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Samo iz najav. Doseg sega nazaj do {since}.",

@@ -10224,6 +10224,18 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
+    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator, direct și prin repetoare.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "d237c239"
+  },
+  "Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "bd6e4e64"
+  },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Contează fiecare recepție, directă sau prin repetoare. SNR-ul este cel al ultimului salt.",
     "_ai": true,
@@ -24359,16 +24371,6 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
-  "Only for the whole mesh. Every reception by an observer counts, directly and over repeaters.": {
-    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator, direct și prin repetoare.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
-  "Only for the whole mesh. Every reception by an observer counts.": {
-    "value": "Doar pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Only for the whole network. A node counts in every country where an observer heard it, so near a border sometimes in two countries.": {
     "value": "Doar pentru toată rețeaua. Un nod contează în fiecare țară unde l-a auzit un observator, deci lângă o graniță uneori în două țări.",
     "_ai": true,
@@ -24378,11 +24380,6 @@
     "value": "Aici se numără doar cadrele auzite de observatorii din {where}. Schimbă filtrul sau alege un interval mai lung.",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Only from adverts, for the whole mesh. Every reception by an observer counts.": {
-    "value": "Doar din anunțuri, pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
   },
   "Only from adverts.": {
     "value": "Doar din anunțuri.",
@@ -24398,6 +24395,12 @@
     "value": "Doar din anunțuri. Contează fiecare recepție a unui observator.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
+    "value": "Doar din anunțuri, pentru tot mesh-ul. Contează fiecare recepție a unui observator.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "6bc0a9f4"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Doar din anunțuri. Raza de acoperire merge înapoi până la {since}.",
