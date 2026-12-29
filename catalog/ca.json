@@ -41989,10 +41989,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
-  "When you hear nothing for 2 minutes, the Mapper tries the settings in use there. After Stop your radio gets its own settings back.": {
+  "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
     "value": "Quan no sents res durant 2 minuts, el Mapper prova la configuració que s'hi fa servir. Quan l'atures, la ràdio recupera la seva configuració pròpia.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "d0ba74a2"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "On se sent un repetidor, amb el color de la seva configuració de ràdio",
@@ -50203,11 +50204,6 @@
     "value": "massa pocs dies abans del canvi",
     "_ai": true,
     "_seeded": "2026-12-28"
-  },
-  "too few measurements": {
-    "value": "massa poques mesures",
-    "_ai": true,
-    "_seeded": "2026-12-23"
   },
   "too long, likely truncated by radio": {
     "value": "massa llarg, probablement la ràdio el retallarà",
