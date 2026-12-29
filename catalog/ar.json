@@ -11939,6 +11939,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "ابتداءً من 10 خلايا ترى على بُعد كم كيلومترًا سُمع مكرّر. مساحة الخلية نحو 0.7 كم². نحسب آخر 30 يومًا، وكل خلية مرة واحدة، حتى لو مررت بها أكثر من مرة.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "من NOAA OVATION",
     "_ai": true,
@@ -22824,6 +22829,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "لم يُسمع شيء منذ {n} دقيقة.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "لم يُسمع شيء في هذه الفترة.",
     "_ai": true,
@@ -25424,6 +25434,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "المالك موثّق",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "المالك ←",
     "_ai": true,
@@ -27013,6 +27028,11 @@
     "value": "تعرض إشارات الموقع آخر 30 d كحد أقصى.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "تم التحقق من الموقع ميدانيًا",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "الموقع في الإشعارات",
@@ -30898,6 +30918,11 @@
     "value": "ابحث في العُقد والمراقبين والقنوات والحزم والصفحات",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "ابحث الآن",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "ابحث في المراقبين",
@@ -35404,6 +35429,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "سيبحث Mapper من تلقاء نفسه بعد {n} دقيقة.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "محلل MeshCore Analyzer بألوان Cornmeister.nl، يفتح على هولندا.",
     "_ai": true,
@@ -37583,6 +37613,11 @@
     "value": "إعداد المراقبين الذين سمعوها مباشرة.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "لم يتم تحميل الإعدادات. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "النسبة هي الجيران في الاتجاهين من بين كل الجيران، مقرّبة إلى نسبة مئوية كاملة. يحتاج المكرّر إلى 10 جيران أو أكثر ليظهر في هذه اللوحة، لأن 2 من 2 تُقرأ تحت ذلك 100 %. مع جيران قليلين، يغيّر رابط 1 زائد أو ناقص النسبة كثيرًا. لذا ترتّب اللوحة هذه النسبة أدنى: 19 من 20 (95 %) تأتي فوق 11 من 11 (100 %). المكرّرات ذات الأعداد نفسها تتشارك المرتبة. نجد كل رابط في مسار حزمة سمعها مراقب (عقدة تمرّر ما تسمعه عبر MQTT). حين تناسب قفزة أكثر من عقدة 1، قد يُنسب الرابط إلى العقدة الخطأ.",
@@ -42070,10 +42105,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "عندما لا تسمع شيئًا لمدة 2 دقيقة، يجرّب Mapper الإعدادات المستخدمة هناك. بعد الإيقاف يستعيد جهازك إعداداته الأصلية.",
+    "value": "عندما لا تسمع شيئًا لمدة 4 دقائق، يجرّب Mapper الإعدادات المستخدمة هناك. ما زلت لا تسمع شيئًا؟ يحاول مجددًا بعد 4 دقائق أخرى من الصمت. بعد الإيقاف يستعيد جهازك إعداداته الأصلية.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "أين يُسمع مكرّر، بلون إعدادات الراديو الخاصة به",
@@ -46235,10 +46269,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "سُمع في خلية واحدة (1)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "سُمعت في آخر {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "سُمع في {n} من الخلايا",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "سُمعت في {place}",

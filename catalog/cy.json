@@ -11909,6 +11909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "O 10 cell ymlaen, rwyt ti'n gweld sawl km i ffwrdd y clywyd ailadroddydd. Mae cell tua 0.7 km². Rydyn ni'n cyfrif y 30 diwrnod diwethaf, a phob cell unwaith, hyd yn oed os wyt ti'n mynd heibio iddi'n amlach.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "O NOAA OVATION",
     "_ai": true,
@@ -22769,6 +22774,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Dim wedi'i glywed ers {n} mun.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Dim byd wedi'i glywed yn y cyfnod hwn.",
     "_ai": true,
@@ -25369,6 +25379,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Owner verified": {
+    "value": "Perchennog wedi'i wirio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Perchennog →",
     "_ai": true,
@@ -26953,6 +26968,11 @@
     "value": "Mae bannau safle'n dangos y 30 d diwethaf ar y mwyaf.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position checked on site": {
+    "value": "Safle wedi'i wirio yn y fan a'r lle",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Lleoliad mewn adverts",
@@ -30838,6 +30858,11 @@
     "value": "Chwilio nodau, arsylwyr, sianeli, pecynnau a thudalennau",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Search now": {
+    "value": "Chwilio nawr",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Chwilio arsylwyr",
@@ -35319,6 +35344,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Bydd y Mapper yn chwilio ar ei ben ei hun ymhen {n} mun.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "Y MeshCore Analyzer yn lliwiau Cornmeister.nl, sy'n agor ar yr Iseldiroedd.",
     "_ai": true,
@@ -37498,6 +37528,11 @@
     "value": "Gosodiad yr arsylwyr a'i clywodd yn uniongyrchol.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Wnaeth y gosodiadau ddim llwytho. Gwiria dy gysylltiad â'r rhyngrwyd a rho gynnig arall arni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Y gyfran yw'r cymdogion dwyffordd allan o'r holl gymdogion, wedi'i thalgrynnu i ganran gyfan. Mae angen 10 cymydog neu fwy ar ailadroddydd i fod ar y bwrdd hwn, oherwydd o dan hynny mae 2 o 2 yn dangos 100 %. Gydag ychydig o gymdogion, mae 1 cysylltiad yn fwy neu'n llai yn symud y gyfran yn fawr. Felly mae'r bwrdd yn rhoi cyfran felly yn is: mae 19 o 20 (95 %) yn mynd uwchben 11 o 11 (100 %). Mae ailadroddyddion gyda'r un cyfrifon yn rhannu safle. Rydyn ni'n dod o hyd i bob cysylltiad yn llwybr pecyn a glywodd arsylwr (nod sy'n anfon yr hyn mae'n ei glywed ymlaen dros MQTT). Lle mae naid yn ffitio mwy nag 1 nod, gall cysylltiad lanio ar yr un anghywir.",
@@ -41985,10 +42020,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Pan na chlywi di ddim am 2 funud, mae'r Mapper yn rhoi cynnig ar y gosodiadau sydd ar waith yno. Ar ôl stopio mae dy radio'n cael ei osodiadau ei hun yn ôl.",
+    "value": "Pan na chlywi di ddim am 4 munud, mae'r Mapper yn rhoi cynnig ar y gosodiadau sydd ar waith yno. Dim byd o hyd? Yna mae'n rhoi cynnig arall arni ar ôl 4 munud arall o dawelwch. Ar ôl stopio mae dy radio'n cael ei osodiadau ei hun yn ôl.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Lle clywir ailadroddydd, yn lliw ei osodiadau radio",
@@ -46150,10 +46184,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "wedi'i glywed mewn 1 gell",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "clywyd yn y {window} diwethaf",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard in {n} cells": {
+    "value": "wedi'i glywed mewn {n} cell",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "clywyd yn {place}",

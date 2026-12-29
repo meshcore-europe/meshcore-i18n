@@ -11909,6 +11909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Ó 10 gcill ar aghaidh, feiceann tú cé mhéad km uait a chualathas athsheoltóir. Tá cill thart ar 0.7 km². Áirímid an 30 lá deireanach, agus gach cill uair amháin, fiú má théann tú thairsti níos minice.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Ó NOAA OVATION",
     "_ai": true,
@@ -22769,6 +22774,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Níor chualathas faic le {n} nóim.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Níor chualathas aon rud sa tréimhse seo.",
     "_ai": true,
@@ -25369,6 +25379,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Owner verified": {
+    "value": "Úinéir fíoraithe",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Úinéir →",
     "_ai": true,
@@ -26953,6 +26968,11 @@
     "value": "Taispeánann rabhcháin suímh na 30 d dheireanacha ar a mhéad.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position checked on site": {
+    "value": "Suíomh seiceáilte ar an láthair",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Suíomh i bhfógraí",
@@ -30838,6 +30858,11 @@
     "value": "Cuardaigh nóid, breathnóirí, cainéil, paicéid agus leathanaigh",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Search now": {
+    "value": "Cuardaigh anois",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Cuardaigh breathnóirí",
@@ -35319,6 +35344,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Cuardóidh an Mapper leis féin i gceann {n} nóim.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "An MeshCore Analyzer i ndathanna Cornmeister.nl, a osclaíonn ar an Ísiltír.",
     "_ai": true,
@@ -37498,6 +37528,11 @@
     "value": "Socrú na mbreathnóirí a chuala go díreach é.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Níor lódáladh na socruithe. Seiceáil do cheangal idirlín agus bain triail eile as.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Is é an sciar na comharsana dhá bhealach as na comharsana go léir, slánaithe go céatadán iomlán. Teastaíonn 10 gcomharsa nó níos mó ó athsheoltóir le bheith ar an gclár seo, mar faoi sin léann 2 as 2 mar 100 %. Le beagán comharsan, athraíonn 1 nasc níos mó nó níos lú an sciar go mór. Mar sin rangaíonn an clár sciar den sórt sin níos ísle: téann 19 as 20 (95 %) os cionn 11 as 11 (100 %). Tá an áit chéanna ag athsheoltóirí leis na comhairimh chéanna. Aimsímid gach nasc i gconair paicéid a chuala breathnóir (nód a chuireann an méid a chloiseann sé ar aghaidh thar MQTT). Nuair a oireann léim do níos mó ná 1 nód, is féidir le nasc titim ar an gceann mícheart.",
@@ -41985,10 +42020,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Nuair nach gcloiseann tú faic ar feadh 2 nóiméad, triaileann an Mapper na socruithe atá in úsáid ansin. Tar éis Stop faigheann do raidió a shocruithe féin ar ais.",
+    "value": "Nuair nach gcloiseann tú faic ar feadh 4 nóiméad, triaileann an Mapper na socruithe atá in úsáid ansin. Faic fós? Ansin triaileann sé arís tar éis 4 nóiméad eile ciúnais. Tar éis Stop faigheann do raidió a shocruithe féin ar ais.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "An áit a gcloistear athsheoltóir, i ndath a shocruithe raidió",
@@ -46150,10 +46184,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "cloiste i 1 chill",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "cloiste le {window} anuas",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard in {n} cells": {
+    "value": "cloiste i {n} cill",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "cloiste in {place}",

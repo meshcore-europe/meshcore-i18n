@@ -11914,6 +11914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "A partir de 10 cel·les veus a quants km s'ha sentit un repetidor. Una cel·la fa uns 0,7 km². Comptem els últims 30 dies, i cada cel·la un sol cop, encara que hi passis més sovint.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "De NOAA OVATION",
     "_ai": true,
@@ -22774,6 +22779,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "No se sent res des de fa {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "No s'ha sentit res en aquest període.",
     "_ai": true,
@@ -25374,6 +25384,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Propietari verificat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Propietari →",
     "_ai": true,
@@ -26958,6 +26973,11 @@
     "value": "Les balises de posició mostren com a màxim els últims 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Posició comprovada in situ",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Posició als anuncis",
@@ -30843,6 +30863,11 @@
     "value": "Cerca nodes, observadors, canals, paquets i pàgines",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Cerca ara",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Cerca observadors",
@@ -35324,6 +35349,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "El Mapper cercarà sol d'aquí a {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "El MeshCore Analyzer amb els colors de Cornmeister.nl, que s'obre als Països Baixos.",
     "_ai": true,
@@ -37503,6 +37533,11 @@
     "value": "La configuració dels observadors que l'han sentit directament.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "No s'ha pogut carregar la configuració. Comprova la connexió a internet i torna-ho a provar.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "La proporció és els veïns bidireccionals sobre tots els veïns, arrodonida a un percentatge sencer. Un repetidor necessita 10 o més veïns per sortir en aquest tauler, perquè per sota 2 de 2 surt com a 100 %. Amb pocs veïns, 1 enllaç més o menys mou molt la proporció. Per això el tauler classifica més avall aquesta proporció: 19 de 20 (95 %) va per sobre d'11 d'11 (100 %). Els repetidors amb els mateixos recomptes comparteixen lloc. Trobem cada enllaç a la ruta d'un paquet que ha sentit un observador (un node que reenvia per MQTT el que sent). Quan un salt encaixa amb més d'1 node, un enllaç pot anar a parar al node equivocat.",
@@ -41990,10 +42025,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Quan no sents res durant 2 minuts, el Mapper prova la configuració que s'hi fa servir. Quan l'atures, la ràdio recupera la seva configuració pròpia.",
+    "value": "Quan no sents res durant 4 minuts, el Mapper prova la configuració que s'hi fa servir. Encara res? Llavors ho torna a provar després de 4 minuts més de silenci. Quan l'atures, la ràdio recupera la seva configuració pròpia.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "On se sent un repetidor, amb el color de la seva configuració de ràdio",
@@ -46155,10 +46189,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "sentit en 1 cel·la",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "sentits en les últimes {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "sentit en {n} cel·les",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "rebut a {place}",

@@ -11909,6 +11909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Minn 10 ċelloli 'il fuq tara kemm km bogħod instema' repeater. Ċellola hija madwar 0.7 km². Ngħoddu l-aħħar 30 jum, u kull ċellola darba, anke meta tgħaddi minnha aktar ta' spiss.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Minn NOAA OVATION",
     "_ai": true,
@@ -22769,6 +22774,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Xejn ma nstema' għal {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Xejn ma nstema' f'dan il-perjodu.",
     "_ai": true,
@@ -25369,6 +25379,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Owner verified": {
+    "value": "Sid ivverifikat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Sid →",
     "_ai": true,
@@ -26953,6 +26968,11 @@
     "value": "Il-beacons tal-pożizzjoni juru l-aħħar 30 jum l-aktar.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position checked on site": {
+    "value": "Pożizzjoni ċċekkjata fuq il-post",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Pożizzjoni fl-adverts",
@@ -30838,6 +30858,11 @@
     "value": "Fittex nodes, observers, kanali, pakketti u paġni",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Search now": {
+    "value": "Fittex issa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Fittex observers",
@@ -35319,6 +35344,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Il-Mapper ifittex waħdu wara {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "Il-MeshCore Analyzer bil-kuluri ta' Cornmeister.nl, jiftaħ fuq l-Olanda.",
     "_ai": true,
@@ -37498,6 +37528,11 @@
     "value": "Is-setting tal-observers li semgħuh direttament.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Is-settings ma tgħabbewx. Iċċekkja l-konnessjoni tal-internet u erġa' pprova.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Is-sehem huwa l-ġirien f'żewġ direzzjonijiet minn fost il-ġirien kollha, imqarreb għal persentaġġ sħiħ. Repeater jeħtieġ 10 ġirien jew aktar biex ikun fuq din it-tabella, għax taħt dan 2 minn 2 jidher bħala 100 %. B'ftit ġirien, link 1 aktar jew inqas iċaqlaq is-sehem ħafna. Għalhekk it-tabella tikklassifika sehem bħal dan aktar 'l isfel: 19 minn 20 (95 %) jiġi fuq 11 minn 11 (100 %). Repeater bl-istess għadd jaqsmu post. Insibu kull link fil-path ta' pakkett li sema' observer (node li jgħaddi dak li jisma' fuq MQTT). Fejn hop jaqbel ma' aktar minn node 1, link jista' jispiċċa fuq dak żbaljat.",
@@ -41985,10 +42020,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Meta ma tisma' xejn għal 2 minuti, il-Mapper jipprova s-settings li jintużaw hemm. Wara li twaqqaf, ir-radju jieħu lura s-settings proprji tiegħu.",
+    "value": "Meta ma tisma' xejn għal 4 minuti, il-Mapper jipprova s-settings li jintużaw hemm. Għadek ma tisma' xejn? Mela jerġa' jipprova wara 4 minuti oħra ta' skiet. Wara li twaqqaf, ir-radju jieħu lura s-settings proprji tiegħu.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Fejn jinstema' repeater, bil-kulur tas-settings tar-radju tiegħu",
@@ -46150,10 +46184,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "instema' f'ċellola 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "instemgħu fl-aħħar {window}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard in {n} cells": {
+    "value": "ċelloli fejn instema': {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "instema' f'{place}",

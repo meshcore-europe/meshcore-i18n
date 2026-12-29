@@ -11909,6 +11909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Vun 10 Zellen un gesäis du, op wéi vill km e Repeater gehéiert gouf. Eng Zell ass ongeféier 0,7 km². Mir zielen déi lescht 30 Deeg, an all Zell eemol, och wann s du méi dacks laanschtkënns.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Vun NOAA OVATION",
     "_ai": true,
@@ -22769,6 +22774,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Zanter {n} Min. näischt gehéiert.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Näischt héieren an dëser Period.",
     "_ai": true,
@@ -25369,6 +25379,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Owner verified": {
+    "value": "Besëtzer bestätegt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Besëtzer →",
     "_ai": true,
@@ -26953,6 +26968,11 @@
     "value": "Positiounsbeaconen weisen héchstens déi lescht 30 d.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position checked on site": {
+    "value": "Positioun op der Plaz gepréift",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Positioun an Adverts",
@@ -30838,6 +30858,11 @@
     "value": "Nodes, Observeren, Kanäl, Paketen a Säite sichen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Search now": {
+    "value": "Elo sichen",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Observere sichen",
@@ -35319,6 +35344,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "De Mapper sicht vum selwen an {n} Min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "De MeshCore Analyzer an de Faarwe vu Cornmeister.nl, deen op Holland opgeet.",
     "_ai": true,
@@ -37498,6 +37528,11 @@
     "value": "D'Astellung vun den Observer, déi en direkt héieren hunn.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "D'Astellunge goufen net gelueden. Kontrolléier deng Internetverbindung a probéier et nach eng Kéier.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Den Undeel sinn d'Noperen a béid Richtunge vun allen Noperen, op e ganze Prozentsaz geronnt. E Repeater brauch 10 oder méi Noperen fir op dëser Tabell ze sinn, well drënner 2 vun 2 als 100 % gëllt. Mat wéineg Noperen beweegt 1 Verbindung méi oder manner den Undeel staark. Dofir setzt d'Tabell sou en Undeel méi déif: 19 vun 20 (95 %) kënnt virun 11 vun 11 (100 %). Repeateren mat de selwechten Zuelen deelen eng Plaz. Mir fannen all Verbindung am Wee vun engem Paket, dat en Observer (en Node, deen iwwer MQTT weidergëtt, wat en héiert) héieren huet. Wou en Hop op méi wéi 1 Node passt, kann eng Verbindung beim falschen ukommen.",
@@ -41985,10 +42020,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Wann s du 2 Minutten näischt héiers, probéiert de Mapper d'Astellungen, déi do benotzt ginn. Nom Stoppen kritt däi Radio seng eegen Astellungen zeréck.",
+    "value": "Wann s du 4 Minutten näischt héiers, probéiert de Mapper d'Astellungen, déi do benotzt ginn. Nach ëmmer näischt? Da probéiert en et no weidere 4 Minutte Rou nach eng Kéier. Nom Stoppen kritt däi Radio seng eegen Astellungen zeréck.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Wou e Repeater héieren gëtt, an der Faarf vu senge Funkastellungen",
@@ -46150,10 +46184,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "an 1 Zell gehéiert",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "héieren an de leschten {window}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard in {n} cells": {
+    "value": "an {n} Zellen gehéiert",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "héieren an {place}",

@@ -11909,6 +11909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "10 gelaxkatik aurrera, errepikagailu bat zenbat km-ra entzun den ikusten duzu. Gelaxka batek 0,7 km² inguru ditu. Azken 30 egunak zenbatzen ditugu, eta gelaxka bakoitza behin, sarriago pasatzen bazara ere.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "NOAA OVATIONetik",
     "_ai": true,
@@ -22769,6 +22774,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Ez da ezer entzun azken {n} minutuetan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Ez da ezer entzun aldi honetan.",
     "_ai": true,
@@ -25369,6 +25379,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Owner verified": {
+    "value": "Jabea egiaztatuta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Jabea →",
     "_ai": true,
@@ -26953,6 +26968,11 @@
     "value": "Posizio beacon-ek gehienez azken 30 egunak erakusten dituzte.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Position checked on site": {
+    "value": "Kokapena lekuan egiaztatuta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Kokapena iragarkietan",
@@ -30838,6 +30858,11 @@
     "value": "Bilatu nodoak, behatzaileak, kanalak, paketeak eta orriak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Search now": {
+    "value": "Bilatu orain",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Bilatu behatzaileak",
@@ -35319,6 +35344,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Mapperrek bere kabuz bilatuko du {n} minutu barru.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "MeshCore Analyzer Cornmeister.nl-ren koloreetan, Herbehereetan irekitzen dena.",
     "_ai": true,
@@ -37498,6 +37528,11 @@
     "value": "Zuzenean entzun zuten behatzaileen ezarpena.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Ezarpenak ez dira kargatu. Egiaztatu interneteko konexioa eta saiatu berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Proportzioa bi norabideko auzokideak dira auzokide guztien artean, ehuneko oso batera biribilduta. Errepikagailu batek 10 auzokide edo gehiago behar ditu taula honetan egoteko, horren azpitik 2tik 2 % 100 baita. Auzokide gutxirekin, lotura 1 gehiago edo gutxiagok asko mugitzen du proportzioa. Horregatik taulak beherago jartzen du horrelako proportzioa: 20tik 19 (% 95) 11tik 11 (% 100) baino gorago doa. Zenbaketa berak dituzten errepikagailuek postua partekatzen dute. Lotura bakoitza behatzaile batek (entzuten duena MQTT bidez birbidaltzen duen nodoa) entzundako pakete baten bidean aurkitzen dugu. Jauzi bat nodo 1 baino gehiagori dagokionean, lotura okerrekoari egotz dakioke.",
@@ -41985,10 +42020,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "2 minutuz ezer entzuten ez duzunean, Mapperrek han erabiltzen diren ezarpenak probatzen ditu. Gelditu ondoren, irratiak bere ezarpenak berreskuratzen ditu.",
+    "value": "4 minutuz ezer entzuten ez duzunean, Mapperrek han erabiltzen diren ezarpenak probatzen ditu. Oraindik ezer ez? Orduan berriro saiatzen da beste 4 minutuko isiltasunaren ondoren. Gelditu ondoren, irratiak bere ezarpenak berreskuratzen ditu.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Errepikagailu bat non entzuten den, bere irrati-ezarpenen kolorean",
@@ -46150,10 +46184,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "gelaxka 1ean entzunda",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "azken {window} tartean entzunak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "heard in {n} cells": {
+    "value": "{n} gelaxkatan entzunda",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "non entzuna: {place}",
