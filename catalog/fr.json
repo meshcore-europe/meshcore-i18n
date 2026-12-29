@@ -2529,6 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+    "value": "Après 2 minutes, aucun observateur n'a entendu ton message. Nous passons 4 points en revue, le plus probable d'abord.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Après le message {after} : {missing} manquants, {dropped} retenus par le répéteur, {lost} perdus en route.",
     "_ai": true,
@@ -3168,6 +3173,11 @@
     "value": "Une annonce dit aux autres que ta radio existe, avec son nom et sa clé. Cette page n'en envoie une que quand tu appuies sur Envoyer.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "An advert tells the mesh the name and key of your radio. Your radio only sends one when you press the advert button in the app. Choose the flood advert: repeaters pass that one on.": {
+    "value": "Une annonce donne au maillage le nom et la clé de ta radio. Ta radio n'en envoie une que si tu appuies sur le bouton d'annonce dans l'appli. Choisis l'annonce en diffusion : c'est celle que les répéteurs relaient.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "An advert that several observers heard counts once. Relayed adverts do not count.": {
     "value": "Une annonce reçue par plusieurs observateurs compte une seule fois. Les annonces relayées ne comptent pas.",
@@ -8469,6 +8479,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Did you send an advert?": {
+    "value": "As-tu envoyé une annonce ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Did you set the region of your area?": {
+    "value": "As-tu réglé la région de ta zone ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Did your message arrive?": {
     "value": "Ton message est-il arrivé ?",
     "_ai": true,
@@ -13739,6 +13759,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "How to find a repeater": {
+    "value": "Comment trouver un répéteur",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How to find your observer on the MeshCore Analyzer.": {
     "value": "Comment retrouver ton observateur sur le MeshCore Analyzer.",
     "_ai": true,
@@ -13778,6 +13803,21 @@
     "value": "Comment envoyer un message privé dans MeshCore",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "How to send an advert": {
+    "value": "Comment envoyer une annonce",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set a region": {
+    "value": "Comment régler une région",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set them": {
+    "value": "Comment les régler",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How to show it": {
     "value": "Mode d'affichage",
@@ -13843,6 +13883,11 @@
     "value": "Je suis dans cette liste. Que puis-je faire ?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "I hear nothing back myself": {
+    "value": "Moi, je n'entends rien en retour",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "I know a fresh install wipes my node's keys and contacts.": {
     "value": "Je sais qu'une installation neuve efface les clés et les contacts de mon nœud.",
@@ -14544,6 +14589,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Is a repeater in range?": {
+    "value": "Y a-t-il un répéteur à portée ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Is it allowed?": {
     "value": "Est-ce autorisé ?",
     "_ai": true,
@@ -14613,6 +14663,11 @@
     "value": "Ton groupe manque ?",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Is your radio on the same settings?": {
+    "value": "Ta radio a-t-elle les mêmes réglages ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Île de Man",
@@ -16733,6 +16788,11 @@
     "value": "Rechercher des préfixes",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Look your radio up to see when we last heard it.": {
+    "value": "Cherche ta radio ici pour voir quand nous l'avons entendue pour la dernière fois.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Looked {ago}": {
     "value": "Dernière recherche : {ago}",
@@ -21824,6 +21884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+    "value": "Tous les messages dans #test ne reçoivent pas de réponse, le silence n'est donc pas forcément une panne. Les autres canaux sont silencieux aussi ? Alors passe ces 4 points en revue.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Toutes les lignes ne sont pas des ponts internet. Un room server ou un bot à côté de l'observateur donne le même résultat. Seules les lignes marquées « Pont internet, confirmé » en sont un avec certitude.",
     "_ai": true,
@@ -22183,6 +22248,11 @@
     "value": "Rien entendu pour l'instant",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing heard yet.": {
+    "value": "Rien entendu pour l'instant.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing heard yet. Every packet your radio hears shows up here.": {
     "value": "Rien entendu pour l'instant. Chaque paquet que ta radio entend apparaît ici.",
@@ -24173,6 +24243,11 @@
     "value": "Ouvrir l'analyse",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open the app, choose the channel #test and send exactly this text. We know your message by its number.": {
+    "value": "Ouvre l'appli, choisis le canal #test et envoie exactement ce texte. Nous reconnaissons ton message à son nombre.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Open the console": {
     "value": "Ouvrir la console",
@@ -29194,6 +29269,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Right, next": {
+    "value": "C'est bon, suivant",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Rings: a repeater offers the update": {
     "value": "Anneaux : un répéteur propose la mise à jour",
     "_ai": true,
@@ -30139,6 +30219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "See the way on the map": {
+    "value": "Voir le trajet sur la carte",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "See the year": {
     "value": "Voir l'année",
     "_ai": true,
@@ -30398,6 +30483,11 @@
     "value": "Envoyer les réglages",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Send this message in the channel #test": {
+    "value": "Envoie ce message dans le canal #test",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Send this message over the radio": {
     "value": "Envoyer ce message par la radio",
@@ -32749,6 +32839,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
+    "value": "Certains répéteurs ne relaient que les messages qui portent une région. Sans la région de ta zone, ils laissent tomber le tien.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Quelqu'un d'autre a déjà proposé ce broker. Demande à l'équipe le rôle broker pour celui-ci.",
     "_ai": true,
@@ -33199,6 +33294,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Start the test": {
+    "value": "Lancer le test",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Start unknown": {
     "value": "Départ inconnu",
     "_ai": true,
@@ -33364,6 +33464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Step {n} of 3": {
+    "value": "Étape {n} sur 3",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Step {n} of {m}": {
     "value": "Étape {n} sur {m}",
     "_ai": true,
@@ -33388,6 +33493,11 @@
     "value": "Toujours chargé : la région la plus large s'arrête aussi. Ta propre région passe toujours.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Still nothing? Ask your local group": {
+    "value": "Toujours rien ? Demande à ton groupe local",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Stop": {
     "value": "Arrêter",
@@ -34014,6 +34124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Test again": {
+    "value": "Tester à nouveau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Test boot confirmed": {
     "value": "Démarrage de test confirmé",
     "_ai": true,
@@ -34048,6 +34163,11 @@
     "value": "Inscriptions à la semaine de test",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Test whether anyone hears you": {
+    "value": "Teste si quelqu'un t'entend",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tested links": {
     "value": "Liaisons testées",
@@ -36174,6 +36294,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
+    "value": "Les répéteurs près de toi n'utilisent pas tous les mêmes réglages : {a} ou {b}. Ta radio n'entend que les répéteurs qui ont les mêmes nombres.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
+    "value": "Les répéteurs près de toi utilisent {values}. Si 1 nombre diffère, tu n'entends rien et personne ne t'entend.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Les répéteurs qui l'ont entendu en premier sont presque alignés. Le nœud peut se trouver d'un côté ou de l'autre de cette ligne, donc le cercle est grand.",
     "_ai": true,
@@ -36543,6 +36673,16 @@
     "value": "La technique derrière l'analyseur",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The test could not start.": {
+    "value": "Le test n'a pas pu démarrer.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The test is starting": {
+    "value": "Le test démarre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The test ran on another address: {url}": {
     "value": "Le test a porté sur une autre adresse : {url}",
@@ -39534,6 +39674,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We are listening. It takes 2 minutes at most.": {
+    "value": "Nous écoutons. Cela prend 2 minutes au plus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We are listening. Nothing heard yet, {time}. This can take a minute.": {
+    "value": "Nous écoutons. Rien entendu pour l'instant, {time}. Cela peut prendre une minute.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We are reading the channels on your radio.": {
     "value": "Nous lisons les canaux de ta radio.",
     "_ai": true,
@@ -39698,6 +39848,11 @@
     "value": "Nous n'avons pas pu rechercher l'expéditeur. Réessaie plus tard.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "We could not look whether your message was heard.": {
+    "value": "Nous n'avons pas pu vérifier si ton message a été entendu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We could not read every channel slot on your radio, so we changed nothing. Disconnect and connect it again, then try once more.": {
     "value": "Nous n'avons pas pu lire chaque emplacement de canal de ta radio, donc nous n'avons rien changé. Déconnecte-la et reconnecte-la, puis réessaie.",
@@ -40308,6 +40463,11 @@
     "value": "Qu'est-ce que c'est ?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What is your node called?": {
+    "value": "Comment s'appelle ton nœud ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "What it adds": {
     "value": "Ce que ça apporte",
@@ -41444,6 +41604,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Within {km} km of your place we heard 1 repeater in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "À moins de {km} km de ton emplacement, nous avons entendu 1 répéteur ces {days} derniers jours. Tu es à l'intérieur ? Sors ou va près d'une fenêtre en hauteur et renvoie le message.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard no repeater in the last {days} days. Then there is probably nobody to pass your message on.": {
+    "value": "À moins de {km} km de ton emplacement, nous n'avons entendu aucun répéteur ces {days} derniers jours. Il n'y a alors probablement personne pour relayer ton message.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard {n} repeaters in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "À moins de {km} km de ton emplacement, nous avons entendu {n} répéteurs ces {days} derniers jours. Tu es à l'intérieur ? Sors ou va près d'une fenêtre en hauteur et renvoie le message.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Without a comparison": {
     "value": "Sans comparaison",
     "_ai": true,
@@ -41649,6 +41824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yes, you are heard.": {
+    "value": "Oui, on t'entend.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Yes. Part of the 868 MHz band is free to use across Europe. A repeater needs no licence either. You do have to follow the rules.": {
     "value": "Oui. Une partie de la bande 868 MHz est libre d'utilisation dans toute l'Europe. Un répéteur ne demande pas non plus de licence. Tu dois toutefois respecter les règles.",
     "_ai": true,
@@ -41693,6 +41873,11 @@
     "value": "Tu es près de {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You are heard, but hear nothing back.": {
+    "value": "On t'entend, mais tu n'entends rien en retour.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You are in the area of {name}. No answer yet.": {
     "value": "Tu es dans la zone de {name}. Pas encore de réponse.",
@@ -41898,6 +42083,11 @@
     "value": "Tu envoies",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You send 1 message in the channel #test, and we look whether the mesh heard it. It takes 2 minutes at most.": {
+    "value": "Tu envoies 1 message dans le canal #test, et nous regardons si le maillage l'a entendu. Cela prend 2 minutes au plus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You send this as {name}.": {
     "value": "Tu envoies ceci en tant que {name}.",
@@ -42198,6 +42388,11 @@
     "value": "Ton maillage est plus grand que tu ne le penses",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your message arrived. This is what we heard of it:": {
+    "value": "Ton message est arrivé. Voici ce que nous en avons entendu :",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your name": {
     "value": "Ton nom",
@@ -45969,6 +46164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "observer heard it\u0004nx_hp_ht_obs_one": {
+    "value": "observateur l'a entendu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "observer takes part": {
     "value": "observateur participe",
     "_ai": true,
@@ -46008,6 +46208,11 @@
     "value": "observateurs l'ont entendu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "observers heard it\u0004nx_hp_ht_obs": {
+    "value": "observateurs l'ont entendu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observers in the last hour": {
     "value": "observateurs dans la dernière heure",
@@ -47119,6 +47324,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater passed it on": {
+    "value": "répéteur l'a relayé",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "repeater reports that it runs it": {
     "value": "répéteur signale qu'il l'utilise",
     "_ai": true,
@@ -47193,6 +47403,11 @@
     "value": "répéteurs uniquement",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "repeaters passed it on": {
+    "value": "répéteurs l'ont relayé",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "repeaters report that they run it": {
     "value": "répéteurs signalent qu'ils l'utilisent",

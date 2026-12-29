@@ -2529,6 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+    "value": "Efter 2 minuter har ingen observer hört ditt meddelande. Vi går igenom 4 saker, den troligaste först.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Efter meddelande {after}: {missing} saknas, {dropped} tillbakahållna av repeatern, {lost} förlorade på vägen.",
     "_ai": true,
@@ -3163,6 +3168,11 @@
     "value": "En advert talar om för andra att din radio finns, med dess namn och nyckel. Den här sidan skickar bara en när du trycker på Skicka.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "An advert tells the mesh the name and key of your radio. Your radio only sends one when you press the advert button in the app. Choose the flood advert: repeaters pass that one on.": {
+    "value": "En advert berättar för meshen vad din radio heter och vilken nyckel den har. Din radio skickar bara en när du trycker på advertknappen i appen. Välj flood-advert: den skickar repeaters vidare.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "An advert that several observers heard counts once. Relayed adverts do not count.": {
     "value": "En advert som flera observers hörde räknas en gång. Vidarebefordrade adverts räknas inte.",
@@ -8449,6 +8459,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Did you send an advert?": {
+    "value": "Har du skickat en advert?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Did you set the region of your area?": {
+    "value": "Har du ställt in regionen för ditt område?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Did your message arrive?": {
     "value": "Kom ditt meddelande fram?",
     "_ai": true,
@@ -13714,6 +13734,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "How to find a repeater": {
+    "value": "Så hittar du en repeater",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How to find your observer on the MeshCore Analyzer.": {
     "value": "Så hittar du din observer på MeshCore Analyzer.",
     "_ai": true,
@@ -13753,6 +13778,21 @@
     "value": "Så skickar du ett privat meddelande i MeshCore",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "How to send an advert": {
+    "value": "Så skickar du en advert",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set a region": {
+    "value": "Så ställer du in en region",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set them": {
+    "value": "Så ställer du in dem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How to show it": {
     "value": "Visning",
@@ -13818,6 +13858,11 @@
     "value": "Jag finns på den här listan. Vad kan jag göra?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "I hear nothing back myself": {
+    "value": "Själv hör jag inget tillbaka",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "I know a fresh install wipes my node's keys and contacts.": {
     "value": "Jag vet att en ny installation raderar nodens nycklar och kontakter.",
@@ -14514,6 +14559,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Is a repeater in range?": {
+    "value": "Finns en repeater inom räckhåll?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Is it allowed?": {
     "value": "Är det tillåtet?",
     "_ai": true,
@@ -14583,6 +14633,11 @@
     "value": "Saknas din grupp?",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Is your radio on the same settings?": {
+    "value": "Har din radio samma inställningar?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Isle of Man",
@@ -16683,6 +16738,11 @@
     "value": "Slå upp prefix",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Look your radio up to see when we last heard it.": {
+    "value": "Sök upp din radio här för att se när vi senast hörde den.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Looked {ago}": {
     "value": "Sökte {ago}",
@@ -21774,6 +21834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+    "value": "Alla meddelanden i #test får inte svar, så tystnad behöver inte betyda ett fel. Är det tyst i andra kanaler också? Gå då igenom de här 4 sakerna.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Inte varje rad är en internetbrygga. En room server eller en bot bredvid observern ser likadan ut. Bara rader märkta \"Internetbrygga, bekräftad\" är säkert en.",
     "_ai": true,
@@ -22133,6 +22198,11 @@
     "value": "Inget hört än",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing heard yet.": {
+    "value": "Inget hört än.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing heard yet. Every packet your radio hears shows up here.": {
     "value": "Inget hört än. Varje paket som din radio hör visas här.",
@@ -24123,6 +24193,11 @@
     "value": "Öppna analysen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open the app, choose the channel #test and send exactly this text. We know your message by its number.": {
+    "value": "Öppna appen, välj kanalen #test och skicka exakt den här texten. Vi känner igen ditt meddelande på numret.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Open the console": {
     "value": "Öppna konsolen",
@@ -29139,6 +29214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Right, next": {
+    "value": "Stämmer, nästa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Rings: a repeater offers the update": {
     "value": "Ringar: en repeater erbjuder uppdateringen",
     "_ai": true,
@@ -30084,6 +30164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "See the way on the map": {
+    "value": "Se vägen på kartan",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "See the year": {
     "value": "Se året",
     "_ai": true,
@@ -30343,6 +30428,11 @@
     "value": "Skicka inställningarna",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Send this message in the channel #test": {
+    "value": "Skicka det här meddelandet i kanalen #test",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Send this message over the radio": {
     "value": "Skicka meddelandet via radion",
@@ -32674,6 +32764,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
+    "value": "Vissa repeaters skickar bara vidare meddelanden som har en region. Utan regionen för ditt område släpper de ditt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Någon annan har redan erbjudit den här brokern. Be teamet om brokerrollen för den.",
     "_ai": true,
@@ -33124,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Start the test": {
+    "value": "Starta testet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Start unknown": {
     "value": "Start okänd",
     "_ai": true,
@@ -33289,6 +33389,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Step {n} of 3": {
+    "value": "Steg {n} av 3",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Step {n} of {m}": {
     "value": "Steg {n} av {m}",
     "_ai": true,
@@ -33313,6 +33418,11 @@
     "value": "Fortfarande upptagen: den bredaste regionen stoppas också. Din egen region släpps alltid igenom.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Still nothing? Ask your local group": {
+    "value": "Fortfarande inget? Fråga din lokala grupp",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Stop": {
     "value": "Stoppa",
@@ -33939,6 +34049,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Test again": {
+    "value": "Testa igen",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Test boot confirmed": {
     "value": "Teststart bekräftad",
     "_ai": true,
@@ -33968,6 +34083,11 @@
     "value": "Testa anslutningen först och skicka sedan erbjudandet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Test whether anyone hears you": {
+    "value": "Testa om någon hör dig",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tested links": {
     "value": "Testade länkar",
@@ -36094,6 +36214,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
+    "value": "Repeaters nära dig använder inte alla samma inställningar: {a} eller {b}. Din radio hör bara repeaters med samma tal.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
+    "value": "Repeaters nära dig använder {values}. Om 1 tal skiljer sig hör du inget och ingen hör dig.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "De repeatrar som hörde den först står nästan på en linje. Noden kan stå på vilken sida som helst av den, så cirkeln är stor.",
     "_ai": true,
@@ -36463,6 +36593,16 @@
     "value": "Tekniken bakom analysatorn",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The test could not start.": {
+    "value": "Testet kunde inte starta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The test is starting": {
+    "value": "Testet startar",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The test ran on another address: {url}": {
     "value": "Testet kördes mot en annan adress: {url}",
@@ -39454,6 +39594,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We are listening. It takes 2 minutes at most.": {
+    "value": "Vi lyssnar. Det tar högst 2 minuter.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We are listening. Nothing heard yet, {time}. This can take a minute.": {
+    "value": "Vi lyssnar. Inget hört än, {time}. Det kan ta en minut.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We are reading the channels on your radio.": {
     "value": "Vi läser kanalerna på din radio.",
     "_ai": true,
@@ -39618,6 +39768,11 @@
     "value": "Vi kunde inte slå upp avsändaren. Försök igen senare.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "We could not look whether your message was heard.": {
+    "value": "Vi kunde inte se om ditt meddelande hördes.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We could not read every channel slot on your radio, so we changed nothing. Disconnect and connect it again, then try once more.": {
     "value": "Vi kunde inte läsa alla kanalplatser på din radio, så vi ändrade ingenting. Koppla från och anslut den igen, och försök sedan en gång till.",
@@ -40228,6 +40383,11 @@
     "value": "Vad är det här?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What is your node called?": {
+    "value": "Vad heter din nod?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "What it adds": {
     "value": "Vad den tillför",
@@ -41364,6 +41524,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Within {km} km of your place we heard 1 repeater in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "Inom {km} km från din plats hörde vi 1 repeater de senaste {days} dagarna. Är du inomhus? Gå ut eller till ett högt fönster och skicka meddelandet igen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard no repeater in the last {days} days. Then there is probably nobody to pass your message on.": {
+    "value": "Inom {km} km från din plats hörde vi ingen repeater de senaste {days} dagarna. Då finns det troligen ingen som skickar ditt meddelande vidare.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard {n} repeaters in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "Inom {km} km från din plats hörde vi {n} repeaters de senaste {days} dagarna. Är du inomhus? Gå ut eller till ett högt fönster och skicka meddelandet igen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Without a comparison": {
     "value": "Utan jämförelse",
     "_ai": true,
@@ -41569,6 +41744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yes, you are heard.": {
+    "value": "Ja, du hörs.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Yes. Part of the 868 MHz band is free to use across Europe. A repeater needs no licence either. You do have to follow the rules.": {
     "value": "Ja. En del av 868 MHz-bandet får användas fritt i hela Europa. En repeater kräver inte heller någon licens. Du måste däremot följa reglerna.",
     "_ai": true,
@@ -41613,6 +41793,11 @@
     "value": "Du är nära {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You are heard, but hear nothing back.": {
+    "value": "Du hörs, men hör inget tillbaka.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You are in the area of {name}. No answer yet.": {
     "value": "Du är i området för {name}. Inget svar än.",
@@ -41818,6 +42003,11 @@
     "value": "Du skickar",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You send 1 message in the channel #test, and we look whether the mesh heard it. It takes 2 minutes at most.": {
+    "value": "Du skickar 1 meddelande i kanalen #test, och vi tittar om meshen hörde det. Det tar högst 2 minuter.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You send this as {name}.": {
     "value": "Du skickar det här som {name}.",
@@ -42118,6 +42308,11 @@
     "value": "Din mesh är större än du tror",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your message arrived. This is what we heard of it:": {
+    "value": "Ditt meddelande kom fram. Det här hörde vi av det:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your name": {
     "value": "Ditt namn",
@@ -45889,6 +46084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "observer heard it\u0004nx_hp_ht_obs_one": {
+    "value": "observer hörde det",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "observer takes part": {
     "value": "observer är med",
     "_ai": true,
@@ -45928,6 +46128,11 @@
     "value": "observers hörde det",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "observers heard it\u0004nx_hp_ht_obs": {
+    "value": "observers hörde det",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observers in the last hour": {
     "value": "observatörer under den senaste timmen",
@@ -47039,6 +47244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater passed it on": {
+    "value": "repeater skickade det vidare",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "repeater reports that it runs it": {
     "value": "repeater rapporterar att den kör den",
     "_ai": true,
@@ -47113,6 +47323,11 @@
     "value": "bara repeaters",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "repeaters passed it on": {
+    "value": "repeaters skickade det vidare",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "repeaters report that they run it": {
     "value": "repeaters rapporterar att de kör den",
