@@ -1954,11 +1954,6 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
-  "Account on meshcore-analyzer.eu": {
-    "value": "Konto på meshcore-analyzer.eu",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Accuracy": {
     "value": "Nøyaktighet",
     "_ai": true,
@@ -3241,11 +3236,6 @@
   },
   "An account already uses this address as its login. Sign in to it, add the address under your account, then try again.": {
     "value": "En konto bruker allerede denne adressen til innlogging. Logg inn på den, legg til adressen under kontoen din, og prøv igjen.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "An account on this site comes from {site}. Ask for an invite link in their chat and make your account yourself with it. With an account your stars are on every device, you get MeshDeck, you can comment on nodes and you claim your own nodes.": {
-    "value": "En konto på dette nettstedet kommer fra {site}. Be om en invitasjonslenke i chatten deres og lag kontoen selv med den. Med en konto har du stjernene dine på alle enheter, du får MeshDeck, du kan kommentere noder og du gjør krav på dine egne noder.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43084,6 +43074,18 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You get an account with an invite link from someone who has an account, or from {site}. Ask in their chat.": {
+    "value": "En konto på dette nettstedet kommer fra {site}. Be om en invitasjonslenke i chatten deres og lag kontoen selv med den. Med en konto har du stjernene dine på alle enheter, du får MeshDeck, du kan kommentere noder og du gjør krav på dine egne noder.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "b665918a"
+  },
+  "You get an account with an invite link from someone who has an account, or from {site}. Do you know someone there? Ask them.": {
+    "value": "{site} har ennå ikke satt opp en egen kanal for å be om konto. Du kan be om en på meshcore-analyzer.eu. Du logger inn her med den kontoen også.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "183b5b62"
+  },
   "You get your own console. There you do this without us:": {
     "value": "Du får din egen konsoll. Der gjør du dette uten oss:",
     "_ai": true,
@@ -54846,11 +54848,6 @@
   },
   "{silent} of {total} known nodes have been silent for over a day.": {
     "value": "{silent} av {total} kjente noder har vært stille i over et døgn.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{site} has not set up a channel of its own yet to ask for an account. You can ask for one on meshcore-analyzer.eu. You sign in here with that account too.": {
-    "value": "{site} har ennå ikke satt opp en egen kanal for å be om konto. Du kan be om en på meshcore-analyzer.eu. Du logger inn her med den kontoen også.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },

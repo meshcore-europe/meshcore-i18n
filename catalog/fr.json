@@ -1954,11 +1954,6 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
-  "Account on meshcore-analyzer.eu": {
-    "value": "Compte sur meshcore-analyzer.eu",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Accuracy": {
     "value": "Précision",
     "_ai": true,
@@ -3246,11 +3241,6 @@
   },
   "An account already uses this address as its login. Sign in to it, add the address under your account, then try again.": {
     "value": "Un compte utilise déjà cette adresse comme identifiant. Connecte-toi à ce compte, ajoute l'adresse dans ton compte, puis réessaie.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "An account on this site comes from {site}. Ask for an invite link in their chat and make your account yourself with it. With an account your stars are on every device, you get MeshDeck, you can comment on nodes and you claim your own nodes.": {
-    "value": "Un compte sur ce site vient de {site}. Demande un lien d'invitation dans leur chat et crée ton compte toi-même avec ce lien. Avec un compte, tes étoiles sont sur tous tes appareils, tu as MeshDeck, tu peux commenter les nœuds et tu revendiques tes propres nœuds.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
@@ -43164,6 +43154,18 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You get an account with an invite link from someone who has an account, or from {site}. Ask in their chat.": {
+    "value": "Un compte sur ce site vient de {site}. Demande un lien d'invitation dans leur chat et crée ton compte toi-même avec ce lien. Avec un compte, tes étoiles sont sur tous tes appareils, tu as MeshDeck, tu peux commenter les nœuds et tu revendiques tes propres nœuds.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "b665918a"
+  },
+  "You get an account with an invite link from someone who has an account, or from {site}. Do you know someone there? Ask them.": {
+    "value": "{site} n'a pas encore son propre canal pour demander un compte. Tu peux en demander un sur meshcore-analyzer.eu. Tu te connectes aussi ici avec ce compte.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "183b5b62"
+  },
   "You get your own console. There you do this without us:": {
     "value": "Tu as ta propre console. Tu y fais ceci sans nous :",
     "_ai": true,
@@ -54926,11 +54928,6 @@
   },
   "{silent} of {total} known nodes have been silent for over a day.": {
     "value": "{silent} des {total} nœuds connus sont silencieux depuis plus d'un jour.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
-  "{site} has not set up a channel of its own yet to ask for an account. You can ask for one on meshcore-analyzer.eu. You sign in here with that account too.": {
-    "value": "{site} n'a pas encore son propre canal pour demander un compte. Tu peux en demander un sur meshcore-analyzer.eu. Tu te connectes aussi ici avec ce compte.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
