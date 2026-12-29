@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-10-28"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Tout",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Tous",
     "_ai": true,
@@ -13829,10 +13834,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Combien d'annonces d'autres nœuds un nœud a relayées en 30 jours.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Combien de messages de canal un nœud a relayés en 30 jours.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Combien de noms différents ont envoyé un message, par jour, du {from} au {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Combien de messages directs un nœud a relayés en 30 jours.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Combien de messages directs et de requêtes passés par lui ont reçu une réponse.",
@@ -13859,6 +13879,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Combien d'autres paquets un nœud a relayés en 30 jours, comme des traces et des chemins.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Combien de paquets un nœud a relayés en 30 jours.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Combien de paquets sont entrés dans le maillage d'abord par ce répéteur, sur la période. Seuls comptent les sauts qui correspondent à un seul répéteur.",
     "_ai": true,
@@ -13883,6 +13913,11 @@
     "value": "La durée que tu vois",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Combien de fois des observateurs ont entendu une annonce du nœud lui-même en 30 jours. Plus il y a d'observateurs à proximité, plus le nombre est élevé.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "La fréquence à laquelle ce nœud se trouve sur le plus court chemin entre 2 autres nœuds. Le pourcentage le compare aux nœuds du même code d'aéroport. Le premier de ces nœuds obtient 100%. Affiché à titre d'information uniquement.",
@@ -14768,6 +14803,11 @@
     "value": "Intacts (7 j)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intensité",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Texte de l'interface",
@@ -24844,6 +24884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Autre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Autres ({n} versions)",
     "_ai": true,
@@ -25058,6 +25103,11 @@
     "value": "La vue d'ensemble compte tous les réglages radio ensemble.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Annonces propres",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Propre compteur",
@@ -25688,6 +25738,11 @@
     "value": "Relayer {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Relayé par le nœud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Transmis par voisin",
@@ -31218,6 +31273,11 @@
     "value": "Envoyées comme messages de canal sous ce nom de nœud. Un message de canal ne porte aucune clé : le nom n'est donc pas vérifié et quelqu'un d'autre a pu les envoyer.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Envoyé par le nœud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Envoyé près de {name}",
@@ -37813,6 +37873,11 @@
     "value": "Ce groupe n'a encore aucune rencontre listée. Ajoute dès maintenant son flux ci-dessous, et ton calendrier affichera automatiquement les nouvelles rencontres.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Cette carte de chaleur ne s'est pas chargée. Réessaie.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Cet ingestor ne répond pas. Vérifie son nom et qu'il tourne, puis réessaie.",

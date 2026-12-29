@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-10-28"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Wszystkie",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Wszystkie",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Ile ogłoszeń innych węzłów węzeł przekazał w ciągu 30 dni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Ile wiadomości na kanałach węzeł przekazał w ciągu 30 dni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Ile różnych nazw wysłało wiadomość, na dzień, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Ile wiadomości prywatnych węzeł przekazał w ciągu 30 dni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Ile wiadomości prywatnych i zapytań przez ten węzeł dostało odpowiedź.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Ile innych pakietów węzeł przekazał w ciągu 30 dni, na przykład tras i ścieżek.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Ile pakietów węzeł przekazał w ciągu 30 dni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Ile pakietów weszło do siatki najpierw przez ten przekaźnik, w wybranym oknie. Liczą się tylko skoki, które pasują dokładnie do jednego przekaźnika.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Ile czasu widzisz",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Jak często obserwatorzy słyszeli ogłoszenie samego węzła w ciągu 30 dni. Więcej obserwatorów w pobliżu daje wyższą liczbę.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Jak często ten węzeł leży na najkrótszej trasie między 2 innymi węzłami. Procent porównuje go z węzłami o tym samym kodzie lotniska. Najlepszy węzeł w tej grupie ma 100%. Wartość tylko informacyjna.",
@@ -14738,6 +14773,11 @@
     "value": "Nienaruszone (7 d)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intensywność",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Teksty interfejsu",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Inne",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Inne ({n} wersji)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Przegląd liczy wszystkie ustawienia radia razem.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Własne ogłoszenia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Własny licznik",
@@ -25638,6 +25688,11 @@
     "value": "Przekazuj dalej: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Przekazane przez węzeł",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Przekazane dalej według sąsiada",
@@ -31163,6 +31218,11 @@
     "value": "Wysłane jako wiadomości na kanale pod nazwą tego węzła. Wiadomość na kanale nie zawiera klucza, więc nazwa nie jest zweryfikowana. Mógł je wysłać ktoś inny.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Wysłane przez węzeł",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Wysłane w pobliżu {name}",
@@ -37733,6 +37793,11 @@
     "value": "Ta grupa nie ma jeszcze żadnych spotkań. Dodaj teraz jej kanał subskrypcji poniżej, a twój kalendarz sam pokaże nowe spotkania.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Ta mapa cieplna się nie wczytała. Spróbuj ponownie.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Ten ingestor nie odpowiada. Sprawdź jego nazwę i czy działa, potem spróbuj ponownie.",

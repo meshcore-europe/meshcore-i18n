@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Pob un",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Y cyfan",
     "_ai": true,
@@ -13799,10 +13804,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Faint o hysbysebion nodau eraill a basiodd nod ymlaen mewn 30 diwrnod.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Faint o negeseuon sianel a basiodd nod ymlaen mewn 30 diwrnod.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Faint o enwau gwahanol anfonodd neges, fesul diwrnod, {from} i {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Faint o negeseuon uniongyrchol a basiodd nod ymlaen mewn 30 diwrnod.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Faint o negeseuon uniongyrchol a cheisiadau drwyddo a gafodd ateb yn ôl.",
@@ -13829,6 +13849,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Faint o becynnau eraill a basiodd nod ymlaen mewn 30 diwrnod, fel olion a llwybrau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Faint o becynnau a basiodd nod ymlaen mewn 30 diwrnod.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Faint o becynnau a ddaeth i mewn i'r rhwyll drwy'r ailadroddydd hwn yn gyntaf, yn y ffenestr amser. Dim ond neidiau sy'n ffitio un ailadroddydd yn union sy'n cyfrif.",
     "_ai": true,
@@ -13853,6 +13883,11 @@
     "value": "Faint o amser rwyt ti'n ei weld",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Pa mor aml y clywodd arsylwyr hysbyseb gan y nod ei hun mewn 30 diwrnod. Mae mwy o arsylwyr gerllaw yn rhoi rhif uwch.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Pa mor aml mae'r nod hwn ar y llwybr byrraf rhwng 2 nod arall. Mae'r ganran yn ei gymharu â'r nodau sydd â'r un cod maes awyr. Mae'r nod uchaf yno'n sgorio 100%. Dangosir er gwybodaeth yn unig.",
@@ -14733,6 +14768,11 @@
     "value": "Cyfan (7 d)",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Intensity": {
+    "value": "Dwyster",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Testun y rhyngwyneb",
@@ -24789,6 +24829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Arall",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Arall ({n} fersiwn)",
     "_ai": true,
@@ -25003,6 +25048,11 @@
     "value": "Mae Trosolwg yn cyfrif pob gosodiad radio gyda'i gilydd.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Own adverts": {
+    "value": "Ei hysbysebion ei hun",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Cownter ei hun",
@@ -25633,6 +25683,11 @@
     "value": "Pasio ymlaen: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Wedi'u pasio ymlaen gan y nod",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Wedi'u pasio ymlaen fesul cymydog",
@@ -31158,6 +31213,11 @@
     "value": "Wedi'u hanfon fel negeseuon sianel dan enw'r nod hwn. Nid yw neges sianel yn cario allwedd, felly nid yw'r enw wedi'i wirio a gallai rhywun arall fod wedi'u hanfon.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sent by the node": {
+    "value": "Wedi'u hanfon gan y nod",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Anfonwyd ger {name}",
@@ -37728,6 +37788,11 @@
     "value": "Does gan y grŵp hwn ddim cyfarfodydd wedi'u rhestru eto. Ychwanega ei ffrwd isod nawr, ac mae dy galendr yn dangos cyfarfodydd newydd yn awtomatig.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Ni lwythodd y map gwres hwn. Rho gynnig arall arni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Dydy'r ingestor hwn ddim yn ateb. Gwiria ei enw ac a yw'n rhedeg, yna rho gynnig arall arni.",

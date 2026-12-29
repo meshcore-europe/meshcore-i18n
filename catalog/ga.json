@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Gach ceann",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Gach ceann",
     "_ai": true,
@@ -13799,10 +13804,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Cé mhéad fógra ó nóid eile a chuir nód ar aghaidh in 30 lá.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Cé mhéad teachtaireacht chainéil a chuir nód ar aghaidh in 30 lá.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Cé mhéad ainm éagsúil a sheol teachtaireacht, in aghaidh an lae, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Cé mhéad teachtaireacht dhíreach a chuir nód ar aghaidh in 30 lá.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Cé mhéad teachtaireacht dhíreach agus iarratas tríd a fuair freagra ar ais.",
@@ -13829,6 +13849,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Cé mhéad paicéad eile a chuir nód ar aghaidh in 30 lá, amhail rianta agus cosáin.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Cé mhéad paicéad a chuir nód ar aghaidh in 30 lá.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Cé mhéad paicéad a tháinig isteach sa mhogalra tríd an athsheoltóir seo ar dtús, sa tréimhse. Ní áirítear ach léimeanna a oireann d'athsheoltóir amháin go díreach.",
     "_ai": true,
@@ -13853,6 +13883,11 @@
     "value": "An méid ama a fheiceann tú",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Cé chomh minic is a chuala breathnóirí fógra ón nód féin in 30 lá. Tugann níos mó breathnóirí in aice láimhe uimhir níos airde.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Cé chomh minic is atá an nód seo ar an mbealach is giorra idir 2 nód eile. Cuireann an céatadán i gcomparáid é leis na nóid leis an gcód aerfoirt céanna. Faigheann an nód is fearr ansin 100%. Taispeántar é le haghaidh eolais amháin.",
@@ -14733,6 +14768,11 @@
     "value": "Slán (7 l)",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Intensity": {
+    "value": "Déine",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Téacs comhéadain",
@@ -24789,6 +24829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Eile",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Eile ({n} leagan)",
     "_ai": true,
@@ -25003,6 +25048,11 @@
     "value": "Áiríonn Forbhreathnú na socruithe raidió go léir le chéile.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Own adverts": {
+    "value": "A fhógraí féin",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Áiritheoir féin",
@@ -25633,6 +25683,11 @@
     "value": "Cuir ar aghaidh: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Curtha ar aghaidh ag an nód",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Seolta ar aghaidh in aghaidh na comharsan",
@@ -31158,6 +31213,11 @@
     "value": "Seolta mar theachtaireachtaí cainéil faoi ainm an nóid seo. Níl eochair ag teachtaireacht chainéil, mar sin níl an t-ainm fíoraithe agus d'fhéadfadh duine eile iad a sheoladh.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sent by the node": {
+    "value": "Seolta ag an nód",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Seolta in aice le {name}",
@@ -37728,6 +37788,11 @@
     "value": "Níl aon chruinniú liostaithe ag an ngrúpa seo fós. Cuir a fhotha thíos leis anois, agus taispeánfaidh d'fhéilire cruinnithe nua go huathoibríoch.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Níor lódáil an teasléarscáil seo. Bain triail eile as.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Ní fhreagraíonn an t-ionghabhálaí seo. Seiceáil a ainm agus an bhfuil sé ag rith, ansin bain triail eile as.",

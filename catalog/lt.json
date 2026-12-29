@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Visos",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Visi",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Kiek kitų mazgų skelbimų mazgas perdavė per 30 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Kiek kanalų žinučių mazgas perdavė per 30 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Kiek skirtingų vardų išsiuntė žinutę, per dieną, nuo {from} iki {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Kiek tiesioginių žinučių mazgas perdavė per 30 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Kiek per jį ėjusių tiesioginių žinučių ir užklausų sulaukė atsakymo.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Kiek kitų paketų mazgas perdavė per 30 dienų, pavyzdžiui, trasavimų ir kelių.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Kiek paketų mazgas perdavė per 30 dienų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Kiek paketų į mesh tinklą pirmiausia pateko per šį retransliatorių per laikotarpį. Skaičiuojami tik šuoliai, atitinkantys lygiai vieną retransliatorių.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Kiek laiko matai",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Kaip dažnai stebėtojai per 30 dienų girdėjo paties mazgo skelbimą. Kuo daugiau stebėtojų netoliese, tuo didesnis skaičius.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Kaip dažnai šis mazgas yra trumpiausiame maršrute tarp 2 kitų mazgų. Procentas lygina jį su mazgais, turinčiais tą patį oro uosto kodą. Geriausias ten mazgas gauna 100%. Rodoma tik informacijai.",
@@ -14738,6 +14773,11 @@
     "value": "Nepažeisti (7 d.)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intensyvumas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Sąsajos tekstas",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Kita",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Kita ({n} versijos)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Apžvalga skaičiuoja visus radijo nustatymus kartu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Savi skelbimai",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Savas skaitiklis",
@@ -25638,6 +25688,11 @@
     "value": "Perduoti: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Perduota mazgo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Perduota pagal kaimyną",
@@ -31163,6 +31218,11 @@
     "value": "Išsiųsti kaip kanalo žinutės šio mazgo vardu. Kanalo žinutė neturi rakto, todėl vardas nepatikrintas ir juos galėjo išsiųsti kažkas kitas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Išsiųsta mazgo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Išsiųsta netoli {name}",
@@ -37733,6 +37793,11 @@
     "value": "Ši grupė dar neturi įrašytų susitikimų. Pridėk jos sklaidos kanalą žemiau dabar, ir tavo kalendorius naujus susitikimus parodys automatiškai.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Šis šilumos žemėlapis neįkeltas. Bandyk dar kartą.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Šis ingestor neatsako. Patikrink jo pavadinimą ir ar jis veikia, tada bandyk dar kartą.",

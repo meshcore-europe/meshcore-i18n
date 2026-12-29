@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Kõik",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Kõik",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Mitu teiste sõlmede kuulutust sõlm 30 päeva jooksul edasi saatis.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Mitu kanalisõnumit sõlm 30 päeva jooksul edasi saatis.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Mitu erinevat nime saatis sõnumi, päeva kaupa, {from} kuni {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Mitu otsesõnumit sõlm 30 päeva jooksul edasi saatis.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Kui paljud selle kaudu läinud otsesõnumid ja päringud said vastuse.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Mitu muud paketti sõlm 30 päeva jooksul edasi saatis, näiteks jälitused ja teekonnad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Mitu paketti sõlm 30 päeva jooksul edasi saatis.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Mitu paketti jõudis võrku esimesena selle repiiteri kaudu, valitud ajavahemikus. Loevad ainult hüpped, mis sobivad täpselt ühe repiiteriga.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Kui palju aega sa näed",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Kui sageli kuulsid vaatlejad 30 päeva jooksul sõlme enda kuulutust. Kui läheduses on rohkem vaatlejaid, on arv suurem.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Kui sageli on see sõlm lühimal marsruudil 2 teise sõlme vahel. Protsent võrdleb seda sama lennujaamakoodiga sõlmedega. Sealne tippsõlm saab 100%. Näidatud ainult teadmiseks.",
@@ -14738,6 +14773,11 @@
     "value": "Terved (7 p)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intensiivsus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Liidese tekst",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Muu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Muud ({n} versiooni)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Ülevaade loeb kõik raadioseaded kokku.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Oma kuulutused",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Oma loendur",
@@ -25638,6 +25688,11 @@
     "value": "Edasta {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Sõlme edasi saadetud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Edasi antud naabri kohta",
@@ -31163,6 +31218,11 @@
     "value": "Saadetud kanalisõnumitena selle sõlme nime all. Kanalisõnum ei sisalda võtit, seega pole nimi kontrollitud ja need võis saata keegi teine.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Sõlme saadetud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Saadetud sõlme {name} lähedalt",
@@ -37733,6 +37793,11 @@
     "value": "Sellel grupil pole veel ühtegi kohtumist. Lisa selle voog allpool kohe ja sinu kalender näitab uusi kohtumisi automaatselt.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Seda soojuskaarti ei õnnestunud laadida. Proovi uuesti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "See ingestor ei vasta. Kontrolli selle nime ja kas see töötab, siis proovi uuesti.",
