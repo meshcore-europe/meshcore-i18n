@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Pro tento sloupec se 30 dní neuchovává; ukazuje 7 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 dní",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Add your broker": {
+    "value": "Přidej svůj broker",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Přidej své buňky",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Airtime saved per hour": {
+    "value": "Ušetřený vysílací čas za hodinu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Vysílací čas odeslaný a přijatý, sekundy od spuštění rádia",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All reasons stacked": {
+    "value": "Všechny důvody nad sebou",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Všechny regiony",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Už provozuješ MeshMonitor, Remote Terminal nebo Raspberry Pi vedle svého rádia? Ten může s námi sdílet, co tvoje rádio slyší.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Také první repeater pro 1 paket od ostatních",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Také první repeater pro pakety od ostatních: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Ukládá každý příjem také do buňky o velikosti asi 50 m, jen v tomto prohlížeči. Mapa dostává totéž co dřív.",
@@ -4503,6 +4533,11 @@
     "value": "Bateriová brána",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Battery guard": {
+    "value": "Ochrana baterie",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Napětí baterie",
@@ -9089,6 +9124,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dropped by reason since boot": {
+    "value": "Zahozeno podle důvodu od startu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Zahozeno podle důvodu, za hodinu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Zahozeno/h",
     "_ai": true,
@@ -9659,6 +9704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Vysílací čas, který filtr ušetřil meshi, odhad",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Odhadnutá poloha",
     "_ai": true,
@@ -9843,6 +9893,11 @@
     "value": "Každou kopii observer slyšel přímo, bez repeateru mezi nimi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Každé počítadlo jako graf, uchované po hodinách 90 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Každý den",
@@ -10083,6 +10138,11 @@
     "value": "Vše pro práci s rádii, pakety a spoji.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Everything the filter reports": {
+    "value": "Vše, co filtr hlásí",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Vše, co tato aplikace přečte z tvého rádia, zůstává na tomto zařízení a v tomto prohlížeči. Připojením synchronizuješ zprávy čekající v rádiu a ODSTRANÍŠ je z rádia. Zůstanou jen na tomto zařízení, takže je na jiném zařízení pak nezískáš. Nic se nikam jinam neposílá, pokud ty nepoužiješ některou funkci sdílení: MQTT feeder, Mapper, Nahrávání na mapu, Hledač kanálů nebo počty observerů a porovnání s observery na stránce Moje rádio (beta). Pro vlastní zálohu použij Export.",
@@ -10609,6 +10669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Filtered by reason": {
+    "value": "Odfiltrováno podle důvodu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "Filtrováno na oblast této komunity: {box}",
     "_ai": true,
@@ -10943,6 +11008,16 @@
     "value": "První místo v {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "First repeater for 1 packet": {
+    "value": "První repeater pro 1 paket",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "První repeater pro pakety: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "První repeater: {name}",
@@ -11784,6 +11859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Z počítadel, která observery hlásí samy. Hodiny, kdy filtr jen počítal (zkušební režim), jsou vynechané. Uchovává se 90 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "Z počítadel, která observery samy hlásí. Ne každý observer hlásí přijaté i poškozené pakety.",
     "_ai": true,
@@ -11813,6 +11893,11 @@
     "value": "Z počítadel, která {name} hlásí sám, na {radio}. Dny s vypnutým filtrem se nepočítají.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Z počítadel, která hlásí {name}, na {radio}. Hodiny, kdy filtr jen počítal (zkušební režim), jsou vynechané. Uchovává se 90 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "Z počítadel, která {name} hlásí sám, na {radio}. Jeho vlastní pakety i ty, které předává.",
@@ -13673,6 +13758,11 @@
     "value": "Kolik máme kterých rolí?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Kolik paketů vstoupilo do meshe nejdřív přes tento repeater, za zvolené období. Počítají se jen skoky, které odpovídají právě jednomu repeateru.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Kolik repeaterů nahlásilo jednotlivé kroky. Repeater se počítá u každého kroku, který nahlásil, takže součet nesedí.",
@@ -15728,6 +15818,11 @@
     "value": "Nech adverty projít nejvýše 8 skoky, to je výchozí hodnota firmwaru. MeshCore France povoluje víc než 3 skoky, které tato stránka doporučuje pro každý repeater.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Nech nás číst tvůj MQTT server a vyber, jestli ho smí číst i ostatní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Nech svou stále zapnutou desku hlásit, co slyší, do MeshCore Analyzeru.",
@@ -19028,6 +19123,11 @@
     "value": "Poblíž {place}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nearest for": {
+    "value": "Nejblíž pro",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "Nejbližší repeater",
@@ -23589,6 +23689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "Jeden řádek na důvod, jedno políčko na den, {from} až {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "Jeden řádek na region, jedno políčko na den, od {from} do {to}.",
     "_ai": true,
@@ -24994,6 +25099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets filtered by reason": {
+    "value": "Odfiltrované pakety podle důvodu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Slyšené pakety",
     "_ai": true,
@@ -25048,6 +25158,11 @@
     "value": "Pakety podle země",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets per preset, per hour": {
+    "value": "Pakety podle předvolby, za hodinu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Pakety za sekundu",
@@ -25529,6 +25644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Předpony cest, které filtr blokuje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Velikost cesty",
     "_ai": true,
@@ -25558,6 +25678,11 @@
     "value": "Použité cesty ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Paths that are dropped": {
+    "value": "Zahazované cesty",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Cesty přes tento uzel",
@@ -26523,6 +26648,16 @@
     "value": "Předvolba v aplikaci",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "Preset {n} received": {
+    "value": "Předvolba {n} přijato",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "Předvolba {n} odesláno",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Předvolby",
@@ -27678,6 +27813,11 @@
     "value": "Realistické přehrávání",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reasons": {
+    "value": "Důvody",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Restartovat rádio",
@@ -29554,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rules that match": {
+    "value": "Pravidla, která zabírají",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Spusť aplikaci KiekR",
     "_ai": true,
@@ -30179,6 +30324,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Second radio": {
+    "value": "Druhé rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Nastavení druhého rádia",
     "_ai": true,
@@ -30593,6 +30743,11 @@
     "value": "Bajty odesílatele a příjemce",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Pravidla pro odesílatele a text, podle zahozených paketů",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Oblast odesílatele",
@@ -32424,6 +32579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in to add your broker.": {
+    "value": "Přihlas se a přidej svůj broker.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Přihlas se a převezmi observer, který provozuješ.",
     "_ai": true,
@@ -33059,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Zdroj: sousedé ({sources}), kvorum {quorum} · synchronizováno {syncs}krát, odmítnuto {refused}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Zdroje",
     "_ai": true,
@@ -33609,6 +33774,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Zastaví pod {cut}, pokračuje nad {resume} · zastaveno {n}krát",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Přestane přeposílat pod",
     "_ai": true,
@@ -33843,6 +34013,11 @@
     "value": "Synchronizovat do tohoto zařízení",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Synchronizace s hodinami meshe a odmítnuté časy",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "Systém",
@@ -34719,6 +34894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "Ochrana baterie je vypnutá: zařízení předává dál.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "Napětí baterie {name} zůstalo na {n} V.",
     "_ai": true,
@@ -34979,6 +35159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The counters of this device, {ago}": {
+    "value": "Počítadla tohoto zařízení, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "Pokrytí se počítá po dnech (UTC), takže nejkratší období je 24 h: dnes a včera",
     "_ai": true,
@@ -35143,6 +35328,21 @@
     "value": "Filtr uzlu {name} zastavil za hodinu o 1 paket {word} než filtr uzlu {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "Filtr {name} za těchto {days} dní nezastavil žádné pakety.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "Filtr {name} za těchto {days} dní zastavil pakety z 1 důvodu: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "Filtr {name} za těchto {days} dní zastavil pakety, počet důvodů: {n}, nejčastěji {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "Filtr {name} zastavil denně o {d} paketů {word} než filtr {other}.",
@@ -35433,6 +35633,11 @@
     "value": "Spojení se nenačetla. Zkusím to znovu za minutu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "Seznam se nepodařilo načíst. Zkus to za minutu znovu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "Seznam najde skupiny s observerem na jednom konci, a to jen přes adverty uzlů. Most bez observeru v něm není.",
@@ -36838,6 +37043,11 @@
     "value": "Verze, kterou tato kampaň nahrazuje, a verze, kterou instaluje. Verze pocházejí z poznámek k vydání firmwarových balíčků FUOTA.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "Napětí a kdy zařízení přestane předávat dál",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "Cesta rámce, observer, který ho zachytil nejlépe, a jeho SNR na posledním skoku. Otevři řádek a uvidíš každý příjem.",
@@ -43394,6 +43604,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "allowed exception": {
+    "value": "povolená výjimka",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "také observer",
     "_ai": true,
@@ -43458,6 +43673,11 @@
     "value": "oznámení",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "another rule": {
+    "value": "jiné pravidlo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "komukoli",
@@ -44615,10 +44835,9 @@
     "_seeded": "2026-12-23"
   },
   "hash size": {
-    "value": "hash",
+    "value": "velikost hashe",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "hashe",
@@ -47420,6 +47639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "refused": {
+    "value": "odmítnuto",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "region",
     "_ai": true,
@@ -47444,6 +47668,11 @@
     "value": "regionů v zobrazení, posledních {days} dní",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "rejected": {
+    "value": "zamítnuto",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "relay",
@@ -47665,6 +47894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "resumes": {
+    "value": "pokračuje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "odvolání",
     "_ai": true,
@@ -47859,6 +48093,11 @@
     "value": "pravidlo odesílatele",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "sender {pattern}": {
+    "value": "odesílatel {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "odesílatelé",
@@ -48135,6 +48374,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "zastaví",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "silný",
     "_ai": true,
@@ -48160,6 +48404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "synced": {
+    "value": "synchronizováno",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "cíl {target}",
     "_ai": true,
@@ -48179,6 +48428,11 @@
     "value": "testováno jedním směrem",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "text „{pattern}“",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "pravidlo textu",
@@ -48636,10 +48890,9 @@
     "_seeded": "2026-12-23"
   },
   "too fast": {
-    "value": "četnost",
+    "value": "příliš rychle",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "rozsah nese příliš málo advertů",
@@ -48667,15 +48920,19 @@
     "_seeded": "2026-12-23"
   },
   "too many hops": {
-    "value": "skoků",
+    "value": "příliš mnoho skoků",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "příliš starý",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "too weak (SNR)": {
+    "value": "příliš slabý (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "příliš slabé pro SF7",
@@ -49086,6 +49343,11 @@
     "value": "čí pakety přeposílá nejvíc",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "why the filter stops packets": {
+    "value": "proč filtr zastavuje pakety",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "s regionem, název neznámý",
@@ -53286,6 +53548,11 @@
     "value": "{pos}, nalezeno na místě",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "{p} % předaných paketů se nepodařilo přiřadit k jednomu repeateru.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "{p} příjmů",

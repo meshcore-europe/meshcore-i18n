@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Για αυτή τη στήλη δεν διατηρούνται 30 ημέρες· δείχνει 7 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 ημέρες",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Add your broker": {
+    "value": "Πρόσθεσε τον broker σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Πρόσθεσε τα κελιά σου",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Airtime saved per hour": {
+    "value": "Χρόνος εκπομπής που εξοικονομήθηκε ανά ώρα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Χρόνος εκπομπής αποστολής και λήψης, δευτερόλεπτα από την εκκίνηση του ασυρμάτου",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All reasons stacked": {
+    "value": "Όλοι οι λόγοι μαζί",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Όλες οι περιοχές",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Τρέχεις ήδη MeshMonitor, Remote Terminal ή ένα Raspberry Pi δίπλα στον ασύρματό σου; Μπορείς να μοιραστείς μαζί μας ό,τι ακούει ο ασύρματός σου.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Επίσης πρώτος αναμεταδότης για 1 πακέτο άλλων",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Επίσης πρώτος αναμεταδότης για {n} πακέτα άλλων",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Κρατά επίσης κάθε λήψη σε κελί περίπου 50 m, μόνο σε αυτό το πρόγραμμα περιήγησης. Ο χάρτης παίρνει ό,τι έπαιρνε και πριν.",
@@ -4503,6 +4533,11 @@
     "value": "Πύλη μπαταρίας",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Battery guard": {
+    "value": "Προστασία μπαταρίας",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Τάση μπαταρίας",
@@ -9089,6 +9124,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dropped by reason since boot": {
+    "value": "Απορρίψεις ανά λόγο από την εκκίνηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Απορρίψεις ανά λόγο, ανά ώρα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Απορρίψεις/ώρα",
     "_ai": true,
@@ -9659,6 +9704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Χρόνος εκπομπής που εξοικονόμησε το φίλτρο στο mesh, κατ' εκτίμηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Εκτιμώμενη θέση",
     "_ai": true,
@@ -9843,6 +9893,11 @@
     "value": "Κάθε αντίγραφο ακούστηκε απευθείας, χωρίς αναμεταδότη ενδιάμεσα.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Κάθε μετρητής ως γράφημα, ανά ώρα, για 90 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Κάθε ημέρα",
@@ -10083,6 +10138,11 @@
     "value": "Όλα όσα χρειάζεσαι για ασύρματους, πακέτα και ζεύξεις.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Everything the filter reports": {
+    "value": "Όλα όσα αναφέρει το φίλτρο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Όλα όσα διαβάζει αυτή η εφαρμογή από τον πομποδέκτη σου μένουν σε αυτή τη συσκευή και σε αυτόν τον browser. Με τη σύνδεση συγχρονίζεις τα μηνύματα που περιμένουν στον πομποδέκτη σου και τα ΑΦΑΙΡΕΙΣ από αυτόν. Τα μηνύματα μένουν μόνο σε αυτή τη συσκευή, οπότε μετά δεν μπορείς να τα ανακτήσεις σε άλλη συσκευή. Τίποτα δεν στέλνεται αλλού, εκτός αν χρησιμοποιήσεις εσύ μια λειτουργία κοινοποίησης: τον Τροφοδότη MQTT, τον Χαρτογράφο, το Ανέβασμα στον χάρτη, την Εύρεση καναλιών ή τον αριθμό παρατηρητών και τις συγκρίσεις στη σελίδα «Το ραδιόφωνό μου (beta)». Χρησιμοποίησε την Εξαγωγή για να κρατάς δικό σου αντίγραφο ασφαλείας.",
@@ -10609,6 +10669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Filtered by reason": {
+    "value": "Φιλτραρισμένα ανά λόγο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "Φιλτραρισμένο στην περιοχή αυτής της κοινότητας: {box}",
     "_ai": true,
@@ -10943,6 +11008,16 @@
     "value": "Πρώτη θέση σε {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "First repeater for 1 packet": {
+    "value": "Πρώτος αναμεταδότης για 1 πακέτο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "Πρώτος αναμεταδότης για {n} πακέτα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "Πρώτος αναμεταδότης: {name}",
@@ -11784,6 +11859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Από τους μετρητές που αναφέρουν οι ίδιοι οι παρατηρητές. Οι ώρες που το φίλτρο μόνο μετρούσε (δοκιμαστική λειτουργία) δεν περιλαμβάνονται. Διατηρούνται 90 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "Από τους μετρητές που αναφέρουν οι ίδιοι οι παρατηρητές. Δεν αναφέρει κάθε παρατηρητής και τα ληφθέντα και τα χαλασμένα πακέτα.",
     "_ai": true,
@@ -11813,6 +11893,11 @@
     "value": "Από τους μετρητές που αναφέρει ο ίδιος ο {name}, στο {radio}. Οι ημέρες με το φίλτρο κλειστό δεν μετράνε.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "Από τους μετρητές που αναφέρει ο ίδιος ο {name}, σε {radio}. Οι ώρες που το φίλτρο μόνο μετρούσε (δοκιμαστική λειτουργία) δεν περιλαμβάνονται. Διατηρούνται 90 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "Από τους μετρητές που αναφέρει ο ίδιος ο {name}, στο {radio}. Τα δικά του πακέτα και όσα αναμεταδίδει.",
@@ -13673,6 +13758,11 @@
     "value": "Πόσους έχουμε από κάθε ρόλο;",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Πόσα πακέτα μπήκαν στο mesh πρώτα μέσα από αυτόν τον αναμεταδότη, στο παράθυρο. Μετρούν μόνο τα άλματα που ταιριάζουν σε ακριβώς έναν αναμεταδότη.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Πόσοι αναμεταδότες ανέφεραν κάθε βήμα. Ένας αναμεταδότης μετράει σε κάθε βήμα που ανέφερε, οπότε οι αριθμοί δεν αθροίζονται.",
@@ -15728,6 +15818,11 @@
     "value": "Άφησε τα advert να ταξιδεύουν έως 8 άλματα, την προεπιλογή του υλικολογισμικού. Το MeshCore France επιτρέπει περισσότερα από τα 3 άλματα που προτείνει αυτή η σελίδα για κάθε αναμεταδότη.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Άφησέ μας να διαβάζουμε τον διακομιστή MQTT σου και διάλεξε αν μπορούν να τον διαβάζουν και άλλοι.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Άφησε την πάντα ενεργή πλακέτα σου να αναφέρει ό,τι ακούει στο MeshCore Analyzer.",
@@ -19028,6 +19123,11 @@
     "value": "Κοντά σε {place}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nearest for": {
+    "value": "Πλησιέστερος για",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "Πλησιέστερος αναμεταδότης",
@@ -23589,6 +23689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "Μία γραμμή ανά λόγο, ένα κελί ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "Μία γραμμή ανά περιοχή, ένα κελί ανά ημέρα, {from} έως {to}.",
     "_ai": true,
@@ -24994,6 +25099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets filtered by reason": {
+    "value": "Φιλτραρισμένα πακέτα ανά λόγο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Πακέτα που ακούστηκαν",
     "_ai": true,
@@ -25048,6 +25158,11 @@
     "value": "Πακέτα ανά χώρα",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets per preset, per hour": {
+    "value": "Πακέτα ανά προρύθμιση, ανά ώρα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Πακέτα ανά δευτερόλεπτο",
@@ -25529,6 +25644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Προθέματα διαδρομών που μπλοκάρει το φίλτρο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Μέγεθος διαδρομής",
     "_ai": true,
@@ -25558,6 +25678,11 @@
     "value": "Διαδρομές που ακολουθήθηκαν ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Paths that are dropped": {
+    "value": "Διαδρομές που απορρίπτονται",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Διαδρομές μέσω αυτού του κόμβου",
@@ -26523,6 +26648,16 @@
     "value": "Προεπιλογή στην εφαρμογή",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "Preset {n} received": {
+    "value": "Προρύθμιση {n} ελήφθησαν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "Προρύθμιση {n} στάλθηκαν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Προρυθμίσεις",
@@ -27678,6 +27813,11 @@
     "value": "Ρεαλιστική αναπαραγωγή",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reasons": {
+    "value": "Λόγοι",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Επανεκκίνηση πομποδέκτη",
@@ -29554,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rules that match": {
+    "value": "Κανόνες που ταιριάζουν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Χρησιμοποίησε την εφαρμογή KiekR",
     "_ai": true,
@@ -30179,6 +30324,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Second radio": {
+    "value": "Δεύτερος πομποδέκτης",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Ρυθμίσεις δεύτερου πομποδέκτη",
     "_ai": true,
@@ -30593,6 +30743,11 @@
     "value": "Bytes αποστολέα και παραλήπτη",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Κανόνες αποστολέα και κειμένου, κατά πακέτα που απορρίφθηκαν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Περιοχή αποστολέα",
@@ -32424,6 +32579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in to add your broker.": {
+    "value": "Συνδέσου για να προσθέσεις τον broker σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Συνδέσου για να υιοθετήσεις έναν παρατηρητή που τρέχεις.",
     "_ai": true,
@@ -33059,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Πηγή: {sources} γείτονες, απαρτία {quorum} · συγχρονίστηκε {syncs} φορές, {refused} αρνήσεις",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Πηγές",
     "_ai": true,
@@ -33609,6 +33774,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Σταματά κάτω από {cut}, συνεχίζει πάνω από {resume} · σταμάτησε {n} φορές",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Σταματά την προώθηση κάτω από",
     "_ai": true,
@@ -33843,6 +34013,11 @@
     "value": "Συγχρονισμός σε αυτή τη συσκευή",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Συγχρονισμοί με το ρολόι του mesh, και ώρες που δεν έγιναν δεκτές",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "Σύστημα",
@@ -34719,6 +34894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "Η προστασία μπαταρίας είναι ανενεργή: η συσκευή συνεχίζει να αναμεταδίδει.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "Η μπαταρία του {name} έμεινε στα {n} V.",
     "_ai": true,
@@ -34979,6 +35159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The counters of this device, {ago}": {
+    "value": "Οι μετρητές αυτής της συσκευής, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "Η κάλυψη μετρά ανά ημέρα (UTC), οπότε η μικρότερη περίοδος είναι 24 h: σήμερα και χθες",
     "_ai": true,
@@ -35143,6 +35328,21 @@
     "value": "Το φίλτρο του {name} σταμάτησε 1 {word} πακέτο την ώρα από εκείνο του {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "Το φίλτρο του {name} δεν σταμάτησε κανένα πακέτο σε αυτές τις {days} ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "Το φίλτρο του {name} σταμάτησε πακέτα για 1 λόγο σε αυτές τις {days} ημέρες: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "Το φίλτρο του {name} σταμάτησε πακέτα για {n} λόγους σε αυτές τις {days} ημέρες, πιο συχνά {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "Το φίλτρο του {name} σταμάτησε {d} {word} πακέτα την ημέρα από εκείνο του {other}.",
@@ -35433,6 +35633,11 @@
     "value": "Οι συνδέσεις δεν φορτώθηκαν. Νέα προσπάθεια σε ένα λεπτό.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "Η λίστα δεν φορτώθηκε. Δοκίμασε ξανά σε ένα λεπτό.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "Η λίστα βρίσκει ομάδες με παρατηρητή στη μία άκρη, και μόνο μέσω των advert των κόμβων. Μια γέφυρα χωρίς παρατηρητή δεν εμφανίζεται.",
@@ -36838,6 +37043,11 @@
     "value": "Η έκδοση που αντικαθιστά αυτή η καμπάνια και η έκδοση που εγκαθιστά. Οι εκδόσεις προέρχονται από τις σημειώσεις έκδοσης των πακέτων υλικολογισμικού FUOTA.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "Η τάση, και πότε η συσκευή σταματά να αναμεταδίδει",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "Η διαδρομή του πλαισίου, ο παρατηρητής που το άκουσε καλύτερα και το SNR του στο τελευταίο άλμα. Άνοιξε τη γραμμή για να δεις κάθε λήψη.",
@@ -43394,6 +43604,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "allowed exception": {
+    "value": "επιτρεπόμενη εξαίρεση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "επίσης παρατηρητής",
     "_ai": true,
@@ -43458,6 +43673,11 @@
     "value": "ανακοινώσεις",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "another rule": {
+    "value": "άλλος κανόνας",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "οποιονδήποτε",
@@ -44615,10 +44835,9 @@
     "_seeded": "2026-12-23"
   },
   "hash size": {
-    "value": "hash",
+    "value": "μέγεθος hash",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "hashes",
@@ -47420,6 +47639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "refused": {
+    "value": "άρνηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "περιοχή",
     "_ai": true,
@@ -47444,6 +47668,11 @@
     "value": "περιοχές στην προβολή, τελευταίες {days} ημέρες",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "rejected": {
+    "value": "απορρίφθηκε",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "αναμεταδότης",
@@ -47665,6 +47894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "resumes": {
+    "value": "συνεχίζει",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "ανάκληση",
     "_ai": true,
@@ -47859,6 +48093,11 @@
     "value": "κανόνας αποστολέα",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "sender {pattern}": {
+    "value": "αποστολέας {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "αποστολείς",
@@ -48135,6 +48374,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "σταματά",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "ισχυρό",
     "_ai": true,
@@ -48160,6 +48404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "synced": {
+    "value": "συγχρονίστηκε",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "στόχος {target}",
     "_ai": true,
@@ -48179,6 +48428,11 @@
     "value": "δοκιμή προς μία κατεύθυνση",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "κείμενο «{pattern}»",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "κανόνας κειμένου",
@@ -48636,10 +48890,9 @@
     "_seeded": "2026-12-23"
   },
   "too fast": {
-    "value": "ρυθμός",
+    "value": "πολύ γρήγορα",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "πολύ λίγα advert φέρουν εύρος",
@@ -48667,15 +48920,19 @@
     "_seeded": "2026-12-23"
   },
   "too many hops": {
-    "value": "άλματα",
+    "value": "πάρα πολλά άλματα",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "πολύ παλιό",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "too weak (SNR)": {
+    "value": "πολύ αδύναμο (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "πολύ αδύναμο για SF7",
@@ -49086,6 +49343,11 @@
     "value": "ποιανού τα πακέτα προωθεί πιο συχνά",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "why the filter stops packets": {
+    "value": "γιατί το φίλτρο σταματά πακέτα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "με περιοχή, άγνωστο όνομα",
@@ -53286,6 +53548,11 @@
     "value": "{pos}, βρέθηκε επί τόπου",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "Το {p} % των πακέτων που αναμεταδόθηκαν δεν μπόρεσε να αποδοθεί σε έναν αναμεταδότη.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "{p} των λήψεων",

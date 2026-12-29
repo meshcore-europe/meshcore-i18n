@@ -849,6 +849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "30 days is not kept for this column; it shows 7 days.": {
+    "value": "Ehhez az oszlophoz nem őrzünk meg 30 napot; 7 napot mutat.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "31 days": {
     "value": "31 nap",
     "_ai": true,
@@ -2229,6 +2234,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Add your broker": {
+    "value": "Add hozzá a brokeredet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add your cells": {
     "value": "Add hozzá a celláidat",
     "_ai": true,
@@ -2754,6 +2764,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Airtime saved per hour": {
+    "value": "Megtakarított adásidő óránként",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Airtime sent and received, seconds since the radio started": {
     "value": "Küldött és fogadott adásidő, másodpercben a rádió indulása óta",
     "_ai": true,
@@ -2974,6 +2989,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "All reasons stacked": {
+    "value": "Minden ok egymásra halmozva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All regions": {
     "value": "Összes régió",
     "_ai": true,
@@ -3108,6 +3128,16 @@
     "value": "Már futtatsz MeshMonitort, Remote Terminalt vagy egy Raspberry Pi-t a rádiód mellett? Ezzel megoszthatod velünk, amit a rádiód hall.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Also first repeater for 1 packet of others": {
+    "value": "Mások 1 csomagjánál is ez az első átjátszó",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Also first repeater for {n} packets of others": {
+    "value": "Mások {n} csomagjánál is ez az első átjátszó",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Also keeps every reception in a cell of about 50 m, in this browser only. The map gets the same as before.": {
     "value": "Minden vételt egy kb. 50 m-es cellában is megőriz, csak ebben a böngészőben. A térkép ugyanazt kapja, mint eddig.",
@@ -4503,6 +4533,11 @@
     "value": "Akkumulátorkapu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Battery guard": {
+    "value": "Akkumulátorvédelem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Battery voltage": {
     "value": "Akkumulátor feszültsége",
@@ -9089,6 +9124,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Dropped by reason since boot": {
+    "value": "Eldobva ok szerint indítás óta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Dropped by reason, per hour": {
+    "value": "Eldobva ok szerint, óránként",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Dropped/hr": {
     "value": "Eldobott/óra",
     "_ai": true,
@@ -9659,6 +9704,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Estimated airtime the filter saved the mesh": {
+    "value": "Adásidő, amelyet a szűrő megtakarított a mesh-nek, becslés",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Estimated position": {
     "value": "Becsült pozíció",
     "_ai": true,
@@ -9843,6 +9893,11 @@
     "value": "Minden másolatot közvetlenül hallottak, átjátszó nélkül.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Every counter as a chart, kept per hour for 90 days.": {
+    "value": "Minden számláló grafikonon, óránként, 90 napig megőrizve.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Every day": {
     "value": "Minden nap",
@@ -10083,6 +10138,11 @@
     "value": "Minden, ami a rádiókkal, csomagokkal és kapcsolatokkal való munkához kell.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Everything the filter reports": {
+    "value": "Minden, amit a szűrő jelent",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Everything this app reads from your radio stays on this device and in this browser. Connecting will sync the messages waiting on your radio and REMOVE them from the radio, keeping them on this device only, so they cannot be retrieved on another device afterwards. Nothing is sent anywhere else unless you use a sharing feature yourself: the MQTT feeder, the Mapper, Map upload, the Channel Finder, or the observer counts and comparisons in My radio (beta). Use Export to keep your own backup.": {
     "value": "Mindaz, amit az alkalmazás a rádiódról beolvas, ezen az eszközön és ebben a böngészőben marad. Csatlakozáskor szinkronizálod a rádión váró üzeneteket, és a rádió TÖRLI őket. Az üzenetek csak ezen az eszközön maradnak, így később más eszközön nem érheted el őket. Semmi nem kerül máshová, hacsak te magad nem használsz egy megosztási funkciót: az MQTT továbbítót, a Térképezőt, a Térképfeltöltést, a Csatornakeresőt, vagy a megfigyelőszámokat és az összehasonlításokat a Saját rádió (béta) oldalon. Saját biztonsági mentéshez használd az Exportálást.",
@@ -10609,6 +10669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Filtered by reason": {
+    "value": "Kiszűrve ok szerint",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Filtered to this community's area: {box}": {
     "value": "A közösség területére szűrve: {box}",
     "_ai": true,
@@ -10943,6 +11008,16 @@
     "value": "Első hely itt: {level}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "First repeater for 1 packet": {
+    "value": "Első átjátszó 1 csomagnál",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "First repeater for {n} packets": {
+    "value": "Első átjátszó {n} csomagnál",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "First repeater: {name}": {
     "value": "Első átjátszó: {name}",
@@ -11784,6 +11859,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From the counters observers report themselves. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "A számlálókból, amelyeket a megfigyelők maguk jelentenek. Azok az órák, amikor a szűrő csak számolt (próbafuttatás), kimaradnak. 90 napig őrizzük.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From the counters observers report themselves. Not every observer reports both received and broken packets.": {
     "value": "A számlálókból, amiket a megfigyelők maguk jelentenek. Nem minden megfigyelő jelenti a vett és a sérült csomagokat is.",
     "_ai": true,
@@ -11813,6 +11893,11 @@
     "value": "A számlálókból, amelyeket {name} maga jelent, ezen: {radio}. A kikapcsolt szűrős napok nem számítanak.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "From the counters {name} reports itself, on {radio}. Hours in which the filter only counted (a dry run) are left out. Kept 90 days.": {
+    "value": "A számlálókból, amelyeket {name} maga jelent, itt: {radio}. Azok az órák, amikor a szűrő csak számolt (próbafuttatás), kimaradnak. 90 napig őrizzük.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "From the counters {name} reports itself, on {radio}. Its own packets and the ones it relays.": {
     "value": "A számlálókból, amelyeket {name} maga jelent, ezen: {radio}. A saját csomagjai és az általa továbbítottak.",
@@ -13673,6 +13758,11 @@
     "value": "Hány van az egyes szerepkörökből?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
+    "value": "Hány csomag jutott be a mesh-be elsőként ezen az átjátszón át, az időablakban. Csak azok az ugrások számítanak, amelyek pontosan egy átjátszóra illenek.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many repeaters reported each step. A repeater counts at every step it reported, so the numbers do not add up.": {
     "value": "Hány átjátszó jelentette az egyes lépéseket. Egy átjátszó minden jelentett lépésnél számít, így a számok összege nem egyezik.",
@@ -15728,6 +15818,11 @@
     "value": "Az advertek legfeljebb 8 ugrást tehetnek meg, ez a firmware alapértéke. A MeshCore France többet enged, mint a 3 ugrás, amit ez az oldal minden átjátszóhoz javasol.",
     "_ai": true,
     "_seeded": "2026-11-11"
+  },
+  "Let us read your MQTT server, and choose whether others may read along.": {
+    "value": "Hadd olvassuk az MQTT-szerveredet, és döntsd el, hogy mások is olvashatják-e.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Let your always-on board report what it hears to the MeshCore Analyzer.": {
     "value": "Hagyd, hogy a folyamatosan bekapcsolt paneled jelentse a MeshCore Analyzernek, amit hall.",
@@ -19028,6 +19123,11 @@
     "value": "{place} közelében",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nearest for": {
+    "value": "Legközelebbi ennyinek",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nearest repeater": {
     "value": "Legközelebbi átjátszó",
@@ -23589,6 +23689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "One row per reason, one cell per day, {from} to {to}.": {
+    "value": "Okonként egy sor, naponta egy cella, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "One row per region, one cell per day, {from} to {to}.": {
     "value": "Régiónként egy sor, naponta egy cella, {from} és {to} között.",
     "_ai": true,
@@ -24994,6 +25099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets filtered by reason": {
+    "value": "Kiszűrt csomagok ok szerint",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Packets heard": {
     "value": "Hallott csomagok",
     "_ai": true,
@@ -25048,6 +25158,11 @@
     "value": "Csomagok országonként",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets per preset, per hour": {
+    "value": "Csomagok előbeállításonként, óránként",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Packets per second": {
     "value": "Csomag másodpercenként",
@@ -25529,6 +25644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Path prefixes the filter blocks": {
+    "value": "Útvonal-előtagok, amelyeket a szűrő letilt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Path size": {
     "value": "Útvonalméret",
     "_ai": true,
@@ -25558,6 +25678,11 @@
     "value": "Bejárt útvonalak ({n})",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Paths that are dropped": {
+    "value": "Eldobott útvonalak",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Paths through this node": {
     "value": "Útvonalak ezen a csomóponton át",
@@ -26523,6 +26648,16 @@
     "value": "Előbeállítás az appban",
     "_ai": true,
     "_seeded": "2026-10-21"
+  },
+  "Preset {n} received": {
+    "value": "{n}. előbeállítás fogadott",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Preset {n} sent": {
+    "value": "{n}. előbeállítás küldött",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Presets": {
     "value": "Előbeállítások",
@@ -27678,6 +27813,11 @@
     "value": "Valósághű lejátszás",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reasons": {
+    "value": "Okok",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reboot Radio": {
     "value": "Rádió újraindítása",
@@ -29554,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Rules that match": {
+    "value": "Illeszkedő szabályok",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Run the KiekR app": {
     "value": "Használd a KiekR appot",
     "_ai": true,
@@ -30179,6 +30324,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Second radio": {
+    "value": "Második rádió",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Second radio settings": {
     "value": "Második rádió beállításai",
     "_ai": true,
@@ -30593,6 +30743,11 @@
     "value": "Küldő- és fogadóbájtok",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sender and text rules, by packets dropped": {
+    "value": "Feladó- és szövegszabályok az eldobott csomagok szerint",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sender area": {
     "value": "Küldő területe",
@@ -32424,6 +32579,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in to add your broker.": {
+    "value": "Jelentkezz be a brokered hozzáadásához.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign in to adopt an observer you run.": {
     "value": "Jelentkezz be, hogy örökbe fogadj egy megfigyelőt, amelyet te üzemeltetsz.",
     "_ai": true,
@@ -33059,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Source: {sources} neighbours, quorum {quorum} · synced {syncs} times, {refused} refused": {
+    "value": "Forrás: {sources} szomszéd, kvórum {quorum} · {syncs} alkalommal szinkronizálva, {refused} megtagadva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sources": {
     "value": "Források",
     "_ai": true,
@@ -33609,6 +33774,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Stops below {cut}, resumes above {resume} · stopped {n} times": {
+    "value": "Leáll {cut} alatt, folytatja {resume} felett · {n} alkalommal állt le",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Stops forwarding below": {
     "value": "Továbbítás leáll ez alatt",
     "_ai": true,
@@ -33843,6 +34013,11 @@
     "value": "Szinkronizálás erre az eszközre",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Syncs with the clock of the mesh, and refused times": {
+    "value": "Szinkronizálások a mesh órájával, és elutasított időpontok",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "System": {
     "value": "Rendszer",
@@ -34719,6 +34894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The battery guard is off: the device keeps relaying.": {
+    "value": "Az akkumulátorvédelem ki van kapcsolva: az eszköz tovább közvetít.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The battery of {name} stayed at {n} V.": {
     "value": "{name} akkumulátora {n} V-on maradt.",
     "_ai": true,
@@ -34979,6 +35159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The counters of this device, {ago}": {
+    "value": "Ennek az eszköznek a számlálói, {ago}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The coverage counts per day (UTC), so the shortest period is 24 h: today and yesterday": {
     "value": "A lefedettség naponta számol (UTC), ezért a legrövidebb időszak 24 óra: ma és tegnap",
     "_ai": true,
@@ -35143,6 +35328,21 @@
     "value": "{name} szűrője óránként {word} csomagot állított meg, mint {other} szűrője: 1 a különbség.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The filter of {name} stopped no packets in these {days} days.": {
+    "value": "{name} szűrője ebben a {days} napban egyetlen csomagot sem állított meg.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for 1 reason in these {days} days: {top}.": {
+    "value": "{name} szűrője ebben a {days} napban 1 okból állított meg csomagokat: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The filter of {name} stopped packets for {n} reasons in these {days} days, most often {top}.": {
+    "value": "{name} szűrője ebben a {days} napban {n} okból állított meg csomagokat, leggyakrabban: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The filter of {name} stopped {d} {word} packets a day than that of {other}.": {
     "value": "{name} szűrője naponta {d} csomaggal {word} állított meg, mint {other} szűrője.",
@@ -35433,6 +35633,11 @@
     "value": "A kapcsolatok nem töltődtek be. Egy perc múlva újrapróbáljuk.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The list could not load. Try again in a minute.": {
+    "value": "A listát nem sikerült betölteni. Próbáld újra egy perc múlva.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": {
     "value": "A lista csak olyan csoportokat talál, amelyek egyik végén megfigyelő van, és csak a csomópontok advertjei alapján. A megfigyelő nélküli híd nincs rajta.",
@@ -36838,6 +37043,11 @@
     "value": "A verzió, amelyet ez a kampány lecserél, és a verzió, amelyet telepít. A verziók a FUOTA firmware-csomagok kiadási megjegyzéseiből származnak.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The voltage, and when the device stops relaying": {
+    "value": "A feszültség, és mikor hagyja abba az eszköz a továbbítást",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The way the frame travelled, the observer that heard it best and its SNR at the last hop. Open the row to see every reception.": {
     "value": "A keret útja, az őt legjobban halló megfigyelő és annak SNR-értéke az utolsó ugrásnál. Nyisd meg a sort, hogy lásd az összes vételt.",
@@ -43394,6 +43604,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "allowed exception": {
+    "value": "engedélyezett kivétel",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "also an observer": {
     "value": "megfigyelő is",
     "_ai": true,
@@ -43458,6 +43673,11 @@
     "value": "bejelentés",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "another rule": {
+    "value": "másik szabály",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "anyone": {
     "value": "bárki",
@@ -44615,10 +44835,9 @@
     "_seeded": "2026-12-23"
   },
   "hash size": {
-    "value": "hash",
+    "value": "hash mérete",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d04b98f4"
+    "_seeded": "2026-12-29"
   },
   "hashes": {
     "value": "hash",
@@ -47420,6 +47639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "refused": {
+    "value": "megtagadva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "region": {
     "value": "régió",
     "_ai": true,
@@ -47444,6 +47668,11 @@
     "value": "régió a látható területen, utolsó {days} nap",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "rejected": {
+    "value": "elutasítva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "relay": {
     "value": "továbbító",
@@ -47665,6 +47894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "resumes": {
+    "value": "folytatja",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "retract": {
     "value": "visszavonás",
     "_ai": true,
@@ -47859,6 +48093,11 @@
     "value": "küldőszabály",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "sender {pattern}": {
+    "value": "feladó: {pattern}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "senders": {
     "value": "küldő",
@@ -48135,6 +48374,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "stops": {
+    "value": "leáll",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "strong": {
     "value": "erős",
     "_ai": true,
@@ -48160,6 +48404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "synced": {
+    "value": "szinkronizálva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "target {target}": {
     "value": "cél: {target}",
     "_ai": true,
@@ -48179,6 +48428,11 @@
     "value": "egy irányban tesztelve",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "text \"{pattern}\"": {
+    "value": "szöveg: „{pattern}”",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "text rule": {
     "value": "szövegszabály",
@@ -48636,10 +48890,9 @@
     "_seeded": "2026-12-23"
   },
   "too fast": {
-    "value": "ráta",
+    "value": "túl gyors",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c549779d"
+    "_seeded": "2026-12-29"
   },
   "too few adverts carry a scope": {
     "value": "túl kevés advert hordoz hatókört",
@@ -48667,15 +48920,19 @@
     "_seeded": "2026-12-23"
   },
   "too many hops": {
-    "value": "ugrás",
+    "value": "túl sok ugrás",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "98e03773"
+    "_seeded": "2026-12-29"
   },
   "too old": {
     "value": "túl régi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "too weak (SNR)": {
+    "value": "túl gyenge (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "too weak for SF7": {
     "value": "túl gyenge az SF7-hez",
@@ -49086,6 +49343,11 @@
     "value": "kinek a csomagjait adja tovább a legtöbbször",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "why the filter stops packets": {
+    "value": "miért állít meg csomagokat a szűrő",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "with a region, name unknown": {
     "value": "régióval, ismeretlen névvel",
@@ -53286,6 +53548,11 @@
     "value": "{pos}, a helyszínen megtalálva",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "{p} % of the relayed packets could not be placed on one repeater.": {
+    "value": "A továbbított csomagok {p} %-át nem lehetett egyetlen átjátszóhoz kötni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{p} of receptions": {
     "value": "a vételek {p} része",
