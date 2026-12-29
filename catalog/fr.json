@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 redémarrage",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 ligne, les colonnes affichées plus la clé complète.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "Une valeur de 1 octet correspond à plusieurs répéteurs, donc le premier répéteur peut être un autre avec la même valeur.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Un délai CAD dépassé : le canal est resté occupé plus de 4 secondes, donc la radio a quand même envoyé son paquet. Après la première fois, le signalement reste jusqu'à un redémarrage. Nous voyons donc quand cela a commencé, pas combien de fois c'est arrivé.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Un webhook Discord reçoit un message normal. Toute autre adresse, comme Home Assistant, reçoit la même alerte en JSON.",
@@ -5349,6 +5359,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Délai CAD dépassé signalé, reste jusqu'à un redémarrage",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Délais CAD dépassés",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Délais CAD dépassés par jour, du {from} au {to}. Un observateur ne le signale qu'une fois par redémarrage, quelle que soit la fréquence.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8414,6 +8439,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Jours avec un nouveau signalement",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Jours sans délai CAD dépassé",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "L'offre se termine dans {left}",
     "_ai": true,
@@ -8905,10 +8940,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Grand écran",
+    "value": "Écran",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Affichage",
@@ -15775,6 +15809,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Dernier nouveau signalement",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Dernière offre",
     "_ai": true,
@@ -19810,6 +19849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Nouveau signalement à {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Nouveau secret",
     "_ai": true,
@@ -19949,6 +19993,11 @@
     "value": "Aucune collision de préfixe sur 3 octets.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Aucun délai CAD dépassé",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Aucun paquet FUOTA entendu sur les derniers {window}",
@@ -29549,6 +29598,11 @@
     "value": "Message signalé",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Signalé un jour précédent",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Signalé ou non",
@@ -44825,6 +44879,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "et quand ils ont commencé",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "et {n} de plus",
     "_ai": true,
@@ -44939,6 +44998,11 @@
     "value": "à {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "à {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "moyenne",
@@ -48015,6 +48079,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "sur {n} jours mesurés",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "du {n} répéteur qui rapporte a confirmé",
     "_ai": true,
@@ -49124,6 +49193,11 @@
     "value": "a répondu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "redémarrage",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "reprise",
@@ -51644,6 +51718,21 @@
     "value": "{name} avait 1 voisin réciproque {word} par jour que {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name} a eu un nouveau délai CAD dépassé sur 1 jour.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name} a eu un nouveau délai CAD dépassé sur {n} jours.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name} n'a eu aucun nouveau délai CAD dépassé.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} avait {d} kB {word} de mémoire libre que {other}.",
@@ -54454,6 +54543,11 @@
     "value": "{n} requêtes prévues pour passer par lui.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} redémarrages",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} résultats",

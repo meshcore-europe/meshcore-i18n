@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 repornire",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 rând, coloanele pe care le vezi acum plus cheia completă.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "O valoare de 1 octet se potrivește cu mai multe repetoare, deci primul repetor poate fi altul cu aceeași valoare.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Un timeout CAD: canalul a fost ocupat peste 4 secunde, așa că radioul și-a trimis pachetul oricum. După prima dată raportul rămâne până la o repornire. Vedem deci când a început, nu cât de des s-a întâmplat.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Un webhook Discord primește un mesaj obișnuit. Orice altă adresă, cum ar fi Home Assistant, primește aceeași notificare ca JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Timeout CAD raportat, rămâne până la o repornire",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Timeouturi CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Timeouturi CAD pe zi, de la {from} la {to}. Un observator raportează asta o singură dată pe repornire, oricât de des se întâmplă.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Zile cu un raport nou",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Zile fără timeout CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Oferta se încheie în {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Ecran mare",
+    "value": "Ecran",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Afișare",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Ultimul raport nou",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Ultima ofertă",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Raport nou la {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Secret nou",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Nicio coliziune de prefix pe 3 octeți.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Niciun timeout CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Niciun pachet FUOTA auzit în ultimele {window}",
@@ -29494,6 +29543,11 @@
     "value": "Mesaj raportat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Raportat într-o zi anterioară",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Raportat sau nu",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "și când au început",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "și încă {n}",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "la {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "la {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "medie",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "din {n} zile măsurate",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "din {n} repetor care raportează a confirmat",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "a răspuns",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "repornire",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "reia",
@@ -51564,6 +51638,21 @@
     "value": "{name} a avut cu 1 vecin bidirecțional pe zi {word} decât {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name} a avut un nou timeout CAD în 1 zi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name} a avut un nou timeout CAD în {n} zile.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name} nu a avut niciun timeout CAD nou.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} a avut cu {d} kB memorie liberă {word} decât {other}.",
@@ -54374,6 +54463,11 @@
     "value": "{n} cereri planificate să treacă prin el.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} reporniri",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} rezultate",

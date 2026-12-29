@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 restart": {
+    "value": "1 restart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "Ringiela 1, il-kolonni li qed tara issa flimkien maċ-ċavetta sħiħa.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "Valur ta' 1 byte jaqbel ma' diversi repeaters, għalhekk l-ewwel repeater jista' jkun ieħor bl-istess valur.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Timeout tas-CAD: il-kanal baqa' okkupat għal aktar minn 4 sekondi, għalhekk ir-radju xorta bagħat il-pakkett tiegħu. Wara l-ewwel darba r-rapport jibqa' sa restart. Għalhekk naraw meta beda, mhux kemm-il darba ġara.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Webhook ta' Discord jirċievi messaġġ normali. Kull indirizz ieħor, bħal Home Assistant, jirċievi l-istess avviż bħala JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Timeout tas-CAD irrappurtat, jibqa' sa restart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Timeouts tas-CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Timeouts tas-CAD kuljum, {from} sa {to}. Observer jirrapporta dan darba biss għal kull restart, kemm-il darba jiġri.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8394,6 +8419,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Days with a new report": {
+    "value": "Ijiem b'rapport ġdid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Ijiem mingħajr timeout tas-CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "L-offerta tispiċċa fi {left}",
     "_ai": true,
@@ -8875,10 +8910,9 @@
     "_seeded": "2026-12-24"
   },
   "Display\u0004nx_home_big": {
-    "value": "Skrin kbir",
+    "value": "Skrin",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Wiri",
@@ -15730,6 +15764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last new report": {
+    "value": "L-aħħar rapport ġdid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "L-aħħar offerta",
     "_ai": true,
@@ -19755,6 +19794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New report at {time}": {
+    "value": "Rapport ġdid fi {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Sigriet ġdid",
     "_ai": true,
@@ -19894,6 +19938,11 @@
     "value": "L-ebda kolliżjoni ta' prefissi ta' 3 bytes.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No CAD timeout": {
+    "value": "L-ebda timeout tas-CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "L-ebda pakkett FUOTA ma nstema' fl-aħħar {window}",
@@ -29489,6 +29538,11 @@
     "value": "Messaġġ irrappurtat",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reported on an earlier day": {
+    "value": "Irrappurtat f'jum preċedenti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Irrappurtati jew le",
@@ -44740,6 +44794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "and when they began": {
+    "value": "u meta bdew",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "u {n} oħra",
     "_ai": true,
@@ -44854,6 +44913,11 @@
     "value": "f'{km} km",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "at {time}": {
+    "value": "fi {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "medja",
@@ -47930,6 +47994,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "minn {n} ijiem imkejla",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "minn {n} repeater li jirrapporta kkonferma",
     "_ai": true,
@@ -49039,6 +49108,11 @@
     "value": "wieġeb",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "restart": {
+    "value": "restart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "ikompli",
@@ -51559,6 +51633,21 @@
     "value": "{name} kellu ġar 1 f'żewġ direzzjonijiet {word} kuljum minn {other}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: timeout ġdid tas-CAD f'jum 1.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: timeout ġdid tas-CAD fi {n} ijiem.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: l-ebda timeout ġdid tas-CAD.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} kellu {d} kB memorja ħielsa {word} minn {other}.",
@@ -54369,6 +54458,11 @@
     "value": "{n} talbiet ippjanati li jgħaddu minnu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} restarts": {
+    "value": "{n} restarts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} riżultati",

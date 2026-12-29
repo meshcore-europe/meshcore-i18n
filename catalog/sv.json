@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 omstart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 rad, kolumnerna du ser nu plus hela nyckeln.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "Ett 1-byte-värde passar flera repeaters, så den första repeatern kan vara en annan med samma värde.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "En CAD-timeout: kanalen var upptagen i mer än 4 sekunder, så radion skickade sitt paket ändå. Efter den första står rapporten kvar till en omstart. Vi ser alltså när det började, inte hur ofta det hände.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "En webhook från Discord får ett vanligt meddelande. Alla andra adresser, till exempel Home Assistant, får samma avisering som JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "CAD-timeout rapporterad, står kvar till en omstart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "CAD-timeouter",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "CAD-timeouter per dag, {from} till {to}. En observatör rapporterar detta bara en gång per omstart, hur ofta det än händer.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Dagar med en ny rapport",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Dagar utan CAD-timeout",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Erbjudandet slutar om {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Stor skärm",
+    "value": "Skärm",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Visning",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Senaste nya rapport",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Senaste erbjudande",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Ny rapport kl. {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Ny hemlig nyckel",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Inga kollisioner för prefix på 3 byte.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Ingen CAD-timeout",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Inga FUOTA-paket hörda under senaste {window}",
@@ -29494,6 +29543,11 @@
     "value": "Rapporterat meddelande",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Rapporterad en tidigare dag",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Rapporterat eller inte",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "och när de började",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "och {n} till",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "på {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "kl. {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "medel",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "av {n} mätta dagar",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "av {n} rapporterande repeater bekräftade",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "svarade",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "omstart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "fortsätter",
@@ -51564,6 +51638,21 @@
     "value": "{name} hade 1 {word} granne åt båda hållen per dag än {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name} hade en ny CAD-timeout på 1 dag.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name} hade en ny CAD-timeout på {n} dagar.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name} hade ingen ny CAD-timeout.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} hade {d} kB {word} ledigt minne än {other}.",
@@ -54374,6 +54463,11 @@
     "value": "{n} förfrågningar var planerade att passera den.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} omstarter",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} träffar",

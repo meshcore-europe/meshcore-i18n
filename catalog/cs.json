@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 restart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 řádek, sloupce, které teď vidíš, plus celý klíč.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "1bajtová hodnota odpovídá více repeaterům, takže první repeater může být jiný se stejnou hodnotou.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Časový limit CAD: kanál byl obsazený déle než 4 sekundy, takže rádio odeslalo paket i tak. Po prvním výskytu hlášení zůstává do restartu. Proto vidíme, kdy to začalo, ne jak často se to stalo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Webhook z Discordu dostane běžnou zprávu. Jakákoli jiná adresa, třeba Home Assistant, dostane stejné oznámení jako JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Hlášen časový limit CAD, zůstává do restartu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Časové limity CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Časové limity CAD za den, {from} až {to}. Observer to hlásí jen jednou za restart, ať se to stane kolikrát chce.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Dny s novým hlášením",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Dny bez časového limitu CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Nabídka končí za {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Velká obrazovka",
+    "value": "Displej",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Zobrazení",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Poslední nové hlášení",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Poslední nabídka",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Nové hlášení v {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Nový tajný klíč",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Žádné kolize 3bajtových prefixů.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Žádný časový limit CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Za posledních {window} žádné pakety FUOTA",
@@ -29494,6 +29543,11 @@
     "value": "Nahlášená zpráva",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Hlášeno v dřívější den",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Nahlášeno nebo ne",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "a kdy začaly",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "a {n} dalších",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "na {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "v {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "průměr",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "z {n} změřených dní",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "z {n} hlásícího repeateru potvrdil",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "odpověděl",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "restart",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "pokračuje",
@@ -51564,6 +51638,21 @@
     "value": "{name} měl denně o 1 obousměrného souseda {word} než {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: nový časový limit CAD v 1 dni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: počet dní s novým časovým limitem CAD: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: žádný nový časový limit CAD.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} měl o {d} kB volné paměti {word} než {other}.",
@@ -54374,6 +54463,11 @@
     "value": "Plánované požadavky, které jím mají projít: {n}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "restarty: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "Výsledky: {n}",

@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 restart": {
+    "value": "1 atosú",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 sraith, na colúin a fheiceann tú anois agus an eochair iomlán.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "Oireann luach 1 bheart do roinnt athsheoltóirí, mar sin d'fhéadfadh an chéad athsheoltóir a bheith ina cheann eile leis an luach céanna.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Teorainn ama CAD: bhí an cainéal gnóthach ar feadh breis is 4 shoicind, mar sin sheol an raidió a phaicéad ar aon nós. Tar éis an chéad uair fanann an tuairisc go dtí atosú. Mar sin feicimid cathain a thosaigh sé, ní cé chomh minic a tharla sé.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Faigheann webhook Discord gnáth-theachtaireacht. Faigheann aon seoladh eile, amhail Home Assistant, an fógra céanna mar JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Teorainn ama CAD tuairiscithe, fanann sí go dtí atosú",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Teorainneacha ama CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Teorainneacha ama CAD in aghaidh an lae, {from} go {to}. Ní thuairiscíonn breathnóir é seo ach uair amháin in aghaidh an atosaithe, is cuma cé chomh minic a tharlaíonn sé.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8394,6 +8419,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Days with a new report": {
+    "value": "Laethanta le tuairisc nua",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Laethanta gan teorainn ama CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Críochnaíonn an tairiscint i {left}",
     "_ai": true,
@@ -8875,10 +8910,9 @@
     "_seeded": "2026-12-24"
   },
   "Display\u0004nx_home_big": {
-    "value": "Scáileán mór",
+    "value": "Scáileán",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Taispeáint",
@@ -15730,6 +15764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last new report": {
+    "value": "An tuairisc nua is déanaí",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Tairiscint dheireanach",
     "_ai": true,
@@ -19755,6 +19794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New report at {time}": {
+    "value": "Tuairisc nua ag {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Eochair rúnda nua",
     "_ai": true,
@@ -19894,6 +19938,11 @@
     "value": "Níl aon imbhuailtí réimíre 3 bheart.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No CAD timeout": {
+    "value": "Gan teorainn ama CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Níor chualathas aon phaicéad FUOTA sna {window} deireanacha",
@@ -29489,6 +29538,11 @@
     "value": "Teachtaireacht tuairiscithe",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reported on an earlier day": {
+    "value": "Tuairiscithe ar lá níos luaithe",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Tuairiscithe nó gan a bheith",
@@ -44740,6 +44794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "and when they began": {
+    "value": "agus cathain a thosaigh siad",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "agus {n} eile",
     "_ai": true,
@@ -44854,6 +44913,11 @@
     "value": "ag {km} km",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "at {time}": {
+    "value": "ag {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "meán",
@@ -47930,6 +47994,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "as {n} lá tomhaiste",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "de {n} athsheoltóir a thuairiscíonn deimhnithe",
     "_ai": true,
@@ -49039,6 +49108,11 @@
     "value": "d'fhreagair",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "restart": {
+    "value": "atosú",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "leanann",
@@ -51559,6 +51633,21 @@
     "value": "Bhí 1 chomharsa dhá bhealach {word} sa lá ag {name} ná ag {other}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: teorainn ama CAD nua ar 1 lá.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: teorainn ama CAD nua ar {n} lá.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: gan aon teorainn ama CAD nua.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "Bhí {d} kB {word} de chuimhne saor ag {name} ná ag {other}.",
@@ -54369,6 +54458,11 @@
     "value": "{n} iarratas pleanáilte le dul thairis.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} restarts": {
+    "value": "{n} atosú",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} toradh",

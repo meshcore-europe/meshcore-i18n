@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 ponovni zagon",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 vrstica, stolpci, ki jih zdaj vidiš, in celoten ključ.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "1-bajtna vrednost ustreza več repetitorjem, zato je prvi repetitor lahko drug z isto vrednostjo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Časovna omejitev CAD: kanal je bil zaseden več kot 4 sekunde, zato je radio svoj paket vseeno poslal. Po prvem primeru sporočilo ostane do ponovnega zagona. Zato vidimo, kdaj se je začelo, ne pa, kako pogosto se je zgodilo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Discordov webhook dobi navadno sporočilo. Vsak drug naslov, na primer Home Assistant, dobi isto obvestilo kot JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Sporočena časovna omejitev CAD, ostane do ponovnega zagona",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Časovne omejitve CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Časovne omejitve CAD na dan, od {from} do {to}. Opazovalec to sporoči samo enkrat na ponovni zagon, ne glede na to, kako pogosto se zgodi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Dnevi z novim sporočilom",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Dnevi brez časovne omejitve CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Ponudba poteče čez {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Velik zaslon",
+    "value": "Zaslon",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Prikaz",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Zadnje novo sporočilo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Zadnja ponudba",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Novo sporočilo ob {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Nov skrivni ključ",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Ni trkov 3-bajtnih predpon.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Brez časovne omejitve CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "V zadnjem obdobju ({window}) ni slišanih paketov FUOTA",
@@ -29494,6 +29543,11 @@
     "value": "Prijavljeno sporočilo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Sporočeno na prejšnji dan",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Sporočeno ali ne",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "in kdaj so se začele",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "in še {n}",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "na {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "ob {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "povprečje",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "od {n} izmerjenih dni",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "od {n} repetitorja, ki poroča, potrdilo",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "odgovoril",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "ponovni zagon",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "nadaljuje",
@@ -51564,6 +51638,21 @@
     "value": "{name} je imel na dan za 1 dvosmernega soseda {word} kot {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: nova časovna omejitev CAD v 1 dnevu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: število dni z novo časovno omejitvijo CAD: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: brez nove časovne omejitve CAD.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} je imel {d} kB {word} prostega pomnilnika kot {other}.",
@@ -54374,6 +54463,11 @@
     "value": "Število zahtev, ki naj bi šle skozenj: {n}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "ponovni zagoni: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "Rezultati: {n}",

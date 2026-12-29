@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 إعادة تشغيل",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "صف واحد (1)، الأعمدة التي تراها الآن مع المفتاح الكامل.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "قيمة بحجم 1 byte تناسب عدة مكرّرات، لذلك قد يكون المكرّر الأول مكرّرًا آخر بالقيمة نفسها.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "مهلة CAD: بقيت القناة مشغولة أكثر من 4 ثوانٍ، فأرسل جهاز الراديو حزمته رغم ذلك. بعد المرة الأولى يبقى البلاغ قائمًا حتى إعادة التشغيل. لذلك نرى متى بدأ، لا كم مرة حدث.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "يحصل webhook في Discord على رسالة عادية. وأي عنوان آخر، مثل Home Assistant، يحصل على التنبيه نفسه بصيغة JSON.",
@@ -5349,6 +5359,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "أُبلغ عن مهلة CAD، ويبقى البلاغ حتى إعادة التشغيل",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "مهلات CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "مهلات CAD يوميًا، من {from} إلى {to}. يُبلغ المراقِب عن ذلك مرة واحدة فقط لكل إعادة تشغيل، مهما تكرر.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8414,6 +8439,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "أيام فيها بلاغ جديد",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "أيام بلا مهلة CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "ينتهي العرض خلال {left}",
     "_ai": true,
@@ -8905,10 +8940,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "شاشة كبيرة",
+    "value": "شاشة",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "العرض",
@@ -15775,6 +15809,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "آخر بلاغ جديد",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "آخر عرض",
     "_ai": true,
@@ -19810,6 +19849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "بلاغ جديد في {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "رمز سري جديد",
     "_ai": true,
@@ -19949,6 +19993,11 @@
     "value": "لا توجد تصادمات في بادئات من 3 بايتات.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "لا مهلة CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "لم تُسمع حزم FUOTA في آخر {window}",
@@ -29549,6 +29598,11 @@
     "value": "رسالة مُبلَّغ عنها",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "أُبلغ عنها في يوم سابق",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "مُبلَّغ عنها أو لا",
@@ -44825,6 +44879,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "ومتى بدأت",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "و{n} أخرى",
     "_ai": true,
@@ -44939,6 +44998,11 @@
     "value": "على بعد {km} كم",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "في {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "المتوسط",
@@ -48015,6 +48079,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "من {n} أيام مقيسة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "من {n} مكرّر مُبلِغ أكّد",
     "_ai": true,
@@ -49124,6 +49193,11 @@
     "value": "ردّت",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "إعادة تشغيل",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "يستأنف",
@@ -51644,6 +51718,21 @@
     "value": "كان لـ {name} جار واحد (1) في الاتجاهين {word} في اليوم من {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: مهلة CAD جديدة في يوم 1.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: مهلة CAD جديدة في {n} أيام.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: لا توجد مهلة CAD جديدة.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "كان لدى {name} ذاكرة حرة {word} بـ {d} kB من {other}.",
@@ -54454,6 +54543,11 @@
     "value": "{n} طلبات خُطِّط لها أن تمرّ عبره.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} إعادات تشغيل",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} نتيجة",

@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 uudelleenkäynnistys",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 rivi: nyt näkyvät sarakkeet sekä koko avain.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "1 tavun arvo sopii useaan toistimeen, joten ensimmäinen toistin voi olla toinen samalla arvolla.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "CAD-aikakatkaisu: kanava oli varattu yli 4 sekuntia, joten radio lähetti pakettinsa silti. Ensimmäisen kerran jälkeen ilmoitus pysyy uudelleenkäynnistykseen asti. Näemme siis, milloin se alkoi, emme kuinka usein se tapahtui.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Discordin webhook saa tavallisen viestin. Mikä tahansa muu osoite, kuten Home Assistant, saa saman ilmoituksen JSON-muodossa.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "CAD-aikakatkaisu ilmoitettu, pysyy uudelleenkäynnistykseen asti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "CAD-aikakatkaisut",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "CAD-aikakatkaisut päivittäin, {from} – {to}. Tarkkailija ilmoittaa tästä vain kerran uudelleenkäynnistystä kohti, tapahtuipa se kuinka usein tahansa.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Päivät, joina uusi ilmoitus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Päivät ilman CAD-aikakatkaisua",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Tarjous päättyy {left} kuluttua",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Iso näyttö",
+    "value": "Näyttö",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Näyttö",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Viimeisin uusi ilmoitus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Viimeisin tarjous",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Uusi ilmoitus klo {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Uusi salainen avain",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Ei 3 tavun etuliitetörmäyksiä.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Ei CAD-aikakatkaisua",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "FUOTA-paketteja ei kuultu viimeisen {window} aikana",
@@ -29494,6 +29543,11 @@
     "value": "Ilmoitettu viesti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Ilmoitettu aiempana päivänä",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Ilmoitettu tai ei",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "ja milloin ne alkoivat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "ja {n} muuta",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "{km} km:n päässä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "klo {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "keskiarvo",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "{n} mitatusta päivästä",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "/{n} raportoivasta toistimesta vahvisti",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "vastasi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "uudelleenkäynnistys",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "jatkaa",
@@ -51564,6 +51638,21 @@
     "value": "Solmulla {name} oli päivässä 1 kaksisuuntainen naapuri {word} kuin solmulla {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: uusi CAD-aikakatkaisu 1 päivänä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: uusi CAD-aikakatkaisu {n} päivänä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: ei uutta CAD-aikakatkaisua.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name}: vapaata muistia oli {d} kB {word} kuin kohteella {other}.",
@@ -54374,6 +54463,11 @@
     "value": "{n} pyyntöä suunniteltiin kulkemaan sen kautta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} uudelleenkäynnistystä",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} tulosta",
