@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Vse",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Vse",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Koliko najav drugih vozlišč je vozlišče poslalo naprej v 30 dneh.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Koliko sporočil kanalov je vozlišče poslalo naprej v 30 dneh.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Koliko različnih imen je poslalo sporočilo, po dnevih, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Koliko neposrednih sporočil je vozlišče poslalo naprej v 30 dneh.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Koliko neposrednih sporočil in zahtev prek njega je dobilo odgovor.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Koliko drugih paketov je vozlišče poslalo naprej v 30 dneh, na primer sledi in poti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Koliko paketov je vozlišče poslalo naprej v 30 dneh.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Koliko paketov je v mrežo najprej vstopilo prek tega repetitorja, v izbranem obdobju. Štejejo samo skoki, ki ustrezajo natanko enemu repetitorju.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Koliko časa vidiš",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Kako pogosto so opazovalci v 30 dneh slišali najavo samega vozlišča. Več opazovalcev v bližini pomeni višjo številko.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Kako pogosto je to vozlišče na najkrajši poti med 2 drugima vozliščema. Odstotek ga primerja z vozlišči z isto letališko kodo. Najboljše vozlišče tam doseže 100 %. Prikazano le v vednost.",
@@ -14738,6 +14773,11 @@
     "value": "Nepoškodovani (7 d)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intenzivnost",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Besedilo vmesnika",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Drugo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Drugo ({n} različic)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Pregled šteje vse radijske nastavitve skupaj.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Lastne najave",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Lastni števec",
@@ -25638,6 +25688,11 @@
     "value": "Posreduj: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Vozlišče je poslalo naprej",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Posredovano po sosedu",
@@ -31163,6 +31218,11 @@
     "value": "Poslano kot sporočila v kanalu pod imenom tega vozlišča. Sporočilo v kanalu ne nosi ključa, zato ime ni preverjeno in jih je lahko poslal kdo drug.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Vozlišče je poslalo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Poslano blizu {name}",
@@ -37733,6 +37793,11 @@
     "value": "Ta skupina še nima objavljenih srečanj. Dodaj njen vir spodaj že zdaj, in tvoj koledar bo nova srečanja prikazal samodejno.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Ta toplotni zemljevid se ni naložil. Poskusi znova.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Ta ingestor se ne odziva. Preveri njegovo ime in ali deluje, nato poskusi znova.",

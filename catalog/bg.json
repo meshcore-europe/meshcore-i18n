@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Всички",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Всички",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Колко обяви на други възли е препредал всеки възел за 30 дни.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Колко съобщения в канали е препредал всеки възел за 30 дни.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Колко различни имена са изпратили съобщение, по дни, от {from} до {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Колко директни съобщения е препредал всеки възел за 30 дни.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Колко директни съобщения и заявки през него са получили отговор.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Колко други пакета е препредал всеки възел за 30 дни, например трасирания и пътища.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Колко пакета е препредал всеки възел за 30 дни.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Колко пакета са влезли в mesh мрежата първо през този ретранслатор, за периода. Броят се само hop-ове, които отговарят на точно един ретранслатор.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Колко време виждаш",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Колко пъти наблюдатели са чули обява на самия възел за 30 дни. Повече наблюдатели наблизо дават по-голямо число.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Колко често този възел лежи на най-краткия маршрут между 2 други възела. Процентът го сравнява с възлите със същия летищен код. Най-добрият възел там има 100%. Показва се само за информация.",
@@ -14738,6 +14773,11 @@
     "value": "Цели (7 д)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Интензивност",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Текст на интерфейса",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Друго",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Други ({n} версии)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Обзорът брои всички радио настройки заедно.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Собствени обяви",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Собствен брояч",
@@ -25638,6 +25688,11 @@
     "value": "Препредавай: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Препредадени от възела",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Препредадено по съсед",
@@ -31163,6 +31218,11 @@
     "value": "Изпратени като съобщения в канал под името на този възел. Съобщението в канал не носи ключ, затова името не е проверено и може да ги е изпратил някой друг.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Изпратени от възела",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Изпратено близо до {name}",
@@ -37733,6 +37793,11 @@
     "value": "Тази група още няма обявени срещи. Добави абонамента ѝ по-долу сега и календарът ти ще показва новите срещи автоматично.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Тази топлинна карта не се зареди. Опитай отново.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Този ingestor не отговаря. Провери името му и дали работи, после опитай отново.",

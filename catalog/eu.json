@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Guztiak",
     "_ai": true,
@@ -13799,10 +13804,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Beste nodoen zenbat iragarki birbidali dituen nodo batek 30 egunetan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Zenbat kanal-mezu birbidali dituen nodo batek 30 egunetan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Zenbat izen ezberdinek bidali zuten mezu bat, egun bakoitzeko, {from}–{to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Zenbat mezu zuzen birbidali dituen nodo batek 30 egunetan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Haren bidezko mezu zuzen eta eskaera zenbatek jaso zuten erantzuna.",
@@ -13829,6 +13849,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Beste zenbat pakete birbidali dituen nodo batek 30 egunetan, adibidez trazak eta bideak.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Zenbat pakete birbidali dituen nodo batek 30 egunetan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Zenbat pakete sartu ziren mesh sarera lehenik errepikagailu honen bidez, aldi horretan. Errepikagailu bakar batekin bat datozen jauziak bakarrik zenbatzen dira.",
     "_ai": true,
@@ -13853,6 +13883,11 @@
     "value": "Zenbat denbora ikusten duzun",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Zenbat aldiz entzun duten behatzaileek nodoaren beraren iragarki bat 30 egunetan. Inguruan behatzaile gehiago badaude, zenbakia handiagoa da.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Zenbat aldiz dagoen nodo hau beste 2 nodoren arteko biderik laburrenean. Ehunekoak aireportu-kode bereko nodoekin alderatzen du. Han goreneko nodoak % 100 lortzen du. Informazio gisa soilik erakusten da.",
@@ -14733,6 +14768,11 @@
     "value": "Osorik (7 e)",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Intensity": {
+    "value": "Intentsitatea",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Interfazeko testua",
@@ -24789,6 +24829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Beste bat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Besteak ({n} bertsio)",
     "_ai": true,
@@ -25003,6 +25048,11 @@
     "value": "Ikuspegi orokorrak irrati-ezarpen guztiak batera zenbatzen ditu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Own adverts": {
+    "value": "Bere iragarkiak",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Bere kontagailua",
@@ -25633,6 +25683,11 @@
     "value": "Birbidali: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Nodoak birbidalita",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Aurrera bidalia bizilagun bakoitzeko",
@@ -31158,6 +31213,11 @@
     "value": "Nodo izen honekin kanal mezu gisa bidaliak. Kanal mezu batek ez du gakorik, beraz izena ez dago egiaztatuta eta beste norbaitek bidal zitzakeen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Sent by the node": {
+    "value": "Nodoak bidalita",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "{name} inguruan bidalia",
@@ -37728,6 +37788,11 @@
     "value": "Talde honek ez du oraindik bilerarik zerrendatuta. Gehitu haren jarioa behean orain, eta zure egutegiak bilera berriak automatikoki erakutsiko ditu.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Bero-mapa hau ez da kargatu. Saiatu berriro.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Ingestor honek ez du erantzuten. Egiaztatu haren izena eta martxan dagoen, eta saiatu berriro.",

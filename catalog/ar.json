@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "All\u0004nx_heat_all": {
+    "value": "الكل",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "الكل",
     "_ai": true,
@@ -13829,10 +13834,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "عدد إشعارات العقد الأخرى التي مرّرتها كل عقدة خلال 30 يومًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "عدد رسائل القنوات التي مرّرتها كل عقدة خلال 30 يومًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "عدد الأسماء المختلفة التي أرسلت رسالة، لكل يوم، من {from} إلى {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "عدد الرسائل المباشرة التي مرّرتها كل عقدة خلال 30 يومًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "كم رسالة مباشرة وطلبًا عبرها تلقّت ردًا.",
@@ -13859,6 +13879,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "عدد الحزم الأخرى التي مرّرتها كل عقدة خلال 30 يومًا، مثل التتبّعات والمسارات.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "عدد الحزم التي مرّرتها كل عقدة خلال 30 يومًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "عدد الحزم التي دخلت الشبكة أولًا عبر هذا المكرّر خلال الفترة. لا تُحسب إلا القفزات التي تطابق مكرّرًا واحدًا فقط.",
     "_ai": true,
@@ -13883,6 +13913,11 @@
     "value": "مقدار الوقت الذي تراه",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "كم مرة سمع المراقبون إشعارًا من العقدة نفسها خلال 30 يومًا. كلما زاد المراقبون القريبون ارتفع الرقم.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "كم مرة تقع هذه العقدة على أقصر طريق بين 2 من العقد الأخرى. تقارنها النسبة المئوية بالعقد التي لها رمز المطار نفسه. تحصل العقدة الأعلى هناك على 100%. معروضة للاطلاع فقط.",
@@ -14768,6 +14803,11 @@
     "value": "سليمة (7 أيام)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "الشدة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "نصوص الواجهة",
@@ -24844,6 +24884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "أخرى",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "أخرى ({n} إصدارات)",
     "_ai": true,
@@ -25058,6 +25103,11 @@
     "value": "تحسب النظرة العامة كل إعدادات الراديو معًا.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "إشعارات العقدة نفسها",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "العدّاد الخاص",
@@ -25688,6 +25738,11 @@
     "value": "تمرير: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "مرّرتها العقدة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "ما يُمرَّر لكل جار",
@@ -31218,6 +31273,11 @@
     "value": "وصلت كرسائل قناة باسم هذه العقدة. رسالة القناة لا تحمل مفتاحًا، لذلك لا يُتحقَّق من الاسم وربما أرسلها شخص آخر.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "أرسلتها العقدة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "أُرسلت قرب {name}",
@@ -37813,6 +37873,11 @@
     "value": "لا توجد لقاءات مدرجة لهذه المجموعة بعد. أضف رابطها أدناه الآن، وسيعرض تقويمك اللقاءات الجديدة تلقائيًا.",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "لم تُحمَّل هذه الخريطة الحرارية. حاول مرة أخرى.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "لا يردّ هذا الـ ingestor. تحقّق من اسمه ومن أنه يعمل، ثم حاول مجددًا.",

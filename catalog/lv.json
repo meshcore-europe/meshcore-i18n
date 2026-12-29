@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Visas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Visi",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Cik citu mezglu paziņojumu mezgls nodeva tālāk 30 dienās.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Cik kanāla ziņu mezgls nodeva tālāk 30 dienās.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Cik dažādi vārdi sūtīja ziņu, pa dienām, {from} līdz {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Cik tiešo ziņu mezgls nodeva tālāk 30 dienās.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Cik tiešo ziņu un pieprasījumu caur to saņēma atbildi.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Cik citu pakešu mezgls nodeva tālāk 30 dienās, piemēram, trases un ceļus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Cik pakešu mezgls nodeva tālāk 30 dienās.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Cik pakešu mesh tīklā vispirms ienāca caur šo retranslatoru izvēlētajā periodā. Skaitās tikai lēcieni, kas atbilst tieši vienam retranslatoram.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Cik daudz laika tu redzi",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Cik bieži novērotāji 30 dienās dzirdēja paša mezgla paziņojumu. Vairāk novērotāju tuvumā dod lielāku skaitli.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Cik bieži šis mezgls atrodas uz īsākā maršruta starp 2 citiem mezgliem. Procents to salīdzina ar mezgliem ar to pašu lidostas kodu. Labākais mezgls tur iegūst 100%. Rādīts tikai informācijai.",
@@ -14738,6 +14773,11 @@
     "value": "Neskartas (7 d)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intensitāte",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Saskarnes teksts",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Cits",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Citas ({n} versijas)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Pārskats skaita visus radio iestatījumus kopā.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Paša paziņojumi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Paša skaitītājs",
@@ -25638,6 +25688,11 @@
     "value": "Pārsūtīt: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Mezgla nodots tālāk",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Pārsūtīts pa kaimiņiem",
@@ -31163,6 +31218,11 @@
     "value": "Sūtīti kā kanāla ziņas ar šī mezgla nosaukumu. Kanāla ziņā nav atslēgas, tāpēc nosaukums nav pārbaudīts, un tos varēja nosūtīt kāds cits.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Mezgla nosūtīts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Nosūtīts netālu no {name}",
@@ -37733,6 +37793,11 @@
     "value": "Šai grupai vēl nav norādītu tikšanos. Pievieno tās plūsmu zemāk tagad, un tavs kalendārs rādīs jaunas tikšanās automātiski.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Šī siltumkarte neielādējās. Mēģini vēlreiz.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Šis ingestor neatbild. Pārbaudi tā nosaukumu un vai tas darbojas, tad mēģini vēlreiz.",

@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-10-28"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Mind",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Összes",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Más node-ok hány advertjét adta tovább egy node 30 nap alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Hány csatornaüzenetet adott tovább egy node 30 nap alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Hány különböző név küldött üzenetet, naponta, {from} – {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Hány közvetlen üzenetet adott tovább egy node 30 nap alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Hány rajta átmenő közvetlen üzenet és kérés kapott választ.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Hány egyéb csomagot adott tovább egy node 30 nap alatt, például nyomkövetéseket és útvonalakat.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Hány csomagot adott tovább egy node 30 nap alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Hány csomag jutott be a mesh-be elsőként ezen az átjátszón át, az időablakban. Csak azok az ugrások számítanak, amelyek pontosan egy átjátszóra illenek.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Mennyi időt látsz",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Hányszor hallották a megfigyelők magának a node-nak az advertjét 30 nap alatt. Ha több megfigyelő van a közelben, a szám nagyobb.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Milyen gyakran esik ez a csomópont 2 másik csomópont közötti legrövidebb útra. A százalék az azonos reptérkódú csomópontokhoz hasonlítja. Ott a legjobb csomópont 100%. Csak tájékoztatásul jelenik meg.",
@@ -14738,6 +14773,11 @@
     "value": "Ép (7 nap)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Erősség",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Felületi szövegek",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Egyéb",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Egyéb ({n} verzió)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Az Áttekintés az összes rádióbeállítást együtt számolja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Saját advertek",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Saját számláló",
@@ -25638,6 +25688,11 @@
     "value": "Továbbadás: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "A node továbbította",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Továbbadva szomszédonként",
@@ -31163,6 +31218,11 @@
     "value": "Csatornaüzenetként küldve ezen a csomópontnéven. A csatornaüzenet nem hordoz kulcsot, ezért a név nincs ellenőrizve, és más is küldhette őket.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "A node küldte",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Elküldve {name} közelében",
@@ -37733,6 +37793,11 @@
     "value": "Ennek a csoportnak még nincs felvett találkozója. Add hozzá most az alábbi feedjét, és a naptárad automatikusan megmutatja az új találkozókat.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Ez a hőtérkép nem töltődött be. Próbáld újra.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Ez az ingestor nem válaszol. Ellenőrizd a nevét, és hogy fut-e, aztán próbáld újra.",

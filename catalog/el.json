@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-10-28"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Όλα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Όλοι",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Πόσα adverts άλλων κόμβων προώθησε ένας κόμβος σε 30 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Πόσα μηνύματα καναλιών προώθησε ένας κόμβος σε 30 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Πόσα διαφορετικά ονόματα έστειλαν μήνυμα, ανά ημέρα, {from} έως {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Πόσα άμεσα μηνύματα προώθησε ένας κόμβος σε 30 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Πόσα άμεσα μηνύματα και αιτήματα μέσω αυτού πήραν απάντηση πίσω.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Πόσα άλλα πακέτα προώθησε ένας κόμβος σε 30 ημέρες, όπως ίχνη και διαδρομές.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Πόσα πακέτα προώθησε ένας κόμβος σε 30 ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Πόσα πακέτα μπήκαν στο mesh πρώτα μέσα από αυτόν τον αναμεταδότη, στο παράθυρο. Μετρούν μόνο τα άλματα που ταιριάζουν σε ακριβώς έναν αναμεταδότη.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Πόσο χρόνο βλέπεις",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Πόσες φορές άκουσαν οι παρατηρητές ένα advert του ίδιου του κόμβου σε 30 ημέρες. Περισσότεροι παρατηρητές κοντά δίνουν μεγαλύτερο αριθμό.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Πόσο συχνά αυτός ο κόμβος βρίσκεται στη συντομότερη διαδρομή μεταξύ 2 άλλων κόμβων. Το ποσοστό τον συγκρίνει με τους κόμβους με τον ίδιο κωδικό αεροδρομίου. Ο κορυφαίος κόμβος εκεί έχει 100%. Εμφανίζεται μόνο για ενημέρωση.",
@@ -14738,6 +14773,11 @@
     "value": "Άθικτα (7 ημ.)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Ένταση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Κείμενο διεπαφής",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Άλλο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Άλλες ({n} εκδόσεις)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Η Επισκόπηση μετρά όλες τις ρυθμίσεις πομποδέκτη μαζί.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Δικά του adverts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Δικός του μετρητής",
@@ -25638,6 +25688,11 @@
     "value": "Προώθηση: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Προωθήθηκαν από τον κόμβο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Προώθηση ανά γείτονα",
@@ -31163,6 +31218,11 @@
     "value": "Στάλθηκαν ως μηνύματα καναλιού με το όνομα αυτού του κόμβου. Ένα μήνυμα καναλιού δεν φέρει κλειδί, οπότε το όνομα δεν είναι επαληθευμένο και μπορεί να τα έστειλε κάποιος άλλος.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Στάλθηκαν από τον κόμβο",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Στάλθηκε κοντά στο {name}",
@@ -37733,6 +37793,11 @@
     "value": "Αυτή η ομάδα δεν έχει ακόμη καταχωρισμένες συναντήσεις. Πρόσθεσε τώρα τη ροή της παρακάτω, και το ημερολόγιό σου δείχνει αυτόματα τις νέες συναντήσεις.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Αυτός ο θερμικός χάρτης δεν φορτώθηκε. Δοκίμασε ξανά.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Αυτός ο ingestor δεν απαντά. Έλεγξε το όνομά του και αν λειτουργεί, και δοκίμασε ξανά.",

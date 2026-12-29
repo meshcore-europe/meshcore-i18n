@@ -2809,6 +2809,11 @@
     "_ai": true,
     "_seeded": "2026-10-28"
   },
+  "All\u0004nx_heat_all": {
+    "value": "Vše",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "All\u0004nx_map_all": {
     "value": "Vše",
     "_ai": true,
@@ -13804,10 +13809,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many adverts of other nodes a node passed on in 30 days.": {
+    "value": "Kolik advertů jiných nodů node předal za 30 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many channel messages a node passed on in 30 days.": {
+    "value": "Kolik zpráv v kanálech node předal za 30 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many different names sent a message, per day, {from} to {to}.": {
     "value": "Kolik různých jmen poslalo zprávu, podle dne, {from} až {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How many direct messages a node passed on in 30 days.": {
+    "value": "Kolik přímých zpráv node předal za 30 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How many direct messages and requests through it got an answer back.": {
     "value": "Kolik přímých zpráv a požadavků přes něj dostalo zpět odpověď.",
@@ -13834,6 +13854,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "How many other packets a node passed on in 30 days, such as traces and paths.": {
+    "value": "Kolik jiných paketů node předal za 30 dní, například trasování a cesty.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How many packets a node passed on in 30 days.": {
+    "value": "Kolik paketů node předal za 30 dní.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How many packets entered the mesh through this repeater first, in the window. Only hops that fit exactly one repeater count.": {
     "value": "Kolik paketů vstoupilo do meshe nejdřív přes tento repeater, za zvolené období. Počítají se jen skoky, které odpovídají právě jednomu repeateru.",
     "_ai": true,
@@ -13858,6 +13888,11 @@
     "value": "Jak dlouhý čas vidíš",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "How often observers heard an advert of the node itself in 30 days. More observers nearby gives a higher number.": {
+    "value": "Kolikrát observery za 30 dní slyšely advert samotného nodu. Více observerů v okolí znamená vyšší číslo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How often this node lies on the shortest route between 2 other nodes. The percentage compares it with the nodes with the same airport code. The top node there scores 100%. Shown for information only.": {
     "value": "Jak často tento uzel leží na nejkratší trase mezi 2 jinými uzly. Procento ho srovnává s uzly se stejným letištním kódem. Nejlepší uzel tam má 100 %. Zobrazeno jen pro informaci.",
@@ -14738,6 +14773,11 @@
     "value": "Neporušené (7 d)",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Intensity": {
+    "value": "Intenzita",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Interface text": {
     "value": "Texty rozhraní",
@@ -24794,6 +24834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other\u0004nx_heat_other": {
+    "value": "Jiné",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Other ({n} versions)": {
     "value": "Ostatní ({n} verzí)",
     "_ai": true,
@@ -25008,6 +25053,11 @@
     "value": "Přehled počítá všechna nastavení rádia dohromady.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Own adverts": {
+    "value": "Vlastní adverty",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Own counter": {
     "value": "Vlastní počítadlo",
@@ -25638,6 +25688,11 @@
     "value": "Přeposílat: {region}",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Passed on by the node": {
+    "value": "Předáno nodem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Passed on per neighbour": {
     "value": "Předáno podle souseda",
@@ -31163,6 +31218,11 @@
     "value": "Posláno jako zprávy v kanálu pod jménem tohoto uzlu. Zpráva v kanálu nenese klíč, takže jméno není ověřené a mohl je poslat někdo jiný.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Sent by the node": {
+    "value": "Odesláno nodem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sent near {name}": {
     "value": "Odesláno poblíž {name}",
@@ -37733,6 +37793,11 @@
     "value": "Tato skupina zatím nemá žádná setkání. Přidej si už teď její kanál níže a tvůj kalendář bude nová setkání ukazovat automaticky.",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "This heatmap did not load. Try again.": {
+    "value": "Tato heatmapa se nenačetla. Zkus to znovu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This ingestor does not answer. Check its name and whether it runs, then try again.": {
     "value": "Tento ingestor neodpovídá. Zkontroluj jeho název a jestli běží, pak to zkus znovu.",
