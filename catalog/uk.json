@@ -11914,6 +11914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Від 10 комірок ти бачиш, за скільки км було чути ретранслятор. Комірка має близько 0,7 км². Ми рахуємо останні 30 днів і кожну комірку один раз, навіть якщо ти проходиш її частіше.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "З NOAA OVATION",
     "_ai": true,
@@ -22774,6 +22779,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Уже {n} хв нічого не чути.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "За цей період нічого не почули.",
     "_ai": true,
@@ -25374,6 +25384,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Власника підтверджено",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Власник →",
     "_ai": true,
@@ -26958,6 +26973,11 @@
     "value": "Маяки позиції показують щонайбільше останні 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Розташування перевірено на місці",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Позиція в анонсах",
@@ -30843,6 +30863,11 @@
     "value": "Шукай вузли, спостерігачів, канали, пакети й сторінки",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Шукати зараз",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Пошук спостерігачів",
@@ -35324,6 +35349,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Mapper сам почне пошук через {n} хв.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "MeshCore Analyzer у кольорах Cornmeister.nl, відкривається на Нідерландах.",
     "_ai": true,
@@ -37503,6 +37533,11 @@
     "value": "Налаштування спостерігачів, які чули його напряму.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Налаштування не завантажилися. Перевір з'єднання з інтернетом і спробуй ще раз.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Частка: двобічні сусіди з усіх сусідів, округлено до цілого відсотка. Щоб бути на цій дошці, ретранслятору треба 10 або більше сусідів, бо менше дає 2 з 2 як 100 %. Коли сусідів мало, 1 зв'язок більше чи менше сильно змінює частку. Тож дошка ставить таку частку нижче: 19 з 20 (95 %) стоїть вище за 11 з 11 (100 %). Ретранслятори з однаковими числами ділять місце. Кожен зв'язок ми знаходимо у шляху пакета, який почув спостерігач (вузол, що пересилає почуте через MQTT). Якщо hop підходить до більш ніж 1 вузла, зв'язок може потрапити не на той.",
@@ -41990,10 +42025,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Коли ти нічого не чуєш 2 хвилини, Mapper пробує налаштування, які там використовують. Після зупинки радіо отримує назад власні налаштування.",
+    "value": "Коли ти нічого не чуєш 4 хвилини, Mapper пробує налаштування, які там використовують. Досі нічого? Тоді він пробує знову ще після 4 хвилин тиші. Після зупинки радіо отримує назад власні налаштування.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Де чути ретранслятор, у кольорі його радіоналаштувань",
@@ -46155,10 +46189,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "чути в 1 комірці",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "почуто за останні {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "комірок, де його чути: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "почуто в {place}",

@@ -11914,6 +11914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Alates 10 lahtrist näed, kui mitme km kaugusel repiiterit kuuldi. Üks lahter on umbes 0,7 km². Arvestame viimast 30 päeva ja iga lahtrit üks kord, ka siis, kui sealt sagedamini läbi lähed.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Allikas: NOAA OVATION",
     "_ai": true,
@@ -22774,6 +22779,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "{n} min pole midagi kuulda olnud.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Selle perioodi jooksul ei kuuldud midagi.",
     "_ai": true,
@@ -25374,6 +25384,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Omanik kinnitatud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Omanik →",
     "_ai": true,
@@ -26958,6 +26973,11 @@
     "value": "Asukohamajakad näitavad kõige rohkem viimast 30 päeva.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Asukoht kohapeal kontrollitud",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Asukoht kuulutustes",
@@ -30843,6 +30863,11 @@
     "value": "Otsi sõlmi, vaatlejaid, kanaleid, pakette ja lehti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Otsi kohe",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Otsi vaatlejaid",
@@ -35324,6 +35349,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Mapper otsib ise {n} min pärast.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "MeshCore Analyzer Cornmeister.nl värvides, avaneb Hollandi vaatega.",
     "_ai": true,
@@ -37503,6 +37533,11 @@
     "value": "Vaatlejate seade, kes kuulsid seda otse.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Seadeid ei õnnestunud laadida. Kontrolli internetiühendust ja proovi uuesti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Osakaal on kahesuunalised naabrid kõigist naabritest, ümardatud täisprotsendini. Repiiter vajab sellele tabelile pääsemiseks 10 või rohkem naabrit, sest vähemaga näitab 2 2-st 100 %. Vähese naabriga muudab 1 ühendus rohkem või vähem osakaalu palju. Seepärast paigutab tabel sellise osakaalu madalamale: 19 20-st (95 %) läheb ette 11 11-st (100 %). Samade loendustega repiiterid jagavad kohta. Leiame iga ühenduse paketi teekonnast, mida kuulis vaatleja (sõlm, mis saadab kuuldu MQTT kaudu edasi). Kui hüpe sobib rohkem kui 1 sõlmele, võib ühendus sattuda valele sõlmele.",
@@ -41990,10 +42025,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Kui sa 2 minutit midagi ei kuule, proovib Mapper seal kasutatavaid seadeid. Pärast peatamist saab raadio oma seaded tagasi.",
+    "value": "Kui sa 4 minutit midagi ei kuule, proovib Mapper seal kasutatavaid seadeid. Ikka mitte midagi? Siis proovib ta uuesti pärast järgmist 4 minutit vaikust. Pärast peatamist saab raadio oma seaded tagasi.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Kus repiiterit kuuldakse, selle raadioseadete värvis",
@@ -46155,10 +46189,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "kuuldud 1 lahtris",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "kuuldud viimase {window} jooksul",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "kuuldud {n} lahtris",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "kuuldud: {place}",

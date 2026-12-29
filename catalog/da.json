@@ -11914,6 +11914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Fra 10 celler ser du, hvor mange km væk en repeater blev hørt. En celle er cirka 0,7 km². Vi tæller de seneste 30 dage, og hver celle én gang, også når du kommer forbi den flere gange.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Fra NOAA OVATION",
     "_ai": true,
@@ -22774,6 +22779,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Intet hørt i {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Intet hørt i denne periode.",
     "_ai": true,
@@ -25374,6 +25384,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Ejer bekræftet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Ejer →",
     "_ai": true,
@@ -26958,6 +26973,11 @@
     "value": "Positionsbeacons viser højst de seneste 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Position tjekket på stedet",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Position i adverts",
@@ -30843,6 +30863,11 @@
     "value": "Søg i noder, observers, kanaler, pakker og sider",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Søg nu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Søg i observers",
@@ -35324,6 +35349,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Mapper søger selv om {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "MeshCore Analyzer i Cornmeister.nl's farver, der åbner på Nederlandene.",
     "_ai": true,
@@ -37503,6 +37533,11 @@
     "value": "Indstillingen hos de observere, der hørte den direkte.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Indstillingerne blev ikke indlæst. Tjek din internetforbindelse, og prøv igen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Andelen er tovejsnaboerne ud af alle naboer, afrundet til en hel procent. En repeater skal have 10 eller flere naboer for at være på denne liste, for under det giver 2 af 2 hele 100 %. Med få naboer flytter 1 forbindelse mere eller mindre andelen meget. Derfor rangerer listen sådan en andel lavere: 19 af 20 (95 %) kommer over 11 af 11 (100 %). Repeatere med samme tal deler plads. Vi finder hver forbindelse i stien for en pakke, som en observer (en node, der videresender det, den hører, over MQTT) hørte. Hvor et hop passer på mere end 1 node, kan en forbindelse havne på den forkerte.",
@@ -41990,10 +42025,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Når du ikke hører noget i 2 minutter, prøver Mapper de indstillinger, der bruges der. Efter Stop får din radio sine egne indstillinger tilbage.",
+    "value": "Når du ikke hører noget i 4 minutter, prøver Mapper de indstillinger, der bruges der. Stadig ingenting? Så prøver den igen efter 4 minutters stilhed mere. Efter Stop får din radio sine egne indstillinger tilbage.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Hvor en repeater høres, i farven for dens radioindstillinger",
@@ -46155,10 +46189,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "hørt i 1 celle",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "hørt de seneste {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "hørt i {n} celler",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "hørt i {place}",

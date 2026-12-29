@@ -11939,6 +11939,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "À partir de 10 cellules, tu vois à combien de km un répéteur a été entendu. Une cellule fait environ 0,7 km². Nous comptons les 30 derniers jours, et chaque cellule une seule fois, même si tu y passes plus souvent.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Depuis NOAA OVATION",
     "_ai": true,
@@ -22824,6 +22829,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Rien entendu depuis {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Rien entendu sur cette période.",
     "_ai": true,
@@ -25424,6 +25434,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Propriétaire vérifié",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Propriétaire →",
     "_ai": true,
@@ -27013,6 +27028,11 @@
     "value": "Les balises de position couvrent au plus les 30 derniers jours.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Position vérifiée sur place",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Position dans les annonces",
@@ -30898,6 +30918,11 @@
     "value": "Chercher des nœuds, observateurs, canaux, paquets et pages",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Chercher maintenant",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Rechercher des observateurs",
@@ -35404,6 +35429,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Le Mapper cherchera de lui-même dans {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "Le MeshCore Analyzer aux couleurs de Cornmeister.nl, ouvrant sur les Pays-Bas.",
     "_ai": true,
@@ -37583,6 +37613,11 @@
     "value": "Le réglage des observateurs qui l'ont entendu directement.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Les réglages n'ont pas pu être chargés. Vérifie ta connexion internet et réessaie.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "La part est le nombre de voisins dans les deux sens sur l'ensemble des voisins, arrondie à un pourcentage entier. Un répéteur doit avoir 10 voisins ou plus pour être dans ce classement, car en dessous, 2 sur 2 donne 100 %. Avec peu de voisins, 1 lien de plus ou de moins change beaucoup la part. Le classement place donc une telle part plus bas : 19 sur 20 (95 %) passe devant 11 sur 11 (100 %). Les répéteurs aux mêmes nombres partagent une place. Nous trouvons chaque lien dans le chemin d'un paquet qu'un observateur (un nœud qui transmet ce qu'il entend via MQTT) a entendu. Quand un saut correspond à plus de 1 nœud, un lien peut tomber sur le mauvais.",
@@ -42070,10 +42105,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Si tu n'entends rien pendant 2 minutes, le Mapper essaie les réglages utilisés sur place. Après l'arrêt, ta radio retrouve ses réglages d'origine.",
+    "value": "Si tu n'entends rien pendant 4 minutes, le Mapper essaie les réglages utilisés sur place. Toujours rien ? Il réessaie après 4 autres minutes de silence. Après l'arrêt, ta radio retrouve ses réglages d'origine.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Où un répéteur est capté, dans la couleur de ses réglages radio",
@@ -46235,10 +46269,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "entendu dans 1 cellule",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "entendus dans les dernières {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "entendu dans {n} cellules",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "capté à {place}",

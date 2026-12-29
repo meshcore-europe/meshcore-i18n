@@ -11914,6 +11914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "От 10 клетки нататък виждаш на колко km е чут даден ретранслатор. Една клетка е около 0,7 km². Броим последните 30 дни и всяка клетка веднъж, дори да минаваш през нея по-често.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "От NOAA OVATION",
     "_ai": true,
@@ -22774,6 +22779,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Нищо не е чуто от {n} мин.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "Нищо не е чуто в този период.",
     "_ai": true,
@@ -25374,6 +25384,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Потвърден собственик",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Собственик →",
     "_ai": true,
@@ -26958,6 +26973,11 @@
     "value": "Позиционните сигнали показват най-много последните 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Местоположение, проверено на място",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Позиция в обявленията",
@@ -30843,6 +30863,11 @@
     "value": "Търси възли, наблюдатели, канали, пакети и страници",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Търси сега",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Търси наблюдатели",
@@ -35324,6 +35349,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Mapper ще потърси сам след {n} мин.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "MeshCore Analyzer в цветовете на Cornmeister.nl, който се отваря на Нидерландия.",
     "_ai": true,
@@ -37503,6 +37533,11 @@
     "value": "Настройката на наблюдателите, които са го чули директно.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Настройките не се заредиха. Провери интернет връзката си и опитай пак.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Делът е двупосочните съседи от всички съседи, закръглен до цял процент. Ретранслаторът трябва да има 10 или повече съседи, за да е в класацията. Под този праг 2 от 2 се чете като 100 %. При малко съседи 1 връзка повече или по-малко мести дела много. Затова класацията поставя такъв дял по-ниско: 19 от 20 (95 %) е над 11 от 11 (100 %). Ретранслатори с еднакви бройки делят място. Намираме всяка връзка в пътя на пакет, който е чул наблюдател (възел, който препраща чутото през MQTT). Когато hop пасва на повече от 1 възел, връзката може да попадне на грешния.",
@@ -41990,10 +42025,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Ако 2 минути не чуваш нищо, Mapper пробва настройките, които се използват там. След спиране радиото ти си връща собствените настройки.",
+    "value": "Ако 4 минути не чуваш нищо, Mapper пробва настройките, които се използват там. Все още нищо? Тогава опитва отново след още 4 минути тишина. След спиране радиото ти си връща собствените настройки.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Къде се чува ретранслатор, в цвета на радионастройките му",
@@ -46155,10 +46189,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "чут в 1 клетка",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "чути през последните {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "чут в {n} клетки",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "чуто в {place}",

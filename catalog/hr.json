@@ -11914,6 +11914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From 10 cells on, you see how many km away a repeater was heard. A cell is about 0.7 km². We count the last 30 days, and each cell once, also when you pass it more often.": {
+    "value": "Od 10 ćelija nadalje vidiš na koliko se km repetitor čuo. Ćelija ima oko 0,7 km². Brojimo zadnjih 30 dana, i svaku ćeliju jednom, i kad kroz nju prođeš češće.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "From NOAA OVATION": {
     "value": "Iz NOAA OVATION",
     "_ai": true,
@@ -22774,6 +22779,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Nothing heard for {n} min.": {
+    "value": "Već {n} min ništa se ne čuje.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Nothing heard in this period.": {
     "value": "U ovom razdoblju ništa nije čuto.",
     "_ai": true,
@@ -25374,6 +25384,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Owner verified": {
+    "value": "Vlasnik potvrđen",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Owner →": {
     "value": "Vlasnik →",
     "_ai": true,
@@ -26958,6 +26973,11 @@
     "value": "Beaconi položaja prikazuju najviše zadnjih 30 d.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Position checked on site": {
+    "value": "Položaj provjeren na licu mjesta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Position in adverts": {
     "value": "Položaj u advertima",
@@ -30843,6 +30863,11 @@
     "value": "Pretraži čvorove, observere, kanale, pakete i stranice",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Search now": {
+    "value": "Traži sada",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Search observers": {
     "value": "Pretraži observere",
@@ -35324,6 +35349,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The Mapper searches by itself in {n} min.": {
+    "value": "Mapper će sam tražiti za {n} min.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The MeshCore Analyzer in the colours of Cornmeister.nl, opening on the Netherlands.": {
     "value": "MeshCore Analyzer u bojama Cornmeister.nl, otvara se na Nizozemskoj.",
     "_ai": true,
@@ -37503,6 +37533,11 @@
     "value": "Postavka observera koji su ga čuli izravno.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The settings did not load. Check your internet connection and try again.": {
+    "value": "Postavke se nisu učitale. Provjeri internetsku vezu i pokušaj ponovno.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The share is the two-way neighbours out of all neighbours, rounded to a whole percentage. A repeater needs 10 or more neighbours to be on this board, because below that 2 of 2 reads as 100 %. With few neighbours, 1 link more or less moves the share a lot. So the board ranks such a share lower: 19 of 20 (95 %) goes above 11 of 11 (100 %). Repeaters with the same counts share a place. We find each link in the path of a packet that an observer (a node that forwards what it hears over MQTT) heard. Where a hop fits more than 1 node, a link can land on the wrong one.": {
     "value": "Udio je broj dvosmjernih susjeda od svih susjeda, zaokružen na cijeli postotak. Repetitor treba 10 ili više susjeda za ovu ploču, jer bi ispod toga 2 od 2 značilo 100 %. S malo susjeda 1 veza više ili manje jako pomiče udio. Zato ploča takav udio rangira niže: 19 od 20 (95 %) ide iznad 11 od 11 (100 %). Repetitori s istim brojevima dijele mjesto. Svaku vezu nalazimo u putu paketa koji je čuo observer (čvor koji ono što čuje prosljeđuje preko MQTT-a). Gdje skok odgovara više od 1 čvoru, veza može pasti na pogrešan čvor.",
@@ -41990,10 +42025,9 @@
     "_seeded": "2026-12-29"
   },
   "When you hear nothing for 4 minutes, the Mapper tries the settings in use there. Still nothing? Then it tries again after another 4 minutes of silence. After Stop your radio gets its own settings back.": {
-    "value": "Kad 2 minute ništa ne čuješ, Mapper isprobava postavke koje se ondje koriste. Nakon zaustavljanja radio dobiva natrag svoje postavke.",
+    "value": "Kad 4 minute ništa ne čuješ, Mapper isprobava postavke koje se ondje koriste. I dalje ništa? Onda pokušava ponovno nakon još 4 minute tišine. Nakon zaustavljanja radio dobiva natrag svoje postavke.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d0ba74a2"
+    "_seeded": "2026-12-29"
   },
   "Where a repeater is heard, in the colour of its radio settings": {
     "value": "Gdje se repetitor čuje, u boji njegovih postavki radija",
@@ -46155,10 +46189,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "heard in 1 cell": {
+    "value": "čuje se u 1 ćeliji",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "heard in the last {window}": {
     "value": "čuto u zadnjih {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard in {n} cells": {
+    "value": "broj ćelija u kojima se čuje: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "heard in {place}": {
     "value": "čuto u {place}",
