@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 restart": {
+    "value": "berrabiarazte 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "Errenkada 1, orain ikusten dituzun zutabeak gehi gako osoa.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "1 byteko balio bat hainbat errepikagailuri dagokie, beraz lehen errepikagailua balio bera duen beste bat izan daiteke.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "CAD denbora-muga: kanala 4 segundo baino gehiagoz egon zen lanpetuta, eta irratiak paketea bidali zuen hala ere. Lehenengo aldiaren ondoren, jakinarazpenak berrabiarazi arte irauten du. Beraz, noiz hasi zen ikusten dugu, ez zenbat aldiz gertatu zen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Discord-eko webhook batek mezu arrunta jasotzen du. Beste edozein helbidek, Home Assistant-ek adibidez, jakinarazpen bera jasotzen du JSON gisa.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "CAD denbora-muga jakinarazita, berrabiarazi arte irauten du",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "CAD denbora-mugak",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "CAD denbora-mugak eguneko, {from} eta {to} artean. Behatzaile batek behin bakarrik jakinarazten du berrabiarazte bakoitzeko, edozein maiztasunekin gertatuta ere.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8394,6 +8419,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Days with a new report": {
+    "value": "Jakinarazpen berria izan duten egunak",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "CAD denbora-mugarik gabeko egunak",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Eskaintza {left} barru amaitzen da",
     "_ai": true,
@@ -8875,10 +8910,9 @@
     "_seeded": "2026-12-24"
   },
   "Display\u0004nx_home_big": {
-    "value": "Pantaila handia",
+    "value": "Pantaila",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Bistaratzea",
@@ -15730,6 +15764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last new report": {
+    "value": "Azken jakinarazpen berria",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Azken eskaintza",
     "_ai": true,
@@ -19755,6 +19794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New report at {time}": {
+    "value": "Jakinarazpen berria, {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Gako berria",
     "_ai": true,
@@ -19894,6 +19938,11 @@
     "value": "Ez dago 3 byteko aurrizki-talkarik.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No CAD timeout": {
+    "value": "CAD denbora-mugarik ez",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Ez da FUOTA paketerik entzun azken {window} tartean",
@@ -29489,6 +29538,11 @@
     "value": "Salatutako mezua",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reported on an earlier day": {
+    "value": "Lehenagoko egun batean jakinarazia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Jakinarazita edo ez",
@@ -44740,6 +44794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "and when they began": {
+    "value": "eta noiz hasi ziren",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "eta beste {n}",
     "_ai": true,
@@ -44854,6 +44913,11 @@
     "value": "{km} km-ra",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "at {time}": {
+    "value": "ordua: {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "batez bestekoa",
@@ -47930,6 +47994,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "neurtutako {n} egunetatik",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "berri ematen duen {n} errepikagailutik berretsita",
     "_ai": true,
@@ -49039,6 +49108,11 @@
     "value": "erantzun du",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "restart": {
+    "value": "berrabiaraztea",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "jarraitzen du",
@@ -51559,6 +51633,21 @@
     "value": "{name}(e)k egunean bi norabideko auzokide 1 {word} izan zuen {other}(e)k baino.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: CAD denbora-muga berri bat egun 1ean.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: CAD denbora-muga berri bat {n} egunetan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: CAD denbora-muga berririk ez.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name}(e)k {d} kB memoria libre {word} zuen {other}(e)k baino.",
@@ -54369,6 +54458,11 @@
     "value": "{n} eskaerak hortik pasatzea aurreikusi dute.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} restarts": {
+    "value": "{n} berrabiarazte",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} emaitza",

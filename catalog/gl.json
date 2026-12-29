@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 restart": {
+    "value": "1 reinicio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 fila, as columnas que ves agora máis a chave completa.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "Un valor de 1 byte encaixa con varios repetidores, así que o primeiro repetidor pode ser outro co mesmo valor.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Un tempo esgotado de CAD: a canle estivo ocupada máis de 4 segundos, así que a radio enviou o seu paquete igualmente. Despois da primeira vez o aviso segue ata un reinicio. Por iso vemos cando comezou, non cantas veces ocorreu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Un webhook de Discord recibe unha mensaxe normal. Calquera outro enderezo, como Home Assistant, recibe o mesmo aviso en JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Tempo esgotado de CAD comunicado, segue ata un reinicio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Tempos esgotados de CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Tempos esgotados de CAD por día, do {from} ao {to}. Un observador só o comunica unha vez por reinicio, por moito que ocorra.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8394,6 +8419,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Days with a new report": {
+    "value": "Días cun aviso novo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Días sen tempo esgotado de CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "A oferta remata en {left}",
     "_ai": true,
@@ -8875,10 +8910,9 @@
     "_seeded": "2026-12-24"
   },
   "Display\u0004nx_home_big": {
-    "value": "Pantalla grande",
+    "value": "Pantalla",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Visualización",
@@ -15730,6 +15764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Last new report": {
+    "value": "Último aviso novo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Última oferta",
     "_ai": true,
@@ -19755,6 +19794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New report at {time}": {
+    "value": "Aviso novo ás {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Segredo novo",
     "_ai": true,
@@ -19894,6 +19938,11 @@
     "value": "Sen colisións de prefixos de 3 bytes.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No CAD timeout": {
+    "value": "Sen tempo esgotado de CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Non se oíron paquetes FUOTA no último período de {window}",
@@ -29489,6 +29538,11 @@
     "value": "Mensaxe denunciada",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reported on an earlier day": {
+    "value": "Comunicado un día anterior",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Comunicado ou non",
@@ -44740,6 +44794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "and when they began": {
+    "value": "e cando comezaron",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "e {n} máis",
     "_ai": true,
@@ -44854,6 +44913,11 @@
     "value": "a {km} km",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "at {time}": {
+    "value": "ás {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "media",
@@ -47930,6 +47994,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "de {n} días medidos",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "de {n} repetidor que informa confirmou",
     "_ai": true,
@@ -49039,6 +49108,11 @@
     "value": "respondeu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "restart": {
+    "value": "reinicio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "segue",
@@ -51559,6 +51633,21 @@
     "value": "{name} tivo 1 veciño bidireccional {word} ao día ca {other}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: un novo tempo esgotado de CAD en 1 día.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: un novo tempo esgotado de CAD en {n} días.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: ningún novo tempo esgotado de CAD.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} tivo {d} kB {word} de memoria libre ca {other}.",
@@ -54369,6 +54458,11 @@
     "value": "{n} solicitudes previstas para pasar por el.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} restarts": {
+    "value": "{n} reinicios",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} resultados",

@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 ponovno pokretanje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 redak, stupci koje sada vidiš plus puni ključ.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "1-bajtna vrijednost odgovara nekoliko repetitora, pa prvi repetitor može biti neki drugi s istom vrijednošću.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "CAD timeout: kanal je bio zauzet dulje od 4 sekunde, pa je radio svejedno poslao paket. Nakon prvog puta dojava ostaje do ponovnog pokretanja. Zato vidimo kad je počelo, a ne koliko se često događalo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Discordov webhook dobiva običnu poruku. Svaka druga adresa, poput Home Assistanta, dobiva istu obavijest kao JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Dojavljen CAD timeout, ostaje do ponovnog pokretanja",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "CAD timeouti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "CAD timeouti po danu, {from} do {to}. Observer to javlja samo jednom po ponovnom pokretanju, koliko god se često događalo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Dani s novom dojavom",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Dani bez CAD timeouta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Ponuda istječe za {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Veliki zaslon",
+    "value": "Zaslon",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Prikaz",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Zadnja nova dojava",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Zadnja ponuda",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Nova dojava u {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Novi tajni ključ",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Nema kolizija 3-bajtnih prefiksa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Nema CAD timeouta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "U zadnjih {window} nije se čuo nijedan FUOTA paket",
@@ -29494,6 +29543,11 @@
     "value": "Prijavljena poruka",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Dojavljeno ranijeg dana",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Prijavljeno ili ne",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "i kad su počeli",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "i još {n}",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "na {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "u {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "prosjek",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "od {n} izmjerenih dana",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "od {n} repetitora koji javlja potvrdilo",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "odgovorio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "ponovno pokretanje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "nastavlja",
@@ -51564,6 +51638,21 @@
     "value": "{name} je dnevno imao 1 dvosmjernog susjeda {word} nego {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: novi CAD timeout u 1 danu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: broj dana s novim CAD timeoutom: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: nema novog CAD timeouta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} je imao {d} kB slobodne memorije {word} od {other}.",
@@ -54374,6 +54463,11 @@
     "value": "Zahtjeva planiranih da prođu kroz njega: {n}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "ponovna pokretanja: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "Rezultata: {n}",

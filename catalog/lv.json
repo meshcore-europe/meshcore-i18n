@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 restarts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 rinda, pašlaik redzamās kolonnas un pilnā atslēga.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "1 baita vērtība atbilst vairākiem retranslatoriem, tāpēc pirmais retranslators var būt cits ar to pašu vērtību.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "CAD noildze: kanāls bija aizņemts ilgāk par 4 sekundēm, tāpēc radio tomēr nosūtīja savu paketi. Pēc pirmās reizes ziņojums paliek līdz restartam. Tāpēc redzam, kad tas sākās, nevis cik bieži tas notika.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Discord webhook saņem parastu ziņu. Jebkura cita adrese, piemēram, Home Assistant, saņem to pašu paziņojumu kā JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Ziņots par CAD noildzi, paliek līdz restartam",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "CAD noildzes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "CAD noildzes dienā, no {from} līdz {to}. Novērotājs par to ziņo tikai vienreiz katrā restartā, lai cik bieži tas notiktu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Dienas ar jaunu ziņojumu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Dienas bez CAD noildzes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Piedāvājums beidzas pēc {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Lielais ekrāns",
+    "value": "Ekrāns",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Attēlojums",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Pēdējais jaunais ziņojums",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Pēdējais piedāvājums",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Jauns ziņojums plkst. {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Jauna slepenā atslēga",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Nav 3 baitu prefiksu sadursmju.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "CAD noildzes nebija",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Pēdējās {window} nav dzirdēta neviena FUOTA pakete",
@@ -29494,6 +29543,11 @@
     "value": "Ziņotā ziņa",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Ziņots kādā iepriekšējā dienā",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Ziņots vai ne",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "un kad tās sākās",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "un vēl {n}",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "{km} km attālumā",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "plkst. {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "vidējais",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "no {n} izmērītām dienām",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "no {n} ziņojošā retranslatora apstiprināja",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "atbildēja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "restarts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "turpina",
@@ -51564,6 +51638,21 @@
     "value": "{name} dienā bija par 1 divvirzienu kaimiņu {word} nekā {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: jauna CAD noildze 1 dienā.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: jauna CAD noildze {n} dienās.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: jaunas CAD noildzes nebija.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "{name} bija par {d} kB {word} brīvas atmiņas nekā {other}.",
@@ -54374,6 +54463,11 @@
     "value": "Caur to plānoti {n} pieprasījumi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} restarti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} rezultāti",

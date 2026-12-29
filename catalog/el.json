@@ -664,6 +664,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 restart": {
+    "value": "1 επανεκκίνηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 row, the columns you see now plus the full key.": {
     "value": "1 γραμμή, οι στήλες που βλέπεις τώρα και το πλήρες κλειδί.",
     "_ai": true,
@@ -958,6 +963,11 @@
     "value": "Μια τιμή 1 byte ταιριάζει σε πολλούς αναμεταδότες, άρα ο πρώτος αναμεταδότης μπορεί να είναι άλλος με την ίδια τιμή.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A CAD timeout: the channel stayed busy for over 4 seconds, so the radio sent its packet anyway. After the first one the report stays on until a restart. So we see when it began, not how often it happened.": {
+    "value": "Λήξη χρόνου CAD: το κανάλι έμεινε απασχολημένο πάνω από 4 δευτερόλεπτα, οπότε ο ασύρματος έστειλε το πακέτο του έτσι κι αλλιώς. Μετά την πρώτη φορά η αναφορά μένει ως την επανεκκίνηση. Έτσι βλέπουμε πότε άρχισε, όχι πόσο συχνά συνέβη.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A Discord webhook gets a normal message. Any other address, such as Home Assistant, gets the same notice as JSON.": {
     "value": "Ένα webhook του Discord παίρνει κανονικό μήνυμα. Κάθε άλλη διεύθυνση, όπως το Home Assistant, παίρνει την ίδια ειδοποίηση ως JSON.",
@@ -5344,6 +5354,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "CAD timeout reported, stays until a restart": {
+    "value": "Αναφέρθηκε λήξη χρόνου CAD, μένει ως την επανεκκίνηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts": {
+    "value": "Λήξεις χρόνου CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "CAD timeouts per day, {from} to {to}. An observer reports this only once per restart, however often it happens.": {
+    "value": "Λήξεις χρόνου CAD ανά ημέρα, {from} έως {to}. Ένας παρατηρητής το αναφέρει μόνο μία φορά ανά επανεκκίνηση, όσο συχνά κι αν συμβαίνει.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "CLI": {
     "value": "CLI",
     "_ai": true,
@@ -8399,6 +8424,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Days with a new report": {
+    "value": "Ημέρες με νέα αναφορά",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Days without a CAD timeout": {
+    "value": "Ημέρες χωρίς λήξη χρόνου CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Deal ends in {left}": {
     "value": "Η προσφορά λήγει σε {left}",
     "_ai": true,
@@ -8880,10 +8915,9 @@
     "_seeded": "2026-12-23"
   },
   "Display\u0004nx_home_big": {
-    "value": "Μεγάλη οθόνη",
+    "value": "Οθόνη",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "ea9351e2"
+    "_seeded": "2026-12-29"
   },
   "Display\u0004nx_stats_display": {
     "value": "Προβολή",
@@ -15735,6 +15769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Last new report": {
+    "value": "Τελευταία νέα αναφορά",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Last offer": {
     "value": "Τελευταία προσφορά",
     "_ai": true,
@@ -19760,6 +19799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New report at {time}": {
+    "value": "Νέα αναφορά στις {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "New secret": {
     "value": "Νέο μυστικό κλειδί",
     "_ai": true,
@@ -19899,6 +19943,11 @@
     "value": "Δεν υπάρχουν συγκρούσεις προθέματος 3 byte.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No CAD timeout": {
+    "value": "Καμία λήξη χρόνου CAD",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No FUOTA packets heard in the last {window}": {
     "value": "Δεν ακούστηκαν πακέτα FUOTA τις τελευταίες {window}",
@@ -29494,6 +29543,11 @@
     "value": "Μήνυμα με αναφορά",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reported on an earlier day": {
+    "value": "Αναφέρθηκε σε προηγούμενη ημέρα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reported or not": {
     "value": "Αναφέρθηκαν ή όχι",
@@ -44745,6 +44799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "and when they began": {
+    "value": "και πότε άρχισαν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "and {n} more": {
     "value": "και {n} ακόμη",
     "_ai": true,
@@ -44859,6 +44918,11 @@
     "value": "στα {km} km",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "at {time}": {
+    "value": "στις {time}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "average": {
     "value": "μέσος όρος",
@@ -47935,6 +47999,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "of {n} measured days": {
+    "value": "από {n} ημέρες με μέτρηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "of {n} reporting repeater confirmed": {
     "value": "από {n} αναμεταδότη που αναφέρει επιβεβαίωσε",
     "_ai": true,
@@ -49044,6 +49113,11 @@
     "value": "απάντησε",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "restart": {
+    "value": "επανεκκίνηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "resumes": {
     "value": "συνεχίζει",
@@ -51564,6 +51638,21 @@
     "value": "Το {name} είχε 1 αμφίδρομο γείτονα {word} την ημέρα από το {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} had a new CAD timeout on 1 day.": {
+    "value": "{name}: νέα λήξη χρόνου CAD σε 1 ημέρα.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had a new CAD timeout on {n} days.": {
+    "value": "{name}: νέα λήξη χρόνου CAD σε {n} ημέρες.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} had no new CAD timeout.": {
+    "value": "{name}: καμία νέα λήξη χρόνου CAD.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} had {d} kB {word} memory free than {other}.": {
     "value": "Ο {name} είχε {d} kB {word} ελεύθερη μνήμη από τον {other}.",
@@ -54374,6 +54463,11 @@
     "value": "{n} αιτήματα σχεδιάστηκαν να περάσουν από αυτόν.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} restarts": {
+    "value": "{n} επανεκκινήσεις",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} results": {
     "value": "{n} αποτελέσματα",
