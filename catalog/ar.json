@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "فوق",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "فوق {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "مطلق",
     "_ai": true,
@@ -4664,6 +4674,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "تحت",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "تحت {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "أفضل SNR",
     "_ai": true,
@@ -5413,6 +5433,11 @@
     "value": "إلغاء",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "إلغاء",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "المسارات المرشّحة",
@@ -9614,10 +9639,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "أدخل رقمًا من {low} إلى {high}، بمنزلة عشرية واحدة على الأكثر.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "أدخل رقمًا من {min} إلى {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "أدخل رقمًا قدره {low} أو أكثر، بمنزلة عشرية واحدة على الأكثر.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "أدخل رابط ws:// أو wss:// صالحًا.",
@@ -14379,6 +14414,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "في الساعة الأخيرة كان المتوسط {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "في الساعة الأخيرة: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "في آخر {days} أيام لم يكن هذا المكرّر أول قفزة لإشعار أي مرافق. المرافق الذي لا يرسل إشعارًا عبر الشبكة لا يظهر هنا.",
     "_ai": true,
@@ -16023,6 +16068,11 @@
     "value": "مرجّح، 1 من {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "الحد",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "اقصر الاقتراحات على منطقة واحدة، أو على الشبكة كلها. لا تظهر إلا المناطق التي حسبها المستشار.",
@@ -21834,6 +21884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "العُقد التي تتابعها: {n}. الأسئلة: {q}. تصلك 20 رسالة في اليوم على الأكثر.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "الضوضاء",
     "_ai": true,
@@ -22576,6 +22631,16 @@
   },
   "Notices": {
     "value": "التنبيهات",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "نبّهني",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "نبّهني",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28544,6 +28609,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "إزالة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "أزل الوسيط",
     "_ai": true,
@@ -28668,6 +28738,11 @@
     "value": "إزالة جهة الاتصال {name}؟",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "أُزيل، ومعه حدّه.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "يزيل منطقة باسمها الدقيق، بعد ألا تبقى لها مناطق فرعية. نفّذ region save بعدها لتبقى الإزالة بعد إعادة التشغيل.",
@@ -30125,6 +30200,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "حفظ",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "حفظ",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34769,6 +34849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "أسئلة مختبر البيانات التي تحفظها وأنت مسجّل الدخول تبقى مع حسابك، ومعها الحد الذي وضعته لها، حتى تزيلها أو يُحذف حسابك.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "تغيّرت الصفحة الإنجليزية منذ هذه الترجمة.",
     "_ai": true,
@@ -37559,6 +37644,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "This browser could not store the limit.": {
+    "value": "تعذّر على هذا المتصفح حفظ الحد.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "لم يعد هذا ممكنًا لهذا الـ broker. أعد تحميل الصفحة لترى وضعه الحالي.",
     "_ai": true,
@@ -39289,6 +39379,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "تراجع",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "تراجع",
     "_ai": true,
@@ -40574,6 +40669,36 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "ننظر كل ساعة إلى متوسط آخر ساعة كاملة. تصلك رسالة واحدة عندما يصبح فوق الحد وأخرى عندما يعود تحته.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "ننظر كل ساعة إلى متوسط آخر ساعة كاملة. تصلك رسالة واحدة عندما يصبح تحت الحد وأخرى عندما يعود فوقه.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "ننظر كل ساعة إلى آخر ساعة كاملة. تصلك رسالة واحدة عندما يصبح فوق الحد وأخرى عندما يعود تحته.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "ننظر كل ساعة إلى آخر ساعة كاملة. تصلك رسالة واحدة عندما يصبح تحت الحد وأخرى عندما يعود فوقه.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "ننظر مرة في اليوم إلى آخر يوم كامل. تصلك رسالة واحدة عندما يصبح فوق الحد وأخرى عندما يعود تحته.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "ننظر مرة في اليوم إلى آخر يوم كامل. تصلك رسالة واحدة عندما يصبح تحت الحد وأخرى عندما يعود فوقه.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "نبحث عن القنوات التي سمعها المراقبون (عقد تمرّر ما تسمعه عبر MQTT) قربك. لذلك نحتاج موقعك. نقرّبه إلى نحو 5 كم قبل أن يغادر متصفحك، فلا يصل إلى خادمنا إلا ذلك الموقع المقرَّب.",
     "_ai": true,
@@ -41168,6 +41293,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-12-21"
+  },
+  "When": {
+    "value": "متى",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "عند التفعيل، تُرفع الإشعارات التي تسمعها من المكرّرات والغرف التي تبث إحداثيات GPS إلى خريطة meshcore.io العامة. كل رفع يشارك إشعار العقدة المسموعة (اسمها ومفتاحها العام وموقعها ومعاملات الراديو التي استقبلته بها) مع مفتاحك العام بصفتك مراقبًا يشهد على الرفع، موقّعًا بمفتاح جهازك. تُرسل المكرّرات والغرف ذات الموقع فقط: لا المرافقين ولا العملاء أبدًا، ولا محتوى الرسائل أبدًا. الحد مرة واحدة لكل عقدة في الساعة. متوقف افتراضيًا، ويتطلب Connect.",
@@ -42379,6 +42509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "أمس: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "أنت",
     "_ai": true,
@@ -42509,6 +42644,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "تختار أين يصلك ذلك في [التنبيهات].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "تتحكم في مرافقك من هاتفك أو حاسوبك. ثم يرسل مرافقك رسائلك عبر الراديو إلى أقرب مكرّر. من هناك تقفز من سطح إلى سطح حتى تصل إلى المستلم. تغطي هذه الأجهزة اللاسلكية مسافة عدة كيلومترات.",
     "_ai": true,
@@ -42529,21 +42669,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "تتابع {n} من العُقد و{q} من الأسئلة. تصلك 20 رسالة في اليوم على الأكثر.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "العُقد التي تتابعها: {n}. تصلك 20 رسالة في اليوم على الأكثر.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "تصلك رسالة عندما تصمت عقدة مميّزة بنجمة، وعندما نسمعها من جديد. إذا كان المراقبون الذين يسمعونها عادةً غير متصلين، فلا نرسل شيئًا.",
+    "value": "تصلك رسالة عندما تصمت عقدة مميّزة بنجمة أو يتجاوز سؤال محفوظ حدّك، وعندما يعود كل شيء إلى ما كان. إذا لم يُقَس شيء، مثلًا لأن المراقبين أنفسهم كانوا غير متصلين، فلا نرسل شيئًا.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "تحصل على لوحة تحكم خاصة بك. هناك تفعل هذا دوننا:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "لديك 10 حدود. أزل واحدًا أولًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "أنجزت كل الخطوات وعددها {n}. عندك سؤال لاحقًا؟ ابحث عنه في المساعدة.",
@@ -46844,6 +46993,11 @@
     "value": "الآن",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "الآن {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "مراقب",
@@ -53450,6 +53604,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "تجاوزت أسئلة محفوظة حدودها: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} أزواج من مرسِل وهدف تسبب {pct} من طلبات flood المسموعة في {facet}.",
     "_ai": true,
@@ -53924,6 +54083,26 @@
     "value": "{p} من {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} فوق {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} تحت {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: فوق {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: تحت {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} استقبالًا/ساعة، {uniq} حزمة فريدة/ساعة (التغطية {ratio}x)",

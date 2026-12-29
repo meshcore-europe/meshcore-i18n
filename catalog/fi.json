@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Yli",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Yli {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Alle",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Alle {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Paras SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Peruuta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Peruuta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Ehdokasreitit",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Anna luku väliltä {low}–{high}, enintään yhdellä desimaalilla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Anna luku, joka on vähintään {min} ja enintään {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Anna luku, joka on {low} tai suurempi, enintään yhdellä desimaalilla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Anna kelvollinen ws:// tai wss:// URL.",
@@ -14354,6 +14389,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "Viime tunnin keskiarvo oli {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "Viime tunnin aikana: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "Viimeisten {days} päivän aikana yhdenkään companionin ilmoituksessa tämä toistin ei ollut ensimmäinen hyppy. Companion, joka ei lähetä ilmoitusta meshin halki, ei näy tässä.",
     "_ai": true,
@@ -15983,6 +16028,11 @@
     "value": "Todennäköinen, 1/{n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Raja",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Rajaa ehdotukset yhteen alueeseen tai koko meshiin. Listassa ovat vain alueet, jotka neuvoja on laskenut.",
@@ -21784,6 +21834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Seuraamasi solmut: {n}. Kysymykset: {q}. Saat enintään 20 viestiä päivässä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Kohina",
     "_ai": true,
@@ -22526,6 +22581,16 @@
   },
   "Notices": {
     "value": "Ilmoitukset",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Ilmoita minulle",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Ilmoita minulle",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28489,6 +28554,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Poista",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Poista välittäjä",
     "_ai": true,
@@ -28613,6 +28683,11 @@
     "value": "Poistetaanko {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Poistettu, samoin sen raja.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Poistaa alueen sen tarkalla nimellä, kun sillä ei ole enää ala-alueita. Aja sen jälkeen region save, jotta poisto säilyy uudelleenkäynnistyksessä.",
@@ -30070,6 +30145,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Tallenna",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Tallenna",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34689,6 +34769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Datalaboratorion kysymykset, jotka tallennat kirjautuneena, säilyvät tililläsi asettamasi rajan kanssa, kunnes poistat ne tai tilisi poistetaan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Englanninkielinen sivu on muuttunut tämän käännöksen jälkeen.",
     "_ai": true,
@@ -37479,6 +37564,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "This browser could not store the limit.": {
+    "value": "Selain ei voinut tallentaa rajaa.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Tätä ei voi enää tehdä tälle välittäjälle. Lataa sivu uudelleen nähdäksesi sen tilanteen.",
     "_ai": true,
@@ -39209,6 +39299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Kumoa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Kumoa",
     "_ai": true,
@@ -40494,6 +40589,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Katsomme tunnin välein viimeisen täyden tunnin keskiarvoa. Saat yhden viestin, kun arvo nousee rajan yli, ja toisen, kun se on taas sen alla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Katsomme tunnin välein viimeisen täyden tunnin keskiarvoa. Saat yhden viestin, kun arvo laskee rajan alle, ja toisen, kun se on taas sen yllä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Katsomme tunnin välein viimeistä täyttä tuntia. Saat yhden viestin, kun arvo nousee rajan yli, ja toisen, kun se on taas sen alla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Katsomme tunnin välein viimeistä täyttä tuntia. Saat yhden viestin, kun arvo laskee rajan alle, ja toisen, kun se on taas sen yllä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Katsomme kerran päivässä viimeistä täyttä päivää. Saat yhden viestin, kun arvo nousee rajan yli, ja toisen, kun se on taas sen alla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Katsomme kerran päivässä viimeistä täyttä päivää. Saat yhden viestin, kun arvo laskee rajan alle, ja toisen, kun se on taas sen yllä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Haemme, mitä kanavia lähelläsi olevat tarkkailijat (solmut, jotka välittävät kuulemansa MQTT:n kautta) ovat kuulleet. Siihen tarvitsemme sijaintisi. Pyöristämme sen noin 5 km:n tarkkuuteen ennen kuin se lähtee selaimestasi, joten vain pyöristetty paikka päätyy palvelimellemme.",
     "_ai": true,
@@ -41088,6 +41213,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "When": {
+    "value": "Milloin",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Kun tämä on päällä, GPS-koordinaatteja lähettävien toistimien ja huoneiden ilmoitukset, jotka kuulet, ladataan julkiselle meshcore.io-kartalle. Jokainen lataus jakaa kuullun solmun ilmoituksen (sen nimen, julkisen avaimen, sijainnin ja radioparametrit, joilla vastaanotit sen) sekä tarkkailijasi julkisen avaimen vahvistavana lataajana, allekirjoitettuna laitteesi avaimella. Vain sijainnilliset toistimet ja huoneet lähetetään: ei koskaan companioneita tai asiakkaita, ei koskaan viestien sisältöä. Enintään kerran tunnissa solmua kohden. Oletuksena pois päältä. Vaatii yhteyden (Connect).",
@@ -42299,6 +42429,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Eilen: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Sinä",
     "_ai": true,
@@ -42429,6 +42564,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Valitset kohdassa [Ilmoitukset], minne viesti tulee.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Ohjaat companionia puhelimella tai tietokoneella. Companion lähettää viestisi radiolla lähimmälle toistimelle. Sieltä ne hyppäävät katolta katolle, kunnes ne saavuttavat vastaanottajan. Nämä radiot kantavat useita kilometrejä.",
     "_ai": true,
@@ -42449,21 +42589,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Seuraat {n} solmua ja {q} kysymystä. Saat enintään 20 viestiä päivässä.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Seuraat {n} solmua. Saat enintään 20 viestiä päivässä.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Saat viestin, kun tähdellä merkitty solmu hiljenee ja kun kuulemme sen taas. Jos tarkkailijat, jotka yleensä kuulevat sen, ovat itse poissa verkosta, emme lähetä mitään.",
+    "value": "Saat viestin, kun tähdellä merkitty solmu hiljenee tai tallennettu kysymys ylittää rajasi, ja kun kaikki on taas kunnossa. Jos mitään ei mitattu, esimerkiksi koska tarkkailijat itse olivat poissa verkosta, emme lähetä mitään.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Saat oman konsolin. Siellä teet tämän ilman meitä:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Sinulla on 10 rajaa. Poista ensin yksi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Olet tehnyt kaikki {n} vaihetta. Tuleeko myöhemmin kysyttävää? Katso Ohjeista.",
@@ -46764,6 +46913,11 @@
     "value": "nyt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "nyt {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "tarkkailija",
@@ -53370,6 +53524,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Tallennetut kysymykset, jotka ylittivät rajansa: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} lähettäjä–kohde-paria aiheuttaa {pct} alueella {facet} kuulluista flood-pyynnöistä.",
     "_ai": true,
@@ -53844,6 +54003,26 @@
     "value": "{p} / {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} on yli {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} on alle {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: yli {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: alle {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} vastaanottoa/tunti, {uniq} yksilöllistä pakettia/tunti (kattavuus {ratio}x)",

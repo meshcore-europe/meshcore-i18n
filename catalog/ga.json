@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Above": {
+    "value": "Os cionn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Os cionn {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Iomlán",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Below": {
+    "value": "Faoi bhun",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Faoi bhun {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "An SNR is fearr",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Cealaigh",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Cealaigh",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Conairí iarrthacha",
@@ -9584,10 +9609,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Cuir isteach uimhir ó {low} go {high}, le hionad deachúlach amháin ar a mhéad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Cuir isteach uimhir ó {min} go {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Cuir isteach uimhir atá {low} nó níos mó, le hionad deachúlach amháin ar a mhéad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Cuir isteach URL bailí ws:// nó wss://.",
@@ -14349,6 +14384,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "San uair dheireanach ba é {value} an meán.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "San uair dheireanach: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "Sna {days} lá deireanacha, ní raibh an t-athsheoltóir seo mar chéad léim ag fógra aon chompánaigh. Ní thaispeántar anseo compánach nach seolann fógra ar fud an mhogalra.",
     "_ai": true,
@@ -15978,6 +16023,11 @@
     "value": "Dóchúil, 1 as {n}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Limit": {
+    "value": "Teorainn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Teorannaigh na moltaí do limistéar amháin, nó don mhogalra ar fad. Ní liostaítear ach limistéir a ríomh an comhairleoir.",
@@ -21779,6 +21829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Nóid a leanann tú: {n}. Ceisteanna: {q}. Faigheann tú 20 teachtaireacht sa lá ar a mhéad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Torann",
     "_ai": true,
@@ -22521,6 +22576,16 @@
   },
   "Notices": {
     "value": "Fógraí",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Cuir in iúl dom",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Cuir in iúl dom",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28484,6 +28549,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Bain",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Bain bróicéir",
     "_ai": true,
@@ -28608,6 +28678,11 @@
     "value": "An teagmhálaí {name} a bhaint?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Bainte, agus a teorainn freisin.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Baineann sé réigiún de réir a ainm chruinn, nuair nach bhfuil aon réigiúin linbh fágtha aige. Rith region save ina dhiaidh ionas go mairfidh an baint tar éis atosaithe.",
@@ -30065,6 +30140,11 @@
     "_seeded": "2026-12-24"
   },
   "Save\u0004nx_al_save": {
+    "value": "Sábháil",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Sábháil",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34684,6 +34764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Fanann na ceisteanna Saotharlann sonraí a shábhálann tú agus tú sínithe isteach le do chuntas, leis an teorainn a chuir tú leo, go dtí go mbaineann tú iad nó go scriostar do chuntas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Tá an leathanach Béarla athraithe ón aistriúchán seo.",
     "_ai": true,
@@ -37474,6 +37559,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "Níorbh fhéidir leis an mbrabhsálaí seo an teorainn a shábháil.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Ní féidir é seo a dhéanamh don bhróicéir seo a thuilleadh. Lódáil an leathanach arís le feiceáil cá bhfuil sé.",
     "_ai": true,
@@ -39204,6 +39294,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Cealaigh",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Cealaigh",
     "_ai": true,
@@ -40489,6 +40584,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Féachaimid gach uair an chloig ar mheán na huaire iomláine deireanaí. Faigheann tú teachtaireacht amháin nuair a théann sé os cionn na teorann agus ceann eile nuair atá sé fúithi arís.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Féachaimid gach uair an chloig ar mheán na huaire iomláine deireanaí. Faigheann tú teachtaireacht amháin nuair a théann sé faoi bhun na teorann agus ceann eile nuair atá sé os a cionn arís.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Féachaimid gach uair an chloig ar an uair iomlán dheireanach. Faigheann tú teachtaireacht amháin nuair a théann sé os cionn na teorann agus ceann eile nuair atá sé fúithi arís.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Féachaimid gach uair an chloig ar an uair iomlán dheireanach. Faigheann tú teachtaireacht amháin nuair a théann sé faoi bhun na teorann agus ceann eile nuair atá sé os a cionn arís.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Féachaimid uair sa lá ar an lá iomlán deireanach. Faigheann tú teachtaireacht amháin nuair a théann sé os cionn na teorann agus ceann eile nuair atá sé fúithi arís.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Féachaimid uair sa lá ar an lá iomlán deireanach. Faigheann tú teachtaireacht amháin nuair a théann sé faoi bhun na teorann agus ceann eile nuair atá sé os a cionn arís.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Lorgaímid na cainéil a chuala breathnóirí (nóid a sheolann ar aghaidh a gcloiseann siad thar MQTT) in aice leat. Chuige sin teastaíonn do shuíomh uainn. Slánaímid é go dtí thart ar 5 km sula bhfágann sé do bhrabhsálaí. Mar sin ní shroicheann ach an spota slánaithe sin ár bhfreastalaí.",
     "_ai": true,
@@ -41083,6 +41208,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Cathain",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Nuair atá sé ar siúl, uaslódáiltear chuig léarscáil phoiblí meshcore.io na fógraí a chloiseann tú ó athsheoltóirí agus seomraí a chraolann comhordanáidí GPS. Roinneann gach uaslódáil fógra an nóid a chualathas (a ainm, a eochair phoiblí, a shuíomh agus na paraiméadair raidió lenar fuair tú é) móide eochair phoiblí do bhreathnóra mar an t-uaslódálaí a dheimhníonn é, sínithe le heochair do ghléis. Ní sheoltar ach athsheoltóirí agus seomraí a bhfuil suíomh acu: compánaigh ná cliaint riamh, ábhar teachtaireachtaí riamh. Teorainn: uair amháin in aghaidh an nóid in aghaidh na huaire. As de réir réamhshocraithe; teastaíonn Ceangail.",
@@ -42294,6 +42424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Yesterday: {value}.": {
+    "value": "Inné: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Tusa",
     "_ai": true,
@@ -42424,6 +42559,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Roghnaíonn tú cá dtagann sé faoi [Fógraí].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Rialaíonn tú do chompánach ó do ghuthán nó do ríomhaire. Ansin seolann do chompánach do theachtaireachtaí trí raidió chuig an athsheoltóir is gaire. As sin, léimeann siad ó dhíon go díon go sroicheann siad an faighteoir. Clúdaíonn na raidiónna seo roinnt ciliméadar.",
     "_ai": true,
@@ -42444,21 +42584,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Leanann tú {n} nód agus {q} ceist. Faigheann tú 20 teachtaireacht sa lá ar a mhéad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Leanann tú {n} nód. Faigheann tú 20 teachtaireacht sa lá ar a mhéad.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Faigheann tú teachtaireacht nuair a thiteann nód le réalta ina thost, agus nuair a chloisimid arís é. Má tá na breathnóirí a chloiseann é de ghnáth as líne iad féin, ní sheolaimid aon rud.",
+    "value": "Faigheann tú teachtaireacht nuair a thiteann nód le réalta ina thost nó nuair a théann ceist shábháilte thar do theorainn, agus nuair atá gach rud ceart arís. Mura ndearnadh aon tomhas, mar shampla toisc go raibh na breathnóirí féin as líne, ní sheolaimid aon rud.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Faigheann tú do chonsól féin. Ansin déanann tú é seo gan sinne:",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Tá 10 dteorainn agat. Bain ceann ar dtús.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Tá na {n} céim ar fad déanta agat. Ceist níos déanaí? Cuardaigh í sa Chabhair.",
@@ -46759,6 +46908,11 @@
     "value": "anois",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "now {value}": {
+    "value": "anois {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "breathnóir",
@@ -53365,6 +53519,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Ceisteanna sábháilte a chuaigh thar a dteorainn: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "Is cúis {n} péire seoltóra agus sprice le {pct} de na hiarratais tuile a chualathas in {facet}.",
     "_ai": true,
@@ -53839,6 +53998,26 @@
     "value": "{p} de {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "Tá {question} os cionn {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "Tá {question} faoi bhun {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: os cionn {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: faoi bhun {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} glacadh/uair, {uniq} paicéad uathúil/uair (clúdach {ratio}x)",

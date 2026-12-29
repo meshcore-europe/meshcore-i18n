@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Above": {
+    "value": "Por riba",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Por riba de {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Below": {
+    "value": "Por debaixo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Por debaixo de {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Mellor SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Cancelar",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Cancelar",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Rutas candidatas",
@@ -9584,10 +9609,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Escribe un número de {low} a {high}, cun decimal como máximo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Introduce un número de {min} a {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Escribe un número de {low} ou máis, cun decimal como máximo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Introduce un URL ws:// ou wss:// válido.",
@@ -14349,6 +14384,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "Na última hora foi de {value} de media.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "Na última hora: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "Nos últimos {days} días ningún anuncio de companion tivo este repetidor como primeiro salto. Un companion que non envía ningún anuncio pola malla non aparece aquí.",
     "_ai": true,
@@ -15978,6 +16023,11 @@
     "value": "Probable, 1 de {n}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Limit": {
+    "value": "Límite",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Limita as suxestións a unha zona ou a toda a malla. Só aparecen as zonas que o asesor calculou.",
@@ -21779,6 +21829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Nodos que segues: {n}. Preguntas: {q}. Recibes como máximo 20 mensaxes ao día.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Ruído",
     "_ai": true,
@@ -22521,6 +22576,16 @@
   },
   "Notices": {
     "value": "Avisos",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Avísame",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Avísame",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28484,6 +28549,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Quitar",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Eliminar broker",
     "_ai": true,
@@ -28608,6 +28678,11 @@
     "value": "Quitar {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Quitada, e o seu límite tamén.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Elimina unha rexión polo seu nome exacto, cando xa non ten rexións fillas. Executa despois region save para que a eliminación sobreviva a un reinicio.",
@@ -30065,6 +30140,11 @@
     "_seeded": "2026-12-24"
   },
   "Save\u0004nx_al_save": {
+    "value": "Gardar",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Gardar",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34684,6 +34764,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "As preguntas do Laboratorio de datos que gardas coa sesión iniciada quedan na túa conta, co límite que lles puxeches, ata que as quites ou se elimine a túa conta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "A páxina en inglés cambiou desde esta tradución.",
     "_ai": true,
@@ -37474,6 +37559,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "Este navegador non puido gardar o límite.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Isto xa non se pode facer con este broker. Carga a páxina de novo para ver en que estado está.",
     "_ai": true,
@@ -39204,6 +39294,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Desfacer",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Desfacer",
     "_ai": true,
@@ -40489,6 +40584,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Cada hora miramos a media da última hora completa. Recibes unha mensaxe cando sobe por riba do límite e outra cando volve estar por debaixo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Cada hora miramos a media da última hora completa. Recibes unha mensaxe cando baixa por debaixo do límite e outra cando volve estar por riba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Cada hora miramos a última hora completa. Recibes unha mensaxe cando sobe por riba do límite e outra cando volve estar por debaixo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Cada hora miramos a última hora completa. Recibes unha mensaxe cando baixa por debaixo do límite e outra cando volve estar por riba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Unha vez ao día miramos o último día completo. Recibes unha mensaxe cando sobe por riba do límite e outra cando volve estar por debaixo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Unha vez ao día miramos o último día completo. Recibes unha mensaxe cando baixa por debaixo do límite e outra cando volve estar por riba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Buscamos que canles escoitaron os observadores (nodos que reenvían o que escoitan por MQTT) preto de ti. Para iso precisamos a túa localización. Arredondámola a uns 5 km antes de que saia do teu navegador, así que só ese punto arredondado chega ao noso servidor.",
     "_ai": true,
@@ -41083,6 +41208,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Cando",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Se o activas, os anuncios que oes de repetidores e salas que emiten coordenadas GPS súbense ao mapa público de meshcore.io. Cada subida comparte o anuncio do nodo oído (o seu nome, chave pública, localización e os parámetros de radio cos que o recibiches). Tamén comparte a túa chave pública de observador como quen certifica a subida, asinada coa chave do teu dispositivo. Só se envían repetidores e salas con localización: nunca companions nin clientes, nunca o contido das mensaxes. Límite: unha vez por nodo e hora. Desactivado de serie. Require Conectar.",
@@ -42294,6 +42424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Yesterday: {value}.": {
+    "value": "Onte: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Ti",
     "_ai": true,
@@ -42424,6 +42559,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Escolles onde che chega en [Avisos].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Controlas o teu companion desde o teléfono ou o ordenador. Despois o teu companion envía as túas mensaxes por radio ao repetidor máis próximo. Desde alí saltan de tellado en tellado ata chegar ao destinatario. Estas radios cobren varios quilómetros.",
     "_ai": true,
@@ -42444,21 +42584,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Segues {n} nodos e {q} preguntas. Recibes como máximo 20 mensaxes ao día.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Segues {n} nodos. Recibes como máximo 20 mensaxes ao día.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Recibes unha mensaxe cando un nodo con estrela queda en silencio e cando o volvemos oír. Se os observadores que adoitan oílo están eles mesmos sen conexión, non enviamos nada.",
+    "value": "Recibes unha mensaxe cando un nodo con estrela queda en silencio ou unha pregunta gardada pasa o teu límite, e cando todo volve estar ben. Se non se mediu nada, por exemplo porque os propios observadores estaban sen conexión, non enviamos nada.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Tes a túa propia consola. Alí fas isto sen nós:",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Tes 10 límites. Quita un primeiro.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Fixeches os {n} pasos. Unha dúbida máis adiante? Búscaa en Axuda.",
@@ -46759,6 +46908,11 @@
     "value": "agora",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "now {value}": {
+    "value": "agora {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "observador",
@@ -53365,6 +53519,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Preguntas gardadas que pasaron o seu límite: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} pares de remitente e destino causan o {pct} das peticións por inundación oídas en {facet}.",
     "_ai": true,
@@ -53839,6 +53998,26 @@
     "value": "{p} de {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} está por riba de {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} está por debaixo de {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: por riba de {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: por debaixo de {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} recepcións/hora, {uniq} paquetes únicos/hora (cobertura {ratio}x)",

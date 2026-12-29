@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Над",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Над {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Абс",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Под",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Под {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Най-добър SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Отказ",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Отказ",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Възможни пътища",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Въведи число от {low} до {high}, най-много с един знак след запетаята.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Въведи число от {min} до {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Въведи число {low} или повече, най-много с един знак след запетаята.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Въведи валиден ws:// или wss:// URL.",
@@ -14354,6 +14389,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "През последния час беше средно {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "През последния час: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "През последните {days} дни обявлението на нито един компаньон не е имало този ретранслатор като първи hop. Компаньон, който не праща обявление през mesh мрежата, не се показва тук.",
     "_ai": true,
@@ -15983,6 +16028,11 @@
     "value": "Вероятно, 1 от {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Граница",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Ограничи предложенията до една област или до цялата mesh мрежа. Показани са само областите, които съветникът е изчислил.",
@@ -21784,6 +21834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Възли, които следиш: {n}. Въпроси: {q}. Получаваш най-много 20 съобщения на ден.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Шум",
     "_ai": true,
@@ -22526,6 +22581,16 @@
   },
   "Notices": {
     "value": "Известия",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Извести ме",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Извести ме",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28489,6 +28554,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Премахни",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Премахни брокера",
     "_ai": true,
@@ -28613,6 +28683,11 @@
     "value": "Да се премахне ли контактът {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Премахнат, заедно с границата му.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Премахва регион по точното му име, щом вече няма дъщерни региони. След това изпълни region save, за да остане премахването след рестарт.",
@@ -30070,6 +30145,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Запази",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Запази",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34689,6 +34769,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Въпросите от Лаборатория за данни, които запазваш с влязъл профил, остават в профила ти заедно с поставената граница, докато не ги махнеш или профилът ти не бъде изтрит.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Английската страница се е променила след този превод.",
     "_ai": true,
@@ -37479,6 +37564,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "Този браузър не успя да запази границата.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Това вече не може да се направи за този брокер. Зареди страницата отново, за да видиш състоянието му.",
     "_ai": true,
@@ -39209,6 +39299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Отмени",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Отмени",
     "_ai": true,
@@ -40494,6 +40589,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Всеки час гледаме средната стойност за последния цял час. Получаваш едно съобщение, когато мине над границата, и едно, когато отново е под нея.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Всеки час гледаме средната стойност за последния цял час. Получаваш едно съобщение, когато падне под границата, и едно, когато отново е над нея.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Всеки час гледаме последния цял час. Получаваш едно съобщение, когато мине над границата, и едно, когато отново е под нея.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Всеки час гледаме последния цял час. Получаваш едно съобщение, когато падне под границата, и едно, когато отново е над нея.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Веднъж на ден гледаме последния цял ден. Получаваш едно съобщение, когато мине над границата, и едно, когато отново е под нея.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Веднъж на ден гледаме последния цял ден. Получаваш едно съобщение, когато падне под границата, и едно, когато отново е над нея.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Проверяваме кои канали са чули наблюдателите около теб (възли, които препращат чутото през MQTT). За това ни трябва местоположението ти. Закръгляме го до около 5 km, преди да напусне браузъра ти. Така до сървъра ни стига само закръгленото място.",
     "_ai": true,
@@ -41088,6 +41213,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Кога",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Когато е включено, обявленията, които чуваш от ретранслатори и стаи с GPS координати, се качват на публичната карта meshcore.io. Всяко качване споделя обявлението на чутия възел (името, публичния ключ, местоположението и радиопараметрите, с които си го приел) и твоя публичен ключ на наблюдател като потвърждаващ качващ, подписано с ключа на устройството ти. Изпращат се само ретранслатори и стаи с местоположение: никога компаньони или клиенти, никога съдържание на съобщения. Ограничено до веднъж на час за всеки възел. По подразбиране е изключено; изисква Connect.",
@@ -42299,6 +42429,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Вчера: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Ти",
     "_ai": true,
@@ -42429,6 +42564,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Къде да пристига, избираш в [Известия].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Управляваш компаньона си от телефона или компютъра. След това компаньонът изпраща съобщенията ти по радиото до най-близкия ретранслатор. Оттам те минават от покрив на покрив, докато стигнат до получателя. Тези радиостанции покриват няколко километра.",
     "_ai": true,
@@ -42449,21 +42589,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Следиш {n} възела и {q} въпроса. Получаваш най-много 20 съобщения на ден.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Следиш {n} възела. Получаваш най-много 20 съобщения на ден.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Получаваш съобщение, когато възел със звезда замлъкне и когато го чуем отново. Ако наблюдателите, които обикновено го чуват, сами са офлайн, не изпращаме нищо.",
+    "value": "Получаваш съобщение, когато възел със звезда замлъкне или запазен въпрос мине твоята граница, и когато всичко отново е наред. Ако нищо не е измерено, например защото самите наблюдатели са били офлайн, не изпращаме нищо.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Получаваш собствена конзола. В нея правиш това без нас:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Имаш 10 граници. Първо махни една.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Всички {n} стъпки са готови. Имаш въпрос по-късно? Потърси го в Помощ.",
@@ -46764,6 +46913,11 @@
     "value": "сега",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "сега {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "наблюдател",
@@ -53370,6 +53524,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Запазени въпроси, минали границата си: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} двойки подател и цел предизвикват {pct} от flood заявките, чути в {facet}.",
     "_ai": true,
@@ -53844,6 +54003,26 @@
     "value": "{p} от {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} е над {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} е под {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: над {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: под {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} приемания/час, {uniq} уникални пакета/час (покритие {ratio}x)",
