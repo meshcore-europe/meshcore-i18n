@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 isola in vista",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 collegamento ha un'estremità che non è nella lista dei nodi ed è escluso dalla resilienza dei collegamenti.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Un collegamento oltre 400 km non conta mai. Un collegamento oltre 150 km richiede 20 pacchetti. Deve anche essere stato sentito nelle ultime 24 ore.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Un collegamento che nessuno ha sentito può esistere lo stesso, soprattutto dove ci sono pochi observer.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Un collegamento con meno di 5 pacchetti non conta. Non conta nemmeno un collegamento sentito l'ultima volta più di 7 giorni fa.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Impossibile caricare le isole.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Impossibile caricare l'elenco. Ricarica la pagina, o riprova tra un minuto.",
     "_ai": true,
@@ -12680,6 +12695,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Gruppi di ripetitori senza un collegamento sentito con il resto",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "I gruppi con meno di 5 observer sono esclusi: {n}.",
     "_ai": true,
@@ -14907,6 +14927,11 @@
   },
   "Is your radio set up right?": {
     "value": "La tua radio è impostata bene?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Isole",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20334,6 +20359,11 @@
     "value": "Niente internet. Confrontiamo di nuovo appena sei online.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Nessuna isola in vista. Ogni gruppo che abbiamo sentito è collegato al resto.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Nessun nome noto",
@@ -34484,6 +34514,11 @@
     "value": "Tocca un ripetitore per vedere le sue connessioni.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Tocca una riga per la linea di vista e cerca lì un punto di relay.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Tocca un tipo per nasconderlo. Observer, canale e regione restano nell'indirizzo.",
@@ -49455,6 +49490,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "verso {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "oggi",
     "_ai": true,
@@ -50139,6 +50179,11 @@
     "value": "{a} e {b} sono quelli che si passano di più: {n} pacchetti.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "{a} e {b} ripetitori · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} e {b}, in entrambe le direzioni",
@@ -52604,6 +52649,11 @@
     "value": "{n} nodi di infrastruttura con un collegamento stabile. {m} senza restano fuori dal grafo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "{n} isole in vista",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",

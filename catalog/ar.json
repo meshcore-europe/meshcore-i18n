@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "جزيرة واحدة ظاهرة",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 رابط له طرف غير موجود في قائمة العقد، وهو مستبعد من صمود الروابط.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "الرابط الذي يتجاوز 400 كم لا يُحسب أبدًا. الرابط الذي يتجاوز 150 كم يحتاج إلى 20 حزمة. ويجب أيضًا أن يكون قد سُمع خلال آخر 24 ساعة.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "قد توجد وصلة لم يسمعها أحد، خاصة حيث المراقبون قليلون.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "الرابط الذي له أقل من 5 حزم لا يُحسب. ولا يُحسب أيضًا رابط سُمع آخر مرة قبل أكثر من 7 أيام.",
@@ -7659,6 +7669,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "تعذّر تحميل الجزر.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "تعذّر تحميل القائمة. أعد تحميل الصفحة، أو حاول مجددًا بعد دقيقة.",
     "_ai": true,
@@ -12709,6 +12724,11 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "مجموعات من المكرّرات لم تُسمع أي وصلة بينها وبين البقية",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "المجموعات التي فيها أقل من 5 مراقبين مستبعدة: {n}.",
     "_ai": true,
@@ -14941,6 +14961,11 @@
   },
   "Is your radio set up right?": {
     "value": "هل الراديو الخاص بك مضبوط بشكل صحيح؟",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "الجزر",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20388,6 +20413,11 @@
     "value": "لا يوجد إنترنت. سنقارن من جديد عندما تتصل بالإنترنت.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "لا جزر ظاهرة. كل مجموعة سمعناها متصلة بالبقية.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "لا اسم معروف",
@@ -34563,6 +34593,11 @@
     "value": "المس مكرّرًا لترى اتصالاته.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "اضغط على صف لعرض خط الرؤية، وابحث هناك عن موقع ترحيل.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "اضغط على نوع لإخفائه. المراقب والقناة والمنطقة تنتقل في العنوان.",
@@ -49539,6 +49574,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "إلى {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "اليوم",
     "_ai": true,
@@ -50223,6 +50263,11 @@
     "value": "{a} و{b} يمرّران أكثر أحدهما إلى الآخر، عدد الحزم: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "المكرّرات: {a} و{b} · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} و{b}، الاتجاهان",
@@ -52688,6 +52733,11 @@
     "value": "{n} عقدة بنية تحتية لها رابط مستقر. {m} بلا رابط مستقر مستبعدة من المخطط.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "الجزر الظاهرة: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} كم",

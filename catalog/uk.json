@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 острів на карті",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 з'єднання має кінець, якого немає в списку вузлів, тож його не враховано в стійкості з'єднань.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Зв'язок понад 400 км не враховується ніколи. Зв'язку понад 150 км потрібно 20 пакетів. Його також мали чути за останні 24 години.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Зв'язок, якого ніхто не чув, усе ж може існувати, особливо там, де мало спостерігачів.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Зв'язок, що має менше 5 пакетів, не враховується. Так само не враховується зв'язок, який востаннє чули понад 7 днів тому.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Не вдалося завантажити острови.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Не вдалося завантажити список. Перезавантаж сторінку або спробуй ще раз за хвилину.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Групи ретрансляторів без почутого зв'язку з рештою",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Групи з менш ніж 5 спостерігачами не показано: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Чи правильно налаштоване твоє радіо?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Острови",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Немає інтернету. Ми порівняємо знову, коли ти будеш онлайн.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "На карті немає островів. Кожна група, яку ми чули, зв'язана з рештою.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Назва невідома",
@@ -34488,6 +34518,11 @@
     "value": "Торкнись ретранслятора, щоб побачити його з’єднання.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Торкнися рядка, щоб побачити пряму видимість, і знайди там точку для ретранслятора.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Торкнись типу, щоб приховати його. Спостерігач, канал і регіон зберігаються в адресі.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "до {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "сьогодні",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} і {b} передають одне одному найбільше, кількість пакетів: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "Ретранслятори: {a} і {b} · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} і {b}, в обидва боки",
@@ -52608,6 +52653,11 @@
     "value": "{n} інфраструктурних вузлів мають стабільний зв'язок. {m} без нього не входять у граф.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "Острови на карті: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} км",

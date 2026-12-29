@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 ostrov na mapě",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 spoj má konec, který není v seznamu uzlů, a do odolnosti spojů se nepočítá.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Spojení delší než 400 km se nikdy nepočítá. Spojení delší než 150 km potřebuje 20 paketů. Musí být také slyšet za posledních 24 hodin.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Spojení, které nikdo neslyšel, může přesto existovat, hlavně tam, kde je málo observerů.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Spojení s méně než 5 pakety se nepočítá. Stejně tak spojení naposledy slyšené před více než 7 dny.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Ostrovy se nepodařilo načíst.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Seznam se nepodařilo načíst. Obnov stránku, nebo to zkus znovu za minutu.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Skupiny repeaterů bez zachyceného spojení se zbytkem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Skupiny s méně než 5 observery vynecháváme: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Je tvoje rádio správně nastavené?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Ostrovy",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Bez internetu. Znovu porovnáme, až budeš online.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Na mapě nejsou žádné ostrovy. Každá skupina, kterou jsme slyšeli, je spojená se zbytkem.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Bez známého názvu",
@@ -34488,6 +34518,11 @@
     "value": "Klepni na repeater a uvidíš jeho spojení.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Klepni na řádek pro přímou viditelnost a najdi tam místo pro relay.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Klepnutím na typ ho skryješ. Observer, kanál a region se přenášejí v adrese.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "k {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "dnes",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} a {b} si toho přeposílají nejvíc, počet paketů: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "Repeatery: {a} a {b} · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} a {b}, oběma směry",
@@ -52608,6 +52653,11 @@
     "value": "{n} infrastrukturních uzlů se stabilním spojením. {m} bez něj v grafu chybí.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "Ostrovy na mapě: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",

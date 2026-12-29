@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "Redzama 1 sala",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 savienojumam viens gals nav mezglu sarakstā, un tas nav ieskaitīts savienojumu noturībā.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Savienojums, kas garāks par 400 km, netiek skaitīts nekad. Savienojumam, kas garāks par 150 km, vajag 20 paketes. Tam arī jābūt dzirdētam pēdējo 24 stundu laikā.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Savienojums, ko neviens nav dzirdējis, tomēr var pastāvēt, īpaši tur, kur ir maz novērotāju.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Savienojums ar mazāk nekā 5 paketēm netiek skaitīts. Tāpat netiek skaitīts savienojums, kas pēdējo reizi dzirdēts pirms vairāk nekā 7 dienām.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Neizdevās ielādēt salas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Neizdevās ielādēt sarakstu. Pārlādē lapu vai mēģini vēlreiz pēc minūtes.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Retranslatoru grupas bez dzirdēta savienojuma ar pārējiem",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Grupas ar mazāk nekā 5 novērotājiem nav iekļautas: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Vai tavs radio ir pareizi iestatīts?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Salas",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Nav interneta. Mēs salīdzināsim vēlreiz, tiklīdz būsi tiešsaistē.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Nav redzamu salu. Katra grupa, ko dzirdējām, ir savienota ar pārējām.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Nav zināma nosaukuma",
@@ -34488,6 +34518,11 @@
     "value": "Pieskaries retranslatoram, lai redzētu tā savienojumus.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Pieskaries rindai, lai redzētu tiešo redzamību, un tur atrodi starpposma vietu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Pieskaries tipam, lai to paslēptu. Novērotājs, kanāls un reģions tiek saglabāti adresē.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "līdz {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "šodien",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} un {b} viens otram pārsūta visvairāk, pakešu skaits: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "Retranslatori: {a} un {b} · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} un {b}, abos virzienos",
@@ -52608,6 +52653,11 @@
     "value": "{n} infrastruktūras mezgli ar stabilu savienojumu. {m} bez tāda grafā nav iekļauti.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "Redzamās salas: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",
