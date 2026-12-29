@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Прив'язати радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Прив'язати ще одне радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Бюджет лінії",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Вікно зв'язків",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Прив'яжи своє радіо до облікового запису. Тоді ти зможеш входити і з ним, без пошти, а вузол цього радіо одразу стане твоїм.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Радар якості зв'язку",
@@ -23048,6 +23063,11 @@
     "value": "Зайнято",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "Про радіо, яке ти прив'язуєш до облікового запису, ми зберігаємо назву і публічний ключ, доки ти його не відв'яжеш або доки твій обліковий запис не видалять.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "Про ретранслятор без відомої позиції ми знаємо лише те, що його було чути дорогою. Він може стояти в іншому місці.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Увійти зі своїм радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Спершу зареєструйся",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Не вдалося. Спробуй ще раз.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Не вдалося. Спробуй ще раз.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Не вдалося прочитати цей файл.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Цей браузер не може з'єднатися з радіо. Використовуй Chrome або Edge на комп'ютері чи на Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Цей браузер не може скопіювати зображення. Завантаж його замість цього.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Це радіо належить іншому обліковому запису. Спершу відв'яжи його там.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Це радіо не вміє підписувати токени брокерів на пристрої, тому браузер має локально прочитати його приватний ключ, щоб підписати їх. Ключ залишається в цьому браузері, нікуди не надсилається і стирається з пам'яті одразу після підписування. Дозволити це?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Це радіо не вміє підписувати саме. Тому браузеру треба прочитати його приватний ключ, щоб підписати для Рейтингу. Ключ лишається в цьому браузері, нікуди не надсилається і одразу стирається з пам’яті. Дозволити?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Це радіо не може підписувати. Онови його прошивку і спробуй ще раз.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Це радіо ще не прив'язане до облікового запису. Увійди за адресою пошти, а потім прив'яжи його в Налаштуваннях.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Цей ретранслятор уже мав чинну перевірку. Твою перевірку збережено, але в Рейтинг вона не зараховується.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Відв'язати",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Відправник без імені",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Чекаємо на твоє місцезнаходження",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Очікуємо на твоє радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Чекає паузи щонайбільше",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Працює, якщо радіо вже прив'язане до твого облікового запису.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Працює в браузері на основі Chromium (Chrome або Edge). Тримай цю вкладку відкритою, а комп'ютер увімкненим, поки йде передача.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Ти більше не зможеш входити з {name}. Вузол залишається твоїм.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Опублікувати можна, коли в сайту є логотип і регіон. Обидва ти задаєш у консолі.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Можна зберегти 24 питання. Найстаріше видалено.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "З цими радіо ти входиш без пошти.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Ти й далі можеш читати свої повідомлення. Те, що ти надішлеш зараз, чекає тут. Після повторного підключення ти вибираєш, чи його надсилати.",
@@ -43493,6 +43568,11 @@
     "value": "Твої радіоналаштування визначають, які радіо можуть спілкуватися з твоїм. Налаштування показують, які використовувати.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Твоє радіо підписує код. Ключ залишається в радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Твоє радіо починає спочатку, ніби воно нове.",
@@ -46173,6 +46253,11 @@
     "value": "зв'язок",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "прив'язано {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "зв'язки",
@@ -51053,6 +51138,16 @@
     "value": "{name}: на годину його чують на {d} спостерігачів більше, ніж {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} прив'язано.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} прив'язано. Його вузол належить тому, хто довів це раніше.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} не є спостерігачем. Це повідомляють лише спостерігачі.",

@@ -16159,6 +16159,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Lier une radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Lier une autre radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Bilan de liaison",
     "_ai": true,
@@ -16228,6 +16238,11 @@
     "value": "Fenêtre des liens",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Lie ta radio à ton compte. Tu pourras alors aussi te connecter avec elle, sans mail, et le nœud de cette radio sera tout de suite à toi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Radar de qualité des liens",
@@ -23098,6 +23113,11 @@
     "value": "Occupé",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "D'une radio que tu lies à ton compte, on garde le nom et la clé publique, jusqu'à ce que tu la dissocies ou que ton compte soit supprimé.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "D'un répéteur sans position connue, nous savons seulement que tu l'as entendu en route. Il peut se trouver ailleurs.",
@@ -32864,6 +32884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Se connecter avec ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Inscription d'abord",
     "_ai": true,
@@ -34753,6 +34778,11 @@
     "value": "Ça n'a pas marché. Réessaie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Ça n'a pas marché. Réessaie.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Impossible de lire ce fichier.",
@@ -37659,6 +37689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Ce navigateur ne peut pas se connecter à une radio. Utilise Chrome ou Edge sur un ordinateur ou sur Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Ce navigateur ne peut pas copier l'image. Télécharge-la plutôt.",
     "_ai": true,
@@ -38159,6 +38194,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Cette radio appartient à un autre compte. Dissocie-la d'abord là-bas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Cette radio ne peut pas signer les jetons de broker sur l'appareil, donc le navigateur doit lire sa clé privée localement pour les signer. La clé reste dans ce navigateur, n'est jamais envoyée nulle part et est effacée de la mémoire juste après la signature. Autoriser ?",
     "_ai": true,
@@ -38168,6 +38208,16 @@
     "value": "Cette radio ne peut pas signer seule. Ton navigateur doit donc lire sa clé privée pour signer pour « Classement ». La clé reste dans ce navigateur, n'est jamais envoyée nulle part et est effacée de la mémoire juste après. Tu autorises cela ?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Cette radio ne peut pas signer. Mets à jour son firmware et réessaie.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Cette radio n'est pas encore liée à un compte. Connecte-toi avec ton adresse mail, puis lie-la dans Réglages.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Ce répéteur avait déjà une vérification valable. Ta vérification est enregistrée, mais ne compte pas pour « Classement ».",
@@ -39539,6 +39589,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Dissocier",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Expéditeur sans nom",
     "_ai": true,
@@ -40163,6 +40218,11 @@
     "value": "En attente de ta position",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "En attente de ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Attend un créneau libre au plus",
@@ -42394,6 +42454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Ça marche si tu l'as déjà liée à ton compte.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Fonctionne dans un navigateur Chromium (Chrome ou Edge). Garde cet onglet ouvert et l'ordinateur allumé pendant l'envoi.",
     "_ai": true,
@@ -42644,6 +42709,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Tu ne pourras plus te connecter avec {name}. Le nœud reste à toi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Tu peux publier dès que ton site a un logo et une région. Tu règles les deux dans la console.",
     "_ai": true,
@@ -42658,6 +42728,11 @@
     "value": "Tu peux enregistrer 24 questions. La plus ancienne a été supprimée.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Avec ces radios, tu te connectes sans mail.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Tu peux toujours lire tes messages. Ce que tu envoies maintenant attend ici. Une fois la connexion rétablie, tu choisis si ça part.",
@@ -43573,6 +43648,11 @@
     "value": "Tes réglages radio décident quelles radios peuvent parler avec la tienne. Configuration indique ceux à utiliser.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Ta radio signe un code. La clé reste sur la radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Ta radio repart de zéro, comme si elle était neuve.",
@@ -46253,6 +46333,11 @@
     "value": "lien",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "liée le {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "liens",
@@ -51133,6 +51218,16 @@
     "value": "{name} est reçu par {d} observateurs de plus par heure que {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} est liée.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} est liée. Son nœud appartient à quelqu'un qui l'a prouvé avant.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} n'est pas un observateur. Seuls les observateurs transmettent ceci.",

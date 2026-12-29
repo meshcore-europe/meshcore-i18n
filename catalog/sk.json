@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Prepojiť rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Prepojiť ďalšie rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Linková bilancia",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Okno spojení",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Prepoj svoje rádio s účtom. Potom sa môžeš prihlásiť aj ním, bez e-mailu, a uzol toho rádia je hneď tvoj.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Radar kvality spojení",
@@ -23048,6 +23063,11 @@
     "value": "Obsadený",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "Pri rádiu, ktoré prepojíš so svojím účtom, uchovávame názov a verejný kľúč, kým prepojenie nezrušíš alebo kým sa tvoj účet nezmaže.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "O repeateri bez známej polohy vieme len to, že ho bolo cestou počuť. Môže stáť inde.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Prihlásiť sa svojím rádiom",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Najprv sa prihlás",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "Nepodarilo sa. Skús to znova.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "Nepodarilo sa. Skús to znova.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "Tento súbor sa nepodarilo prečítať.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Tento prehliadač sa nedokáže pripojiť k rádiu. Použi Chrome alebo Edge na počítači alebo na Androide.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Tento prehliadač nevie skopírovať obrázok. Stiahni si ho.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Toto rádio patrí k inému účtu. Najprv tam zruš prepojenie.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Toto rádio nevie podpisovať tokeny brokera v zariadení. Prehliadač preto musí lokálne prečítať jeho súkromný kľúč a podpísať ich. Kľúč zostáva v tomto prehliadači, nikam sa neposiela a hneď po podpísaní sa vymaže z pamäte. Povoliť?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Toto rádio nevie podpisovať samo. Preto musí tvoj prehliadač prečítať jeho súkromný kľúč, aby podpísal pre Rebríček. Kľúč zostane v tomto prehliadači, nikam sa neodošle a hneď potom sa vymaže z pamäte. Povoliť?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Toto rádio nevie podpisovať. Aktualizuj jeho firmvér a skús to znova.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Toto rádio ešte nie je prepojené so žiadnym účtom. Prihlás sa e-mailovou adresou a potom ho prepoj v Nastaveniach.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Tento repeater už mal platné overenie. Tvoje overenie je uložené, ale do Rebríčka sa nepočíta.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Zrušiť prepojenie",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Odosielateľ bez mena",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Čakám na tvoju polohu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Čaká sa na tvoje rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Čaká na medzeru najviac",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Funguje, ak už máš rádio prepojené so svojím účtom.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Funguje v prehliadači Chromium (Chrome alebo Edge). Kým posiela dáta, nechaj túto kartu otvorenú a počítač zapnutý.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Rádiom {name} sa už neprihlásiš. Uzol zostáva tvoj.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Zverejniť môžeš, keď má stránka logo a región. Oboje nastavíš v konzole.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Môžeš uložiť 24 otázok. Najstaršia bola odstránená.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Týmito rádiami sa prihlásiš bez e-mailu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Svoje správy môžeš čítať ďalej. Čo teraz pošleš, počká tu. Po opätovnom pripojení si vyberieš, či sa to odošle.",
@@ -43493,6 +43568,11 @@
     "value": "Tvoje rádiové nastavenia určujú, ktoré rádiá sa s tvojím dorozumejú. Nastavenie ukazuje, ktoré použiť.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "Tvoje rádio podpíše kód. Kľúč zostáva v rádiu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "Tvoje rádio začne odznova, akoby bolo nové.",
@@ -46173,6 +46253,11 @@
     "value": "spojenie",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "prepojené {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "spojenia",
@@ -51053,6 +51138,16 @@
     "value": "{name}: za hodinu ho počuje o {d} observerov viac ako {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name}: prepojené.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name}: prepojené. Jeho uzol patrí niekomu, kto to preukázal skôr.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} nie je observer. Toto hlásia len observery.",

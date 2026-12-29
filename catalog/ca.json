@@ -16119,6 +16119,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "Vincula una ràdio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "Vincula una altra ràdio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "Balanç de l'enllaç",
     "_ai": true,
@@ -16188,6 +16198,11 @@
     "value": "Finestra dels enllaços",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "Vincula la teva ràdio al teu compte. Així també podràs iniciar la sessió amb ella, sense correu, i el node d'aquesta ràdio serà teu de seguida.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "Radar de qualitat d'enllaç",
@@ -23048,6 +23063,11 @@
     "value": "Ocupat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "D'una ràdio que vincules al teu compte guardem el nom i la clau pública, fins que la desvincules o s'elimina el teu compte.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "D'un repetidor sense posició coneguda només sabem que l'has sentit pel camí. Pot ser en un altre lloc.",
@@ -32804,6 +32824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "Inicia la sessió amb la teva ràdio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "Apunta-t'hi abans",
     "_ai": true,
@@ -34673,6 +34698,11 @@
     "value": "No ha funcionat. Torna-ho a provar.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "No ha funcionat. Torna-ho a provar.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "No s'ha pogut llegir aquest fitxer.",
@@ -37579,6 +37609,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "Aquest navegador no es pot connectar a una ràdio. Fes servir Chrome o Edge en un ordinador o a Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "Aquest navegador no pot copiar la imatge. Descarrega-la.",
     "_ai": true,
@@ -38079,6 +38114,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "Aquesta ràdio és d'un altre compte. Primer desvincula-la allà.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Aquesta ràdio no pot signar tokens de broker al dispositiu, així que el navegador n'ha de llegir la clau privada localment per signar-los. La clau es queda en aquest navegador, no s'envia enlloc i s'esborra de la memòria just després de signar. Ho permets?",
     "_ai": true,
@@ -38088,6 +38128,16 @@
     "value": "Aquesta ràdio no pot signar sola. Per això el navegador ha de llegir-ne la clau privada per signar per a Rànquing. La clau es queda en aquest navegador, no s'envia enlloc i s'esborra de la memòria tot seguit. Ho permets?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "Aquesta ràdio no pot signar. Actualitza'n el firmware i torna-ho a provar.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "Aquesta ràdio encara no està vinculada a cap compte. Inicia la sessió amb la teva adreça de correu i després vincula-la a Configuració.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "Aquest repetidor ja tenia una comprovació vàlida. La teva comprovació s'ha desat, però no compta per a Rànquing.",
@@ -39459,6 +39509,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "Desvincula",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "Remitent sense nom",
     "_ai": true,
@@ -40083,6 +40138,11 @@
     "value": "Esperant la teva ubicació",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "Esperant la teva ràdio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "Espera un buit com a màxim",
@@ -42314,6 +42374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "Funciona si abans l'has vinculada al teu compte.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "Funciona en un navegador Chromium (Chrome o Edge). Mantén aquesta pestanya oberta i l'ordinador despert mentre envia dades.",
     "_ai": true,
@@ -42564,6 +42629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "Ja no podràs iniciar la sessió amb {name}. El node continua sent teu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "Pots publicar quan el teu lloc tingui un logotip i una regió. Tots dos els configures a la consola.",
     "_ai": true,
@@ -42578,6 +42648,11 @@
     "value": "Pots desar 24 preguntes. S'ha eliminat la més antiga.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "Amb aquestes ràdios pots iniciar la sessió sense correu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "Encara pots llegir els teus missatges. El que enviïs ara s'espera aquí. Quan tornis a connectar, tries tu si surt.",
@@ -43493,6 +43568,11 @@
     "value": "La configuració de la teva ràdio decideix quines ràdios poden parlar amb la teva. Configuració et mostra quina has de fer servir.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "La teva ràdio signa un codi. La clau es queda a la ràdio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "La teva ràdio torna a començar de zero, com si fos nova.",
@@ -46173,6 +46253,11 @@
     "value": "enllaç",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "vinculada el {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "enllaços",
@@ -51053,6 +51138,16 @@
     "value": "{name}: per hora el senten {d} observadors més que a {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "{name} està vinculada.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "{name} està vinculada. El seu node és d'algú que ho va demostrar abans.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} no és un observador. Només els observadors informen d'això.",

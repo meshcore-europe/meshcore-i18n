@@ -16159,6 +16159,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Link a radio": {
+    "value": "اربط راديو",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Link another radio": {
+    "value": "اربط راديو آخر",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Link budget": {
     "value": "ميزانية الرابط",
     "_ai": true,
@@ -16228,6 +16238,11 @@
     "value": "نافذة الروابط",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link your radio to your account. You can then sign in with it too, without mail, and the node of that radio is yours at once.": {
+    "value": "اربط الراديو بحسابك. عندها يمكنك تسجيل الدخول به أيضًا، من دون بريد، وتصبح عقدة ذلك الراديو لك فورًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Link-quality radar": {
     "value": "رادار جودة الروابط",
@@ -23098,6 +23113,11 @@
     "value": "مشغولة",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Of a radio you link to your account we store the name and the public key, until you unlink it or your account is deleted.": {
+    "value": "من الراديو الذي تربطه بحسابك نحفظ الاسم والمفتاح العام، حتى تلغي ربطه أو يُحذف حسابك.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Of a repeater without a known position we only know that you heard it on the way. It can stand somewhere else.": {
     "value": "المكرّر الذي لا نعرف موقعه نعرف عنه فقط أنك سمعته في الطريق. قد يكون في مكان آخر.",
@@ -32864,6 +32884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Sign in with your radio": {
+    "value": "سجّل الدخول بالراديو الخاص بك",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Sign up first": {
     "value": "سجّل أولًا",
     "_ai": true,
@@ -34753,6 +34778,11 @@
     "value": "لم ينجح ذلك. حاول مجددًا.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "That did not work. Try again.\u0004nx_radio_link_failed": {
+    "value": "لم ينجح ذلك. حاول مجددًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "That file could not be read.": {
     "value": "تعذّرت قراءة هذا الملف.",
@@ -37659,6 +37689,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
+    "value": "لا يستطيع هذا المتصفح الاتصال براديو. استخدم Chrome أو Edge على حاسوب أو على Android.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot copy the image. Download it instead.": {
     "value": "لا يستطيع هذا المتصفح نسخ الصورة. نزّلها بدلًا من ذلك.",
     "_ai": true,
@@ -38159,6 +38194,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "This radio belongs to another account. Unlink it there first.": {
+    "value": "هذا الراديو يخص حسابًا آخر. ألغِ ربطه هناك أولًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "هذا الراديو لا يستطيع توقيع رموز الوسطاء على الجهاز، لذا يجب أن يقرأ المتصفح مفتاحه الخاص محليًا ليوقّعها. يبقى المفتاح في هذا المتصفح، ولا يُرسل إلى أي مكان أبدًا، ويُمحى من الذاكرة فور التوقيع. أتسمح بذلك؟",
     "_ai": true,
@@ -38168,6 +38208,16 @@
     "value": "هذا الراديو لا يستطيع التوقيع بنفسه. لذلك يجب أن يقرأ متصفحك مفتاحه الخاص ليوقّع لـ «الترتيب». يبقى المفتاح في هذا المتصفح، ولا يُرسل إلى أي مكان، ويُمحى من الذاكرة فورًا بعد ذلك. هل تسمح بهذا؟",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This radio cannot sign. Update its firmware and try again.": {
+    "value": "لا يستطيع هذا الراديو التوقيع. حدّث برنامجه الثابت وحاول مجددًا.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "This radio is not linked to an account yet. Sign in with your mail address, then link it under Settings.": {
+    "value": "هذا الراديو غير مرتبط بحساب بعد. سجّل الدخول ببريدك الإلكتروني، ثم اربطه من الإعدادات.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This repeater already had a check that holds. Your check is saved, but does not count for Ranking.": {
     "value": "لهذا المكرّر تحقق صالح سابق. حُفظ تحققك، لكنه لا يُحتسب في «الترتيب».",
@@ -39539,6 +39589,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Unlink": {
+    "value": "إلغاء الربط",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Unnamed sender": {
     "value": "مرسل بلا اسم",
     "_ai": true,
@@ -40163,6 +40218,11 @@
     "value": "بانتظار موقعك",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Waiting for your radio": {
+    "value": "بانتظار الراديو الخاص بك",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Waits for a gap at most": {
     "value": "أقصى انتظار لفجوة",
@@ -42394,6 +42454,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Works if you linked it to your account before.": {
+    "value": "يعمل إذا ربطته بحسابك من قبل.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Works in a Chromium browser (Chrome or Edge). Keep this tab open and the computer awake while it feeds.": {
     "value": "يعمل في متصفح Chromium (Chrome أو Edge). أبقِ هذا التبويب مفتوحًا والحاسوب مستيقظًا أثناء التغذية.",
     "_ai": true,
@@ -42644,6 +42709,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can no longer sign in with {name}. The node stays yours.": {
+    "value": "لن يمكنك بعدها تسجيل الدخول باستخدام {name}. تبقى العقدة لك.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You can publish once your site has a logo and a region. You set both in the console.": {
     "value": "يمكنك النشر عندما يكون لموقعك شعار ومنطقة. تضبط كليهما في لوحة التحكم.",
     "_ai": true,
@@ -42658,6 +42728,11 @@
     "value": "يمكنك حفظ 24 سؤالًا. حُذف أقدم سؤال.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You can sign in with these radios, without mail.": {
+    "value": "يمكنك تسجيل الدخول بهذه الراديوهات، من دون بريد.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You can still read your messages. What you send now waits here. Once you are connected again, you choose whether it goes out.": {
     "value": "لا يزال بإمكانك قراءة رسائلك. ما ترسله الآن ينتظر هنا. عندما تتصل من جديد، تختار أنت هل يُرسَل أم لا.",
@@ -43573,6 +43648,11 @@
     "value": "إعدادات جهازك تحدّد أي الأجهزة يمكنها التحدث معه. صفحة الإعداد تعرض ما تستخدمه.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. The key stays on the radio.": {
+    "value": "يوقّع الراديو رمزًا. يبقى المفتاح على الراديو.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio starts over, as if it were new.": {
     "value": "يبدأ الراديو الخاص بك من الصفر، كأنه جديد.",
@@ -46253,6 +46333,11 @@
     "value": "رابط",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "linked on {date}": {
+    "value": "رُبط في {date}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "links": {
     "value": "روابط",
@@ -51133,6 +51218,16 @@
     "value": "{name}: يسمعه {d} مراقبين أكثر في الساعة مقارنة بـ {other}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is linked.": {
+    "value": "تم ربط {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{name} is linked. Its node belongs to someone who proved it earlier.": {
+    "value": "تم ربط {name}. عقدته تخص شخصًا أثبت ملكيتها من قبل.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{name} is not an observer. Only observers report this.": {
     "value": "{name} ليس مراقبًا. المراقبون وحدهم يبلّغون عن هذا.",
