@@ -11547,7 +11547,7 @@
   "nx_dl_src_csenders": "Only a number, no names. Who changes name counts twice.",
   "nx_dl_src_heardby": "A packet counts once. For a country it counts once in each area that heard it, with the observers there. Kept 90 days.",
   "nx_dl_src_requests": "Only for the whole mesh. A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them.",
-  "nx_dl_src_scoped": "Only for the whole mesh. Only messages in channels, also the ones we cannot read.",
+  "nx_dl_src_scoped": "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.",
   "nx_dl_src_msglen": "From the messages in channels we have the key of.",
   "nx_dl_src_linkkm": "Links last seen in this period, between two nodes with a position.",
   "nx_dl_src_snrs": "Every reception by an observer counts, directly and over repeaters.",
