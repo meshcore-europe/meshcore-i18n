@@ -2529,6 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+    "value": "Po 2 minučių nė vienas stebėtojas tavo žinutės neišgirdo. Peržiūrime 4 dalykus, pirmiausia labiausiai tikėtiną.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Po žinutės {after}: trūksta {missing}, retransliatorius sulaikė {dropped}, pakeliui dingo {lost}.",
     "_ai": true,
@@ -3163,6 +3168,11 @@
     "value": "Skelbimas praneša kitiems, kad tavo radijas yra, ir nurodo jo pavadinimą bei raktą. Šis puslapis jį siunčia tik tada, kai paspaudi „Siųsti“.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "An advert tells the mesh the name and key of your radio. Your radio only sends one when you press the advert button in the app. Choose the flood advert: repeaters pass that one on.": {
+    "value": "Skelbimas praneša mesh tinklui tavo radijo pavadinimą ir raktą. Tavo radijas jį išsiunčia tik tada, kai programėlėje paspaudi skelbimo mygtuką. Pasirink flood skelbimą: jį retransliatoriai persiunčia toliau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "An advert that several observers heard counts once. Relayed adverts do not count.": {
     "value": "Skelbimas, kurį išgirdo keli stebėtojai, skaičiuojamas kartą. Retransliuoti skelbimai neskaičiuojami.",
@@ -8449,6 +8459,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Did you send an advert?": {
+    "value": "Ar išsiuntei skelbimą?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Did you set the region of your area?": {
+    "value": "Ar nustatei savo apylinkės regioną?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Did your message arrive?": {
     "value": "Ar tavo žinutė pasiekė tikslą?",
     "_ai": true,
@@ -13714,6 +13734,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "How to find a repeater": {
+    "value": "Kaip rasti retransliatorių",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How to find your observer on the MeshCore Analyzer.": {
     "value": "Kaip rasti savo stebėtoją MeshCore Analyzer.",
     "_ai": true,
@@ -13753,6 +13778,21 @@
     "value": "Kaip išsiųsti privačią žinutę MeshCore",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "How to send an advert": {
+    "value": "Kaip išsiųsti skelbimą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set a region": {
+    "value": "Kaip nustatyti regioną",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set them": {
+    "value": "Kaip juos nustatyti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How to show it": {
     "value": "Kaip rodyti",
@@ -13818,6 +13858,11 @@
     "value": "Esu šiame sąraše. Ką galiu padaryti?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "I hear nothing back myself": {
+    "value": "Aš nieko negirdžiu atgal",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "I know a fresh install wipes my node's keys and contacts.": {
     "value": "Žinau, kad švarus diegimas ištrina mano mazgo raktus ir kontaktus.",
@@ -14514,6 +14559,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Is a repeater in range?": {
+    "value": "Ar retransliatorius yra pasiekiamas?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Is it allowed?": {
     "value": "Ar tai leidžiama?",
     "_ai": true,
@@ -14583,6 +14633,11 @@
     "value": "Nėra tavo grupės?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio on the same settings?": {
+    "value": "Ar tavo radijo nustatymai tokie patys?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Meno sala",
@@ -16683,6 +16738,11 @@
     "value": "Ieškoti prefiksų",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Look your radio up to see when we last heard it.": {
+    "value": "Surask čia savo radiją ir pamatysi, kada jį girdėjome paskutinį kartą.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Looked {ago}": {
     "value": "Ieškota {ago}",
@@ -21774,6 +21834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+    "value": "Ne kiekviena žinutė kanale #test sulaukia atsakymo, todėl tyla nebūtinai reiškia gedimą. Ar kiti kanalai irgi tyli? Tada peržiūrėk šiuos 4 dalykus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ne kiekviena eilutė yra interneto tiltas. Kambario serveris ar botas šalia stebėtojo atrodo taip pat. Tik eilutės, pažymėtos „Interneto tiltas, patvirtinta“, tikrai juo yra.",
     "_ai": true,
@@ -22133,6 +22198,11 @@
     "value": "Dar nieko neišgirsta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing heard yet.": {
+    "value": "Kol kas nieko negirdėti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing heard yet. Every packet your radio hears shows up here.": {
     "value": "Kol kas nieko negirdėta. Kiekvienas paketas, kurį išgirsta tavo radijas, pasirodo čia.",
@@ -24123,6 +24193,11 @@
     "value": "Atidaryti analizę",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open the app, choose the channel #test and send exactly this text. We know your message by its number.": {
+    "value": "Atidaryk programėlę, pasirink kanalą #test ir išsiųsk tiksliai šį tekstą. Tavo žinutę atpažįstame iš skaičiaus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Open the console": {
     "value": "Atidaryk konsolę",
@@ -29139,6 +29214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Right, next": {
+    "value": "Teisingai, toliau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Rings: a repeater offers the update": {
     "value": "Žiedai: retransliatorius siūlo atnaujinimą",
     "_ai": true,
@@ -30084,6 +30164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "See the way on the map": {
+    "value": "Žiūrėti kelią žemėlapyje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "See the year": {
     "value": "Žiūrėti metus",
     "_ai": true,
@@ -30343,6 +30428,11 @@
     "value": "Siųsk nustatymus",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Send this message in the channel #test": {
+    "value": "Išsiųsk šią žinutę kanale #test",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Send this message over the radio": {
     "value": "Siųsti šią žinutę radiju",
@@ -32674,6 +32764,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
+    "value": "Kai kurie retransliatoriai persiunčia toliau tik žinutes su regionu. Be tavo apylinkės regiono jie tavąją atmeta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Šį brokerį jau pasiūlė kažkas kitas. Paprašyk komandos suteikti tau jo brokerio vaidmenį.",
     "_ai": true,
@@ -33124,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Start the test": {
+    "value": "Pradėti testą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Start unknown": {
     "value": "Pradžia nežinoma",
     "_ai": true,
@@ -33289,6 +33389,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Step {n} of 3": {
+    "value": "{n} žingsnis iš 3",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Step {n} of {m}": {
     "value": "Žingsnis {n} iš {m}",
     "_ai": true,
@@ -33313,6 +33418,11 @@
     "value": "Vis dar užimta: sustoja ir plačiausias regionas. Tavo paties regionas praeina visada.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing? Ask your local group": {
+    "value": "Vis dar nieko? Paklausk savo vietinės grupės",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Stop": {
     "value": "Sustabdyti",
@@ -33939,6 +34049,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Test again": {
+    "value": "Testuoti dar kartą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Test boot confirmed": {
     "value": "Bandomasis paleidimas patvirtintas",
     "_ai": true,
@@ -33968,6 +34083,11 @@
     "value": "Pirma išbandyk ryšį, tada siųsk pasiūlymą.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Test whether anyone hears you": {
+    "value": "Patikrink, ar kas nors tave girdi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tested links": {
     "value": "Išbandytos jungtys",
@@ -36094,6 +36214,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
+    "value": "Retransliatoriai netoli tavęs naudoja ne visi tuos pačius nustatymus: {a} arba {b}. Tavo radijas girdi tik retransliatorius su tais pačiais skaičiais.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
+    "value": "Retransliatoriai netoli tavęs naudoja {values}. Jei 1 skaičius skiriasi, nieko negirdi ir niekas negirdi tavęs.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Retransliatoriai, kurie jį išgirdo pirmi, stovi beveik vienoje linijoje. Jis gali būti bet kurioje jos pusėje, todėl apskritimas didelis.",
     "_ai": true,
@@ -36463,6 +36593,16 @@
     "value": "Technologija už analizatoriaus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The test could not start.": {
+    "value": "Testo pradėti nepavyko.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The test is starting": {
+    "value": "Testas prasideda",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The test ran on another address: {url}": {
     "value": "Bandymas atliktas kitu adresu: {url}",
@@ -39454,6 +39594,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We are listening. It takes 2 minutes at most.": {
+    "value": "Klausomės. Tai trunka ne ilgiau kaip 2 minutes.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We are listening. Nothing heard yet, {time}. This can take a minute.": {
+    "value": "Klausomės. Kol kas nieko negirdėti, {time}. Tai gali užtrukti minutę.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We are reading the channels on your radio.": {
     "value": "Skaitome kanalus tavo radijuje.",
     "_ai": true,
@@ -39618,6 +39768,11 @@
     "value": "Mums nepavyko rasti siuntėjo. Bandyk vėliau.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "We could not look whether your message was heard.": {
+    "value": "Nepavyko patikrinti, ar tavo žinutė buvo išgirsta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We could not read every channel slot on your radio, so we changed nothing. Disconnect and connect it again, then try once more.": {
     "value": "Nepavyko perskaityti visų kanalų vietų tavo radijuje, todėl nieko nepakeitėme. Atjunk ir vėl prijunk jį, tada bandyk dar kartą.",
@@ -40228,6 +40383,11 @@
     "value": "Kas tai?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What is your node called?": {
+    "value": "Kaip vadinasi tavo mazgas?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "What it adds": {
     "value": "Ką tai prideda",
@@ -41364,6 +41524,21 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Within {km} km of your place we heard 1 repeater in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "{km} km spinduliu nuo tavo vietos per pastarąsias {days} dienas girdėjome 1 retransliatorių. Esi patalpoje? Išeik į lauką arba prieik prie aukšto lango ir išsiųsk žinutę dar kartą.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard no repeater in the last {days} days. Then there is probably nobody to pass your message on.": {
+    "value": "{km} km spinduliu nuo tavo vietos per pastarąsias {days} dienas negirdėjome nė vieno retransliatoriaus. Tada tikriausiai nėra kam persiųsti tavo žinutės toliau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard {n} repeaters in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "{km} km spinduliu nuo tavo vietos per pastarąsias {days} dienas girdėjome {n} retransliatorius. Esi patalpoje? Išeik į lauką arba prieik prie aukšto lango ir išsiųsk žinutę dar kartą.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Without a comparison": {
     "value": "Be palyginimo",
     "_ai": true,
@@ -41569,6 +41744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yes, you are heard.": {
+    "value": "Taip, tave girdi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Yes. Part of the 868 MHz band is free to use across Europe. A repeater needs no licence either. You do have to follow the rules.": {
     "value": "Taip. Dalį 868 MHz juostos visoje Europoje galima naudoti laisvai. Retransliatoriui licencijos irgi nereikia. Tačiau taisyklių laikytis privalai.",
     "_ai": true,
@@ -41613,6 +41793,11 @@
     "value": "Esi netoli {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You are heard, but hear nothing back.": {
+    "value": "Tave girdi, bet tu nieko negirdi atgal.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You are in the area of {name}. No answer yet.": {
     "value": "Esi {name} srityje. Atsakymo dar nėra.",
@@ -41818,6 +42003,11 @@
     "value": "Tu siunti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You send 1 message in the channel #test, and we look whether the mesh heard it. It takes 2 minutes at most.": {
+    "value": "Išsiunti 1 žinutę kanale #test, o mes žiūrime, ar mesh tinklas ją išgirdo. Tai trunka ne ilgiau kaip 2 minutes.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You send this as {name}.": {
     "value": "Siunti tai kaip {name}.",
@@ -42118,6 +42308,11 @@
     "value": "Tavo mesh tinklas didesnis, nei manai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your message arrived. This is what we heard of it:": {
+    "value": "Tavo žinutė atėjo. Štai ką iš jos išgirdome:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your name": {
     "value": "Tavo vardas",
@@ -45889,6 +46084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "observer heard it\u0004nx_hp_ht_obs_one": {
+    "value": "stebėtojas ją išgirdo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "observer takes part": {
     "value": "stebėtojas dalyvauja",
     "_ai": true,
@@ -45928,6 +46128,11 @@
     "value": "stebėtojai ją išgirdo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "observers heard it\u0004nx_hp_ht_obs": {
+    "value": "stebėtojai ją išgirdo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observers in the last hour": {
     "value": "stebėtojai per paskutinę valandą",
@@ -47039,6 +47244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater passed it on": {
+    "value": "retransliatorius ją persiuntė toliau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "repeater reports that it runs it": {
     "value": "retransliatorius praneša, kad ją naudoja",
     "_ai": true,
@@ -47113,6 +47323,11 @@
     "value": "tik retransliatoriai",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "repeaters passed it on": {
+    "value": "retransliatoriai ją persiuntė toliau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "repeaters report that they run it": {
     "value": "retransliatorių praneša, kad ją naudoja",

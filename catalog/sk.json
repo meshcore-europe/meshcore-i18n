@@ -2529,6 +2529,11 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "After 2 minutes no observer has heard your message. We go through 4 things, the most likely first.": {
+    "value": "Po 2 minútach tvoju správu nepočul žiadny observer. Prejdeme 4 veci, najpravdepodobnejšiu ako prvú.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Po správe {after}: {missing} chýba, {dropped} zadržal repeater, {lost} sa stratilo po ceste.",
     "_ai": true,
@@ -3163,6 +3168,11 @@
     "value": "Advert hovorí ostatným, že tvoje rádio existuje, a uvádza jeho názov a kľúč. Táto stránka ho odošle, len keď stlačíš „Odoslať“.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "An advert tells the mesh the name and key of your radio. Your radio only sends one when you press the advert button in the app. Choose the flood advert: repeaters pass that one on.": {
+    "value": "Advert povie meshu názov a kľúč tvojho rádia. Rádio ho pošle len vtedy, keď v aplikácii stlačíš tlačidlo advertu. Vyber flood advert: ten repeatery posielajú ďalej.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "An advert that several observers heard counts once. Relayed adverts do not count.": {
     "value": "Advert, ktorý počulo viac observerov, sa počíta raz. Preposlané adverty sa nepočítajú.",
@@ -8449,6 +8459,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Did you send an advert?": {
+    "value": "Išiel od teba advert?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Did you set the region of your area?": {
+    "value": "Je nastavený región tvojej oblasti?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Did your message arrive?": {
     "value": "Dorazila tvoja správa?",
     "_ai": true,
@@ -13714,6 +13734,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "How to find a repeater": {
+    "value": "Ako nájsť repeater",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "How to find your observer on the MeshCore Analyzer.": {
     "value": "Ako nájdeš svoj observer v MeshCore Analyzer.",
     "_ai": true,
@@ -13753,6 +13778,21 @@
     "value": "Ako poslať súkromnú správu v MeshCore",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "How to send an advert": {
+    "value": "Ako poslať advert",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set a region": {
+    "value": "Ako nastaviť región",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "How to set them": {
+    "value": "Ako ich nastaviť",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "How to show it": {
     "value": "Ako to zobraziť",
@@ -13818,6 +13858,11 @@
     "value": "Som na tomto zozname. Čo môžem urobiť?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "I hear nothing back myself": {
+    "value": "Ku mne sa nič nevracia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "I know a fresh install wipes my node's keys and contacts.": {
     "value": "Viem, že čistá inštalácia vymaže kľúče a kontakty môjho uzla.",
@@ -14514,6 +14559,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Is a repeater in range?": {
+    "value": "Je v dosahu nejaký repeater?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Is it allowed?": {
     "value": "Je to povolené?",
     "_ai": true,
@@ -14583,6 +14633,11 @@
     "value": "Chýba tu tvoja skupina?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio on the same settings?": {
+    "value": "Má tvoje rádio rovnaké nastavenia?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Ostrov Man",
@@ -16683,6 +16738,11 @@
     "value": "Vyhľadať prefixy",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Look your radio up to see when we last heard it.": {
+    "value": "Vyhľadaj tu svoje rádio a uvidíš, kedy sme ho naposledy počuli.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Looked {ago}": {
     "value": "Hľadané {ago}",
@@ -21774,6 +21834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 4 things.": {
+    "value": "Nie každá správa v #test dostane odpoveď, takže ticho nemusí znamenať poruchu. Je ticho aj v ostatných kanáloch? Potom prejdi tieto 4 veci.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Nie každý riadok je internetový most. Room server alebo bot vedľa observera vyzerá rovnako. Len pri riadkoch označených „Internetový most, potvrdený“ je to isté.",
     "_ai": true,
@@ -22133,6 +22198,11 @@
     "value": "Zatiaľ nič nepočuť",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing heard yet.": {
+    "value": "Zatiaľ nič.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing heard yet. Every packet your radio hears shows up here.": {
     "value": "Zatiaľ nebolo nič počuť. Každý paket, ktorý tvoje rádio počuje, sa ukáže tu.",
@@ -24123,6 +24193,11 @@
     "value": "Otvoriť analýzu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open the app, choose the channel #test and send exactly this text. We know your message by its number.": {
+    "value": "Otvor aplikáciu, vyber kanál #test a pošli presne tento text. Tvoju správu spoznáme podľa čísla.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Open the console": {
     "value": "Otvoriť konzolu",
@@ -29139,6 +29214,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Right, next": {
+    "value": "Sedí, ďalej",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Rings: a repeater offers the update": {
     "value": "Kruhy: repeater ponúka aktualizáciu",
     "_ai": true,
@@ -30084,6 +30164,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "See the way on the map": {
+    "value": "Zobraziť cestu na mape",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "See the year": {
     "value": "Pozri rok",
     "_ai": true,
@@ -30343,6 +30428,11 @@
     "value": "Odošli nastavenia",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Send this message in the channel #test": {
+    "value": "Pošli túto správu do kanála #test",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Send this message over the radio": {
     "value": "Odošli túto správu cez rádio",
@@ -32674,6 +32764,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters only pass on messages that carry a region. Without the region of your area they drop yours.": {
+    "value": "Niektoré repeatery posielajú ďalej len správy s regiónom. Bez regiónu tvojej oblasti tú tvoju zahodia.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Tento broker už ponúkol niekto iný. Požiadaj tím o rolu brokera preň.",
     "_ai": true,
@@ -33124,6 +33219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Start the test": {
+    "value": "Spustiť test",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Start unknown": {
     "value": "Začiatok neznámy",
     "_ai": true,
@@ -33289,6 +33389,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Step {n} of 3": {
+    "value": "Krok {n} z 3",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Step {n} of {m}": {
     "value": "Krok {n} z {m}",
     "_ai": true,
@@ -33313,6 +33418,11 @@
     "value": "Stále veľa prevádzky: zastaví sa aj najširší región. Tvoj vlastný región prejde vždy.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing? Ask your local group": {
+    "value": "Stále nič? Opýtaj sa miestnej skupiny",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Stop": {
     "value": "Zastav",
@@ -33939,6 +34049,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Test again": {
+    "value": "Testovať znova",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Test boot confirmed": {
     "value": "Testovacie spustenie potvrdené",
     "_ai": true,
@@ -33968,6 +34083,11 @@
     "value": "Najprv otestuj pripojenie, potom pošli ponuku.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Test whether anyone hears you": {
+    "value": "Otestuj, či ťa niekto počuje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tested links": {
     "value": "Otestované spojenia",
@@ -36094,6 +36214,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The repeaters near you do not all use the same settings: {a} or {b}. Your radio only hears the repeaters with the same numbers.": {
+    "value": "Repeatery v tvojom okolí nepoužívajú všetky rovnaké nastavenia: {a} alebo {b}. Tvoje rádio počuje len repeatery s rovnakými číslami.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The repeaters near you use {values}. If 1 number differs, you hear nothing and nobody hears you.": {
+    "value": "Repeatery v tvojom okolí používajú {values}. Keď sa 1 číslo líši, nič nepočuješ a nikto nepočuje teba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The repeaters that heard it first stand almost on one line. It can stand on either side of it, so the circle is large.": {
     "value": "Repeatery, ktoré ho počuli prvé, stoja takmer na jednej priamke. Uzol môže stáť na ktorejkoľvek strane, preto je kruh veľký.",
     "_ai": true,
@@ -36463,6 +36593,16 @@
     "value": "Technika za analyzátorom",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The test could not start.": {
+    "value": "Test sa nepodarilo spustiť.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "The test is starting": {
+    "value": "Test sa spúšťa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The test ran on another address: {url}": {
     "value": "Test prebehol na inej adrese: {url}",
@@ -39454,6 +39594,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We are listening. It takes 2 minutes at most.": {
+    "value": "Počúvame. Trvá to najviac 2 minúty.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We are listening. Nothing heard yet, {time}. This can take a minute.": {
+    "value": "Počúvame. Zatiaľ nič, {time}. Môže to trvať minútu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We are reading the channels on your radio.": {
     "value": "Čítame kanály v tvojom rádiu.",
     "_ai": true,
@@ -39618,6 +39768,11 @@
     "value": "Odosielateľa sa nám nepodarilo nájsť. Skús to znova neskôr.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "We could not look whether your message was heard.": {
+    "value": "Nepodarilo sa zistiť, či bolo tvoju správu počuť.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We could not read every channel slot on your radio, so we changed nothing. Disconnect and connect it again, then try once more.": {
     "value": "Nepodarilo sa nám prečítať všetky sloty kanálov v tvojom rádiu, preto sme nič nezmenili. Odpoj ho a znova pripoj, potom to skús ešte raz.",
@@ -40228,6 +40383,11 @@
     "value": "Čo to je?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "What is your node called?": {
+    "value": "Ako sa volá tvoj uzol?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "What it adds": {
     "value": "Čo prináša",
@@ -41364,6 +41524,21 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Within {km} km of your place we heard 1 repeater in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "Do {km} km od tvojho miesta sme za posledných {days} dní počuli 1 repeater. Si vnútri? Choď von alebo k vysoko položenému oknu a pošli správu znova.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard no repeater in the last {days} days. Then there is probably nobody to pass your message on.": {
+    "value": "Do {km} km od tvojho miesta sme za posledných {days} dní nepočuli žiadny repeater. Potom zrejme nie je nikto, kto by tvoju správu poslal ďalej.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Within {km} km of your place we heard {n} repeaters in the last {days} days. Are you indoors? Go outside or to a high window and send the message again.": {
+    "value": "Do {km} km od tvojho miesta sme za posledných {days} dní počuli {n} repeaterov. Si vnútri? Choď von alebo k vysoko položenému oknu a pošli správu znova.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Without a comparison": {
     "value": "Bez porovnania",
     "_ai": true,
@@ -41569,6 +41744,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yes, you are heard.": {
+    "value": "Áno, je ťa počuť.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Yes. Part of the 868 MHz band is free to use across Europe. A repeater needs no licence either. You do have to follow the rules.": {
     "value": "Áno. Časť pásma 868 MHz je v celej Európe voľne použiteľná. Ani repeater nepotrebuje licenciu. Pravidlá však musíš dodržiavať.",
     "_ai": true,
@@ -41613,6 +41793,11 @@
     "value": "Si blízko {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You are heard, but hear nothing back.": {
+    "value": "Je ťa počuť, ale k tebe sa nič nevracia.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You are in the area of {name}. No answer yet.": {
     "value": "Si v oblasti {name}. Zatiaľ bez odpovede.",
@@ -41818,6 +42003,11 @@
     "value": "Pošleš",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You send 1 message in the channel #test, and we look whether the mesh heard it. It takes 2 minutes at most.": {
+    "value": "Pošleš 1 správu do kanála #test a my sa pozrieme, či ju mesh počul. Trvá to najviac 2 minúty.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You send this as {name}.": {
     "value": "Posielaš to ako {name}.",
@@ -42118,6 +42308,11 @@
     "value": "Tvoj mesh je väčší, ako si myslíš",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your message arrived. This is what we heard of it:": {
+    "value": "Tvoja správa dorazila. Toto sme z nej počuli:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your name": {
     "value": "Tvoje meno",
@@ -45889,6 +46084,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "observer heard it\u0004nx_hp_ht_obs_one": {
+    "value": "observer ju počul",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "observer takes part": {
     "value": "observer sa zapája",
     "_ai": true,
@@ -45928,6 +46128,11 @@
     "value": "observerov to zachytilo",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "observers heard it\u0004nx_hp_ht_obs": {
+    "value": "observerov ju počulo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observers in the last hour": {
     "value": "observerov za poslednú hodinu",
@@ -47039,6 +47244,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "repeater passed it on": {
+    "value": "repeater ju poslal ďalej",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "repeater reports that it runs it": {
     "value": "repeater hlási, že ho používa",
     "_ai": true,
@@ -47113,6 +47323,11 @@
     "value": "iba repeatery",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "repeaters passed it on": {
+    "value": "repeaterov ju poslalo ďalej",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "repeaters report that they run it": {
     "value": "repeaterov hlási, že ho používajú",
