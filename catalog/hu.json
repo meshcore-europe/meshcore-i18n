@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 sziget látható",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 kapcsolat egyik vége nincs a csomópontlistában, ezt kihagyjuk a kapcsolatok ellenállóképességéből.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "A 400 km-nél hosszabb kapcsolat sosem számít. A 150 km-nél hosszabb kapcsolathoz 20 csomag kell. Az elmúlt 24 órában is hallani kellett.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Olyan kapcsolat is létezhet, amelyet senki sem hallott, főleg ahol kevés a megfigyelő.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Az 5-nél kevesebb csomagos kapcsolat nem számít. Az sem, amelyet utoljára 7 napnál régebben hallottak.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "A szigeteket nem sikerült betölteni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Nem sikerült betölteni a listát. Töltsd újra az oldalt, vagy próbáld újra egy perc múlva.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Átjátszók csoportjai, amelyekből nem hallottunk kapcsolatot a többihez",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Az 5-nél kevesebb megfigyelőből álló csoportokat kihagyjuk: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Jól van beállítva a rádiód?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Szigetek",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Nincs internet. Újra összehasonlítunk, amint online vagy.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Nincs látható sziget. Minden csoport, amelyet hallottunk, kapcsolódik a többihez.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Nincs ismert név",
@@ -34488,6 +34518,11 @@
     "value": "Koppints egy átjátszóra a kapcsolatai megtekintéséhez.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Koppints egy sorra a rálátáshoz, és keress ott átjátszóhelyet.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Koppints egy típusra az elrejtéséhez. A megfigyelő, a csatorna és a régió a címben utazik.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "ide: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "ma",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} és {b} adja át egymásnak a legtöbbet: {n} csomagot.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "{a} és {b} átjátszó · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} és {b}, mindkét irányban",
@@ -52608,6 +52653,11 @@
     "value": "{n} infra-csomópontnak van stabil kapcsolata. {m} stabil kapcsolat nélküli kimarad a gráfból.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "{n} sziget látható",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",

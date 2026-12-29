@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 otok u prikazu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 veza ima kraj koji nije na popisu čvorova i ne ulazi u otpornost veza.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Veza dulja od 400 km nikad se ne broji. Veza dulja od 150 km treba 20 paketa. Mora biti i čuta u zadnja 24 sata.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Veza koju nitko nije čuo ipak može postojati, osobito gdje ima malo observera.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Veza s manje od 5 paketa se ne broji. Ne broji se ni veza zadnji put čuta prije više od 7 dana.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Otoci se nisu mogli učitati.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Popis se nije mogao učitati. Ponovno učitaj stranicu ili pokušaj za minutu.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Skupine repetitora bez čujne veze s ostalima",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Skupine s manje od 5 observera su izostavljene: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Je li tvoj radio dobro postavljen?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Otoci",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Nema interneta. Ponovno ćemo usporediti kad budeš online.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Nema otoka u prikazu. Svaka skupina koju smo čuli povezana je s ostalima.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Nema poznatog imena",
@@ -34488,6 +34518,11 @@
     "value": "Dodirni repetitor da vidiš njegove veze.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Dodirni redak za liniju vidljivosti i ondje pronađi mjesto za relej.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Dodirni vrstu da je sakriješ. Observer, kanal i regija spremaju se u adresu.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "do {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "danas",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} i {b} jedan drugome prosljeđuju najviše, broj paketa: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "Repetitori: {a} i {b} · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} i {b}, oba smjera",
@@ -52608,6 +52653,11 @@
     "value": "{n} infrastrukturnih čvorova sa stabilnom vezom. {m} bez nje izostavljeno je iz grafa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "Otoci u prikazu: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",

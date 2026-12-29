@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 остров в изгледа",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 връзка има край, който не е в списъка с възли, и е изключена от устойчивостта на връзките.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Връзка над 400 km никога не се брои. Връзка над 150 km изисква 20 пакета. Тя трябва и да е чута през последните 24 часа.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Връзка, която никой не е чул, пак може да съществува, особено където има малко наблюдатели.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Връзка с по-малко от 5 пакета не се брои. Не се брои и връзка, чута за последно преди повече от 7 дни.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Островите не се заредиха.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Списъкът не можа да се зареди. Презареди страницата или опитай отново след минута.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Групи ретранслатори без чута връзка с останалите",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Групите с по-малко от 5 наблюдатели са изпуснати: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Правилно ли е настроено радиото ти?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Острови",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Няма интернет. Ще сравним отново, когато си онлайн.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Няма острови в изгледа. Всяка група, която чухме, е свързана с останалите.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Няма известно име",
@@ -34488,6 +34518,11 @@
     "value": "Докосни ретранслатор, за да видиш връзките му.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Докосни ред за пряката видимост и потърси там място за ретранслация.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Докосни тип, за да го скриеш. Наблюдател, канал и регион се пазят в адреса.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "до {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "днес",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} и {b} си препредават най-много: {n} пакета.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "{a} и {b} ретранслатора · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} и {b}, в двете посоки",
@@ -52608,6 +52653,11 @@
     "value": "{n} инфраструктурни възела със стабилна връзка. {m} без такава са извън графа.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "{n} острова в изгледа",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",

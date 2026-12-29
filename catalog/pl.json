@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 wyspa na widoku",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 połączenie ma koniec spoza listy węzłów i jest pominięte w odporności połączeń.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "Połączenie ponad 400 km nigdy się nie liczy. Połączenie ponad 150 km potrzebuje 20 pakietów. Musi też być słyszane w ciągu ostatnich 24 godzin.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "Połączenie, którego nikt nie usłyszał, i tak może istnieć, zwłaszcza tam, gdzie jest mało obserwatorów.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "Połączenie z mniej niż 5 pakietami się nie liczy. Połączenie ostatnio słyszane ponad 7 dni temu też nie.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Nie udało się wczytać wysp.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Nie udało się wczytać listy. Odśwież stronę albo spróbuj ponownie za minutę.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Grupy przekaźników bez usłyszanego połączenia z resztą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Grupy z mniej niż 5 obserwatorami są pominięte: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Czy twoje radio jest dobrze ustawione?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Wyspy",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Brak internetu. Porównamy ponownie, gdy będziesz online.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Brak wysp na widoku. Każda grupa, którą usłyszeliśmy, jest połączona z resztą.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Brak znanej nazwy",
@@ -34488,6 +34518,11 @@
     "value": "Dotknij przekaźnika, aby zobaczyć jego połączenia.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Dotknij wiersza, aby zobaczyć linię widoczności, i znajdź tam punkt na przekaźnik.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Dotknij typu, żeby go ukryć. Obserwator, kanał i region trafiają do adresu.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "do {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "dziś",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} i {b} przekazują sobie najwięcej, liczba pakietów: {n}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "Przekaźniki: {a} i {b} · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} i {b}, w obie strony",
@@ -52608,6 +52653,11 @@
     "value": "{n} węzłów infrastruktury ze stabilnym połączeniem. {m} bez takiego połączenia pomijamy w grafie.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "Wyspy na widoku: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",

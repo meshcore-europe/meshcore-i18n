@@ -374,6 +374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 island in view": {
+    "value": "1 ö på kartan",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 link has an end that is not in the node list and is left out of link resilience.": {
     "value": "1 länk har en ände som inte finns i nodlistan och räknas inte med i länkarnas motståndskraft.",
     "_ai": true,
@@ -1243,6 +1248,11 @@
     "value": "En länk över 400 km räknas aldrig. En länk över 150 km behöver 20 paket. Den måste också ha hörts de senaste 24 timmarna.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "A link that nobody heard can still exist, above all where there are few observers.": {
+    "value": "En länk som ingen har hört kan ändå finnas, särskilt där det finns få observers.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "A link with fewer than 5 packets does not count. Neither does a link last heard more than 7 days ago.": {
     "value": "En länk med färre än 5 paket räknas inte. Inte heller en länk som senast hördes för mer än 7 dagar sedan.",
@@ -7649,6 +7659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Could not load the islands.": {
+    "value": "Det gick inte att ladda öarna.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Could not load the list. Reload the page, or try again in a minute.": {
     "value": "Listan gick inte att ladda. Ladda om sidan eller försök igen om en minut.",
     "_ai": true,
@@ -12684,6 +12699,11 @@
     "_ai": true,
     "_seeded": "2026-10-31"
   },
+  "Groups of repeaters without a heard link to the rest": {
+    "value": "Grupper av repeatrar utan en hörd länk till resten",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Groups with fewer than 5 observers are left out: {n}.": {
     "value": "Grupper med färre än 5 observers är utelämnade: {n}.",
     "_ai": true,
@@ -14911,6 +14931,11 @@
   },
   "Is your radio set up right?": {
     "value": "Är din radio rätt inställd?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Islands": {
+    "value": "Öar",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -20338,6 +20363,11 @@
     "value": "Inget internet. Vi jämför igen när du är online.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "No islands in view. Every group we heard is linked to the rest.": {
+    "value": "Inga öar på kartan. Varje grupp vi har hört är länkad till resten.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "No known name": {
     "value": "Inget känt namn",
@@ -34488,6 +34518,11 @@
     "value": "Tryck på en repeater för att se dess förbindelser.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Tap a row for the line of sight, and look for a relay spot there.": {
+    "value": "Tryck på en rad för siktlinjen och hitta en reläplats där.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Tap a type to hide it. Observer, channel and region travel in the address.": {
     "value": "Tryck på en typ för att dölja den. Observer, kanal och region följer med i adressen.",
@@ -49459,6 +49494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to {name}": {
+    "value": "till {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "today": {
     "value": "i dag",
     "_ai": true,
@@ -50143,6 +50183,11 @@
     "value": "{a} och {b} skickar mest vidare till varandra: {n} paket.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{a} and {b} repeaters · {sf}": {
+    "value": "{a} och {b} repeatrar · {sf}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{a} and {b}, both directions": {
     "value": "{a} och {b}, båda riktningarna",
@@ -52608,6 +52653,11 @@
     "value": "{n} infranoder med en stabil länk. {m} utan en sådan är utelämnade ur grafen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} islands in view": {
+    "value": "{n} öar på kartan",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} km": {
     "value": "{n} km",
