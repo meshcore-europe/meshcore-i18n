@@ -10134,10 +10134,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Every line is a link that was among the 2,000 busiest of a day. The more often it comes back, the brighter it gets.": {
-    "value": "كل خط هو وصلة كانت في يوم ما ضمن أكثر 2000 وصلة نشاطًا. كلما تكرر ظهورها ازداد سطوعها.",
+  "Every line is a link that was among the 2,000 busiest of a day, as observers heard them, since {date}. The brightness counts days, not packets. The dots are radios at the place they report themselves, rounded to about 5 km. The colour is the radio setting of today, not of the day on show.": {
+    "value": "الوصلات كما سمعها المراقبون، منذ {date}. السطوع يعدّ الأيام لا الحزم. النقاط هي أجهزة راديو في المكان الذي تعلنه بنفسها، مقرّبًا إلى نحو 5 km. اللون هو إعداد الراديو اليوم، لا إعداد اليوم المعروض.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "2671ac62"
   },
   "Every message in the #wardriving channel from {from} to {to}. Next update: {next}.": {
     "value": "كل رسالة في قناة #wardriving من {from} إلى {to}. التحديث التالي: {next}.",
@@ -15659,6 +15660,12 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
+  "Large source added": {
+    "value": "أضيف مصدر كبير",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "5070cc50"
+  },
   "Largest dependency": {
     "value": "أكبر اعتماد",
     "_ai": true,
@@ -16474,11 +16481,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Links as observers heard them, since {date}. The brightness counts days, not packets. The dots are radios at the place they report themselves, rounded to about 5 km. The colour is the radio setting of today, not of the day on show.": {
-    "value": "الوصلات كما سمعها المراقبون، منذ {date}. السطوع يعدّ الأيام لا الحزم. النقاط هي أجهزة راديو في المكان الذي تعلنه بنفسها، مقرّبًا إلى نحو 5 km. اللون هو إعداد الراديو اليوم، لا إعداد اليوم المعروض.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Links as observers heard them, since {date}. The dots are radios at the place they report themselves, rounded to about 5 km. Night lights: NASA.": {
     "value": "الوصلات كما سمعها المراقبون، منذ {date}. النقاط هي أجهزة راديو في المكان الذي تعلنه بنفسها، مقرّبًا إلى نحو 5 km. أضواء الليل: NASA.",
     "_ai": true,
@@ -16488,6 +16490,12 @@
     "value": "الروابط تنحني فوق الخريطة",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Links counted another way": {
+    "value": "حُسبت الوصلات بطريقة أخرى",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8d73b726"
   },
   "Links heard in the last {window}": {
     "value": "الروابط المسموعة خلال آخر {window}",
@@ -17653,11 +17661,6 @@
     "value": "جارٍ إنشاء الصورة…",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Making the picture…": {
-    "value": "يجري إنشاء الصورة…",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Making the video: {n}%": {
     "value": "يجري إنشاء الفيديو: {n}%",
@@ -36639,6 +36642,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The more often a link comes back, the brighter its line.": {
+    "value": "كل خط هو وصلة كانت في يوم ما ضمن أكثر 2000 وصلة نشاطًا. كلما تكرر ظهورها ازداد سطوعها.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "905eb28c"
+  },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "يظهر اسم راديوك عندها في الترتيب، مع الخلايا التي تزورها والمكرّرات التي تتحقق منها.",
     "_ai": true,
@@ -46849,11 +46858,6 @@
     "_ai": true,
     "_seeded": "2026-12-21"
   },
-  "large source added": {
-    "value": "أضيف مصدر كبير",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "largest dependency first": {
     "value": "الأكبر اعتمادًا أولًا",
     "_ai": true,
@@ -47083,11 +47087,6 @@
     "value": "روابط",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "links counted another way": {
-    "value": "حُسبت الوصلات بطريقة أخرى",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "links in the mesh graph": {
     "value": "الروابط في مخطط الشبكة",
@@ -48089,10 +48088,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "of {n} links that were ever among the busiest": {
+  "of {n} links up to that day": {
     "value": "من {n} وصلة كانت يومًا ضمن الأكثر نشاطًا",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "6c00d5bc"
   },
   "of {n} measured days": {
     "value": "من {n} أيام مقيسة",

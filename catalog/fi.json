@@ -10109,10 +10109,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Every line is a link that was among the 2,000 busiest of a day. The more often it comes back, the brighter it gets.": {
-    "value": "Jokainen viiva on yhteys, joka oli jonain päivänä 2 000 vilkkaimman joukossa. Mitä useammin se palaa, sitä kirkkaampi se on.",
+  "Every line is a link that was among the 2,000 busiest of a day, as observers heard them, since {date}. The brightness counts days, not packets. The dots are radios at the place they report themselves, rounded to about 5 km. The colour is the radio setting of today, not of the day on show.": {
+    "value": "Yhteydet niin kuin tarkkailijat ne kuulivat, {date} alkaen. Kirkkaus laskee päiviä, ei paketteja. Pisteet ovat radioita paikassa, jonka ne itse ilmoittavat, noin 5 km:n tarkkuuteen pyöristettynä. Väri on tämän päivän radioasetus, ei näytettävän päivän.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "2671ac62"
   },
   "Every message in the #wardriving channel from {from} to {to}. Next update: {next}.": {
     "value": "Jokainen viesti #wardriving-kanavalla ajalta {from}–{to}. Seuraava päivitys: {next}.",
@@ -15619,6 +15620,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Large source added": {
+    "value": "suuri lähde lisätty",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "5070cc50"
+  },
   "Largest dependency": {
     "value": "Suurin riippuvuus",
     "_ai": true,
@@ -16434,11 +16441,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Links as observers heard them, since {date}. The brightness counts days, not packets. The dots are radios at the place they report themselves, rounded to about 5 km. The colour is the radio setting of today, not of the day on show.": {
-    "value": "Yhteydet niin kuin tarkkailijat ne kuulivat, {date} alkaen. Kirkkaus laskee päiviä, ei paketteja. Pisteet ovat radioita paikassa, jonka ne itse ilmoittavat, noin 5 km:n tarkkuuteen pyöristettynä. Väri on tämän päivän radioasetus, ei näytettävän päivän.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Links as observers heard them, since {date}. The dots are radios at the place they report themselves, rounded to about 5 km. Night lights: NASA.": {
     "value": "Yhteydet niin kuin tarkkailijat ne kuulivat, {date} alkaen. Pisteet ovat radioita paikassa, jonka ne itse ilmoittavat, noin 5 km:n tarkkuuteen pyöristettynä. Yövalot: NASA.",
     "_ai": true,
@@ -16448,6 +16450,12 @@
     "value": "Yhteydet kaartuvat kartan yläpuolelle",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Links counted another way": {
+    "value": "yhteydet laskettu toisin",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8d73b726"
   },
   "Links heard in the last {window}": {
     "value": "Linkit, jotka kuultiin viimeisen {window} aikana",
@@ -17603,11 +17611,6 @@
     "value": "Tehdään kuvaa…",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Making the picture…": {
-    "value": "Kuvaa tehdään…",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Making the video: {n}%": {
     "value": "Videota tehdään: {n} %",
@@ -36559,6 +36562,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The more often a link comes back, the brighter its line.": {
+    "value": "Jokainen viiva on yhteys, joka oli jonain päivänä 2 000 vilkkaimman joukossa. Mitä useammin se palaa, sitä kirkkaampi se on.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "905eb28c"
+  },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Radiosi nimi näkyy silloin Rankingissa, sekä ruudut, joissa käyt, ja toistimet, jotka tarkistat.",
     "_ai": true,
@@ -46769,11 +46778,6 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "large source added": {
-    "value": "suuri lähde lisätty",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "largest dependency first": {
     "value": "suurin riippuvuus ensin",
     "_ai": true,
@@ -47003,11 +47007,6 @@
     "value": "yhteyttä",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "links counted another way": {
-    "value": "yhteydet laskettu toisin",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "links in the mesh graph": {
     "value": "yhteyttä mesh-verkon graafissa",
@@ -48009,10 +48008,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "of {n} links that were ever among the busiest": {
+  "of {n} links up to that day": {
     "value": "{n} yhteydestä, jotka ovat joskus olleet vilkkaimpien joukossa",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "6c00d5bc"
   },
   "of {n} measured days": {
     "value": "{n} mitatusta päivästä",

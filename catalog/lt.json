@@ -10109,10 +10109,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Every line is a link that was among the 2,000 busiest of a day. The more often it comes back, the brighter it gets.": {
-    "value": "Kiekviena linija yra ryšys, kurią nors dieną buvęs tarp 2000 judriausių. Kuo dažniau jis grįžta, tuo šviesesnis.",
+  "Every line is a link that was among the 2,000 busiest of a day, as observers heard them, since {date}. The brightness counts days, not packets. The dots are radios at the place they report themselves, rounded to about 5 km. The colour is the radio setting of today, not of the day on show.": {
+    "value": "Ryšiai, kaip juos girdėjo stebėtojai, nuo {date}. Šviesumas skaičiuoja dienas, ne paketus. Taškai yra radijo įrenginiai vietoje, kurią jie patys nurodo, suapvalinta maždaug iki 5 km. Spalva rodo šiandienos radijo nustatymą, ne rodomos dienos.",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "2671ac62"
   },
   "Every message in the #wardriving channel from {from} to {to}. Next update: {next}.": {
     "value": "Visos #wardriving kanalo žinutės nuo {from} iki {to}. Kitas atnaujinimas: {next}.",
@@ -15619,6 +15620,12 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "Large source added": {
+    "value": "pridėtas didelis šaltinis",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "5070cc50"
+  },
   "Largest dependency": {
     "value": "Didžiausia priklausomybė",
     "_ai": true,
@@ -16434,11 +16441,6 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "Links as observers heard them, since {date}. The brightness counts days, not packets. The dots are radios at the place they report themselves, rounded to about 5 km. The colour is the radio setting of today, not of the day on show.": {
-    "value": "Ryšiai, kaip juos girdėjo stebėtojai, nuo {date}. Šviesumas skaičiuoja dienas, ne paketus. Taškai yra radijo įrenginiai vietoje, kurią jie patys nurodo, suapvalinta maždaug iki 5 km. Spalva rodo šiandienos radijo nustatymą, ne rodomos dienos.",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "Links as observers heard them, since {date}. The dots are radios at the place they report themselves, rounded to about 5 km. Night lights: NASA.": {
     "value": "Ryšiai, kaip juos girdėjo stebėtojai, nuo {date}. Taškai yra radijo įrenginiai vietoje, kurią jie patys nurodo, suapvalinta maždaug iki 5 km. Nakties šviesos: NASA.",
     "_ai": true,
@@ -16448,6 +16450,12 @@
     "value": "Ryšiai išlinksta virš žemėlapio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Links counted another way": {
+    "value": "ryšiai skaičiuojami kitaip",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "8d73b726"
   },
   "Links heard in the last {window}": {
     "value": "Jungtys, išgirstos per paskutines {window}",
@@ -17603,11 +17611,6 @@
     "value": "Kuriamas paveikslėlis…",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "Making the picture…": {
-    "value": "Kuriamas paveikslėlis…",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "Making the video: {n}%": {
     "value": "Kuriamas vaizdo įrašas: {n} %",
@@ -36559,6 +36562,12 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The more often a link comes back, the brighter its line.": {
+    "value": "Kiekviena linija yra ryšys, kurią nors dieną buvęs tarp 2000 judriausių. Kuo dažniau jis grįžta, tuo šviesesnis.",
+    "_ai": true,
+    "_seeded": "2026-12-29",
+    "_source": "905eb28c"
+  },
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": {
     "value": "Tada tavo radijo pavadinimas rodomas reitinge su langeliais, kuriuose lankaisi, ir retransliatoriais, kuriuos patikrini.",
     "_ai": true,
@@ -46769,11 +46778,6 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "large source added": {
-    "value": "pridėtas didelis šaltinis",
-    "_ai": true,
-    "_seeded": "2026-12-29"
-  },
   "largest dependency first": {
     "value": "didžiausia priklausomybė pirmiausia",
     "_ai": true,
@@ -47003,11 +47007,6 @@
     "value": "jungtys",
     "_ai": true,
     "_seeded": "2026-12-23"
-  },
-  "links counted another way": {
-    "value": "ryšiai skaičiuojami kitaip",
-    "_ai": true,
-    "_seeded": "2026-12-29"
   },
   "links in the mesh graph": {
     "value": "ryšiai mesh tinklo grafe",
@@ -48009,10 +48008,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
-  "of {n} links that were ever among the busiest": {
+  "of {n} links up to that day": {
     "value": "iš {n} ryšių, kada nors buvusių tarp judriausių",
     "_ai": true,
-    "_seeded": "2026-12-29"
+    "_seeded": "2026-12-29",
+    "_source": "6c00d5bc"
   },
   "of {n} measured days": {
     "value": "išmatuotų dienų: {n}",
