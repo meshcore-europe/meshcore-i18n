@@ -879,6 +879,7 @@
   "Address": "Adresse",
   "Address and login": "Adresse und Login",
   "Address and port": "Adresse und Port",
+  "Address observers send to": "Adresse, an die Observer senden",
   "Addresses": "Adressen",
   "Adds a link to the Triangulator to the Tools menu. It opens in a new tab. On by default.": "Fügt dem Menü Tools einen Link zum Triangulator hinzu. Er öffnet sich in einem neuen Tab. Standardmäßig an.",
   "Adds a region under the wildcard or under a parent you name, with flooding allowed. Run region save afterwards to keep the new region after a reboot.": {
@@ -2093,6 +2094,7 @@
   "Choose a site for this account.": "Wähle eine Website für dieses Konto.",
   "Choose a site...": "Eine Site wählen...",
   "Choose another channel than the request channel. Only the team may see the requests.": "Wähle einen anderen Kanal als den Anfragekanal. Nur das Team darf die Anfragen sehen.",
+  "Choose at least one page.": "Wähle mindestens eine Seite.",
   "Choose at most 100 airport codes.": "Wähle höchstens 100 Flughafencodes.",
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": "Wähle, wie dieser Kanal flutet: auf eine MeshCore-Region beschränken, immer ohne Scope senden oder die globale Einstellung deines Funkgeräts verwenden.",
   "Choose one that pairs with the MeshCore app, and install the app. Our own page helps you start.": "Wähl eins, das sich mit der MeshCore-App koppeln lässt, und installier die App. Unsere eigene Seite hilft dir beim Start.",
@@ -3799,6 +3801,7 @@
     "_seeded": "2026-11-04"
   },
   "Fill in the name of the ingestor, for example ingestor-13.": "Trag den Namen des Ingestors ein, zum Beispiel ingestor-13.",
+  "Fill in the name the site shows.": "Trag den Namen ein, den die Website zeigt.",
   "Fill in the name, how people join, the time and the languages.": {
     "value": "Gib den Namen, die Teilnahmemöglichkeit, die Uhrzeit und die Sprachen an.",
     "_ai": true,
@@ -3820,6 +3823,7 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Fill it in only for a broker with a firmware preset. Everybody can read it.": "Nur für einen Broker mit einem Preset in der Firmware ausfüllen. Alle können sie lesen.",
   "Fill this in.": "Füll das aus.",
   "Filled dot: a data frame": "Gefüllter Punkt: Datenframe",
   "Fills the field above with a shade of the light-theme accent that has enough contrast (WCAG AA).": "Füllt das Feld oben mit einem Farbton des Akzents im hellen Design, der genug Kontrast hat (WCAG AA).",
@@ -3966,6 +3970,7 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Firmware preset": "Preset in der Firmware",
   "Firmware preset {preset}": "Firmware-Preset {preset}",
   "Firmware versions": "Firmware-Versionen",
   "Firmware, MeshMonitor, Remote Terminal, packet-capture, meshcoretomqtt and openHop.": "Firmware, MeshMonitor, Remote Terminal, packet-capture, meshcoretomqtt und openHop.",
@@ -5523,6 +5528,7 @@
   "Keep {what}": "{what} behalten",
   "Keeping up": "Hält Schritt",
   "Keeps its own: {what}.": "Behält den eigenen Wert: {what}.",
+  "Keeps the source {slug} off the site": "Hält die Quelle {slug} von der Website fern",
   "Keeps working when mobile networks and the internet are down or out of reach. Messages go from radio to radio, over the air.": {
     "value": "Funktioniert weiter, wenn Mobilfunk und Internet ausfallen oder nicht erreichbar sind. Nachrichten gehen von Funkgerät zu Funkgerät, über die Luft.",
     "_ai": true,
@@ -6498,6 +6504,7 @@
   "Maximum hops": "Maximale Hops",
   "Maximum hops, adverts": "Maximale Hops, Adverts",
   "Maximum hops, without a region": "Maximale Hops, ohne Region",
+  "May be shown on the site": "Darf auf der Website stehen",
   "Mean of every observer's live noise floor. Placeholder readings (above -40 dBm) are left out.": "Mittelwert des aktuellen Rauschgrunds aller Observer. Platzhalterwerte (über -40 dBm) werden ausgelassen.",
   "Measure": "Maß",
   "Measure the signal (SNR) at each hop along the known route to this repeater. Discover a path first if none is known.": "Das Signal (SNR) an jedem Hop entlang der bekannten Route zu diesem Repeater messen. Zuerst einen Pfad ermitteln, falls keiner bekannt ist.",
@@ -7186,6 +7193,7 @@
   "Nearest repeater": "Nächster Repeater",
   "Nearest target": "Nächstes Ziel",
   "Nearest validly signed key": "Nächster gültig signierter Schlüssel",
+  "Needed to show the source. Only the console shows this note.": "Nötig, um die Quelle zu zeigen. Nur die Konsole zeigt diese Notiz.",
   "Needs a check": "Kontrolle nötig",
   "Needs a check\u0004nx_pos_v_check": "Prüfen",
   "Needs action": "Handeln nötig",
@@ -8345,6 +8353,7 @@
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": "Ältere Anfragen werden nicht aufgeführt, daher stellen diese Zahlen einen Mindestwert dar, und in einer Zelle kann „nicht abgefragt“ stehen, wenn die entsprechende Anfrage nicht mehr aufgeführt ist.",
   "Oldest": "Älteste",
   "On": "An",
+  "On Add observer": "Auf Observer hinzufügen",
   "On Android the sound stops when you switch to another app.": "Auf Android stoppt der Ton, wenn du zu einer anderen App wechselst.",
   "On Discord since {month}": "Auf Discord seit {month}",
   "On ESP32 boards the clock survives a reboot, and most nRF52 boards no longer refuse to start on a low battery.": {
@@ -8352,6 +8361,7 @@
     "_ai": true,
     "_seeded": "2026-10-23"
   },
+  "On Powered by": "Auf Unterstützt von",
   "On SF7": "Auf SF7",
   "On a channel": {
     "value": "In einem Kanal",
@@ -8383,6 +8393,7 @@
   "On the map": "Auf der Karte",
   "On the region map": "Auf der Regionenkarte",
   "On the shortest": "Am kürzesten an",
+  "On the site": "Auf der Website",
   "On the two-way share board, a share from few neighbours ranks lower: 19 of 20 (95 %) goes above 11 of 11 (100 %).": "Auf der Liste nach Anteil beidseitig steht ein Anteil aus wenigen Nachbarn niedriger: 19 von 20 (95 %) liegt vor 11 von 11 (100 %).",
   "On the {k} days with {top}, 1 observer heard {name}, on the other days {lo}.": "An den {k} Tagen mit {top} hörte 1 Observer {name}, an den anderen Tagen {lo}.",
   "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": "An den {k} Tagen mit {top} waren es bei {name} {hi} °C, an den anderen Tagen {lo} °C.",
@@ -11639,6 +11650,7 @@
     "_seeded": "2026-12-12"
   },
   "Shows the rows where this column equals the value.": "Zeigt die Zeilen, in denen diese Spalte dem Wert entspricht.",
+  "Shows the source {slug} on the site": "Zeigt die Quelle {slug} auf der Website",
   "Shows the version of the bootloader that runs on nRF52 boards. On every other board the node replies that the command is unsupported.": {
     "value": "Zeigt die Version des Bootloaders, der auf nRF52-Boards läuft. Auf jedem anderen Board antwortet der Knoten, dass der Befehl nicht unterstützt wird.",
     "_ai": true,
@@ -12024,7 +12036,9 @@
   "Start scan": "Scan starten",
   "Start testing": "Test starten",
   "Start the address with tls://, wss://, tcp:// or ws://, for example tls://mqtt.example.org:8883.": "Beginne die Adresse mit tls://, wss://, tcp:// oder ws://, zum Beispiel tls://mqtt.example.org:8883.",
+  "Start the address with wss:// or mqtts://, without a login in it.": "Beginne die Adresse mit wss:// oder mqtts://, ohne Login darin.",
   "Start the test": "Test starten",
+  "Start the website with https://.": "Beginne die Website mit https://.",
   "Start unknown": "Start unbekannt",
   "Start with an invite link": "Starte mit einem Einladungslink",
   "Start your own analyser": "Deinen eigenen Analyzer starten",
@@ -12857,6 +12871,7 @@
   "The link address starts with /, http:// or https://.": "Die Linkadresse beginnt mit /, http:// oder https://.",
   "The link stops working at once. The request stays, so you can reject it with a note.": "Der Link funktioniert sofort nicht mehr. Die Anfrage bleibt, damit du sie mit einer Notiz ablehnen kannst.",
   "The links did not load. Retrying in a minute.": "Die Links wurden nicht geladen. Neuer Versuch in einer Minute.",
+  "The list could not load. Try again in a minute.": "Die Liste wurde nicht geladen. Versuch es in einer Minute noch einmal.",
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": "Die Liste findet Gruppen mit einem Observer an einem Ende, und nur über die Adverts der Nodes. Eine Brücke ohne Observer steht nicht darauf.",
   "The list holds the nodes with the most adverts on record, flood and zero hop together. It ranks them by flood adverts. The zero hop adverts of each node show under its flood adverts. Every repeater that hears a flood advert passes it on. No repeater passes on a zero hop advert. Each advert counts once, however many observers heard it. Until we count the adverts of a node by kind, the cell shows its total alone. We rank that node by the total. Set a window or the filter to rank by the flood adverts heard in that window.": "Die Liste enthält die Nodes mit den meisten Adverts insgesamt, Flood-Adverts und Zero-Hop-Adverts zusammen. Sie ist nach Flood-Adverts sortiert. Die Zero-Hop-Adverts jedes Nodes stehen unter seinen Flood-Adverts. Einen Flood-Advert gibt jeder Repeater weiter, der ihn hört, einen Zero-Hop-Advert gibt kein Repeater weiter. Jeder Advert zählt einmal, egal von wie vielen Observern er gehört wurde. Bis wir die Adverts eines Nodes nach Art zählen, zeigt die Zelle nur die Summe. Wir sortieren den Node nach dieser Summe. Setze einen Zeitraum oder den Filter, um nach den in diesem Zeitraum gehörten Flood-Adverts zu sortieren.",
   "The list of boards did not load. Reload the page.": {
@@ -12888,6 +12903,7 @@
   "The login of this request was removed.": "Der Login dieser Anfrage wurde entfernt.",
   "The login will be linked to your console account {login}.": "Der Login wird mit deinem Konsolenkonto {login} verbunden.",
   "The login works until {time}.": "Der Login gilt bis {time}.",
+  "The lowest number comes first.": "Die kleinste Zahl kommt zuerst.",
   "The made-up hops they start with": "Die erfundenen Hops, mit denen sie beginnen",
   "The main button and links in the light theme. Checked with white button text on this colour.": "Die Hauptschaltfläche und Links im hellen Design. Geprüft mit weißem Schaltflächentext auf dieser Farbe.",
   "The map cannot show this yet. The data only records what was received.": "Die Karte kann das noch nicht zeigen. Die Daten halten nur fest, was empfangen wurde.",
@@ -12942,6 +12958,7 @@
   "The middle value {group}, from low to high.": "Die Mitte {group}, von niedrig nach hoch.",
   "The middle, {unit}": "Die Mitte, {unit}",
   "The name after the # in its address, such as sf7-hamburg-results.": "Der Name nach dem # in der Adresse, etwa sf7-hamburg-results.",
+  "The name in the table on Add observer.": "Der Name in der Tabelle auf Observer hinzufügen.",
   "The name of the TXT record starts with an underscore. Keep it.": "Der Name des TXT-Eintrags beginnt mit einem Unterstrich. Lass ihn stehen.",
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": "Dann steht der Name deines Funkgeräts in der Rangliste, mit den Zellen, die du besuchst, und den Repeatern, die du prüfst.",
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": "Den Namen, den du hier siehst, sendet dein Node in seinem Advert mit. Du wählst ihn selbst, also nimm einen Namen, den jeder lesen darf.",
@@ -14171,6 +14188,7 @@
   "Use a to z, 0 to 9 and hyphens for the start name. A hyphen cannot start or end it, or follow another hyphen.": "Nutze a bis z, 0 bis 9 und Bindestriche für den Startnamen. Ein Bindestrich darf nicht am Anfang oder Ende stehen und nicht auf einen anderen folgen.",
   "Use another address": "Andere Adresse verwenden",
   "Use as my filter": "Als meinen Filter nehmen",
+  "Use at most 200 characters per field.": "Höchstens 200 Zeichen pro Feld.",
   "Use at most {n} characters.": "Nimm höchstens {n} Zeichen.",
   "Use global region setting": "Globale Regionseinstellung verwenden",
   "Use letters, digits, - and #, at most 30 characters.": "Nutze Buchstaben, Ziffern, - und #, höchstens 30 Zeichen.",
@@ -14501,11 +14519,7 @@
   "WebSocket URL": "WebSocket-URL",
   "Webhook address": "Adresse des Webhooks",
   "Webhooks": "Webhooks",
-  "Website": {
-    "value": "Website",
-    "_ai": true,
-    "_seeded": "2026-10-26"
-  },
+  "Website": "Website",
   "Website\u0004nx_links_type_website": "Webseite",
   "Website\u0004project_site": {
     "value": "Website",
@@ -14879,6 +14893,7 @@
   "Which sites this reaches is not available right now.": "Welche Seiten das erreicht, ist gerade nicht verfügbar.",
   "White button text on the accent colour (light theme)": "Weißer Schaltflächentext auf der Akzentfarbe (helles Design)",
   "Who advertises the most?": "Wer sendet die meisten Adverts?",
+  "Who agreed, and where": "Wer zugestimmt hat, und wo",
   "Who agreed, where and how: a link or a sentence. Needed to pass a source on. The owner of the broker reads this note.": "Wer zugestimmt hat, wo und wie: ein Link oder ein Satz. Nötig, um eine Quelle weiterzugeben. Der Eigentümer des Brokers liest diese Notiz.",
   "Who asked whom: a row asked, a column was asked": "Wer fragte wen: eine Zeile fragte, eine Spalte wurde gefragt",
   "Who can hear whom?": "Wer hört wen?",
@@ -15127,6 +15142,7 @@
   "Write to radio": "Auf das Funkgerät schreiben",
   "Write to the team here. Below it is the feedback visitors sent from your site; your answer reaches them through their own link.": "Schreib hier mit dem Team. Darunter steht das Feedback, das Besucher über deine Seite geschickt haben; deine Antwort erreicht sie über ihren eigenen Link.",
   "Write who agreed before you pass the source on.": "Schreib auf, wer zugestimmt hat, bevor du die Quelle weitergibst.",
+  "Write who agreed, and where, before you show the source.": "Schreib auf, wer zugestimmt hat, und wo, bevor du die Quelle zeigst.",
   "Write who the link is for, in at most 80 characters.": "Schreib, für wen der Link ist, in höchstens 80 Zeichen.",
   "Write why in the note first. The login stays off.": "Schreib zuerst in die Notiz, warum. Der Login bleibt aus.",
   "Write your message": "Schreib deine Nachricht",

@@ -883,6 +883,7 @@
   "Address": "Adres",
   "Address and login": "Adres en login",
   "Address and port": "Adres en poort",
+  "Address observers send to": "Adres waar observers naar sturen",
   "Addresses": "Adressen",
   "Adds a link to the Triangulator to the Tools menu. It opens in a new tab. On by default.": "Zet een link naar de Triangulator in het menu Tools. Hij opent in een nieuw tabblad. Staat standaard aan.",
   "Adds a region under the wildcard or under a parent you name, with flooding allowed. Run region save afterwards to keep the new region after a reboot.": {
@@ -2097,6 +2098,7 @@
   "Choose a site for this account.": "Kies een site voor dit account.",
   "Choose a site...": "Kies een site...",
   "Choose another channel than the request channel. Only the team may see the requests.": "Kies een ander kanaal dan het aanvraagkanaal. Alleen het team mag de aanvragen zien.",
+  "Choose at least one page.": "Kies minstens één pagina.",
   "Choose at most 100 airport codes.": "Kies hoogstens 100 luchthavencodes.",
   "Choose how this channel floods: scope it to a MeshCore region, always send it unscoped, or use your radio's global setting.": "Kies hoe dit kanaal floodt: beperk het tot een MeshCore-regio, verstuur het altijd zonder scope, of gebruik de globale instelling van je radio.",
   "Choose one that pairs with the MeshCore app, and install the app. Our own page helps you start.": "Kies er een die je aan de MeshCore-app koppelt, en installeer de app. Onze eigen pagina helpt je op weg.",
@@ -3803,6 +3805,7 @@
     "_seeded": "2026-11-04"
   },
   "Fill in the name of the ingestor, for example ingestor-13.": "Vul de naam van de ingestor in, bijvoorbeeld ingestor-13.",
+  "Fill in the name the site shows.": "Vul de naam in die de site toont.",
   "Fill in the name, how people join, the time and the languages.": {
     "value": "Vul de naam, de manier van deelnemen, de tijd en de talen in.",
     "_ai": true,
@@ -3824,6 +3827,7 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Fill it in only for a broker with a firmware preset. Everybody can read it.": "Vul dit alleen in voor een broker met een preset in de firmware. Iedereen kan het lezen.",
   "Fill this in.": "Vul dit in.",
   "Filled dot: a data frame": "Gevulde stip: een dataframe",
   "Fills the field above with a shade of the light-theme accent that has enough contrast (WCAG AA).": "Vult het veld hierboven met een tint van het accent uit het lichte thema met genoeg contrast (WCAG AA).",
@@ -3970,6 +3974,7 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Firmware preset": "Preset in de firmware",
   "Firmware preset {preset}": "Firmware preset {preset}",
   "Firmware versions": "Firmwareversies",
   "Firmware, MeshMonitor, Remote Terminal, packet-capture, meshcoretomqtt and openHop.": "Firmware, MeshMonitor, Remote Terminal, packet-capture, meshcoretomqtt en openHop.",
@@ -5527,6 +5532,7 @@
   "Keep {what}": "{what} houden",
   "Keeping up": "Loopt gelijk",
   "Keeps its own: {what}.": "Houdt de eigen waarde: {what}.",
+  "Keeps the source {slug} off the site": "Houdt de bron {slug} van de site",
   "Keeps working when mobile networks and the internet are down or out of reach. Messages go from radio to radio, over the air.": {
     "value": "Blijft werken als mobiele netwerken en internet uitvallen of buiten bereik zijn. Berichten gaan van radio naar radio, door de lucht.",
     "_ai": true,
@@ -6502,6 +6508,7 @@
   "Maximum hops": "Maximaal aantal hops",
   "Maximum hops, adverts": "Maximaal aantal hops, adverts",
   "Maximum hops, without a region": "Maximaal aantal hops, zonder regio",
+  "May be shown on the site": "Mag op de site staan",
   "Mean of every observer's live noise floor. Placeholder readings (above -40 dBm) are left out.": "Gemiddelde van de actuele ruisvloer van elke observer. Plaatshoudermetingen (boven -40 dBm) tellen niet mee.",
   "Measure": "Maat",
   "Measure the signal (SNR) at each hop along the known route to this repeater. Discover a path first if none is known.": "Meet het signaal (SNR) bij elke hop langs de bekende route naar deze repeater. Ontdek eerst een pad als er geen bekend is.",
@@ -7190,6 +7197,7 @@
   "Nearest repeater": "Dichtstbijzijnde repeater",
   "Nearest target": "Dichtstbijzijnde doel",
   "Nearest validly signed key": "Dichtstbijzijnde geldig getekende sleutel",
+  "Needed to show the source. Only the console shows this note.": "Nodig om de bron te tonen. Alleen de console toont deze notitie.",
   "Needs a check": "Controle nodig",
   "Needs a check\u0004nx_pos_v_check": "Nakijken",
   "Needs action": "Actie nodig",
@@ -8349,6 +8357,7 @@
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": "Oudere verzoeken worden niet vermeld, dus deze cijfers zijn een minimum; een cel kan ‘niet gevraagd’ aangeven wanneer het betreffende verzoek niet meer in de lijst staat.",
   "Oldest": "Oudste",
   "On": "Aan",
+  "On Add observer": "Op Observer toevoegen",
   "On Android the sound stops when you switch to another app.": "Op Android stopt het geluid als je naar een andere app gaat.",
   "On Discord since {month}": "Op Discord sinds {month}",
   "On ESP32 boards the clock survives a reboot, and most nRF52 boards no longer refuse to start on a low battery.": {
@@ -8356,6 +8365,7 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "On Powered by": "Op Mogelijk gemaakt door",
   "On SF7": "Op SF7",
   "On a channel": {
     "value": "Op een kanaal",
@@ -8387,6 +8397,7 @@
   "On the map": "Op de kaart",
   "On the region map": "Op de regiokaart",
   "On the shortest": "Kortst aan",
+  "On the site": "Op de site",
   "On the two-way share board, a share from few neighbours ranks lower: 19 of 20 (95 %) goes above 11 of 11 (100 %).": "Op het bord op aandeel in twee richtingen staat een aandeel van weinig buren lager: 19 van 20 (95 %) gaat boven 11 van 11 (100 %).",
   "On the {k} days with {top}, 1 observer heard {name}, on the other days {lo}.": "Op de {k} dagen met {top} hoorde 1 observer {name}, op de andere dagen {lo}.",
   "On the {k} days with {top}, it was {hi} °C at {name}, on the other days {lo} °C.": "Op de {k} dagen met {top} was het bij {name} {hi} °C, op de andere dagen {lo} °C.",
@@ -11643,6 +11654,7 @@
     "_seeded": "2026-12-12"
   },
   "Shows the rows where this column equals the value.": "Toont de rijen waarin deze kolom gelijk is aan de waarde.",
+  "Shows the source {slug} on the site": "Toont de bron {slug} op de site",
   "Shows the version of the bootloader that runs on nRF52 boards. On every other board the node replies that the command is unsupported.": {
     "value": "Toont de versie van de bootloader die op nRF52-boards draait. Op elk ander board antwoordt de node dat het commando niet wordt ondersteund.",
     "_ai": true,
@@ -12028,7 +12040,9 @@
   "Start scan": "Scan starten",
   "Start testing": "Start met testen",
   "Start the address with tls://, wss://, tcp:// or ws://, for example tls://mqtt.example.org:8883.": "Begin het adres met tls://, wss://, tcp:// of ws://, bijvoorbeeld tls://mqtt.example.org:8883.",
+  "Start the address with wss:// or mqtts://, without a login in it.": "Begin het adres met wss:// of mqtts://, zonder login erin.",
   "Start the test": "Start de test",
+  "Start the website with https://.": "Begin de website met https://.",
   "Start unknown": "Begin onbekend",
   "Start with an invite link": "Begin met een uitnodigingslink",
   "Start your own analyser": "Je eigen analyser starten",
@@ -12861,6 +12875,7 @@
   "The link address starts with /, http:// or https://.": "Het linkadres begint met /, http:// of https://.",
   "The link stops working at once. The request stays, so you can reject it with a note.": "De link werkt meteen niet meer. Het verzoek blijft, zodat je het met een notitie kunt afwijzen.",
   "The links did not load. Retrying in a minute.": "De links zijn niet geladen. Over een minuut proberen we het opnieuw.",
+  "The list could not load. Try again in a minute.": "De lijst is niet geladen. Probeer het over een minuut opnieuw.",
   "The list finds groups with an observer at one end, and only through the adverts of the nodes. A bridge without an observer is not on it.": "De lijst vindt groepen met een observer aan één kant, en alleen via de adverts van de nodes. Een brug zonder observer staat er niet op.",
   "The list holds the nodes with the most adverts on record, flood and zero hop together. It ranks them by flood adverts. The zero hop adverts of each node show under its flood adverts. Every repeater that hears a flood advert passes it on. No repeater passes on a zero hop advert. Each advert counts once, however many observers heard it. Until we count the adverts of a node by kind, the cell shows its total alone. We rank that node by the total. Set a window or the filter to rank by the flood adverts heard in that window.": "De lijst bevat de nodes met de meeste adverts ooit, flood-adverts en zero-hop-adverts samen. Ze worden gerangschikt op flood-adverts. De zero-hop-adverts van elke node staan onder zijn flood-adverts. Elke repeater die een flood-advert hoort, stuurt hem door. Geen enkele repeater stuurt een zero-hop-advert door. Elke advert telt één keer, hoeveel observers hem ook hoorden. Tot we de adverts van een node per soort geteld hebben, toont de cel alleen het totaal. We rangschikken die node op het totaal. Stel een periode of het filter in om te rangschikken op de flood-adverts die in die periode zijn gehoord.",
   "The list of boards did not load. Reload the page.": {
@@ -12892,6 +12907,7 @@
   "The login of this request was removed.": "De login van deze aanvraag is verwijderd.",
   "The login will be linked to your console account {login}.": "De login wordt gekoppeld aan je consoleaccount {login}.",
   "The login works until {time}.": "De login werkt tot {time}.",
+  "The lowest number comes first.": "Het laagste getal komt eerst.",
   "The made-up hops they start with": "De verzonnen hops waarmee ze beginnen",
   "The main button and links in the light theme. Checked with white button text on this colour.": "De hoofdknop en links in het lichte thema. Gecontroleerd met witte knoptekst op deze kleur.",
   "The map cannot show this yet. The data only records what was received.": "De kaart kan dit nog niet tonen. De gegevens leggen alleen vast wat is ontvangen.",
@@ -12946,6 +12962,7 @@
   "The middle value {group}, from low to high.": "Het midden {group}, van laag naar hoog.",
   "The middle, {unit}": "Het midden, {unit}",
   "The name after the # in its address, such as sf7-hamburg-results.": "De naam na de # in het adres, zoals sf7-hamburg-results.",
+  "The name in the table on Add observer.": "De naam in de tabel op Observer toevoegen.",
   "The name of the TXT record starts with an underscore. Keep it.": "De naam van het TXT-record begint met een liggend streepje. Laat dat staan.",
   "The name of your radio then shows on Ranking, with the cells you visit and the repeaters you check.": "Dan staat de naam van je radio op de ranglijst, met de cellen die je bezoekt en de repeaters die je controleert.",
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": "De naam die je hier ziet, stuurt je node mee in zijn advert. Je kiest hem zelf, dus neem een naam die iedereen mag lezen.",
@@ -14175,6 +14192,7 @@
   "Use a to z, 0 to 9 and hyphens for the start name. A hyphen cannot start or end it, or follow another hyphen.": "Gebruik a tot z, 0 tot 9 en koppeltekens voor de startnaam. Een koppelteken mag niet aan het begin of eind staan, of na een ander koppelteken.",
   "Use another address": "Ander adres gebruiken",
   "Use as my filter": "Gebruik als mijn filter",
+  "Use at most 200 characters per field.": "Gebruik hoogstens 200 tekens per veld.",
   "Use at most {n} characters.": "Gebruik hooguit {n} tekens.",
   "Use global region setting": "Gebruik globale regio-instelling",
   "Use letters, digits, - and #, at most 30 characters.": "Gebruik letters, cijfers, - en #, hoogstens 30 tekens.",
@@ -14505,11 +14523,7 @@
   "WebSocket URL": "WebSocket-URL",
   "Webhook address": "Adres van de webhook",
   "Webhooks": "Webhooks",
-  "Website": {
-    "value": "Website",
-    "_ai": true,
-    "_seeded": "2026-10-26"
-  },
+  "Website": "Website",
   "Website\u0004nx_links_type_website": "Website",
   "Website\u0004project_site": {
     "value": "Website",
@@ -14883,6 +14897,7 @@
   "Which sites this reaches is not available right now.": "Welke sites dit bereikt, is nu niet beschikbaar.",
   "White button text on the accent colour (light theme)": "Witte knoptekst op de accentkleur (licht thema)",
   "Who advertises the most?": "Wie verstuurt de meeste adverts?",
+  "Who agreed, and where": "Wie akkoord gaf, en waar",
   "Who agreed, where and how: a link or a sentence. Needed to pass a source on. The owner of the broker reads this note.": "Wie akkoord ging, waar en hoe: een link of een zin. Nodig om een bron door te geven. De eigenaar van de broker leest deze notitie.",
   "Who asked whom: a row asked, a column was asked": "Wie vroeg wie: een rij vroeg, een kolom werd gevraagd",
   "Who can hear whom?": "Wie hoort wie?",
@@ -15131,6 +15146,7 @@
   "Write to radio": "Naar radio schrijven",
   "Write to the team here. Below it is the feedback visitors sent from your site; your answer reaches them through their own link.": "Schrijf hier met het team. Daaronder staat de feedback die bezoekers via je site stuurden; je antwoord bereikt hen via hun eigen link.",
   "Write who agreed before you pass the source on.": "Schrijf op wie akkoord ging voor je de bron doorgeeft.",
+  "Write who agreed, and where, before you show the source.": "Schrijf op wie akkoord gaf, en waar, voor je de bron toont.",
   "Write who the link is for, in at most 80 characters.": "Schrijf voor wie de link is, in hoogstens 80 tekens.",
   "Write why in the note first. The login stays off.": "Schrijf eerst in de notitie waarom. De login blijft uit.",
   "Write your message": "Schrijf je bericht",
