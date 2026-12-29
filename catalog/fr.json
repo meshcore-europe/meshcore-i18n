@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 répéteur à moins de {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 rapport",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 réglage diffère",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 réglage est différent. Vérifie-le, puis écris-le sur ta radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 réglage a été modifié et relu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 nœud affiché n'a pas de réglage radio connu.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Un outil radio est en cours sur ce site : {text}. Arrête-le d'abord, puis règle ta radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Une réaction à un message absent de cette vue : plus ancien que ce qui est chargé, ou jamais entendu ici.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Ajouter les nouveaux contacts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Ajouter un observateur",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Après 2 minutes, aucun observateur n'a entendu ton message. Nous passons 4 points en revue, le plus probable d'abord.",
+    "value": "Après 2 minutes, aucun observateur n'a entendu ton message. Nous passons 3 points en revue, le plus probable d'abord.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Après le message {after} : {missing} manquants, {dropped} retenus par le répéteur, {lost} perdus en route.",
@@ -4355,6 +4379,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Retour à la réponse",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Retour à la liste",
     "_ai": true,
@@ -5445,6 +5474,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Modifier",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Évolution",
     "_ai": true,
@@ -5825,6 +5859,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Vérifie tes réglages",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Vérifier {name}",
     "_ai": true,
@@ -5982,6 +6021,11 @@
   },
   "Choose your place": {
     "value": "Choisir ton emplacement",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Choisis ton emplacement et tu verras combien de répéteurs nous avons entendus à proximité.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6915,6 +6959,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Connecter ma radio ici",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Connecter la radio",
     "_ai": true,
@@ -6959,6 +7008,11 @@
     "value": "Connecter ta radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Connecte ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Connecte ta radio si tu veux que ce trajet compte dans le Classement.",
@@ -7010,6 +7064,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Connecté à {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Connecté, mais rien entendu dans la dernière heure.",
     "_ai": true,
@@ -7049,6 +7108,11 @@
     "value": "Connexion à ta carte.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Connecting to your radio": {
+    "value": "Connexion à ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Connexion à {count} broker(s)…",
@@ -8890,8 +8954,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "C'est fait, retour aux Premiers pas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Fait, étape suivante",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "C'est fait, passer à l'étape {n}",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13855,6 +13929,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Je le fais moi-même dans l'appli",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Moi, je n'entends rien en retour",
     "_ai": true,
@@ -14636,10 +14715,9 @@
     "_seeded": "2026-10-26"
   },
   "Is your radio set up right?": {
-    "value": "Ta radio a-t-elle les mêmes réglages ?",
+    "value": "Ta radio est-elle bien réglée ?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Île de Man",
@@ -16031,6 +16109,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Écoute",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Écoute · {n} entendus",
     "_ai": true,
@@ -17262,10 +17345,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Carte des réglages radio et des régions. Touche l'endroit où se trouve ta radio. Au clavier : déplace la carte avec les flèches et appuie sur Entrée pour prendre son centre.",
+    "value": "Carte de l'Europe. Touche l'endroit où se trouve ta radio. Au clavier : déplace la carte avec les flèches et appuie sur Entrée pour prendre le centre.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Carte de l'Europe : radios entendues ces dernières 24 heures et observateurs entendus cette dernière heure, à {time}.",
@@ -21853,15 +21935,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Tous les messages dans #test ne reçoivent pas de réponse, le silence n'est donc pas forcément une panne. Les autres canaux sont silencieux aussi ? Alors passe ces 4 points en revue.",
+    "value": "Tous les messages dans #test ne reçoivent pas de réponse, le silence n'est donc pas forcément une panne. Les autres canaux sont silencieux aussi ? Alors passe ces 3 points en revue.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Toutes les lignes ne sont pas des ponts internet. Un room server ou un bot à côté de l'observateur donne le même résultat. Seules les lignes marquées « Pont internet, confirmé » en sont un avec certitude.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Tous les réglages ne sont pas arrivés. Voici ce que ta radio contient maintenant.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Tous les emplacements n'ont pas été vérifiés à temps.",
@@ -22182,6 +22268,11 @@
     "value": "Rien d'endommagé trouvé.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Rien ne diffère.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Rien trouvé pour « {q} ». Tape un nom, le début d'une clé publique ou le code d'aéroport d'un observateur. Pour un paquet, il faut les 6 premiers caractères de son hash.",
@@ -26063,6 +26154,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Emplacement choisi. Touche un autre endroit pour le déplacer.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Place dans le classement",
     "_ai": true,
@@ -26772,6 +26868,16 @@
     "value": "Installe MeshCore sur ta carte depuis ton navigateur, par USB.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Put back what it was": {
+    "value": "Remettre comme avant",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Remettre ce que {name} avait ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Mets le lien sur ton site ou épingle-le dans ton chat.",
@@ -27567,6 +27673,11 @@
     "value": "Lecture de ton nœud",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Lecture de ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Lecture des réglages de ton répéteur.",
@@ -29583,6 +29694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30348,6 +30464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Envoyer",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Envoyer",
     "_ai": true,
@@ -30818,6 +30939,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Corriger 1 réglage sur {name} ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Définis d'abord un code d'emplacement (IATA).",
     "_ai": true,
@@ -30833,10 +30959,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Règle-la dans l'appli",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Configurées sur la radio, absentes de son trafic : {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Corriger",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Indique l'aéroport le plus proche de toi dans les réglages de ton observateur, par exemple {counted}. D'ici là, l'analyseur le compte sous {counted}.",
@@ -30867,6 +31003,16 @@
     "value": "Règle la région par défaut (Default Region Scope) sur es-centro. Donne au canal public la région es.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Set these {n} right": {
+    "value": "Corriger ces {n} réglages",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Corriger ce 1 réglage",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Définir la portée de région de diffusion de ce canal",
@@ -30922,6 +31068,16 @@
     "value": "Configure ta radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Configure ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Corriger {n} réglages sur {name} ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Définit un mot de passe qui permet de se connecter en lecture seule. Omets le mot de passe pour désactiver les connexions en lecture seule.",
@@ -31092,6 +31248,11 @@
     "value": "Paramètre",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Réglage de ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Réglages",
@@ -31512,6 +31673,11 @@
     "value": "Route la plus courte, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Devrait être",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Afficher",
@@ -34863,6 +35029,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "La connexion s'est coupée pendant le réglage. Nous ne savons pas ce qui est arrivé. Reconnecte-toi et nous relirons ta radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "La connexion se coupe, et tu te reconnectes après environ 10 secondes. Les réglages et les contacts restent.",
     "_ai": true,
@@ -35162,6 +35333,11 @@
     "value": "Les paquets de diffusion entendus par cet observateur ces 30 derniers jours. Un paquet reçu deux fois compte une fois.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "La fréquence, la bande passante, le facteur d'étalement et la région doivent correspondre aux répéteurs autour de toi. Si 1 seul diffère, ils risquent de ne pas t'entendre ou de ne pas relayer ton message.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "L'avant de la baie : deux switchs au-dessus de trois serveurs.",
@@ -36133,6 +36309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Les réglages radio sont ceux de {n} des {m} répéteurs à moins de {km} km. Avec d'autres réglages, tu ne les entends pas et ils ne t'entendent pas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Les réglages radio des nœuds n'ont pas chargé, donc aucun nœud n'est filtré par radio. Choisis à nouveau Radio dans la barre du haut pour réessayer.",
     "_ai": true,
@@ -36247,6 +36428,11 @@
     "value": "Le répéteur est revenu à l'ancienne version.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Les répéteurs autour de ton emplacement n'utilisent pas tous les mêmes réglages. Choisis ceux que tu veux entendre. Ta radio n'entend que les répéteurs qui ont les mêmes nombres.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Les répéteurs d'ici ne transmettent aucune région. Laisse la région vide.",
@@ -37033,6 +37219,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Ce navigateur ne peut pas se connecter à une radio. Chrome et Edge le peuvent, sur un ordinateur ou un téléphone Android. Dans l'appli, tu règles ces valeurs toi-même.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Ce navigateur ne peut pas se connecter à une radio. Utilise Chrome sur Android ou sur un ordinateur portable.",
     "_ai": true,
@@ -37177,6 +37368,11 @@
     "value": "Ce n'est pas une sauvegarde de réglages radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Ce n'est pas une radio companion",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Ce n'est pas un chat en direct. Nous lisons les retours plus tard et y répondons ici. Reviens dans ce navigateur, ou ouvre ton lien personnel, pour lire la réponse.",
@@ -39563,6 +39759,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Avant",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "A été sollicité",
     "_ai": true,
@@ -39712,6 +39913,11 @@
     "value": "Nous vérifions le maillage…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Nous vérifions la radio avec laquelle tu envoies des messages. Un répéteur ou un room server a ses propres réglages et ne se règle pas depuis cette page.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Nous vérifions cela une fois par jour, d'après ce que ses voisins ont entendu ces {days} derniers jours.",
@@ -39978,6 +40184,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "Nous n'avons entendu aucun répéteur à moins de {km} km de ton emplacement ces {days} derniers jours, il n'y a donc rien avec quoi comparer tes réglages radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Nous gardons un paquet aussi loin que remonte l'historique enregistré, donc un paquet plus ancien a disparu. Vérifie que le hash est complet et sans faute de frappe.",
     "_ai": true,
@@ -40042,6 +40253,16 @@
     "value": "Nous avons choisi {language} d'après les réglages de ton navigateur. Tu peux changer de langue ici.",
     "_ai": true,
     "_seeded": "2026-10-28"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Nous comparons ta radio avec ce qu'utilisent les répéteurs autour de toi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Nous lisons 5 réglages de ta radio et les comparons avec ce qu'utilise ton emplacement. Rien ne change sur ta radio tant que tu ne le demandes pas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "On lit chaque vœu et on y répond sur {feedback} dans ce navigateur (ou via ton lien personnel).",
@@ -41047,6 +41268,11 @@
     "value": "Quels répéteurs ce paquet a-t-il utilisés ?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Quels répéteurs veux-tu entendre ?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Quelles routes portent le trafic ?",
@@ -42503,6 +42729,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Ton emplacement :",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "Ta position fonctionne de la même façon : on montre ce que tu as réglé dans ton nœud. Ne règle rien, et on n'a rien non plus. Quand tu cartographies la couverture avec ton téléphone, on stocke des cellules de carte et jamais tes points GPS.",
     "_ai": true,
@@ -42532,6 +42763,11 @@
     "value": "Ta radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Ta radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Ta radio a déjà ces réglages.",
@@ -42577,6 +42813,11 @@
     "value": "Les données de ta radio restent sur cet appareil",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Ta radio n'a pas répondu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Ta radio n'a pas répondu. Réessaie.",
@@ -42673,6 +42914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Ta radio est de nouveau comme avant.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Ta radio est occupée ou n'est pas connectée. Réessaie dans un instant.",
     "_ai": true,
@@ -42688,10 +42934,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Ta radio est bien réglée.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Ta radio signe ton trajet.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Ta radio charge encore ses contacts et ses messages",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Ta radio garde ses réglages.",
@@ -42713,6 +42969,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Ta radio relaie des messages et n'accepte alors que quelques fréquences. Désactive d'abord le relais dans l'appli.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Ta radio relaie chaque paquet qu'elle peut. Cela coûte de la batterie, et du temps d'antenne à tout le monde près de toi. Tu peux le désactiver ici.",
     "_ai": true,
@@ -42722,6 +42983,11 @@
     "value": "Ton préréglage radio",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Ta radio a refusé : {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Ta radio ne signale aucun GPS.",
@@ -42767,6 +43033,11 @@
     "value": "Ta radio n'affiche plus {name}. Tu peux le rajouter depuis cette liste.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Ta radio change tout de suite. Ensuite, tu peux remettre ce qu'il y avait avant.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Ta radio relaie alors des paquets, comme un répéteur. Cela coûte de la batterie et du temps d'antenne.",
@@ -43728,6 +43999,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "chosen on the map": {
+    "value": "choisi sur la carte",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "revendiqué",
     "_ai": true,
@@ -43948,6 +44224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "diffère",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "direct",
     "_ai": true,
@@ -44158,6 +44439,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "firmware {v}": {
+    "value": "micrologiciel {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "captées pour la première fois ces 7 derniers jours",
     "_ai": true,
@@ -44292,6 +44578,11 @@
     "value": "portées libres",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "à partir du micrologiciel {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "de la principale vers la deuxième",
@@ -44572,6 +44863,11 @@
     "value": "hauteur m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "ici : {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "cellules hexagonales visitées",
@@ -45803,6 +46099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "aucun répéteur à moins de {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "aucune position indiquée",
     "_ai": true,
@@ -46008,6 +46309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "pas encore choisi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "non revendiqué",
     "_ai": true,
@@ -46073,6 +46379,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "non lu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "non envoyée",
     "_ai": true,
@@ -46097,6 +46408,11 @@
     "value": "rien",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "rien à comparer",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "maintenant",
@@ -47458,6 +47774,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "correct",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "rôle",
     "_ai": true,
@@ -47782,6 +48103,11 @@
     "value": "solaire, secteur ou batterie",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "certains types",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "source",
@@ -48638,6 +48964,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "avant : {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "nous ne savons pas lire la radio de cet observateur",
     "_ai": true,
@@ -48907,6 +49238,11 @@
     "value": "ta position",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "ta position",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zéro saut",
@@ -52548,6 +52884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "{n} répéteurs à moins de {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "{n} rapports",
     "_ai": true,
@@ -52607,6 +52948,16 @@
     "value": "{n} réglages sont différents. Vérifie-les, puis écris-les sur ta radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "{n} réglages diffèrent",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "{n} réglages ont été modifiés et relus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} partagent la place {place}",
@@ -53193,6 +53544,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting} : de {from} à {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} nœuds sur {total} sur la carte",
     "_ai": true,
@@ -53378,10 +53734,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "{v} des annonces de {name} ont été entendues.",

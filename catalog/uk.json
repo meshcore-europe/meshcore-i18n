@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 ретранслятор у радіусі {km} км",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 звіт",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 налаштування відрізняється",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 налаштування відрізняється. Перевір його, а потім запиши у своє радіо.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 налаштування змінено й зчитано знову.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 показаний вузол не має відомого налаштування радіо.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "На цьому сайті працює радіоінструмент: {text}. Спочатку зупини його, а потім налаштуй радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Реакція на повідомлення, якого немає в цьому вигляді: старіше за завантажене або ніколи тут не почуте.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Додавати нові контакти",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Додати спостерігача",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Через 2 хвилини жоден спостерігач не почув твого повідомлення. Перевіряємо 4 речі, найімовірнішу спочатку.",
+    "value": "Через 2 хвилини жоден спостерігач не почув твого повідомлення. Перевіряємо 3 речі, найімовірнішу спочатку.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Після повідомлення {after}: бракує {missing}, ретранслятор притримав {dropped}, загублено в дорозі {lost}.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Назад до відповіді",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Назад до списку",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Змінити",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Зміна",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Перевір свої налаштування",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Перевірити {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Вибери своє місце",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Вибери своє місце, і побачиш, скільки ретрансляторів ми чули поблизу.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Підключити моє радіо тут",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Підключити радіо",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Підключити радіо",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Підключи своє радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Під'єднай своє радіо, якщо хочеш, щоб ця подорож зараховувалася в Рейтинг.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Підключено до {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Під'єднано, але за останню годину нічого не почуто.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Підключаємося до твоєї плати.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Connecting to your radio": {
+    "value": "Підключення до твого радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Підключення до брокерів: {count}…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Готово, назад до розділу Початок роботи",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Зроблено, наступний крок",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Готово, до кроку {n}",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Зроблю це в застосунку",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "До мене нічого не повертається",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-11-02"
   },
   "Is your radio set up right?": {
-    "value": "Чи має твоє радіо ті самі налаштування?",
+    "value": "Чи правильно налаштоване твоє радіо?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Острів Мен",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Слухати",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Слухаємо · почуто {n}",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Карта налаштувань радіо та регіонів. Торкнися там, де стоїть твоє радіо. З клавіатури: рухай карту стрілками й натисни Enter, щоб узяти її центр.",
+    "value": "Карта Європи. Торкнися там, де стоїть твоє радіо. З клавіатури: рухай карту стрілками й натисни Enter, щоб узяти центр.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Карта Європи: радіо, почуті за останні 24 години, і спостерігачі, почуті за останню годину, станом на {time}.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Не кожне повідомлення в #test отримує відповідь, тож тиша не обов'язково означає несправність. В інших каналах теж тихо? Тоді перевір ці 4 речі.",
+    "value": "Не кожне повідомлення в #test отримує відповідь, тож тиша не обов'язково означає несправність. В інших каналах теж тихо? Тоді перевір ці 3 речі.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Не кожен рядок є інтернет-мостом. Кімнатний сервер або бот поруч зі спостерігачем виглядає так само. Відомо, що мостом є лише рядки з позначкою «Інтернет-міст, підтверджено».",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Не всі налаштування дійшли. Ось що твоє радіо має зараз.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Не всі точки вдалося перевірити вчасно.",
@@ -22132,6 +22218,11 @@
     "value": "Пошкоджень не знайдено.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Нічого не відрізняється.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Нічого не знайдено за запитом \"{q}\". Введи назву, початок публічного ключа або код аеропорту спостерігача. Для пакета потрібні перші 6 символів його хешу.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Місце вибрано. Торкнися деінде, щоб перемістити його.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Місце в Рейтингу",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Встанови MeshCore на свою плату з браузера через USB.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Put back what it was": {
+    "value": "Повернути те, що було",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Повернути те, що мало {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Розмісти посилання на своєму сайті або закріпи його в чаті.",
@@ -27512,6 +27618,11 @@
     "value": "Читаємо твій вузол",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Зчитування твого радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Читаємо налаштування твого ретранслятора.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Надіслати",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Надіслати",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Виправити 1 налаштування на {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Спершу встанови код розташування (IATA).",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Налаштуй у застосунку",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Задано на радіо, але не видно в його трафіку: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Виправити",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Вкажи найближчий до тебе аеропорт у налаштуваннях свого спостерігача, наприклад {counted}. До того аналізатор зараховує його до {counted}.",
@@ -30812,6 +30948,16 @@
     "value": "Встанови регіон за замовчуванням (Default Region Scope) на es-centro. Дай публічному каналу регіон es.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Set these {n} right": {
+    "value": "Виправити ці {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Виправити це 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Задати область регіону для flood цього каналу",
@@ -30867,6 +31013,16 @@
     "value": "Налаштуй своє радіо",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Налаштуй своє радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Виправити налаштування ({n}) на {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Встановлює пароль, з яким можна увійти з доступом лише для читання. Не вказуй пароль, щоб вимкнути входи лише для читання.",
@@ -31037,6 +31193,11 @@
     "value": "Параметр",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Налаштування твого радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Налаштування",
@@ -31457,6 +31618,11 @@
     "value": "Найкоротший маршрут, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Має бути",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Показати",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Під час налаштування зв'язок обірвався. Ми не знаємо, що дійшло. Підключися знову, і ми ще раз зчитаємо твоє радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "З'єднання перерветься, і приблизно через 10 секунд ти підключишся знову. Налаштування й контакти залишаються.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "Flood-пакети, які цей спостерігач почув за останні 30 днів. Пакет, що дійшов до нього двічі, рахується один раз.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Частота, ширина смуги, коефіцієнт розширення й регіон мають збігатися з ретрансляторами навколо тебе. Якщо 1 із них відрізняється, вони можуть тебе не чути або не передавати твоє повідомлення далі.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Передня частина стійки: два комутатори над трьома серверами.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Такі налаштування радіо використовують {n} із {m} ретрансляторів у радіусі {km} км. З іншими налаштуваннями ти не чуєш їх, а вони не чують тебе.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Налаштування радіо вузлів не завантажилися, тому жоден вузол не відсіяно за радіо. Щоб спробувати знову, ще раз вибери Радіо у верхній панелі.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Ретранслятор повернувся до старої збірки.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Ретранслятори навколо твого місця використовують не всі однакові налаштування. Вибери ті, які хочеш чути. Твоє радіо чує лише ретранслятори з тими самими числами.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Ретранслятори тут не передають далі жодного регіону. Залиш регіон порожнім.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Цей браузер не може підключитися до радіо. Chrome і Edge можуть, на комп'ютері або телефоні з Android. У застосунку ці значення треба ввести вручну.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Цей браузер не може під’єднатися до радіо. Використай Chrome на Android або на ноутбуці.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "Це не резервна копія налаштувань радіо.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Це не радіо-компаньйон",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Це не живий чат. Ми читаємо відгуки пізніше й відповідаємо тут. Повернися в цьому браузері або відкрий своє особисте посилання, щоб прочитати відповідь.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Було",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Його запитували",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Перевіряємо мережу…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Ми перевіряємо радіо, з якого ти надсилаєш повідомлення. Ретранслятор або кімнатний сервер має власні налаштування, і їх не змінюють із цієї сторінки.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Ми перевіряємо це раз на день за тим, що його сусіди чули за останні {days} дн.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "У радіусі {km} км від твого місця за останні {days} днів ми не чули жодного ретранслятора, тож немає з чим порівняти налаштування твого радіо.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Ми зберігаємо пакет, поки його охоплює збережена історія, тож старішого вже немає. Перевір, що хеш повний і без помилок.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "Ми вибрали {language} за налаштуваннями твого браузера. Мову можна змінити тут.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Порівнюємо твоє радіо з тим, що використовують ретранслятори навколо тебе.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Ми зчитуємо 5 налаштувань із твого радіо й порівнюємо їх із тим, що використовують у твоєму місці. На радіо нічого не зміниться, доки ти цього не скажеш.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Ми читаємо кожне бажання й відповідаємо на нього на {feedback} у цьому браузері (або за твоїм особистим посиланням).",
@@ -40967,6 +41188,11 @@
     "value": "Які ретранслятори використав цей пакет?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Які ретранслятори ти хочеш чути?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Які маршрути несуть трафік?",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Твоє місце:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "З твоєю позицією так само: ми показуємо те, що ти задав у вузлі. Нічого не задав, і в нас теж нічого немає. Коли ти картографуєш покриття телефоном, ми зберігаємо клітинки мапи, а не твої точки GPS.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "Твоє радіо",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Твоє радіо",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Твоє радіо вже має ці налаштування.",
@@ -42497,6 +42733,11 @@
     "value": "Дані твого радіо залишаються на цьому пристрої",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Твоє радіо не відповіло.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Твоє радіо не відповіло. Спробуй ще раз.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Твоє радіо знову має те, що було.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Твоє радіо зайняте або не підключене. Спробуй ще раз за мить.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Твоє радіо налаштоване правильно.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Твоє радіо підписує твою подорож.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Твоє радіо ще завантажує контакти й повідомлення",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Твоє радіо зберігає свої налаштування.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Твоє радіо передає повідомлення далі, а тоді приймає лише кілька частот. Спочатку вимкни передавання в застосунку.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Твоє радіо передає далі кожен пакет, який може. Це коштує заряду батареї, а також ефірного часу всіх поруч із тобою. Ти можеш вимкнути це тут.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "Твій пресет радіо",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Твоє радіо відмовило: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Твоє радіо не повідомляє про GPS.",
@@ -42687,6 +42953,11 @@
     "value": "Твоє радіо перестане показувати {name}. Ти можеш знову додати його з цього списку.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Твоє радіо перемкнеться одразу. Потім можна повернути те, що було.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Твоє радіо тоді передає пакети далі, як ретранслятор. Це коштує заряду батареї та ефірного часу.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "chosen on the map": {
+    "value": "вибрано на карті",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "заявлено",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "відрізняється",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "напряму",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "firmware {v}": {
+    "value": "прошивка {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "уперше почуті за останні 7 днів",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "довільні області",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "від прошивки {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "з основного в другий",
@@ -44492,6 +44783,11 @@
     "value": "висота м",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "тут: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "відвідані шестикутні комірки",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "жодного ретранслятора в радіусі {km} км",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "позиція не повідомлена",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "ще не вибрано",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "не заявлено",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "не зчитано",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "не надіслано",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "нічого",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "немає з чим порівняти",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "зараз",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "правильно",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "роль",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "сонце, мережа або батарея",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "деякі види",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "джерело",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "було {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "ми не можемо прочитати радіо цього спостерігача",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "твоє місцезнаходження",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "твоє місцезнаходження",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zero-hop",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "ретранслятори в радіусі {km} км: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "Звітів: {n}",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "Налаштувань, що відрізняються: {n}. Перевір їх, а потім запиши у своє радіо.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "Відмінних налаштувань: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "Змінено й зчитано знову налаштувань: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} ділять місце {place}",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: з {from} на {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} з {total} вузлів на карті",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Почули {v} анонсів {name}.",

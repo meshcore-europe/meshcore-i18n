@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 αναμεταδότης σε ακτίνα {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 αναφορά",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 ρύθμιση διαφέρει",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 ρύθμιση διαφέρει. Έλεγξέ την και μετά κάνε εγγραφή στον πομποδέκτη σου.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 ρύθμιση άλλαξε και διαβάστηκε ξανά.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 κόμβος που εμφανίζεται δεν έχει γνωστή ρύθμιση ραδιοφώνου.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Σε αυτόν τον ιστότοπο τρέχει ένα εργαλείο ραδιοφώνου: {text}. Σταμάτησέ το πρώτα και μετά ρύθμισε το ραδιόφωνό σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Αντίδραση σε μήνυμα που δεν είναι σε αυτή την προβολή: παλαιότερο από όσα έχουν φορτωθεί, ή δεν ακούστηκε ποτέ εδώ.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Προσθήκη νέων επαφών",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Προσθήκη παρατηρητή",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Μετά από 2 λεπτά κανένας παρατηρητής δεν άκουσε το μήνυμά σου. Ελέγχουμε 4 πράγματα, πρώτα το πιο πιθανό.",
+    "value": "Μετά από 2 λεπτά κανένας παρατηρητής δεν άκουσε το μήνυμά σου. Ελέγχουμε 3 πράγματα, πρώτα το πιο πιθανό.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Μετά το μήνυμα {after}: {missing} λείπουν, {dropped} κρατήθηκαν από τον αναμεταδότη, {lost} χάθηκαν στη διαδρομή.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Πίσω στην απάντηση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Πίσω στη λίστα",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Αλλαγή",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Αλλαγή",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Έλεγξε τις ρυθμίσεις σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Έλεγχος {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Διάλεξε το σημείο σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Διάλεξε το σημείο σου και θα δεις πόσους αναμεταδότες ακούσαμε εκεί κοντά.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Σύνδεση του ραδιοφώνου μου εδώ",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Σύνδεση ραδιοφώνου",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Σύνδεσε τον ασύρματό σου",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Σύνδεσε το ραδιόφωνό σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Σύνδεσε τον πομποδέκτη σου αν θέλεις αυτή η διαδρομή να μετρήσει στην Κατάταξη.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Σύνδεση με {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Συνδεδεμένος, αλλά δεν άκουσε τίποτα την τελευταία ώρα.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Γίνεται σύνδεση με την πλακέτα σου.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Connecting to your radio": {
+    "value": "Σύνδεση με το ραδιόφωνό σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Σύνδεση σε {count} broker(s)…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Έτοιμο, πίσω στα Πρώτα βήματα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Έγινε, επόμενο βήμα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Έτοιμο, στο βήμα {n}",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Θα το κάνω στην εφαρμογή",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Εγώ δεν ακούω τίποτα πίσω",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-10-26"
   },
   "Is your radio set up right?": {
-    "value": "Έχει το ραδιόφωνό σου τις ίδιες ρυθμίσεις;",
+    "value": "Είναι σωστά ρυθμισμένο το ραδιόφωνό σου;",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Νήσος Μαν",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Ακρόαση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Ακρόαση · ακούστηκαν {n}",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Χάρτης με τις ρυθμίσεις ραδιοφώνου και τις περιοχές. Πάτησε εκεί που βρίσκεται το ραδιόφωνό σου. Με πληκτρολόγιο: μετακίνησε τον χάρτη με τα βέλη και πάτησε Enter για να πάρεις το κέντρο του.",
+    "value": "Χάρτης της Ευρώπης. Πάτησε εκεί που βρίσκεται το ραδιόφωνό σου. Με πληκτρολόγιο: μετακίνησε τον χάρτη με τα βέλη και πάτησε Enter για να πάρεις το κέντρο.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Χάρτης της Ευρώπης: ασύρματοι που ακούστηκαν τις τελευταίες 24 ώρες και παρατηρητές που ακούστηκαν την τελευταία ώρα, στις {time}.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Δεν παίρνει απάντηση κάθε μήνυμα στο #test, οπότε η σιωπή δεν σημαίνει απαραίτητα βλάβη. Είναι σιωπηλά και τα άλλα κανάλια; Τότε έλεγξε αυτά τα 4 πράγματα.",
+    "value": "Δεν παίρνει απάντηση κάθε μήνυμα στο #test, οπότε η σιωπή δεν σημαίνει απαραίτητα βλάβη. Είναι σιωπηλά και τα άλλα κανάλια; Τότε έλεγξε αυτά τα 3 πράγματα.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Δεν είναι κάθε γραμμή γέφυρα internet. Ένας room server ή ένα bot δίπλα στον παρατηρητή φαίνεται ίδια. Μόνο οι γραμμές με «Γέφυρα internet, επιβεβαιωμένη» είναι σίγουρα γέφυρες.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Δεν έφτασαν όλες οι ρυθμίσεις. Αυτά έχει τώρα το ραδιόφωνό σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Δεν ελέγχθηκαν όλα τα σημεία εγκαίρως.",
@@ -22132,6 +22218,11 @@
     "value": "Δεν βρέθηκε τίποτα κατεστραμμένο.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Δεν διαφέρει τίποτα.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Δεν βρέθηκε τίποτα για \"{q}\". Γράψε ένα όνομα, την αρχή ενός δημόσιου κλειδιού ή τον κωδικό αεροδρομίου ενός παρατηρητή. Για ένα πακέτο χρειάζεσαι τους πρώτους 6 χαρακτήρες του hash του.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Το σημείο επιλέχθηκε. Πάτησε αλλού για να το μετακινήσεις.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Θέση στην Κατάταξη",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Βάλε το MeshCore στην πλακέτα σου από τον περιηγητή σου, μέσω USB.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Put back what it was": {
+    "value": "Επαναφορά στα προηγούμενα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Να επανέλθουν όσα είχε το {name};",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Βάλε τον σύνδεσμο στον ιστότοπό σου ή καρφίτσωσέ τον στη συνομιλία σου.",
@@ -27512,6 +27618,11 @@
     "value": "Ανάγνωση του κόμβου σου",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Ανάγνωση του ραδιοφώνου σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Ανάγνωση των ρυθμίσεων του αναμεταδότη σου.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Αποστολή",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Αποστολή",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Να διορθωθεί 1 ρύθμιση στο {name};",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Όρισε πρώτα κωδικό τοποθεσίας (IATA).",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Ρύθμισέ το στην εφαρμογή",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Ρυθμισμένες στον πομποδέκτη, χωρίς να φαίνονται στην κίνησή του: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Διόρθωση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Όρισε το πιο κοντινό σου αεροδρόμιο στις ρυθμίσεις του παρατηρητή σου, για παράδειγμα {counted}. Μέχρι τότε ο αναλυτής τον μετράει στο {counted}.",
@@ -30812,6 +30948,16 @@
     "value": "Όρισε την προεπιλεγμένη περιοχή (Default Region Scope) σε es-centro. Δώσε στο δημόσιο κανάλι την περιοχή es.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "Set these {n} right": {
+    "value": "Διόρθωση αυτών των {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Διόρθωση αυτής της 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Όρισε το εύρος περιοχής flood αυτού του καναλιού",
@@ -30867,6 +31013,16 @@
     "value": "Ρύθμισε το ραδιόφωνό σου",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Ρύθμισε το ραδιόφωνό σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Να διορθωθούν {n} ρυθμίσεις στο {name};",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Ορίζει κωδικό με τον οποίο κάποιος συνδέεται με πρόσβαση μόνο ανάγνωσης. Παράλειψε τον κωδικό για να απενεργοποιήσεις τις συνδέσεις μόνο ανάγνωσης.",
@@ -31037,6 +31193,11 @@
     "value": "Ρύθμιση",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Ρύθμιση του ραδιοφώνου σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Ρυθμίσεις",
@@ -31457,6 +31618,11 @@
     "value": "Συντομότερη διαδρομή, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Πρέπει να είναι",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Εμφάνιση",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Η σύνδεση έπεσε κατά τη ρύθμιση. Δεν ξέρουμε τι έφτασε. Συνδέσου ξανά και θα διαβάσουμε πάλι το ραδιόφωνό σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "Η σύνδεση διακόπτεται και συνδέεσαι ξανά μετά από περίπου 10 δευτερόλεπτα. Οι ρυθμίσεις και οι επαφές μένουν.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "Τα πακέτα flood που άκουσε αυτός ο παρατηρητής τις τελευταίες 30 ημέρες. Ένα πακέτο που του έφτασε δύο φορές μετράει μία.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Η συχνότητα, το εύρος ζώνης, το spreading factor και η περιοχή πρέπει να ταιριάζουν με τους αναμεταδότες γύρω σου. Αν 1 από αυτά διαφέρει, ίσως δεν σε ακούν ή δεν προωθούν το μήνυμά σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Η μπροστινή πλευρά του rack: δύο switches πάνω από τρεις διακομιστές.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Αυτές τις ρυθμίσεις ραδιοφώνου χρησιμοποιούν {n} από τους {m} αναμεταδότες σε ακτίνα {km} km. Με άλλες ρυθμίσεις δεν τους ακούς και δεν σε ακούν.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Οι ρυθμίσεις ραδιοφώνου των κόμβων δεν φορτώθηκαν, οπότε κανένας κόμβος δεν αποκλείεται λόγω ραδιοφώνου. Διάλεξε ξανά Ραδιόφωνο στην πάνω μπάρα για νέα προσπάθεια.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Ο αναμεταδότης γύρισε στην παλιά έκδοση.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Οι αναμεταδότες γύρω από το σημείο σου δεν χρησιμοποιούν όλοι τις ίδιες ρυθμίσεις. Διάλεξε αυτούς που θέλεις να ακούς. Το ραδιόφωνό σου ακούει μόνο τους αναμεταδότες με τους ίδιους αριθμούς.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Οι αναμεταδότες εδώ δεν προωθούν καμία περιοχή. Άφησε την περιοχή κενή.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Αυτός ο περιηγητής δεν μπορεί να συνδεθεί με ραδιόφωνο. Το Chrome και το Edge μπορούν, σε υπολογιστή ή σε τηλέφωνο Android. Στην εφαρμογή βάζεις αυτές τις τιμές μόνος σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Αυτός ο browser δεν μπορεί να συνδεθεί σε ασύρματο. Χρησιμοποίησε Chrome σε Android ή σε laptop.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "Αυτό δεν είναι αντίγραφο ασφαλείας ρυθμίσεων πομποδέκτη.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Αυτό δεν είναι ραδιόφωνο companion",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Αυτό δεν είναι ζωντανή συνομιλία. Διαβάζουμε τα σχόλια αργότερα και απαντάμε εδώ. Για να διαβάσεις την απάντηση, γύρνα σε αυτόν τον browser ή άνοιξε τον προσωπικό σου σύνδεσμο.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Ήταν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Του ζητήθηκαν",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Ελέγχουμε το mesh…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Ελέγχουμε το ραδιόφωνο με το οποίο στέλνεις μηνύματα. Ένας αναμεταδότης ή ένας room server έχει δικές του ρυθμίσεις και δεν ρυθμίζεται από αυτή τη σελίδα.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Το ελέγχουμε μία φορά την ημέρα, με βάση όσα άκουσαν οι γείτονές του τις τελευταίες {days} ημ.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "Σε ακτίνα {km} km από το σημείο σου δεν ακούσαμε κανέναν αναμεταδότη τις τελευταίες {days} ημέρες, οπότε δεν υπάρχει κάτι για να συγκρίνουμε τις ρυθμίσεις του ραδιοφώνου σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Κρατάμε ένα πακέτο όσο φτάνει το αποθηκευμένο ιστορικό, οπότε ένα παλαιότερο έχει χαθεί. Έλεγξε ότι το hash είναι πλήρες και χωρίς λάθη.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "Επιλέξαμε {language} από τις ρυθμίσεις του browser σου. Μπορείς να αλλάξεις τη γλώσσα εδώ.",
     "_ai": true,
     "_seeded": "2026-10-28"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Συγκρίνουμε το ραδιόφωνό σου με όσα χρησιμοποιούν οι αναμεταδότες γύρω σου.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Διαβάζουμε 5 ρυθμίσεις από το ραδιόφωνό σου και τις συγκρίνουμε με όσα χρησιμοποιούνται στο σημείο σου. Στο ραδιόφωνό σου δεν αλλάζει τίποτα μέχρι να το πεις εσύ.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Διαβάζουμε κάθε ευχή και απαντάμε σε αυτήν στο {feedback} σε αυτόν τον browser (ή στον προσωπικό σου σύνδεσμο).",
@@ -40967,6 +41188,11 @@
     "value": "Ποιους αναμεταδότες χρησιμοποίησε αυτό το πακέτο;",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Ποιους αναμεταδότες θέλεις να ακούς;",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Ποιες διαδρομές μεταφέρουν την κίνηση;",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Το σημείο σου:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "Το ίδιο ισχύει για τη θέση σου: δείχνουμε ό,τι όρισες στον κόμβο σου. Αν δεν ορίσεις τίποτα, δεν έχουμε κι εμείς τίποτα. Όταν χαρτογραφείς την κάλυψη με το κινητό σου, αποθηκεύουμε κελιά χάρτη και ποτέ τα σημεία GPS σου.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "Το ραδιόφωνό σου",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Το ραδιόφωνό σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Ο πομποδέκτης σου έχει ήδη αυτές τις ρυθμίσεις.",
@@ -42497,6 +42733,11 @@
     "value": "Τα δεδομένα του πομποδέκτη σου μένουν σε αυτή τη συσκευή",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Το ραδιόφωνό σου δεν απάντησε.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Ο πομποδέκτης σου δεν απάντησε. Δοκίμασε ξανά.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Το ραδιόφωνό σου έχει ξανά όσα είχε.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Ο πομποδέκτης σου είναι απασχολημένος ή δεν είναι συνδεδεμένος. Δοκίμασε ξανά σε λίγο.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Το ραδιόφωνό σου είναι σωστά ρυθμισμένο.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Ο πομποδέκτης σου υπογράφει τη διαδρομή σου.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Το ραδιόφωνό σου φορτώνει ακόμα τις επαφές και τα μηνύματά του",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Ο πομποδέκτης σου κρατά τις ρυθμίσεις του.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Το ραδιόφωνό σου προωθεί μηνύματα και τότε δέχεται μόνο λίγες συχνότητες. Απενεργοποίησε πρώτα την προώθηση στην εφαρμογή.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Ο πομποδέκτης σου προωθεί κάθε πακέτο που μπορεί. Αυτό κοστίζει μπαταρία, και χρόνο εκπομπής για όλους κοντά σου. Μπορείς να το απενεργοποιήσεις εδώ.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "Η προρύθμιση του ραδιοφώνου σου",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Το ραδιόφωνό σου αρνήθηκε: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Ο πομποδέκτης σου δεν αναφέρει GPS.",
@@ -42687,6 +42953,11 @@
     "value": "Το ραδιόφωνό σου δεν θα δείχνει πια το {name}. Μπορείς να το προσθέσεις ξανά από αυτή τη λίστα.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Το ραδιόφωνό σου αλλάζει αμέσως. Μετά μπορείς να επαναφέρεις ό,τι υπήρχε.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Ο πομποδέκτης σου προωθεί τότε πακέτα, όπως ένας αναμεταδότης. Αυτό κοστίζει μπαταρία και χρόνο εκπομπής.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "chosen on the map": {
+    "value": "επιλεγμένο στον χάρτη",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "διεκδικημένος",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "διαφέρει",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "άμεσο",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "firmware {v}": {
+    "value": "υλικολογισμικό {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "ακούστηκαν πρώτη φορά τις τελευταίες 7 ημέρες",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "ελεύθερα εύρη",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "από το υλικολογισμικό {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "από το κύριο στο δεύτερο",
@@ -44492,6 +44783,11 @@
     "value": "ύψος m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "εδώ: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "εξάγωνα κελιά που επισκέφθηκε",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "κανένας αναμεταδότης σε ακτίνα {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "δεν έχει δηλωθεί θέση",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "δεν έχει επιλεγεί ακόμα",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "δεν έχει διεκδικηθεί",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "δεν διαβάστηκε",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "δεν στάλθηκε",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "τίποτα",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "τίποτα για σύγκριση",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "τώρα",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "σωστό",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "ρόλος",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "ήλιος, ρεύμα δικτύου ή μπαταρία",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "μερικά είδη",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "πηγή",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "ήταν {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "δεν μπορούμε να διαβάσουμε τον ασύρματο αυτού του παρατηρητή",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "η τοποθεσία σου",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "η τοποθεσία σου",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zero-hop",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "{n} αναμεταδότες σε ακτίνα {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "{n} αναφορές",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "{n} ρυθμίσεις διαφέρουν. Έλεγξέ τες και μετά κάνε εγγραφή στον πομποδέκτη σου.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "{n} ρυθμίσεις διαφέρουν",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "{n} ρυθμίσεις άλλαξαν και διαβάστηκαν ξανά.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} μοιράζονται τη θέση {place}",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: από {from} σε {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} από {total} κόμβους στον χάρτη",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Ακούστηκε το {v} των adverts του {name}.",
