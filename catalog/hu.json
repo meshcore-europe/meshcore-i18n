@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Felette",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "{limit} felett",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Alatta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "{limit} alatt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Legjobb SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Mégse",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Mégse",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Jelölt útvonalak",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Írj be egy számot {low} és {high} között, legfeljebb egy tizedesjeggyel.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Adj meg egy számot {min} és {max} között.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Írj be egy számot, amely legalább {low}, legfeljebb egy tizedesjeggyel.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Adj meg érvényes ws:// vagy wss:// URL-t.",
@@ -14359,6 +14394,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "Az utolsó órában átlagosan {value} volt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "Az utolsó órában: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "Az elmúlt {days} napban egy companion advertjének sem ez az átjátszó volt az első ugrása. A mesh-en át advertet nem küldő companion itt nem jelenik meg.",
     "_ai": true,
@@ -15988,6 +16033,11 @@
     "value": "Valószínű, 1 a(z) {n} közül",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Határ",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Szűkítsd a javaslatokat egy területre, vagy nézd a teljes mesht. Csak azok a területek szerepelnek, amelyeket a tanácsadó már kiszámolt.",
@@ -21794,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Követett csomópontok: {n}. Kérdések: {q}. Naponta legfeljebb 20 üzenetet kapsz.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Zaj",
     "_ai": true,
@@ -22536,6 +22591,16 @@
   },
   "Notices": {
     "value": "Értesítések",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Értesíts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Értesíts",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28499,6 +28564,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Eltávolítás",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Broker eltávolítása",
     "_ai": true,
@@ -28623,6 +28693,11 @@
     "value": "Eltávolítod ezt a kapcsolatot: {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Eltávolítva, a határával együtt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Pontos neve alapján töröl egy régiót, ha már nincs gyermekrégiója. Utána futtasd a region save parancsot, hogy a törlés újraindítás után is megmaradjon.",
@@ -30080,6 +30155,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Mentés",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Mentés",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34699,6 +34779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Az Adatlabor kérdései, amelyeket bejelentkezve mentesz el, a fiókodnál maradnak a beállított határral együtt, amíg el nem távolítod őket, vagy a fiókodat nem törlik.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Az angol oldal megváltozott a fordítás óta.",
     "_ai": true,
@@ -37489,6 +37574,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "This browser could not store the limit.": {
+    "value": "Ez a böngésző nem tudta elmenteni a határt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Ez már nem végezhető el ennél a brokernél. Töltsd be újra az oldalt, hogy lásd, hol tart.",
     "_ai": true,
@@ -39219,6 +39309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Visszavonás",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Visszavonás",
     "_ai": true,
@@ -40504,6 +40599,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Óránként megnézzük az utolsó teljes óra átlagát. Egy üzenetet kapsz, amikor a határ fölé megy, és egyet, amikor újra alatta van.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Óránként megnézzük az utolsó teljes óra átlagát. Egy üzenetet kapsz, amikor a határ alá megy, és egyet, amikor újra felette van.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Óránként megnézzük az utolsó teljes órát. Egy üzenetet kapsz, amikor a határ fölé megy, és egyet, amikor újra alatta van.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Óránként megnézzük az utolsó teljes órát. Egy üzenetet kapsz, amikor a határ alá megy, és egyet, amikor újra felette van.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Naponta egyszer megnézzük az utolsó teljes napot. Egy üzenetet kapsz, amikor a határ fölé megy, és egyet, amikor újra alatta van.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Naponta egyszer megnézzük az utolsó teljes napot. Egy üzenetet kapsz, amikor a határ alá megy, és egyet, amikor újra felette van.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Megnézzük, mely csatornákat hallották a közeledben lévő megfigyelők (csomópontok, amelyek MQTT-n továbbítják, amit hallanak). Ehhez kell a helyzeted. Kb. 5 km-re kerekítjük, mielőtt elhagyja a böngésződet, így csak a kerekített hely jut el a szerverünkre.",
     "_ai": true,
@@ -41098,6 +41223,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "When": {
+    "value": "Mikor",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Ha bekapcsolod, a GPS-koordinátát sugárzó átjátszóktól és szobáktól hallott advertek felkerülnek a nyilvános meshcore.io térképre. Minden feltöltés megosztja a hallott csomópont advertjét (nevét, nyilvános kulcsát, helyét és a vételkori rádióparamétereidet). Mellé kerül a megfigyelő nyilvános kulcsod mint igazoló feltöltő, az eszközkulcsoddal aláírva. Csak a helyadattal rendelkező átjátszók és szobák kerülnek elküldésre: companionok és kliensek soha, üzenettartalom soha. Csomópontonként óránként legfeljebb egyszer. Alapból ki van kapcsolva, és csatlakozás kell hozzá.",
@@ -42309,6 +42439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Tegnap: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Te",
     "_ai": true,
@@ -42439,6 +42574,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Az [Értesítések] alatt választod ki, hová érkezzen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "A companionodat a telefonodról vagy a számítógépedről irányítod. A companion rádión elküldi az üzeneteidet a legközelebbi átjátszónak. Onnan tetőről tetőre ugrálnak, amíg el nem érik a címzettet. Ezek a rádiók több kilométert is áthidalnak.",
     "_ai": true,
@@ -42459,21 +42599,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "{n} csomópontot és {q} kérdést követsz. Naponta legfeljebb 20 üzenetet kapsz.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "{n} csomópontot követsz. Naponta legfeljebb 20 üzenetet kapsz.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Üzenetet kapsz, ha egy csillagozott csomópont elhallgat, és amikor újra halljuk. Ha az általában hallgató megfigyelők maguk is offline vannak, nem küldünk semmit.",
+    "value": "Üzenetet kapsz, ha egy csillagozott csomópont elhallgat vagy egy mentett kérdés átlépi a határodat, és amikor újra minden rendben van. Ha nem volt mérés, például mert maguk a megfigyelők voltak offline, nem küldünk semmit.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Saját konzolt kapsz. Ott ezt nélkülünk intézed:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "10 határod van. Előbb vegyél el egyet.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Mind a(z) {n} lépést megcsináltad. Később kérdésed van? Keresd meg a Súgóban.",
@@ -46774,6 +46923,11 @@
     "value": "most",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "most {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "megfigyelő",
@@ -53380,6 +53534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Mentett kérdések, amelyek átlépték a határukat: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} küldő–cél pár okozza a(z) {facet} területen hallott flood kérések {pct} részét.",
     "_ai": true,
@@ -53854,6 +54013,26 @@
     "value": "{p} ebből: {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question}: {limit} felett van",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question}: {limit} alatt van",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: {limit} felett",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: {limit} alatt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} vétel/óra, {uniq} egyedi csomag/óra (lefedettség {ratio}x)",

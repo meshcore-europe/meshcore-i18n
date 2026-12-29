@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Virš",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Virš {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs.",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Žemiau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Žemiau {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Geriausias SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Atšaukti",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Atšaukti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Galimi maršrutai",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Įvesk skaičių nuo {low} iki {high}, daugiausia su vienu skaitmeniu po kablelio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Įvesk skaičių nuo {min} iki {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Įvesk skaičių {low} arba didesnį, daugiausia su vienu skaitmeniu po kablelio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Įvesk galiojantį ws:// arba wss:// URL.",
@@ -14359,6 +14394,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "Per paskutinę valandą vidurkis buvo {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "Per paskutinę valandą: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "Per paskutines {days} d. jokio kompaniono skelbimo pirmas šuolis nebuvo šis retransliatorius. Kompanionas, kuris nesiunčia skelbimo per mesh tinklą, čia nerodomas.",
     "_ai": true,
@@ -15988,6 +16033,11 @@
     "value": "Tikėtina, 1 iš {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Riba",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Apribok pasiūlymus viena sritimi arba visu mesh tinklu. Rodomos tik sritys, kurias patarėjas apskaičiavo.",
@@ -21794,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Stebimi mazgai: {n}. Klausimai: {q}. Gauni daugiausia 20 žinučių per dieną.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Triukšmas",
     "_ai": true,
@@ -22536,6 +22591,16 @@
   },
   "Notices": {
     "value": "Pranešimai",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Pranešk man",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Pranešk man",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28499,6 +28564,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Pašalinti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Pašalinti brokerį",
     "_ai": true,
@@ -28623,6 +28693,11 @@
     "value": "Pašalinti kontaktą {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Pašalinta kartu su riba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Pašalina regioną pagal tikslų vardą, kai jis nebeturi vaikinių regionų. Po to paleisk region save, kad pašalinimas išliktų po paleidimo iš naujo.",
@@ -30080,6 +30155,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Išsaugoti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Išsaugoti",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34699,6 +34779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Duomenų laboratorijos klausimai, kuriuos išsaugai prisijungęs, lieka tavo paskyroje su nustatyta riba, kol juos pašalinsi arba tavo paskyra bus ištrinta.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Angliškas puslapis pasikeitė po šio vertimo.",
     "_ai": true,
@@ -37489,6 +37574,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "Ši naršyklė negalėjo išsaugoti ribos.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Šiam brokeriui to nebegalima padaryti. Įkelk puslapį iš naujo ir pažiūrėk, kokia jo būsena.",
     "_ai": true,
@@ -39219,6 +39309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Anuliuoti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Anuliuoti",
     "_ai": true,
@@ -40504,6 +40599,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Kas valandą žiūrime paskutinės pilnos valandos vidurkį. Gauni vieną žinutę, kai reikšmė pakyla virš ribos, ir vieną, kai vėl yra žemiau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Kas valandą žiūrime paskutinės pilnos valandos vidurkį. Gauni vieną žinutę, kai reikšmė nukrenta žemiau ribos, ir vieną, kai vėl yra virš jos.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Kas valandą žiūrime paskutinę pilną valandą. Gauni vieną žinutę, kai reikšmė pakyla virš ribos, ir vieną, kai vėl yra žemiau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Kas valandą žiūrime paskutinę pilną valandą. Gauni vieną žinutę, kai reikšmė nukrenta žemiau ribos, ir vieną, kai vėl yra virš jos.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Kartą per dieną žiūrime paskutinę pilną dieną. Gauni vieną žinutę, kai reikšmė pakyla virš ribos, ir vieną, kai vėl yra žemiau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Kartą per dieną žiūrime paskutinę pilną dieną. Gauni vieną žinutę, kai reikšmė nukrenta žemiau ribos, ir vieną, kai vėl yra virš jos.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Ieškome, kuriuos kanalus girdėjo stebėtojai (mazgai, kurie per MQTT persiunčia tai, ką girdi) netoli tavęs. Tam reikia tavo vietos. Suapvaliname ją iki maždaug 5 km, prieš jai paliekant tavo naršyklę. Taip į mūsų serverį patenka tik ta suapvalinta vieta.",
     "_ai": true,
@@ -41098,6 +41223,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Kada",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Kai įjungta, skelbimai, kuriuos girdi iš GPS koordinates transliuojančių retransliatorių ir kambarių, įkeliami į viešą meshcore.io žemėlapį. Kiekvienas įkėlimas pasidalina girdėto mazgo skelbimu (jo pavadinimu, viešuoju raktu, vieta ir radijo parametrais, su kuriais jį gavai) ir tavo stebėtojo viešuoju raktu kaip patvirtinančio įkėlėjo, pasirašytu tavo įrenginio raktu. Siunčiami tik retransliatoriai ir kambariai su vieta: niekada ne kompanionai ar klientai, niekada ne žinučių turinys. Riba: kartą per valandą kiekvienam mazgui. Pagal numatymą išjungta; reikia Connect.",
@@ -42309,6 +42439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Vakar: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Tu",
     "_ai": true,
@@ -42439,6 +42574,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Kur ji ateis, pasirenki skiltyje [Pranešimai].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Savo kompanioną valdai telefonu arba kompiuteriu. Tada kompanionas radiju siunčia tavo žinutes artimiausiam retransliatoriui. Iš ten jos šuoliuoja nuo stogo iki stogo, kol pasiekia gavėją. Šie radijo įrenginiai įveikia kelis kilometrus.",
     "_ai": true,
@@ -42459,21 +42599,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Stebi mazgų: {n}, klausimų: {q}. Gauni daugiausia 20 žinučių per dieną.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Stebimi mazgai: {n}. Gauni daugiausia 20 žinučių per dieną.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Gauni žinutę, kai mazgas su žvaigždute nutyla ir kai jį vėl išgirstame. Jei stebėtojai, kurie paprastai jį girdi, patys neprisijungę, nieko nesiunčiame.",
+    "value": "Gauni žinutę, kai mazgas su žvaigždute nutyla arba išsaugotas klausimas peržengia tavo ribą, ir kai viskas vėl gerai. Jei niekas neišmatuota, pavyzdžiui, nes patys stebėtojai buvo neprisijungę, nieko nesiunčiame.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Gauni savo konsolę. Ten tai darai be mūsų:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Turi 10 ribų. Pirma vieną pašalink.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Atlikai visus žingsnius ({n}). Vėliau kils klausimas? Ieškok jo Pagalboje.",
@@ -46774,6 +46923,11 @@
     "value": "dabar",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "dabar {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "stebėtojas",
@@ -53380,6 +53534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Išsaugoti klausimai, peržengę savo ribą: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "Siuntėjo ir tikslo porų skaičius {n} sukelia {pct} flood užklausų, girdėtų {facet}.",
     "_ai": true,
@@ -53854,6 +54013,26 @@
     "value": "{p} {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} viršija {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} yra žemiau {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: virš {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: žemiau {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} priėmimų/val., {uniq} unikalių paketų/val. (aprėptis {ratio}x)",

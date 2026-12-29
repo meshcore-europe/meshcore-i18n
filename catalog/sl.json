@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Nad",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Nad {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Pod",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Pod {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Najboljši SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Prekliči",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Prekliči",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Možne poti",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Vnesi število od {low} do {high}, z največ eno decimalko.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Vpiši število od {min} do {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Vnesi število {low} ali večje, z največ eno decimalko.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Vnesi veljaven URL ws:// ali wss://.",
@@ -14359,6 +14394,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "V zadnji uri je bilo povprečje {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "V zadnji uri: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "V zadnjih {days} dneh nobena najava companiona ni imela tega repetitorja za prvi skok. Companion, ki ne pošlje najave čez mrežo, se tukaj ne prikaže.",
     "_ai": true,
@@ -15988,6 +16033,11 @@
     "value": "Verjetno, 1 od {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Meja",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Omeji predloge na eno območje ali celo mrežo. Navedena so le območja, ki jih je svetovalec izračunal.",
@@ -21794,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Vozlišča, ki jim slediš: {n}. Vprašanja: {q}. Dobiš največ 20 sporočil na dan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Šum",
     "_ai": true,
@@ -22536,6 +22591,16 @@
   },
   "Notices": {
     "value": "Obvestila",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Obvesti me",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Obvesti me",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28499,6 +28564,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Odstrani",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Odstrani posrednika",
     "_ai": true,
@@ -28623,6 +28693,11 @@
     "value": "Želiš odstraniti stik {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Odstranjeno skupaj z mejo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Odstrani regijo po točnem imenu, ko nima več podrejenih regij. Nato zaženi region save, da odstranitev ostane po ponovnem zagonu.",
@@ -30080,6 +30155,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Shrani",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Shrani",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34699,6 +34779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Vprašanja iz Podatkovnega laboratorija, ki jih shraniš po prijavi, ostanejo v tvojem računu z mejo, ki jim jo nastaviš, dokler jih ne odstraniš ali dokler se tvoj račun ne izbriše.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Angleška stran se je od tega prevoda spremenila.",
     "_ai": true,
@@ -37489,6 +37574,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "Ta brskalnik meje ni mogel shraniti.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Tega pri tem posredniku ni več mogoče narediti. Znova naloži stran, da vidiš, kje je.",
     "_ai": true,
@@ -39219,6 +39309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Razveljavi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Razveljavi",
     "_ai": true,
@@ -40504,6 +40599,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Vsako uro pogledamo povprečje zadnje cele ure. Dobiš eno sporočilo, ko vrednost preseže mejo, in eno, ko je spet pod njo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Vsako uro pogledamo povprečje zadnje cele ure. Dobiš eno sporočilo, ko vrednost pade pod mejo, in eno, ko je spet nad njo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Vsako uro pogledamo zadnjo celo uro. Dobiš eno sporočilo, ko vrednost preseže mejo, in eno, ko je spet pod njo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Vsako uro pogledamo zadnjo celo uro. Dobiš eno sporočilo, ko vrednost pade pod mejo, in eno, ko je spet nad njo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Enkrat na dan pogledamo zadnji cel dan. Dobiš eno sporočilo, ko vrednost preseže mejo, in eno, ko je spet pod njo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Enkrat na dan pogledamo zadnji cel dan. Dobiš eno sporočilo, ko vrednost pade pod mejo, in eno, ko je spet nad njo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Poiščemo, katere kanale so slišali opazovalci (vozlišča, ki prek MQTT posredujejo, kar slišijo) v tvoji bližini. Za to potrebujemo tvojo lokacijo. Zaokrožimo jo na približno 5 km, preden zapusti tvoj brskalnik. Tako na naš strežnik pride le zaokrožena točka.",
     "_ai": true,
@@ -41098,6 +41223,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Kdaj",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Ko je vklopljeno, se najave, ki jih slišiš od repetitorjev in sob z oddajanjem koordinat GPS, naložijo na javni zemljevid meshcore.io. Vsako nalaganje deli najavo slišanega vozlišča (ime, javni ključ, lokacijo in radijske parametre, s katerimi si jo prejel) in tvoj javni ključ opazovalca kot potrjujočega nalagalca, podpisano s ključem tvoje naprave. Pošljejo se samo repetitorji in sobe z lokacijo: nikoli companioni ali odjemalci, nikoli vsebina sporočil. Omejeno na enkrat na vozlišče na uro. Privzeto izklopljeno. Potrebna je povezava (Connect).",
@@ -42309,6 +42439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Včeraj: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Ti",
     "_ai": true,
@@ -42439,6 +42574,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Kam pride, izbereš v razdelku [Obvestila].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Svoj companion upravljaš s telefonom ali računalnikom. Companion nato pošlje tvoja sporočila po radiu do najbližjega repetitorja. Od tam skačejo od strehe do strehe, dokler ne pridejo do prejemnika. Ti radii premostijo več kilometrov.",
     "_ai": true,
@@ -42459,21 +42599,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Slediš vozliščem ({n}) in vprašanjem ({q}). Dobiš največ 20 sporočil na dan.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Vozlišča, ki jim slediš: {n}. Dobiš največ 20 sporočil na dan.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Dobiš sporočilo, ko vozlišče z zvezdico utihne in ko ga spet slišimo. Če so opazovalci, ki ga običajno slišijo, sami brez povezave, ne pošljemo ničesar.",
+    "value": "Dobiš sporočilo, ko vozlišče z zvezdico utihne ali shranjeno vprašanje prestopi tvojo mejo, in ko je spet vse v redu. Če ni bilo nič izmerjeno, na primer ker so bili sami opazovalci brez povezave, ne pošljemo ničesar.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Dobiš svojo konzolo. Tam to urejaš brez nas:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Imaš 10 mej. Najprej eno odstrani.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Vseh {n} korakov je narejenih. Vprašanje pozneje? Poišči ga v Pomoči.",
@@ -46774,6 +46923,11 @@
     "value": "zdaj",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "zdaj {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "opazovalec",
@@ -53380,6 +53534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Shranjena vprašanja, ki so prestopila svojo mejo: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "Število parov pošiljatelja in cilja, ki povzročijo {pct} zahtev s poplavljanjem, slišanih v {facet}: {n}.",
     "_ai": true,
@@ -53854,6 +54013,26 @@
     "value": "{p} od {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} je nad {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} je pod {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: nad {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: pod {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} sprejemov/uro, {uniq} edinstvenih paketov/uro (pokritost {ratio}x)",

@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Over",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Over {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Under",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Under {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Beste SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Avbryt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Avbryt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Kandidatstier",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Skriv et tall fra {low} til {high}, med høyst én desimal.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Skriv inn et tall fra {min} til {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Skriv et tall på {low} eller mer, med høyst én desimal.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Skriv inn en gyldig ws://- eller wss://-URL.",
@@ -14359,6 +14394,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "Den siste timen var det {value} i gjennomsnitt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "Den siste timen: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "De siste {days} dagene hadde ingen advert fra en companion denne repeateren som første hopp. En companion som ikke sender advert over meshen, vises ikke her.",
     "_ai": true,
@@ -15988,6 +16033,11 @@
     "value": "Sannsynlig, 1 av {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Grense",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Begrens forslagene til ett område, eller hele meshet. Bare områder rådgiveren har beregnet, vises i listen.",
@@ -21794,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Noder du følger: {n}. Spørsmål: {q}. Du får høyst 20 meldinger om dagen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Støy",
     "_ai": true,
@@ -22536,6 +22591,16 @@
   },
   "Notices": {
     "value": "Varsler",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Varsle meg",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Varsle meg",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28499,6 +28564,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Fjern",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Fjern broker",
     "_ai": true,
@@ -28623,6 +28693,11 @@
     "value": "Fjerne {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Fjernet, og grensen også.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Fjerner en region ved det nøyaktige navnet, når den ikke har noen underregioner igjen. Kjør region save etterpå for at fjerningen skal overleve en omstart.",
@@ -30080,6 +30155,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Lagre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Lagre",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34699,6 +34779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Spørsmålene i Datalab som du lagrer mens du er innlogget, blir på kontoen din med grensen du har satt, til du fjerner dem eller kontoen din slettes.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Den engelske siden er endret etter denne oversettelsen.",
     "_ai": true,
@@ -37489,6 +37574,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "This browser could not store the limit.": {
+    "value": "Nettleseren kunne ikke lagre grensen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Dette kan ikke lenger gjøres for denne brokeren. Last inn siden på nytt for å se hvor saken står.",
     "_ai": true,
@@ -39219,6 +39309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Angre",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Angre",
     "_ai": true,
@@ -40504,6 +40599,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Vi ser hver time på gjennomsnittet for den siste hele timen. Du får én melding når det kommer over grensen, og én når det er under igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Vi ser hver time på gjennomsnittet for den siste hele timen. Du får én melding når det kommer under grensen, og én når det er over igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Vi ser hver time på den siste hele timen. Du får én melding når det kommer over grensen, og én når det er under igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Vi ser hver time på den siste hele timen. Du får én melding når det kommer under grensen, og én når det er over igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Vi ser én gang om dagen på den siste hele dagen. Du får én melding når det kommer over grensen, og én når det er under igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Vi ser én gang om dagen på den siste hele dagen. Du får én melding når det kommer under grensen, og én når det er over igjen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Vi slår opp hvilke kanaler observatører (noder som sender videre det de hører over MQTT) i nærheten av deg har hørt. Til det trenger vi posisjonen din. Vi runder den av til omtrent 5 km før den forlater nettleseren din. Bare dette avrundede stedet når serveren vår.",
     "_ai": true,
@@ -41098,6 +41223,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "When": {
+    "value": "Når",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Når dette er på, lastes adverts du hører fra repeatere og rom som sender GPS-koordinater, opp til det offentlige meshcore.io-kartet. Hver opplasting deler advert-en til noden du hørte (navn, offentlig nøkkel, posisjon og radioparametrene du mottok den med). Den deler også din offentlige observatør-nøkkel som bekreftende opplaster, signert med enhetsnøkkelen din. Bare repeatere og rom med posisjon sendes: aldri companions eller klienter, aldri meldingsinnhold. Begrenset til én gang per node per time. Av som standard. Krever Koble til.",
@@ -42309,6 +42439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "I går: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Du",
     "_ai": true,
@@ -42439,6 +42574,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Du velger under [Varsler] hvor den kommer.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Du styrer companionen din fra telefonen eller datamaskinen. Companionen sender så meldingene dine via radio til nærmeste repeater. Derfra hopper de fra tak til tak til de når mottakeren. Disse radioene dekker flere kilometer.",
     "_ai": true,
@@ -42459,21 +42599,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Du følger {n} noder og {q} spørsmål. Du får høyst 20 meldinger om dagen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Du følger {n} noder. Du får høyst 20 meldinger om dagen.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Du får en melding når en stjernemerket node blir stille, og når vi hører den igjen. Er observatørene som vanligvis hører den, selv frakoblet, sender vi ingenting.",
+    "value": "Du får en melding når en stjernemerket node blir stille eller et lagret spørsmål passerer grensen din, og når alt er i orden igjen. Er ingenting målt, for eksempel fordi observatørene selv var frakoblet, sender vi ingenting.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Du får din egen konsoll. Der gjør du dette uten oss:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Du har 10 grenser. Fjern en først.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Du har gjort alle {n} trinnene. Et spørsmål senere? Slå det opp i Hjelp.",
@@ -46774,6 +46923,11 @@
     "value": "nå",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "nå {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "observatør",
@@ -53380,6 +53534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Lagrede spørsmål som har passert grensen sin: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} par av avsender og mål står for {pct} av flood-forespørslene hørt i {facet}.",
     "_ai": true,
@@ -53854,6 +54013,26 @@
     "value": "{p} av {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} er over {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} er under {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: over {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: under {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} mottak/time, {uniq} unike pakker/time (dekning {ratio}x)",

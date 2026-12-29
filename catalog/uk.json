@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Вище",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Вище {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Абс",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Нижче",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Нижче {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Найкращий SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Скасувати",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Скасувати",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Можливі шляхи",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Введи число від {low} до {high}, щонайбільше з одним знаком після коми.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Введи число від {min} до {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Введи число {low} або більше, щонайбільше з одним знаком після коми.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Введи коректний URL ws:// або wss://.",
@@ -14359,6 +14394,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "За останню годину в середньому було {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "За останню годину: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "За останні {days} днів анонс жодного компаньйона не мав цей ретранслятор першим hop. Компаньйон, що не надсилає анонсів через мережу, тут не з'являється.",
     "_ai": true,
@@ -15988,6 +16033,11 @@
     "value": "Ймовірно, 1 з {n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Межа",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Обмеж пропозиції однією областю або всією мережею. У списку лише області, які порадник уже розрахував.",
@@ -21794,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Вузли, за якими ти стежиш: {n}. Запитання: {q}. Ти отримуєш щонайбільше 20 повідомлень на день.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Шум",
     "_ai": true,
@@ -22536,6 +22591,16 @@
   },
   "Notices": {
     "value": "Сповіщення",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Сповісти мене",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Сповісти мене",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28499,6 +28564,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Видалити",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Видалити брокер",
     "_ai": true,
@@ -28623,6 +28693,11 @@
     "value": "Видалити контакт {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Прибрано разом із межею.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Видаляє регіон за точною назвою, коли в нього не лишилося дочірніх регіонів. Потім виконай region save, щоб видалення діяло після перезавантаження.",
@@ -30080,6 +30155,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Зберегти",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Зберегти",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34699,6 +34779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Запитання з Лабораторії даних, які ти зберігаєш після входу, залишаються у твоєму обліковому записі разом із заданою межею, доки ти їх не прибереш або доки твій обліковий запис не видалять.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Англійська сторінка змінилася після цього перекладу.",
     "_ai": true,
@@ -37489,6 +37574,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "Цей браузер не зміг зберегти межу.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Для цього брокера це вже неможливо. Онови сторінку, щоб побачити його стан.",
     "_ai": true,
@@ -39219,6 +39309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Скасувати зміни",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Скасувати зміни",
     "_ai": true,
@@ -40504,6 +40599,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Щогодини ми дивимося на середнє за останню повну годину. Ти отримуєш одне повідомлення, коли значення стає вищим за межу, і одне, коли воно знову нижче.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Щогодини ми дивимося на середнє за останню повну годину. Ти отримуєш одне повідомлення, коли значення стає нижчим за межу, і одне, коли воно знову вище.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Щогодини ми дивимося на останню повну годину. Ти отримуєш одне повідомлення, коли значення стає вищим за межу, і одне, коли воно знову нижче.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Щогодини ми дивимося на останню повну годину. Ти отримуєш одне повідомлення, коли значення стає нижчим за межу, і одне, коли воно знову вище.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Раз на день ми дивимося на останній повний день. Ти отримуєш одне повідомлення, коли значення стає вищим за межу, і одне, коли воно знову нижче.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Раз на день ми дивимося на останній повний день. Ти отримуєш одне повідомлення, коли значення стає нижчим за межу, і одне, коли воно знову вище.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Ми шукаємо, які канали почули спостерігачі (вузли, що пересилають почуте через MQTT) поруч із тобою. Для цього нам потрібне твоє місцезнаходження. Ми округлюємо його приблизно до 5 км, перш ніж воно залишить твій браузер, тож на наш сервер потрапляє лише ця округлена точка.",
     "_ai": true,
@@ -41098,6 +41223,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Коли",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Коли ввімкнено, анонси, які ти чуєш від ретрансляторів і кімнат із GPS-координатами, завантажуються на публічну мапу meshcore.io. Кожне завантаження містить анонс почутого вузла (його назву, публічний ключ, розташування та радіопараметри, з якими ти його прийняв). Також воно містить твій публічний ключ спостерігача як підтвердження завантажувача, підписаний ключем твого пристрою. Надсилаються лише ретранслятори й кімнати з розташуванням: ніколи компаньйони чи клієнти, ніколи вміст повідомлень. Обмеження: один раз на вузол на годину. Типово вимкнено; потрібне підключення.",
@@ -42309,6 +42439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Учора: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Ти",
     "_ai": true,
@@ -42439,6 +42574,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Куди воно надходить, ти обираєш у розділі [Сповіщення].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Ти керуєш своїм компаньйоном зі смартфона або комп'ютера. Компаньйон надсилає твої повідомлення радіо до найближчого ретранслятора. Звідти вони переходять від даху до даху, доки не дійдуть до отримувача. Ці радіостанції долають кілька кілометрів.",
     "_ai": true,
@@ -42459,21 +42599,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Ти стежиш за вузлами ({n}) і запитаннями ({q}). Ти отримуєш щонайбільше 20 повідомлень на день.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Вузли, за якими ти стежиш: {n}. Ти отримуєш щонайбільше 20 повідомлень на день.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Ти отримуєш повідомлення, коли вузол із зірочкою замовкає і коли ми знову його чуємо. Якщо спостерігачі, які зазвичай його чують, самі офлайн, ми нічого не надсилаємо.",
+    "value": "Ти отримуєш повідомлення, коли вузол із зірочкою замовкає або збережене запитання переходить твою межу, і коли все знову гаразд. Якщо нічого не виміряно, наприклад тому, що самі спостерігачі були офлайн, ми нічого не надсилаємо.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Ти отримуєш власну консоль. Там ти робиш це без нас:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "У тебе 10 меж. Спершу прибери одну.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Усі {n} кроків зроблено. Виникне питання пізніше? Пошукай його в Допомозі.",
@@ -46774,6 +46923,11 @@
     "value": "зараз",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "зараз {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "спостерігач",
@@ -53380,6 +53534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Збережені запитання, що перейшли свою межу: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} пар відправника і цілі спричиняють {pct} flood-запитів, почутих у {facet}.",
     "_ai": true,
@@ -53854,6 +54013,26 @@
     "value": "{p} від {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question}: вище {limit} зараз",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question}: нижче {limit} зараз",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: вище {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: нижче {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} прийомів/год, {uniq} унікальних пакетів/год (покриття {ratio}x)",

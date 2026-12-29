@@ -1904,6 +1904,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Above": {
+    "value": "Üle",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Above {limit}": {
+    "value": "Üle {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Abs": {
     "value": "Abs",
     "_ai": true,
@@ -4659,6 +4669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Below": {
+    "value": "Alla",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Below {limit}": {
+    "value": "Alla {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Best SNR": {
     "value": "Parim SNR",
     "_ai": true,
@@ -5408,6 +5428,11 @@
     "value": "Tühista",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Cancel\u0004nx_dl_al_cancel": {
+    "value": "Tühista",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Candidate paths": {
     "value": "Võimalikud teekonnad",
@@ -9589,10 +9614,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Enter a number from {low} to {high}, with one decimal at most.": {
+    "value": "Sisesta arv vahemikus {low} kuni {high}, kõige rohkem ühe kümnendkohaga.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Enter a number from {min} to {max}.": {
     "value": "Sisesta arv vahemikus {min} kuni {max}.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Enter a number of {low} or more, with one decimal at most.": {
+    "value": "Sisesta arv, mis on {low} või suurem, kõige rohkem ühe kümnendkohaga.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Enter a valid ws:// or wss:// URL.": {
     "value": "Sisesta kehtiv ws:// või wss:// URL.",
@@ -14359,6 +14394,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "In the last hour it was {value} on average.": {
+    "value": "Viimase tunni keskmine oli {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "In the last hour: {value}.": {
+    "value": "Viimase tunniga: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "In the last {days} days no companion's advert had this repeater as its first hop. A companion that sends no advert across the mesh does not show up here.": {
     "value": "Viimase {days} päeva jooksul polnud ühegi companioni kuulutuse esimene hüpe see repiiter. Companion, mis ei saada võrgus kuulutust, siia ei ilmu.",
     "_ai": true,
@@ -15988,6 +16033,11 @@
     "value": "Tõenäoliselt, 1/{n}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Limit": {
+    "value": "Piir",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Limit the suggestions to one area, or the whole mesh. Only areas the advisor has computed are listed.": {
     "value": "Piira soovitused ühe piirkonnaga või vali kogu võrk. Loetletud on ainult piirkonnad, mille nõustaja on läbi arvutanud.",
@@ -21794,6 +21844,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Nodes you follow: {n}. Questions: {q}. You get at most 20 messages a day.": {
+    "value": "Sõlmed, mida jälgid: {n}. Küsimused: {q}. Saad kõige rohkem 20 sõnumit päevas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Noise": {
     "value": "Müra",
     "_ai": true,
@@ -22536,6 +22591,16 @@
   },
   "Notices": {
     "value": "Teated",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me": {
+    "value": "Teavita mind",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Notify me\u0004nx_dl_al_title": {
+    "value": "Teavita mind",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -28499,6 +28564,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Remove\u0004nx_dl_al_remove": {
+    "value": "Eemalda",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Remove broker": {
     "value": "Eemalda broker",
     "_ai": true,
@@ -28623,6 +28693,11 @@
     "value": "Kas eemaldada {name}?",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "Removed, and its limit too.": {
+    "value": "Eemaldatud koos piiriga.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Removes a region by its exact name, once it has no child regions left. Run region save afterwards to make the removal survive a reboot.": {
     "value": "Eemaldab piirkonna täpse nime järgi, kui sellel pole enam alampiirkondi. Käivita seejärel region save, et eemaldamine säiliks taaskäivitusel.",
@@ -30080,6 +30155,11 @@
     "_seeded": "2026-12-23"
   },
   "Save\u0004nx_al_save": {
+    "value": "Salvesta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Save\u0004nx_dl_al_save": {
     "value": "Salvesta",
     "_ai": true,
     "_seeded": "2026-12-29"
@@ -34699,6 +34779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The Data lab questions you save while signed in stay with your account, with the limit you set on them, until you remove them or your account is deleted.": {
+    "value": "Andmelabori küsimused, mille sisselogituna salvestad, jäävad sinu kontole koos seatud piiriga, kuni need eemaldad või su konto kustutatakse.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The English page has changed since this translation.": {
     "value": "Ingliskeelne leht on pärast seda tõlget muutunud.",
     "_ai": true,
@@ -37489,6 +37574,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "This browser could not store the limit.": {
+    "value": "See brauser ei saanud piiri salvestada.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This can no longer be done for this broker. Load the page again to see where it stands.": {
     "value": "Seda ei saa selle brokeriga enam teha. Laadi leht uuesti, et näha, mis seis on.",
     "_ai": true,
@@ -39219,6 +39309,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Undo\u0004nx_dl_al_undo": {
+    "value": "Võta tagasi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Undo\u0004nx_rbt_p_undo": {
     "value": "Võta tagasi",
     "_ai": true,
@@ -40504,6 +40599,36 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "We look every hour at the average of the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Vaatame iga tund viimase täistunni keskmist. Saad ühe sõnumi, kui väärtus tõuseb üle piiri, ja ühe, kui see on jälle allpool.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the average of the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Vaatame iga tund viimase täistunni keskmist. Saad ühe sõnumi, kui väärtus langeb alla piiri, ja ühe, kui see on jälle ülalpool.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes above and one when it is below again.": {
+    "value": "Vaatame iga tund viimast täistundi. Saad ühe sõnumi, kui väärtus tõuseb üle piiri, ja ühe, kui see on jälle allpool.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look every hour at the last whole hour. You get one message when it goes below and one when it is above again.": {
+    "value": "Vaatame iga tund viimast täistundi. Saad ühe sõnumi, kui väärtus langeb alla piiri, ja ühe, kui see on jälle ülalpool.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes above and one when it is below again.": {
+    "value": "Vaatame kord päevas viimast täispäeva. Saad ühe sõnumi, kui väärtus tõuseb üle piiri, ja ühe, kui see on jälle allpool.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We look once a day at the last whole day. You get one message when it goes below and one when it is above again.": {
+    "value": "Vaatame kord päevas viimast täispäeva. Saad ühe sõnumi, kui väärtus langeb alla piiri, ja ühe, kui see on jälle ülalpool.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We look up which channels observers (nodes that forward what they hear over MQTT) near you heard. For that we need your location. We round it to about 5 km before it leaves your browser, so only that rounded spot reaches our server.": {
     "value": "Otsime, milliseid kanaleid kuulsid sinu lähedal vaatlejad (sõlmed, mis edastavad kuuldu MQTT kaudu). Selleks vajame sinu asukohta. Ümardame selle umbes 5 km täpsuseni enne, kui see sinu brauserist lahkub. Nii jõuab meie serverisse ainult ümardatud koht.",
     "_ai": true,
@@ -41098,6 +41223,11 @@
     "value": "WhatsApp",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "When": {
+    "value": "Millal",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "When enabled, adverts you hear from repeaters and rooms that broadcast GPS coordinates are uploaded to the public meshcore.io map. Each upload shares the heard node’s advert (its name, public key, location and the radio parameters you received it with) plus your observer public key as the attesting uploader, signed with your device key. Only located repeaters and rooms are sent: never companions or clients, never message content. Rate-limited to once per node per hour. Off by default; requires Connect.": {
     "value": "Kui see on sees, laaditakse kuulutused, mida kuuled GPS-koordinaate edastavatelt repiiteritelt ja ruumidelt, üles avalikule meshcore.io kaardile. Iga üleslaadimine jagab kuuldud sõlme kuulutust (selle nime, avalikku võtit, asukohta ja raadioparameetreid, millega sa selle vastu võtsid) ning sinu vaatleja avalikku võtit kinnitava üleslaadijana, allkirjastatult sinu seadme võtmega. Saadetakse ainult asukohaga repiiterid ja ruumid: mitte kunagi companion-seadmeid ega kliente, mitte kunagi sõnumite sisu. Piirang: kord tunnis sõlme kohta. Vaikimisi väljas; vajab ühendust (Connect).",
@@ -42309,6 +42439,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Yesterday: {value}.": {
+    "value": "Eile: {value}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You": {
     "value": "Sina",
     "_ai": true,
@@ -42439,6 +42574,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "You choose where it arrives under [Notices].": {
+    "value": "Kuhu see jõuab, valid jaotises [Teated].",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Sa juhid oma companion'i telefonist või arvutist. Seejärel saadab companion sinu sõnumid raadio teel lähimale repiitrile. Sealt liiguvad need katuselt katusele, kuni jõuavad saajani. Need raadiod ületavad mitu kilomeetrit.",
     "_ai": true,
@@ -42459,21 +42599,30 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "You follow {n} nodes and {q} questions. You get at most 20 messages a day.": {
+    "value": "Jälgid {n} sõlme ja {q} küsimust. Saad kõige rohkem 20 sõnumit päevas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "You follow {n} nodes. You get at most 20 messages a day.": {
     "value": "Jälgid {n} sõlme. Saad kõige rohkem 20 sõnumit päevas.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
   "You get a message when a starred node goes silent or a saved question passes your limit, and when it is all right again. When nothing was measured, for example because the observers were offline themselves, we send nothing.": {
-    "value": "Saad sõnumi, kui tärniga sõlm vaikib ja kui me seda jälle kuuleme. Kui vaatlejad, kes seda tavaliselt kuulevad, on ise võrgust väljas, ei saada me midagi.",
+    "value": "Saad sõnumi, kui tärniga sõlm vaikib või salvestatud küsimus ületab sinu piiri, ja kui kõik on jälle korras. Kui midagi ei mõõdetud, näiteks sest vaatlejad ise olid võrgust väljas, ei saada me midagi.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "d90ec761"
+    "_seeded": "2026-12-29"
   },
   "You get your own console. There you do this without us:": {
     "value": "Sa saad oma konsooli. Seal teed seda ilma meieta:",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "You have 10 limits. Remove one first.": {
+    "value": "Sul on 10 piiri. Eemalda enne üks.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "You have done all {n} steps. A question later on? Look it up on Help.": {
     "value": "Oled teinud kõik {n} sammu. Tekib hiljem küsimus? Otsi see üles Abist.",
@@ -46774,6 +46923,11 @@
     "value": "praegu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "now {value}": {
+    "value": "praegu {value}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "observer": {
     "value": "vaatleja",
@@ -53380,6 +53534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} saved questions passed their limit": {
+    "value": "Salvestatud küsimused, mis ületasid oma piiri: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} sender and target pairs cause {pct} of the flood requests heard in {facet}.": {
     "value": "{n} saatja ja sihi paari põhjustavad {pct} piirkonnas {facet} kuuldud üleujutuspäringutest.",
     "_ai": true,
@@ -53854,6 +54013,26 @@
     "value": "{p} {unit}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{question} is above {limit}": {
+    "value": "{question} on üle {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question} is below {limit}": {
+    "value": "{question} on alla {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: above {limit}": {
+    "value": "{question}: üle {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{question}: below {limit}": {
+    "value": "{question}: alla {limit}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} vastuvõttu/tund, {uniq} unikaalset paketti/tund (katvus {ratio}x)",
