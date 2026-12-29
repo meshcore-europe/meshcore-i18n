@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 átjátszó {km} km-en belül",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 jelentés",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 beállítás eltér",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 beállítás eltér. Ellenőrizd, majd írd ki a rádiódra.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 beállítás módosítva és visszaolvasva.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 megjelenített csomópont rádióbeállítása ismeretlen.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Ezen az oldalon épp fut egy rádióeszköz: {text}. Előbb állítsd le, aztán állítsd be a rádiódat.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Reakció egy olyan üzenetre, amely nincs ebben a nézetben: régebbi a betöltötteknél, vagy itt sosem hallatszott.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Új kapcsolatok hozzáadása",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Megfigyelő hozzáadása",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "2 perc után egyetlen megfigyelő sem hallotta az üzenetedet. Végigmegyünk 4 dolgon, a legvalószínűbbel kezdve.",
+    "value": "2 perc után egyetlen megfigyelő sem hallotta az üzenetedet. Végigmegyünk 3 dolgon, a legvalószínűbbel kezdve.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "A(z) {after}. üzenet után: {missing} hiányzik, {dropped} az átjátszó visszatartotta, {lost} útközben elveszett.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Vissza a válaszhoz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Vissza a listához",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Módosítás",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Változás",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Ellenőrizd a beállításaidat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "{name} ellenőrzése",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Válaszd ki a helyed",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Válaszd ki a helyedet, és látod, hány átjátszót hallottunk a közelében.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "A rádióm csatlakoztatása itt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Rádió csatlakoztatása",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Csatlakoztasd a rádiód",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Csatlakoztasd a rádiódat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Csatlakoztasd a rádiódat, ha azt szeretnéd, hogy ez az út beszámítson a Rangsorba.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Csatlakozva: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Kapcsolódva, de az elmúlt órában semmit nem hallott.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Csatlakozás a paneledhez.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Connecting to your radio": {
+    "value": "Csatlakozás a rádiódhoz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Csatlakozás {count} brokerhez…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Kész, vissza az Első lépésekhez",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Kész, következő lépés",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Kész, tovább a(z) {n}. lépésre",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Megcsinálom magam az appban",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Én nem hallok vissza semmit",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-10-26"
   },
   "Is your radio set up right?": {
-    "value": "Ugyanazok a beállítások vannak a rádiódon?",
+    "value": "Jól van beállítva a rádiód?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Man-sziget",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Hallgatás",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Hallgatás · {n} hallva",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "A rádióbeállítások és a régiók térképe. Koppints oda, ahol a rádiód van. Billentyűzettel: mozgasd a térképet a nyílbillentyűkkel, és nyomd meg az Entert a közepének kiválasztásához.",
+    "value": "Európa térképe. Koppints oda, ahol a rádiód van. Billentyűzettel: mozgasd a térképet a nyílbillentyűkkel, és nyomd meg az Entert a közepe kiválasztásához.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Európa térképe: az elmúlt 24 órában hallott rádiók és az elmúlt órában hallott megfigyelők, állapot: {time}.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Nem minden #test üzenetre jön válasz, így a csend nem feltétlenül hiba. A többi csatorna is néma? Akkor menj végig ezen a 4 dolgon.",
+    "value": "Nem minden #test üzenetre jön válasz, így a csend nem feltétlenül hiba. A többi csatorna is néma? Akkor menj végig ezen a 3 dolgon.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Nem minden sor internetes híd. Egy room server vagy bot a megfigyelő mellett ugyanígy néz ki. Csak az „Internetes híd, megerősítve” jelölésű sorokról tudjuk biztosan.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Nem minden beállítás érkezett meg. Most ez van a rádiódon.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Nem minden pontot sikerült időben ellenőrizni.",
@@ -22132,6 +22218,11 @@
     "value": "Nem találtunk sérült csomagot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Semmi sem tér el.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Nincs találat erre: „{q}”. Írj be egy nevet, egy nyilvános kulcs elejét vagy egy megfigyelő repülőtérkódját. Csomaghoz a hash első 6 karaktere kell.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Hely kiválasztva. Koppints máshova az áthelyezéséhez.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Helyezés a Rangsorban",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Tedd fel a MeshCore-t a paneledre a böngésződből, USB-n keresztül.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Put back what it was": {
+    "value": "A korábbi visszaállítása",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Visszaállítsuk {name} korábbi beállításait?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Tedd ki a linket az oldaladra, vagy tűzd ki a chatedben.",
@@ -27512,6 +27618,11 @@
     "value": "A csomópontod olvasása",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "A rádiód kiolvasása",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Az átjátszód beállításainak olvasása.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Küldés",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Küldés",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Kijavítsunk 1 beállítást ezen: {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Előbb adj meg egy helykódot (IATA).",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Állítsd be az appban",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Beállítva a rádión, de nem látszik a forgalmában: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Kijavítás",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Állítsd be a hozzád legközelebbi repülőteret a megfigyelőd beállításaiban, például: {counted}. Addig az elemző {counted} alatt számolja.",
@@ -30812,6 +30948,16 @@
     "value": "Állítsd az alapértelmezett régiót (Default Region Scope) es-centro értékre. A nyilvános csatornának add az es régiót.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "Set these {n} right": {
+    "value": "Ennek a(z) {n} beállításnak a kijavítása",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Ennek az 1 beállításnak a kijavítása",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "A csatorna flood régió-hatókörének beállítása",
@@ -30867,6 +31013,16 @@
     "value": "Állítsd be a rádiódat",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Állítsd be a rádiódat",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Kijavítsunk {n} beállítást ezen: {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Jelszót állít be, amellyel csak olvasási joggal lehet belépni. Ha kihagyod a jelszót, a csak olvasási belépés kikapcsol.",
@@ -31037,6 +31193,11 @@
     "value": "Beállítás",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "A rádiód beállítása",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Beállítások",
@@ -31457,6 +31618,11 @@
     "value": "Legrövidebb útvonal, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Ennek kell lennie",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Mutasd",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Beállítás közben megszakadt a kapcsolat. Nem tudjuk, mi érkezett meg. Csatlakozz újra, és még egyszer kiolvassuk a rádiódat.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "A kapcsolat megszakad, és körülbelül 10 másodperc múlva újra csatlakozol. A beállítások és a kapcsolatok megmaradnak.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "A flood csomagok, amelyeket ez a megfigyelő az elmúlt 30 napban hallott. A kétszer beérkezett csomag egyszer számít.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "A frekvenciának, a sávszélességnek, a szórási tényezőnek és a régiónak egyeznie kell a körülötted lévő átjátszókéval. Ha 1 eltér, lehet, hogy nem hallanak, vagy nem adják tovább az üzenetedet.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "A rack eleje: két switch három szerver fölött.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Ezeket a rádióbeállításokat használja {n} átjátszó a {km} km-en belüli {m} közül. Más beállításokkal te nem hallod őket, és ők sem hallanak téged.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "A csomópontok rádióbeállításai nem töltődtek be, ezért a rádió nem szűr ki csomópontot. Az újrapróbáláshoz válaszd újra a Rádiót a felső sávban.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Az átjátszó visszatért a régi buildre.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "A helyed körüli átjátszók nem mind ugyanazt a beállítást használják. Válaszd ki, melyeket szeretnéd hallani. A rádiód csak az azonos számokat használó átjátszókat hallja.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Az itteni átjátszók nem adnak tovább régiót. Hagyd üresen a régiót.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Ez a böngésző nem tud rádióhoz csatlakozni. A Chrome és az Edge tud, számítógépen vagy androidos telefonon. Az appban magad állítod be ezeket az értékeket.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Ez a böngésző nem tud rádióhoz csatlakozni. Használd a Chrome-ot Androidon vagy laptopon.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "Ez nem rádióbeállítások biztonsági mentése.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Ez nem companion rádió",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Ez nem élő csevegés. A visszajelzést később olvassuk el, és itt válaszolunk rá. A válaszért gyere vissza ebben a böngészőben, vagy nyisd meg a személyes linkedet.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Volt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Tőle kértek",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Ellenőrizzük a mesht…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Azt a rádiót ellenőrizzük, amellyel üzeneteket küldesz. Egy átjátszónak vagy room servernek saját beállításai vannak, és nem erről az oldalról állítható be.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Naponta egyszer ellenőrizzük, azzal összevetve, amit a szomszédai az elmúlt {days} napban hallottak.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "A helyedtől {km} km-en belül az elmúlt {days} napban egyetlen átjátszót sem hallottunk, így nincs mivel összevetni a rádióbeállításaidat.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Egy csomagot addig őrzünk, ameddig a tárolt előzmények visszanyúlnak, így egy régebbi már nincs meg. Ellenőrizd, hogy a hash teljes és nincs benne elírás.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "A böngésződ beállításai alapján a {language} nyelvet választottuk. Itt másik nyelvet választhatsz.",
     "_ai": true,
     "_seeded": "2026-10-28"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Összevetjük a rádiódat azzal, amit a körülötted lévő átjátszók használnak.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Kiolvasunk 5 beállítást a rádiódból, és összevetjük azzal, amit a helyeden használnak. A rádiódon semmi sem változik, amíg te nem mondod.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Minden kívánságot elolvasunk, és itt válaszolunk rá: {feedback}, ebben a böngészőben (vagy a személyes hivatkozásodon).",
@@ -40967,6 +41188,11 @@
     "value": "Mely átjátszókat használta ez a csomag?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Melyik átjátszókat szeretnéd hallani?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Mely útvonalak viszik a forgalmat?",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "A helyed:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "A pozíciód ugyanígy működik: azt mutatjuk, amit a csomópontodban beállítottál. Ha semmit nem állítasz be, nekünk sincs semmink. Ha a telefonoddal lefedettséget térképezel, térképcellákat tárolunk, a GPS-pontjaidat soha.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "A rádiód",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "A rádiód",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "A rádiódon már ezek a beállítások vannak.",
@@ -42497,6 +42733,11 @@
     "value": "A rádiód adatai ezen az eszközön maradnak",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "A rádiód nem válaszolt.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "A rádiód nem válaszolt. Próbáld újra.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "A rádiódon újra a korábbi beállítások vannak.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "A rádiód foglalt, vagy nincs csatlakoztatva. Próbáld újra egy kis idő múlva.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "A rádiód jól van beállítva.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "A rádiód aláírja az utadat.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "A rádiód még tölti a kapcsolatait és az üzeneteit",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "A rádiód megtartja a beállításait.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "A rádiód továbbadja az üzeneteket, és ilyenkor csak néhány frekvenciát fogad el. Előbb kapcsold ki az appban a továbbadást.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "A rádiód minden csomagot továbbad, amit csak tud. Ez meríti az akkumulátort, és mindenkinek adásidőbe kerül a közeledben. Itt ki tudod kapcsolni.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "A rádiós előbeállításod",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "A rádiód elutasította: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "A rádiód nem jelez GPS-t.",
@@ -42687,6 +42953,11 @@
     "value": "A rádiód többé nem mutatja a(z) {name} csatornát. Ebből a listából újra hozzáadhatod.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "A rádiód azonnal átvált. Utána visszaállíthatod a korábbit.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "A rádiód ekkor csomagokat ad tovább, mint egy átjátszó. Ez meríti az akkumulátort, és adásidőbe kerül.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "chosen on the map": {
+    "value": "a térképen kiválasztva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "igényelve",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "eltér",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "közvetlen",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "firmware {v}": {
+    "value": "firmware {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "először az elmúlt 7 napban hallott",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "szabad formájú hatókörök",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "{v} firmware-től",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "a főről a másodikra",
@@ -44492,6 +44783,11 @@
     "value": "magasság m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "itt: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "bejárt hexacellák",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "nincs átjátszó {km} km-en belül",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "nincs megadott pozíció",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "még nincs kiválasztva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "nincs igényelve",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "nincs kiolvasva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "nincs elküldve",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "semmit",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "nincs mivel összevetni",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "most",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "jó",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "szerep",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "napelem, hálózat vagy akkumulátor",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "bizonyos fajták",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "forrás",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "előtte: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "ennek a megfigyelőnek a rádióját nem tudjuk olvasni",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "a helyzeted",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "a helyzeted",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zéró ugrás",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "{n} átjátszó {km} km-en belül",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "{n} jelentés",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "{n} beállítás eltér. Ellenőrizd őket, majd írd ki őket a rádiódra.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "{n} beállítás eltér",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "{n} beállítás módosítva és visszaolvasva.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} osztozik a(z) {place}. helyen",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: {from} helyett {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{total} csomópontból {shown} a térképen",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "{name} advertjeinek {v} részét hallották.",

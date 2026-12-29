@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 retransliatorius {km} km spinduliu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 ataskaita",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 nustatymas skiriasi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 nustatymas skiriasi. Patikrink jį, tada įrašyk į savo radiją.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 nustatymas pakeistas ir vėl nuskaitytas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 rodomas mazgas neturi žinomo radijo nustatymo.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Šioje svetainėje veikia radijo įrankis: {text}. Pirmiausia jį sustabdyk, o tada nustatyk savo radiją.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Reakcija į žinutę, kurios šiame vaizde nėra: senesnė nei įkelta arba čia niekada negirdėta.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Pridėti naujus kontaktus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Pridėti stebėtoją",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Po 2 minučių nė vienas stebėtojas tavo žinutės neišgirdo. Peržiūrime 4 dalykus, pirmiausia labiausiai tikėtiną.",
+    "value": "Po 2 minučių nė vienas stebėtojas tavo žinutės neišgirdo. Peržiūrime 3 dalykus, pirmiausia labiausiai tikėtiną.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Po žinutės {after}: trūksta {missing}, retransliatorius sulaikė {dropped}, pakeliui dingo {lost}.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Grįžti prie atsakymo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Atgal į sąrašą",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Pakeisti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Pokytis",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Patikrink savo nustatymus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Tikrinti {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Pasirink savo vietą",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Pasirink savo vietą ir pamatysi, kiek retransliatorių girdėjome netoliese.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Prijungti mano radiją čia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Prijungti radiją",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Prijunk savo radiją",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Prijunk savo radiją",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Prijunk savo radiją, jei nori, kad ši kelionė būtų įskaityta į reitingą.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Prisijungta prie {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Prisijungęs, bet per paskutinę valandą nieko negirdėjo.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Jungiamės prie tavo plokštės.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Connecting to your radio": {
+    "value": "Jungiamasi prie tavo radijo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Jungiamasi prie brokerių: {count}…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Atlikta, grįžti į Pradžią",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Atlikta, kitas žingsnis",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Atlikta, eiti į {n} žingsnį",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Padarysiu tai programėlėje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Aš nieko negirdžiu atgal",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-11-02"
   },
   "Is your radio set up right?": {
-    "value": "Ar tavo radijo nustatymai tokie patys?",
+    "value": "Ar tavo radijas nustatytas teisingai?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Meno sala",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Klausytis",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Klausomasi · girdėta: {n}",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Radijo nustatymų ir regionų žemėlapis. Bakstelėk ten, kur yra tavo radijas. Klaviatūra: stumdyk žemėlapį rodyklių klavišais ir spausk Enter, kad paimtum jo centrą.",
+    "value": "Europos žemėlapis. Bakstelėk ten, kur yra tavo radijas. Klaviatūra: stumdyk žemėlapį rodyklių klavišais ir spausk Enter, kad paimtum centrą.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Europos žemėlapis: per paskutines 24 valandas išgirstos radijo stotelės ir per paskutinę valandą išgirsti stebėtojai, {time} būsena.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Ne kiekviena žinutė kanale #test sulaukia atsakymo, todėl tyla nebūtinai reiškia gedimą. Ar kiti kanalai irgi tyli? Tada peržiūrėk šiuos 4 dalykus.",
+    "value": "Ne kiekviena žinutė kanale #test sulaukia atsakymo, todėl tyla nebūtinai reiškia gedimą. Ar kiti kanalai irgi tyli? Tada peržiūrėk šiuos 3 dalykus.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ne kiekviena eilutė yra interneto tiltas. Kambario serveris ar botas šalia stebėtojo atrodo taip pat. Tik eilutės, pažymėtos „Interneto tiltas, patvirtinta“, tikrai juo yra.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Atėjo ne visi nustatymai. Štai ką tavo radijas turi dabar.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Laiku patikrintos ne visos vietos.",
@@ -22132,6 +22218,11 @@
     "value": "Sugadintų nerasta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Niekas nesiskiria.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Pagal „{q}“ nieko nerasta. Įvesk pavadinimą, viešojo rakto pradžią arba stebėtojo oro uosto kodą. Paketui reikia pirmų 6 jo maišos simbolių.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Vieta pasirinkta. Bakstelėk kitur, kad ją perkeltum.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Vieta reitinge",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Įrašyk MeshCore į savo plokštę iš naršyklės, per USB.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Put back what it was": {
+    "value": "Grąžinti tai, kas buvo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Grąžinti tai, ką turėjo {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Įdėk nuorodą į savo svetainę arba prisek ją pokalbyje.",
@@ -27512,6 +27618,11 @@
     "value": "Skaitomas tavo mazgas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Nuskaitomas tavo radijas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Skaitome tavo kartotuvo nustatymus.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Siųsti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Siųsti",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Pataisyti 1 nustatymą radijuje {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Pirmiausia nustatyk vietos (IATA) kodą.",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Nustatyk programėlėje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Nustatyta radijuje, bet nematyta jo sraute: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Pataisyti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Savo stebėtojo nustatymuose nurodyk artimiausią oro uostą, pavyzdžiui, {counted}. Iki tol analizatorius jį skaičiuoja prie {counted}.",
@@ -30812,6 +30948,16 @@
     "value": "Nustatyk numatytąjį regioną (Default Region Scope) į es-centro. Viešajam kanalui priskirk regioną es.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Set these {n} right": {
+    "value": "Pataisyti šiuos {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Pataisyti šį 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Nustatyk šio kanalo flood regiono sritį",
@@ -30867,6 +31013,16 @@
     "value": "Nustatyk savo radiją",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Nustatyk savo radiją",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Pataisyti nustatymus ({n}) radijuje {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Nustato slaptažodį, kuriuo žmonės gali prisijungti tik skaitymo teisėmis. Praleisk slaptažodį, kad išjungtum prisijungimus tik skaitymui.",
@@ -31037,6 +31193,11 @@
     "value": "Nustatymas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Nustatomas tavo radijas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Nustatymai",
@@ -31457,6 +31618,11 @@
     "value": "Trumpiausias maršrutas, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Turi būti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Rodyti",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Nustatant nutrūko ryšys. Nežinome, kas atėjo. Prisijunk iš naujo ir dar kartą nuskaitysime tavo radiją.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "Ryšys nutrūksta, o maždaug po 10 sekundžių prisijungi iš naujo. Nustatymai ir kontaktai lieka.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "Flood paketai, kuriuos šis stebėtojas girdėjo per paskutines 30 dienų. Du kartus jį pasiekęs paketas skaičiuojamas vieną kartą.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Dažnis, dažnių juostos plotis, plitimo koeficientas ir regionas turi sutapti su retransliatoriais aplink tave. Jei 1 iš jų skiriasi, jie gali tavęs negirdėti arba nepersiųsti tavo žinutės toliau.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Stovo priekis: du komutatoriai virš trijų serverių.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Tokius radijo nustatymus naudoja {n} iš {m} retransliatorių {km} km spinduliu. Su kitais nustatymais tu negirdi jų, o jie negirdi tavęs.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Mazgų radijo nustatymai neįsikėlė, todėl jokie mazgai nefiltruojami pagal radiją. Dar kartą pasirink Radijas viršutinėje juostoje, kad bandytum iš naujo.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Retransliatorius grįžo prie senos versijos.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Retransliatoriai aplink tavo vietą naudoja ne visi tuos pačius nustatymus. Pasirink tuos, kuriuos nori girdėti. Tavo radijas girdi tik retransliatorius su tais pačiais skaičiais.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Čia retransliatoriai neperduoda jokio regiono. Palik regioną tuščią.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Ši naršyklė negali prisijungti prie radijo. Chrome ir Edge gali, kompiuteryje arba Android telefone. Programėlėje šias reikšmes įrašysi ranka.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Ši naršyklė negali prisijungti prie radijo stoties. Naudok Chrome Android įrenginyje arba nešiojamajame kompiuteryje.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "Tai nėra radijo nustatymų atsarginė kopija.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Tai ne kompaniono radijas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Tai nėra tiesioginis pokalbis. Atsiliepimus perskaitome vėliau ir atsakome čia. Kad perskaitytum atsakymą, grįžk į šią naršyklę arba atidaryk savo asmeninę nuorodą.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Buvo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Buvo paprašytas",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Tikriname mesh tinklą…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Tikriname radiją, kuriuo siunti žinutes. Retransliatorius ar kambario serveris turi savo nustatymus ir iš šio puslapio nenustatomas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Tikriname tai kartą per dieną pagal tai, ką jo kaimynai girdėjo per paskutines {days} d.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "{km} km spinduliu nuo tavo vietos per pastarąsias {days} dienas negirdėjome nė vieno retransliatoriaus, todėl nėra su kuo palyginti tavo radijo nustatymų.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Paketą laikome tol, kiek siekia išsaugota istorija, todėl senesnio nebėra. Patikrink, ar maišos reikšmė pilna ir be klaidų.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "Kalbą ({language}) parinkome pagal tavo naršyklės nustatymus. Kalbą gali pakeisti čia.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Palyginame tavo radiją su tuo, ką naudoja retransliatoriai aplink tave.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Nuskaitome 5 nustatymus iš tavo radijo ir palyginame juos su tuo, kas naudojama tavo vietoje. Tavo radijuje niekas nesikeičia, kol to nepasakai.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Perskaitome kiekvieną norą ir atsakome į jį puslapyje {feedback} šioje naršyklėje (arba tavo asmenine nuoroda).",
@@ -40967,6 +41188,11 @@
     "value": "Kuriuos retransliatorius naudojo šis paketas?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Kuriuos retransliatorius nori girdėti?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Kurie maršrutai neša srautą?",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Tavo vieta:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "Su tavo padėtimi tas pats: rodome tai, ką nustatei savo mazge. Nenustatai nieko, ir mes nieko neturime. Kai telefonu žymi aprėptį, saugome žemėlapio langelius ir niekada tavo GPS taškų.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "Tavo radijas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Tavo radijas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Tavo radijuje jau yra šie nustatymai.",
@@ -42497,6 +42733,11 @@
     "value": "Tavo radijo duomenys lieka šiame įrenginyje",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Tavo radijas neatsakė.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Tavo radijas neatsakė. Bandyk dar kartą.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Tavo radijas vėl turi tai, ką turėjo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Tavo radijas užimtas arba neprijungtas. Netrukus bandyk dar kartą.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Tavo radijas nustatytas teisingai.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Tavo radijas pasirašo tavo kelionę.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Tavo radijas dar įkelia kontaktus ir žinutes",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Tavo radijas išlaiko savo nustatymus.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Tavo radijas persiunčia žinutes toliau, o tada priima tik kelis dažnius. Pirmiausia išjunk persiuntimą programėlėje.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Tavo radijas perduoda kiekvieną paketą, kurį gali. Tai naudoja bateriją ir visų netoli tavęs esančių eterio laiką. Čia gali tai išjungti.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "Tavo radijo profilis",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Tavo radijas atmetė: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Tavo radijas nepraneša, kad turi GPS.",
@@ -42687,6 +42953,11 @@
     "value": "Tavo radijas nebeberodys {name}. Gali vėl jį pridėti iš šio sąrašo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Tavo radijas persijungia iš karto. Paskui gali grąžinti tai, kas buvo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Tada tavo radijas perduoda paketus kaip retransliatorius. Tai naudoja bateriją ir eterio laiką.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "chosen on the map": {
+    "value": "pasirinkta žemėlapyje",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "priskirtas",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "skiriasi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "tiesiogiai",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "firmware {v}": {
+    "value": "programinė įranga {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "pirmą kartą girdėti per pastarąsias 7 dienas",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "laisvos formos sritys",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "nuo programinės įrangos {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "iš pagrindinio į antrąjį",
@@ -44492,6 +44783,11 @@
     "value": "aukštis m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "čia: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "aplankyti šešiakampiai langeliai",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "nė vieno retransliatoriaus {km} km spinduliu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "padėtis nepranešta",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "dar nepasirinkta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "nepriskirtas",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "nenuskaityta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "nesiųsta",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "nieko",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "nėra su kuo palyginti",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "dabar",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "teisinga",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "rolė",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "saulė, elektros tinklas arba baterija",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "kai kurios rūšys",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "šaltinis",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "buvo {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "negalime perskaityti šio stebėtojo radijo",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "tavo vieta",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "tavo vieta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zero-hop",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "retransliatoriai {km} km spinduliu: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "Ataskaitų: {n}",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "Skirtingų nustatymų: {n}. Patikrink juos, tada įrašyk į savo radiją.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "Skirtingi nustatymai: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "Pakeisti ir vėl nuskaityti nustatymai: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} dalijasi {place} vieta",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: iš {from} į {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "Žemėlapyje {shown} iš {total} mazgų",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Išgirsta {v} mazgo {name} skelbimų.",

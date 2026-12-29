@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 repiiter {km} km raadiuses",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 aruanne",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 seade erineb",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 seade on erinev. Kontrolli seda ja kirjuta see siis oma raadiosse.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 seade muudeti ja loeti tagasi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 näidatud sõlmel pole teadaolevat raadioseadet.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Sellel saidil töötab praegu raadiotööriist: {text}. Peata see enne ja seadista siis oma raadio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Reaktsioon sõnumile, mida selles vaates pole: vanem kui laaditud sõnumid või pole siin kunagi kuuldud.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Lisa uued kontaktid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Lisa vaatleja",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "2 minuti järel pole ükski vaatleja su sõnumit kuulnud. Käime läbi 4 asja, kõige tõenäolisem esimesena.",
+    "value": "2 minuti järel pole ükski vaatleja su sõnumit kuulnud. Käime läbi 3 asja, kõige tõenäolisem esimesena.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Pärast sõnumit {after}: {missing} puudu, {dropped} jättis repiiter saatmata, {lost} kadus teel.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Tagasi vastuse juurde",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Tagasi loendisse",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Muuda",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Muutus",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Kontrolli oma seadeid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Kontrolli: {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Vali oma koht",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Vali oma koht ja näed, mitut repiitrit me selle lähedal kuulsime.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Ühenda minu raadio siin",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Ühenda raadio",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Ühenda oma raadio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Ühenda oma raadio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Ühenda oma raadio, kui soovid, et see retk edetabelis arvesse läheks.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Ühendatud: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Ühendatud, aga viimase tunni jooksul pole midagi kuulda olnud.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Ühendume sinu plaadiga.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Connecting to your radio": {
+    "value": "Ühendame su raadioga",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Ühendan {count} brokeriga…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Valmis, tagasi lehele Alustamine",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Tehtud, järgmine samm",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Valmis, edasi sammu {n} juurde",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Teen seda ise rakenduses",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Mina ei kuule midagi vastu",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-11-02"
   },
   "Is your radio set up right?": {
-    "value": "Kas su raadiol on samad seaded?",
+    "value": "Kas su raadio on õigesti seadistatud?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Mani saar",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Kuula",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Kuulamine · {n} kuuldud",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Raadioseadete ja piirkondade kaart. Puuduta kohta, kus su raadio asub. Klaviatuuriga: liiguta kaarti nooleklahvidega ja vajuta Enter, et võtta selle keskpunkt.",
+    "value": "Euroopa kaart. Puuduta kohta, kus su raadio asub. Klaviatuuriga: liiguta kaarti nooleklahvidega ja vajuta Enter, et võtta keskpunkt.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Euroopa kaart: viimase 24 tunni jooksul kuuldud raadiod ja viimase tunni jooksul kuuldud vaatlejad, seisuga {time}.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Iga sõnum kanalis #test ei saa vastust, nii et vaikus ei pruugi olla rike. Kas ka teised kanalid on vaiksed? Siis käi läbi need 4 asja.",
+    "value": "Iga sõnum kanalis #test ei saa vastust, nii et vaikus ei pruugi olla rike. Kas ka teised kanalid on vaiksed? Siis käi läbi need 3 asja.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Iga rida pole internetisild. Room server või bot vaatleja kõrval näeb välja samamoodi. Ainult read märkega „Internetisild, kinnitatud” on teadaolevalt sillad.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Kõik seaded ei jõudnud kohale. See on su raadios praegu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Kõiki kohti ei jõutud õigel ajal kontrollida.",
@@ -22132,6 +22218,11 @@
     "value": "Kahjustusi ei leitud.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Midagi ei erine.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Päringule \"{q}\" ei leitud midagi. Kirjuta nimi, avaliku võtme algus või vaatleja lennujaama kood. Paketi jaoks on vaja selle räsi esimest 6 märki.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Koht valitud. Puuduta mujal, et seda nihutada.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Koht edetabelis",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Laadi MeshCore oma plaadile brauserist, USB kaudu.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Put back what it was": {
+    "value": "Pane endine tagasi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Kas panna tagasi see, mis raadiol {name} oli?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Pane link oma lehele või kinnita see oma vestluses.",
@@ -27512,6 +27618,11 @@
     "value": "Loen sinu sõlme",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Loeme su raadiot",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Loeme sinu repiitri seadeid.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Saada",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Saada",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Kas seada 1 seade raadios {name} õigeks?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Määra kõigepealt asukoha (IATA) kood.",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Sea see rakenduses",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Raadios seatud, kuid selle liikluses ei nähtud: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Sea õigeks",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Sea oma vaatleja seadetes endale lähim lennujaam, näiteks {counted}. Seni loeb analüsaator seda koodi {counted} alla.",
@@ -30812,6 +30948,16 @@
     "value": "Määra vaikepiirkonnaks (Default Region Scope) es-centro. Anna avalikule kanalile piirkond es.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Set these {n} right": {
+    "value": "Sea need {n} õigeks",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Sea see 1 õigeks",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Määra selle kanali üleujutuse piirkonna ulatus",
@@ -30867,6 +31013,16 @@
     "value": "Seadista oma raadio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Seadista oma raadio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Kas seada {n} seadet raadios {name} õigeks?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Määrab parooli, millega inimesed saavad sisse logida ainult lugemisõigusega. Jäta parool ära, et lugemisõigusega sisselogimised välja lülitada.",
@@ -31037,6 +31193,11 @@
     "value": "Seade",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Seadistame su raadiot",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Seaded",
@@ -31457,6 +31618,11 @@
     "value": "Lühim marsruut, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Peaks olema",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Näita",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Ühendus katkes seadistamise ajal. Me ei tea, mis kohale jõudis. Ühenda uuesti ja loeme su raadiot veel kord.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "Ühendus katkeb ja umbes 10 sekundi pärast ühendad sa uuesti. Seaded ja kontaktid jäävad alles.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "Üleujutuspaketid, mida see vaatleja kuulis viimase 30 päeva jooksul. Kaks korda temani jõudnud pakett loeb üks kord.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Sagedus, ribalaius, hajutustegur ja piirkond peavad olema samad mis sinu ümber olevatel repiitritel. Kui 1 neist erineb, ei pruugi nad sind kuulda või su sõnumit edastada.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Riiuli esikülg: kaks kommutaatorit kolme serveri kohal.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Need on raadioseaded, mida kasutab {n} repiitrit {m}-st {km} km raadiuses. Muude seadetega ei kuule sina neid ega nemad sind.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Sõlmede raadioseaded ei laadinud, seega raadio järgi ühtegi sõlme välja ei jäeta. Uuesti proovimiseks vali ülaribal uuesti Raadio.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Repiiter läks tagasi vanale versioonile.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Sinu koha ümber olevad repiitrid ei kasuta kõik samu seadeid. Vali need, mida tahad kuulda. Su raadio kuuleb ainult samade arvudega repiitreid.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Siinsed repiitrid ei edasta ühtegi piirkonda. Jäta piirkond tühjaks.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "See brauser ei saa raadioga ühendust. Chrome ja Edge saavad, arvutis või Androidi telefonis. Rakenduses sead need väärtused ise.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "See brauser ei saa raadioga ühenduda. Kasuta Chrome'i Androidis või sülearvutis.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "See ei ole raadioseadete varukoopia.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "See ei ole companion-raadio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "See ei ole otsevestlus. Me loeme tagasisidet hiljem ja vastame siin. Vastuse lugemiseks tule tagasi selles brauseris või ava oma isiklik link.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Oli",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Temalt küsiti",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Kontrollime võrku…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Kontrollime raadiot, millega sa sõnumeid saadad. Repiitril või room serveril on oma seaded ja seda siit lehelt ei seadistata.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Kontrollime seda kord päevas selle järgi, mida naabrid viimase {days} p jooksul kuulsid.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "Me ei kuulnud viimase {days} päeva jooksul ühtegi repiitrit {km} km raadiuses sinu kohast, nii et su raadioseadeid pole millegagi võrrelda.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Hoiame paketti nii kaua, kui salvestatud ajalugu ulatub, seega vanem pakett on kadunud. Kontrolli, et räsi oleks täielik ja ilma kirjavigadeta.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "Valisime sinu brauseri seadete põhjal keele: {language}. Siin saad keelt muuta.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Võrdleme sinu raadiot sellega, mida sinu ümber olevad repiitrid kasutavad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Loeme sinu raadiost 5 seadet ja võrdleme neid sellega, mida sinu kohas kasutatakse. Su raadios ei muutu midagi enne, kui sina seda ütled.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Loeme iga soovi läbi ja vastame sellele lehel {feedback} selles brauseris (või sinu isikliku lingi kaudu).",
@@ -40967,6 +41188,11 @@
     "value": "Milliseid repiitereid see pakett kasutas?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Milliseid repiitreid tahad kuulda?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Millised marsruudid liiklust kannavad?",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Sinu koht:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "Sinu asukohaga on sama lugu: näitame seda, mille oma sõlmes määrasid. Kui midagi ei määra, pole ka meil midagi. Kui kaardistad telefoniga leviala, salvestame kaardiruudud ja mitte kunagi sinu GPS-punkte.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "Sinu raadio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Sinu raadio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Sinu raadiol on need seaded juba olemas.",
@@ -42497,6 +42733,11 @@
     "value": "Sinu raadio andmed jäävad sellesse seadmesse",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Su raadio ei vastanud.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Sinu raadio ei vastanud. Proovi uuesti.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Su raadiol on jälle endised seaded.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Sinu raadio on hõivatud või pole ühendatud. Proovi hetke pärast uuesti.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Su raadio on õigesti seadistatud.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Sinu raadio allkirjastab sinu retke.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Su raadio laadib veel oma kontakte ja sõnumeid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Sinu raadio seaded jäävad alles.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Su raadio edastab sõnumeid ja siis lubab see ainult mõnda sagedust. Lülita edastamine enne rakenduses välja.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Sinu raadio edastab kõik paketid, mida suudab. See kulutab akut ja kõigi sinu lähedal olijate eetriaega. Saad selle siin välja lülitada.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "Sinu raadio eelseadistus",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Su raadio keeldus: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Sinu raadio teatab, et GPS-i pole.",
@@ -42687,6 +42953,11 @@
     "value": "Sinu raadio ei näita enam kanalit {name}. Saad selle sellest loendist uuesti lisada.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Su raadio lülitub kohe ümber. Pärast saad endise tagasi panna.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Sinu raadio edastab siis pakette nagu repiiter. See kulutab akut ja eetriaega.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "chosen on the map": {
+    "value": "valitud kaardil",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "võetud",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "erineb",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "otse",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "firmware {v}": {
+    "value": "püsivara {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "esimest korda kuuldud viimase 7 päeva jooksul",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "vabavormilised ulatused",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "alates püsivarast {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "põhisest teise",
@@ -44492,6 +44783,11 @@
     "value": "kõrgus m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "siin: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "külastatud kuusnurkrakud",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "{km} km raadiuses pole ühtegi repiitrit",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "asukohta pole teatatud",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "veel valimata",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "pole võetud",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "lugemata",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "ei saadetud",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "mitte midagi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "pole millegagi võrrelda",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "praegu",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "õige",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "roll",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "päike, vooluvõrk või aku",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "mõned liigid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "allikas",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "oli {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "me ei oska selle vaatleja raadiot lugeda",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "sinu asukoht",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "sinu asukoht",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "null hüpet",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "{n} repiitrit {km} km raadiuses",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "{n} aruannet",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "Erinevaid seadeid on {n}. Kontrolli neid ja kirjuta need siis oma raadiosse.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "{n} seadet erineb",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "{n} seadet muudeti ja loeti tagasi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} jagavad kohta {place}",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: {from} asemel {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} sõlme {total}-st kaardil",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Kuuldi {v} sõlme {name} kuulutustest.",

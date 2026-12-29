@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 repeater within {km} km": {
+    "value": "1 ailadroddydd o fewn {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 adroddiad",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "1 setting differs": {
+    "value": "1 gosodiad yn wahanol",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "Mae 1 gosodiad yn wahanol. Gwiria fe, yna ysgrifenna fe i dy radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "Newidiwyd 1 gosodiad a'i ddarllen yn ôl.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "Does gan 1 nod a ddangosir ddim gosodiad radio hysbys.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Mae offeryn radio yn rhedeg ar y wefan hon: {text}. Stopia hwnnw yn gyntaf, yna gosoda dy radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Ymateb i neges nad yw yn y golwg hon: yn hŷn na'r hyn sydd wedi'i lwytho, neu heb ei chlywed yma erioed.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Add new contacts": {
+    "value": "Ychwanegu cysylltiadau newydd",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Ychwanegu arsylwr",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Ar ôl 2 funud does dim un arsylwr wedi clywed dy neges. Awn drwy 4 peth, y mwyaf tebygol yn gyntaf.",
+    "value": "Ar ôl 2 funud does dim un arsylwr wedi clywed dy neges. Awn drwy 3 pheth, y mwyaf tebygol yn gyntaf.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Ar ôl neges {after}: {missing} ar goll, {dropped} wedi'u dal yn ôl gan yr ailadroddydd, {lost} wedi'u colli ar y ffordd.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Back to the answer": {
+    "value": "Yn ôl i'r ateb",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Yn ôl i'r rhestr",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Newid",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Newid",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Gwiria dy osodiadau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Gwirio {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Dewisa dy le",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Dewisa dy leoliad, ac fe weli faint o ailadroddyddion glywson ni gerllaw.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connect my radio here": {
+    "value": "Cysylltu fy radio yma",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Cysylltu radio",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Cysylltu dy radio",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Cysyllta dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Cysyllta dy radio os wyt ti eisiau i'r daith hon gyfrif ar Ranking.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connected with {name}": {
+    "value": "Wedi cysylltu â {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Wedi cysylltu, ond dim byd wedi'i glywed yn yr awr ddiwethaf.",
     "_ai": true,
@@ -7034,6 +7093,11 @@
     "value": "Yn cysylltu â'th fwrdd.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Connecting to your radio": {
+    "value": "Yn cysylltu â dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Yn cysylltu â {count} brocer…",
@@ -8860,8 +8924,18 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Done, back to Getting started": {
+    "value": "Wedi gorffen, yn ôl i Dechrau arni",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Wedi'i wneud, cam nesaf",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Wedi gorffen, ymlaen i gam {n}",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13825,6 +13899,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "I do it in the app myself": {
+    "value": "Fe wna i hynny fy hun yn yr ap",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Dydw i ddim yn clywed dim byd yn ôl",
     "_ai": true,
@@ -14601,10 +14680,9 @@
     "_seeded": "2026-11-02"
   },
   "Is your radio set up right?": {
-    "value": "Ydy dy radio ar yr un gosodiadau?",
+    "value": "Ydy dy radio wedi'i osod yn iawn?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Ynys Manaw",
@@ -15986,6 +16064,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Gwrando",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Yn gwrando · {n} wedi'u clywed",
     "_ai": true,
@@ -17207,10 +17290,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Map o'r gosodiadau radio a'r rhanbarthau. Tapia lle mae dy radio. Gyda bysellfwrdd: symuda'r map gyda'r bysellau saeth a gwasga Enter i gymryd ei ganol.",
+    "value": "Map o Ewrop. Tapia lle mae dy radio. Gyda bysellfwrdd: symuda'r map gyda'r bysellau saeth a gwasga Enter i gymryd y canol.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Map o Ewrop: radios a glywyd yn y 24 awr diwethaf ac arsylwyr a glywyd yn yr awr ddiwethaf, ar {time}.",
@@ -21798,15 +21880,19 @@
     "_seeded": "2026-12-24"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Nid yw pob neges yn #test yn cael ateb, felly nid nam yw tawelwch o reidrwydd. Ydy sianeli eraill yn dawel hefyd? Yna dos drwy'r 4 peth hyn.",
+    "value": "Nid yw pob neges yn #test yn cael ateb, felly nid nam yw tawelwch o reidrwydd. Ydy sianeli eraill yn dawel hefyd? Yna dos drwy'r 3 pheth hyn.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Nid pont rhyngrwyd yw pob rhes. Mae gweinydd ystafell neu bot wrth ymyl yr arsylwr yn edrych yr un fath. Dim ond rhesi wedi'u marcio \"Pont rhyngrwyd, wedi'i chadarnhau\" sy'n hysbys fel pont.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Wnaeth rhai gosodiadau ddim cyrraedd. Dyma beth sydd gan dy radio nawr.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Ni wiriwyd pob man mewn pryd.",
@@ -22127,6 +22213,11 @@
     "value": "Dim byd wedi'i ddifrodi.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Nothing differs.": {
+    "value": "Does dim yn wahanol.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Dim wedi'i ganfod ar gyfer \"{q}\". Teipia enw, dechrau allwedd gyhoeddus neu god maes awyr arsylwr. Mae angen 6 nod cyntaf hash pecyn.",
@@ -26003,6 +26094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Lleoliad wedi'i ddewis. Tapia rywle arall i'w symud.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Lle yn y Safle",
     "_ai": true,
@@ -26712,6 +26808,16 @@
     "value": "Rho MeshCore ar dy fwrdd o dy borwr, dros USB.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Put back what it was": {
+    "value": "Rhoi'r hyn oedd yno yn ôl",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Rhoi'r hyn oedd gan {name} yn ôl?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Rho'r ddolen ar dy wefan neu pinia hi yn dy sgwrs.",
@@ -27507,6 +27613,11 @@
     "value": "Wrthi'n darllen dy nod",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Reading your radio": {
+    "value": "Yn darllen dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Yn darllen gosodiadau dy ailadroddydd.",
@@ -29523,6 +29634,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30288,6 +30404,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Anfona",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Anfon",
     "_ai": true,
@@ -30758,6 +30879,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Cywiro 1 gosodiad ar {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Gosod god lleoliad (IATA) yn gyntaf.",
     "_ai": true,
@@ -30773,10 +30899,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Set it in the app": {
+    "value": "Gosoda ef yn yr ap",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Wedi'u gosod ar y radio, heb eu gweld yn ei draffig: {list}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Set right": {
+    "value": "Cywiro",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Gosod y maes awyr agosaf atat ti yng ngosodiadau dy arsylwr, er enghraifft {counted}. Tan hynny mae'r dadansoddwr yn ei gyfrif o dan {counted}.",
@@ -30807,6 +30943,16 @@
     "value": "Gosod y rhanbarth diofyn (Default Region Scope) i es-centro. Rho'r rhanbarth es i'r sianel gyhoeddus.",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "Set these {n} right": {
+    "value": "Cywiro'r {n} hyn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Cywiro'r 1 hwn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Gosod cwmpas rhanbarth gorlif y sianel hon",
@@ -30862,6 +31008,16 @@
     "value": "Gosod dy radio",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Gosod dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Cywiro gosodiadau ({n}) ar {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Mae'n gosod cyfrinair sy'n gadael i bobl fewngofnodi gyda mynediad darllen yn unig. Gad y cyfrinair allan i ddiffodd mewngofnodi darllen yn unig.",
@@ -31032,6 +31188,11 @@
     "value": "Gosodiad",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Setting your radio": {
+    "value": "Yn gosod dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Gosodiadau",
@@ -31452,6 +31613,11 @@
     "value": "Llwybr byrraf, {hops}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Should be": {
+    "value": "Dylai fod",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Dangos",
@@ -34778,6 +34944,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Collwyd y cysylltiad wrth osod. Dydyn ni ddim yn gwybod beth gyrhaeddodd. Cysyllta eto ac fe ddarllenwn ni dy radio unwaith yn rhagor.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "Mae'r cysylltiad yn torri, ac rwyt ti'n cysylltu eto ar ôl tua 10 eiliad. Mae'r gosodiadau a'r cysylltiadau'n aros.",
     "_ai": true,
@@ -35077,6 +35248,11 @@
     "value": "Y pecynnau gorlif a glywodd yr arsylwr hwn yn y 30 diwrnod diwethaf. Mae pecyn a'i cyrhaeddodd ddwywaith yn cyfrif unwaith.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Rhaid i'r amledd, y lled band, y ffactor lledaenu a'r rhanbarth gyfateb i'r ailadroddyddion o'th gwmpas. Os yw 1 ohonyn nhw'n wahanol, efallai na fyddan nhw'n dy glywed, neu na fyddan nhw'n pasio dy neges ymlaen.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Blaen y rac: dau switsh uwchben tri gweinydd.",
@@ -36048,6 +36224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Mae'r gosodiadau radio hyn yn cael eu defnyddio gan {n} o'r {m} ailadroddydd o fewn {km} km. Gyda gosodiadau eraill dwyt ti ddim yn eu clywed a dydyn nhw ddim yn dy glywed di.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Wnaeth gosodiadau radio'r nodau ddim llwytho, felly does dim nod yn cael ei hidlo yn ôl radio. Dewisa Radio yn y bar uchaf eto i roi cynnig arall arni.",
     "_ai": true,
@@ -36162,6 +36343,11 @@
     "value": "Aeth yr ailadroddydd yn ôl i'r hen fersiwn.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Nid yw'r ailadroddyddion o gwmpas dy leoliad i gyd yn defnyddio'r un gosodiadau. Dewisa'r rhai rwyt ti am eu clywed. Dim ond yr ailadroddyddion â'r un rhifau y mae dy radio yn eu clywed.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Dydy'r ailadroddyddion yma ddim yn pasio unrhyw ranbarth ymlaen. Gad y rhanbarth yn wag.",
@@ -36948,6 +37134,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Ni all y porwr hwn gysylltu â radio. Gall Chrome ac Edge, ar gyfrifiadur neu ffôn Android. Yn yr ap rwyt ti'n gosod y gwerthoedd hyn dy hun.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Ni all y porwr hwn gysylltu â radio. Defnyddia Chrome ar Android neu ar liniadur.",
     "_ai": true,
@@ -37092,6 +37283,11 @@
     "value": "Dydy hwn ddim yn gopi wrth gefn o osodiadau radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Nid radio cydymaith yw hwn",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Nid sgwrs fyw yw hon. Rydym yn darllen adborth yn nes ymlaen ac yn ei ateb yma. Tyrd yn ôl yn y porwr hwn, neu agor dy ddolen bersonol, i ddarllen yr ateb.",
@@ -39478,6 +39674,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Was": {
+    "value": "Cynt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Gofynnwyd iddo",
     "_ai": true,
@@ -39627,6 +39828,11 @@
     "value": "Rydyn ni'n gwirio'r rhwyll…",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Rydyn ni'n gwirio'r radio rwyt ti'n anfon negeseuon ag ef. Mae gan ailadroddydd neu weinydd ystafell ei osodiadau ei hun ac nid yw'n cael ei osod o'r dudalen hon.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Rydyn ni'n gwirio hyn unwaith y dydd, yn erbyn yr hyn a glywodd ei gymdogion yn y {days} d diwethaf.",
@@ -39893,6 +40099,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "Chlywson ni ddim un ailadroddydd o fewn {km} km i dy leoliad yn y {days} diwrnod diwethaf, felly does dim i gymharu dy osodiadau radio ag ef.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Rydyn ni'n cadw pecyn cyhyd ag y mae'r hanes wedi'i storio yn cyrraedd, felly mae un hŷn wedi mynd. Gwiria fod yr hash yn gyflawn a heb wallau teipio.",
     "_ai": true,
@@ -39957,6 +40168,16 @@
     "value": "Dewison ni {language} o osodiadau dy borwr. Gelli di newid yr iaith yma.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Rydyn ni'n cymharu dy radio â'r hyn y mae'r ailadroddyddion o'th gwmpas yn ei ddefnyddio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Rydyn ni'n darllen 5 gosodiad o dy radio ac yn eu cymharu â'r hyn sy'n cael ei ddefnyddio yn dy leoliad. Does dim yn newid ar dy radio nes i ti ddweud.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Rydym yn darllen pob dymuniad ac yn ei ateb ar {feedback} yn y porwr hwn (neu ar dy ddolen bersonol).",
@@ -40962,6 +41183,11 @@
     "value": "Pa ailadroddyddion a ddefnyddiodd y pecyn hwn?",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Pa ailadroddyddion wyt ti am eu clywed?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Pa lwybrau sy'n cario'r traffig?",
@@ -42418,6 +42644,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Dy leoliad:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "Mae dy leoliad yn gweithio yn yr un ffordd: rydyn ni'n dangos beth a osodaist ti yn dy nod. Gosod ddim byd, a does gennym ni ddim byd chwaith. Pan wyt ti'n mapio darpariaeth gyda dy ffôn, rydyn ni'n storio celloedd map a byth dy bwyntiau GPS.",
     "_ai": true,
@@ -42447,6 +42678,11 @@
     "value": "Dy radio",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Dy radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Mae'r gosodiadau hyn ar dy radio yn barod.",
@@ -42492,6 +42728,11 @@
     "value": "Mae data dy radio yn aros ar y ddyfais hon",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio did not answer.": {
+    "value": "Wnaeth dy radio ddim ateb.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Wnaeth dy radio ddim ateb. Rho gynnig arall arni.",
@@ -42588,6 +42829,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Your radio is back on what it had.": {
+    "value": "Mae dy radio yn ôl fel yr oedd.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Mae dy radio'n brysur neu ddim wedi cysylltu. Rho gynnig arall arni mewn munud.",
     "_ai": true,
@@ -42603,10 +42849,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Mae dy radio wedi'i osod yn iawn.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Mae dy radio yn llofnodi dy daith.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Mae dy radio yn dal i lwytho ei gysylltiadau a'i negeseuon",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Mae dy radio'n cadw ei osodiadau.",
@@ -42628,6 +42884,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Mae dy radio yn pasio negeseuon ymlaen, ac wedyn dim ond ychydig amleddau y mae'n eu derbyn. Diffodda'r ailadrodd yn yr ap yn gyntaf.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Mae dy radio'n pasio ymlaen bob pecyn y gall. Mae hynny'n costio batri, ac amser darlledu i bawb yn dy ymyl. Gelli di ei ddiffodd yma.",
     "_ai": true,
@@ -42637,6 +42898,11 @@
     "value": "Rhagosodiad dy radio",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Gwrthododd dy radio: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Dydy dy radio ddim yn adrodd bod ganddo GPS.",
@@ -42682,6 +42948,11 @@
     "value": "Bydd dy radio'n stopio dangos {name}. Gelli di ei ychwanegu eto o'r rhestr hon.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Mae dy radio yn newid ar unwaith. Wedyn gelli roi'r hyn oedd yno yn ôl.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Mae dy radio wedyn yn pasio pecynnau ymlaen, fel ailadroddydd. Mae hynny'n costio batri ac amser darlledu.",
@@ -43643,6 +43914,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "chosen on the map": {
+    "value": "wedi'i ddewis ar y map",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "wedi'i hawlio",
     "_ai": true,
@@ -43863,6 +44139,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "gwahanol",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "uniongyrchol",
     "_ai": true,
@@ -44073,6 +44354,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "firmware {v}": {
+    "value": "cadarnwedd {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "clywyd gyntaf yn y 7 diwrnod diwethaf",
     "_ai": true,
@@ -44207,6 +44493,11 @@
     "value": "cwmpasau rhydd",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "from firmware {v}": {
+    "value": "o gadarnwedd {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "o'r prif i'r ail",
@@ -44487,6 +44778,11 @@
     "value": "uchder m",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "here: {v}": {
+    "value": "yma: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "celloedd hecs a ymwelwyd",
@@ -45718,6 +46014,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "no repeater within {km} km": {
+    "value": "dim ailadroddydd o fewn {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "dim safle wedi'i adrodd",
     "_ai": true,
@@ -45923,6 +46224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "not chosen yet": {
+    "value": "heb ei ddewis eto",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "heb ei hawlio",
     "_ai": true,
@@ -45988,6 +46294,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "not read": {
+    "value": "heb ei ddarllen",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "heb ei anfon",
     "_ai": true,
@@ -46012,6 +46323,11 @@
     "value": "dim byd",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "nothing to compare with": {
+    "value": "dim i gymharu ag ef",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "nawr",
@@ -47373,6 +47689,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "right": {
+    "value": "cywir",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "rôl",
     "_ai": true,
@@ -47697,6 +48018,11 @@
     "value": "solar, prif gyflenwad neu fatri",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "rhai mathau",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "ffynhonnell",
@@ -48553,6 +48879,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "was {v}": {
+    "value": "cynt: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "ni allwn ddarllen radio'r arsylwr hwn",
     "_ai": true,
@@ -48822,6 +49153,11 @@
     "value": "dy leoliad",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "dy leoliad",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "dim naid",
@@ -52463,6 +52799,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} repeaters within {km} km": {
+    "value": "Ailadroddyddion o fewn {km} km: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "{n} adroddiad",
     "_ai": true,
@@ -52522,6 +52863,16 @@
     "value": "Gosodiadau sy'n wahanol: {n}. Gwiria nhw, yna ysgrifenna nhw i dy radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "Gosodiadau gwahanol: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "Gosodiadau a newidiwyd ac a ddarllenwyd yn ôl: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "Mae {n} yn rhannu safle {place}",
@@ -53108,6 +53459,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: o {from} i {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} o {total} nod ar y map",
     "_ai": true,
@@ -53293,10 +53649,20 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Clywyd {v} o adverts {name}.",

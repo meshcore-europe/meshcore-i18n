@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 repeater do {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 report",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 nastavenie sa líši",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 nastavenie sa líši. Skontroluj ho a potom ho zapíš do rádia.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 nastavenie bolo zmenené a spätne prečítané.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 zobrazený uzol nemá známe nastavenie rádia.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Na tomto webe beží rádiový nástroj: {text}. Najprv ho zastav a potom nastav rádio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Reakcia na správu, ktorá nie je v tomto zobrazení: je staršia ako načítané správy alebo tu nikdy nebola počutá.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Pridávať nové kontakty",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Pridať observer",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Po 2 minútach tvoju správu nepočul žiadny observer. Prejdeme 4 veci, najpravdepodobnejšiu ako prvú.",
+    "value": "Po 2 minútach tvoju správu nepočul žiadny observer. Prejdeme 3 veci, najpravdepodobnejšiu ako prvú.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Po správe {after}: {missing} chýba, {dropped} zadržal repeater, {lost} sa stratilo po ceste.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Späť na odpoveď",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Späť na zoznam",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Zmeniť",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Zmena",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Skontroluj svoje nastavenia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Overiť {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Vyber si svoje miesto",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Vyber svoje miesto a uvidíš, koľko repeaterov sme nablízku počuli.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Pripojiť moje rádio tu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Pripojiť rádio",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Pripoj svoje rádio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Pripoj svoje rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Pripoj rádio, ak chceš, aby sa táto cesta počítala do Rebríčka.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Pripojené k {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Pripojený, ale za poslednú hodinu nič nepočul.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Pripájam sa k tvojej doske.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Connecting to your radio": {
+    "value": "Pripájanie k tvojmu rádiu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Pripája sa k {count} broker(om)…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Hotovo, späť na Začíname",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Hotovo, ďalší krok",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Hotovo, na krok {n}",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Urobím to v aplikácii",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Ku mne sa nič nevracia",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-11-02"
   },
   "Is your radio set up right?": {
-    "value": "Má tvoje rádio rovnaké nastavenia?",
+    "value": "Je tvoje rádio správne nastavené?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Ostrov Man",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Počúvať",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Počúvam · počuté: {n}",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Mapa nastavení rádia a regiónov. Ťukni tam, kde máš rádio. Z klávesnice: posúvaj mapu šípkami a stlač Enter na výber jej stredu.",
+    "value": "Mapa Európy. Ťukni tam, kde máš rádio. Z klávesnice: posúvaj mapu šípkami a stlač Enter na výber stredu.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Mapa Európy: rádiá počuté za posledných 24 hodín a observery počuté za poslednú hodinu, k {time}.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Nie každá správa v #test dostane odpoveď, takže ticho nemusí znamenať poruchu. Je ticho aj v ostatných kanáloch? Potom prejdi tieto 4 veci.",
+    "value": "Nie každá správa v #test dostane odpoveď, takže ticho nemusí znamenať poruchu. Je ticho aj v ostatných kanáloch? Potom prejdi tieto 3 veci.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Nie každý riadok je internetový most. Room server alebo bot vedľa observera vyzerá rovnako. Len pri riadkoch označených „Internetový most, potvrdený“ je to isté.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Nedorazili všetky nastavenia. Toto má tvoje rádio teraz.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Nie každé miesto sa stihlo skontrolovať.",
@@ -22132,6 +22218,11 @@
     "value": "Nič poškodené sa nenašlo.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Nič sa nelíši.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Pre „{q}“ sa nič nenašlo. Zadaj názov, začiatok verejného kľúča alebo letiskový kód observera. Pre paket treba prvých 6 znakov jeho hashu.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Miesto vybrané. Ťuknutím inam ho presunieš.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Miesto v rebríčku",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Nahraj MeshCore na svoju dosku z prehliadača cez USB.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Put back what it was": {
+    "value": "Vrátiť, čo bolo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Vrátiť, čo malo {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Daj odkaz na svoj web alebo ho pripni v chate.",
@@ -27512,6 +27618,11 @@
     "value": "Čítam tvoj uzol",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Čítanie tvojho rádia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Čítam nastavenia tvojho opakovača.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Odoslať",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Odoslať",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Opraviť 1 nastavenie na {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Najprv nastav kód polohy (IATA).",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Nastav to v aplikácii",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Nastavené v rádiu, ale nevidno v jeho prevádzke: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Opraviť",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "V nastaveniach svojho observera nastav letisko najbližšie k tebe, napríklad {counted}. Dovtedy ho analyzátor počíta pod {counted}.",
@@ -30812,6 +30948,16 @@
     "value": "Nastav predvolený región (Default Region Scope) na es-centro. Verejnému kanálu daj región es.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Set these {n} right": {
+    "value": "Opraviť tieto {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Opraviť toto 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Nastav rozsah regiónu pre flood tohto kanála",
@@ -30867,6 +31013,16 @@
     "value": "Nastav si rádio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Nastav si rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Opraviť nastavenia ({n}) na {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Nastaví heslo, s ktorým sa ľudia prihlásia s prístupom len na čítanie. Ak heslo vynecháš, prihlásenia len na čítanie vypneš.",
@@ -31037,6 +31193,11 @@
     "value": "Nastavenie",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Nastavovanie tvojho rádia",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Nastavenia",
@@ -31457,6 +31618,11 @@
     "value": "Najkratšia trasa, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Má byť",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Zobraziť",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Spojenie počas nastavovania spadlo. Nevieme, čo dorazilo. Pripoj sa znova a my tvoje rádio prečítame ešte raz.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "Spojenie sa preruší a asi po 10 sekundách sa pripojíš znova. Nastavenia a kontakty zostanú.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "Flood pakety, ktoré tento observer počul za posledných 30 dní. Paket, ktorý k nemu dorazil dvakrát, sa počíta raz.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Frekvencia, šírka pásma, rozprestrovací faktor a región sa musia zhodovať s repeatermi okolo teba. Ak sa 1 z nich líši, možno ťa nepočujú alebo tvoju správu nepošlú ďalej.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Predná strana racku: dva switche nad tromi servermi.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Tieto nastavenia rádia používa {n} z {m} repeaterov do {km} km. S inými nastaveniami ich nepočuješ a oni nepočujú teba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Nastavenia rádia uzlov sa nenačítali, preto rádio nevyraďuje žiadny uzol. Pre nový pokus znova vyber Rádio v hornej lište.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Repeater sa vrátil k starému zostaveniu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Repeatery okolo tvojho miesta nepoužívajú všetky rovnaké nastavenia. Vyber tie, ktoré chceš počuť. Tvoje rádio počuje len repeatery s rovnakými číslami.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Tunajšie repeatery neposielajú ďalej žiadny región. Nechaj región prázdny.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Tento prehliadač sa k rádiu pripojiť nevie. Chrome a Edge áno, na počítači alebo na telefóne s Androidom. V aplikácii si tieto hodnoty nastavíš ručne.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Tento prehliadač sa nevie pripojiť k rádiu. Použi Chrome v Androide alebo na notebooku.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "Toto nie je záloha nastavení rádia.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Toto nie je companion rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Toto nie je živý chat. Spätnú väzbu čítame neskôr a odpovieme tu. Na odpoveď sa vráť v tomto prehliadači alebo otvor svoj osobný odkaz.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Bolo",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Bol požiadaný",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Kontrolujeme mesh…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Kontrolujeme rádio, ktorým posielaš správy. Repeater alebo room server má vlastné nastavenia a z tejto stránky sa nenastavuje.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Kontrolujeme to raz denne podľa toho, čo jeho susedia počuli za posledných {days} d.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "Do {km} km od tvojho miesta sme za posledných {days} dní nepočuli žiadny repeater, takže nie je s čím nastavenia tvojho rádia porovnať.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Paket uchovávame, kým siaha uložená história, takže starší už nie je. Skontroluj, či je hash úplný a bez preklepov.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "Jazyk {language} sme vybrali podľa nastavení tvojho prehliadača. Jazyk si môžeš zmeniť tu.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Porovnáme tvoje rádio s tým, čo používajú repeatery okolo teba.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Prečítame z tvojho rádia 5 nastavení a porovnáme ich s tým, čo sa používa na tvojom mieste. V rádiu sa nič nezmení, kým to nepovieš.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Každé želanie prečítame a odpovieme naň na {feedback} v tomto prehliadači (alebo na tvojom osobnom odkaze).",
@@ -40967,6 +41188,11 @@
     "value": "Ktoré repeatery tento paket použil?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Ktoré repeatery chceš počuť?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Ktoré trasy nesú prevádzku?",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Tvoje miesto:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "S tvojou polohou je to rovnako: ukazujeme, čo si nastavil vo svojom uzle. Nenastavíš nič, a nemáme nič ani my. Keď mapuješ pokrytie telefónom, ukladáme bunky mapy a nikdy tvoje GPS body.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "Tvoje rádio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Tvoje rádio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Tvoje rádio už tieto nastavenia má.",
@@ -42497,6 +42733,11 @@
     "value": "Dáta z tvojho rádia zostávajú v tomto zariadení",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Tvoje rádio neodpovedalo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Tvoje rádio neodpovedalo. Skús to znova.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Tvoje rádio má znova to, čo malo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Tvoje rádio je zaneprázdnené alebo nie je pripojené. Skús to o chvíľu znova.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Tvoje rádio je správne nastavené.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Tvoje rádio podpisuje tvoju cestu.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Tvoje rádio ešte načítava kontakty a správy",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Tvoje rádio si nastavenia nechá.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Tvoje rádio posiela správy ďalej a vtedy prijme len niekoľko frekvencií. Najprv preposielanie v aplikácii vypni.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Tvoje rádio preposiela každý paket, ktorý môže. Stojí to batériu a vysielací čas všetkých v tvojom okolí. Tu to môžeš vypnúť.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "Predvoľba tvojho rádia",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Tvoje rádio odmietlo: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Tvoje rádio nehlási žiadne GPS.",
@@ -42687,6 +42953,11 @@
     "value": "Tvoje rádio prestane zobrazovať {name}. Znova ho môžeš pridať z tohto zoznamu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Tvoje rádio sa prepne hneď. Potom môžeš vrátiť to, čo bolo.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Tvoje rádio potom preposiela pakety ako repeater. Stojí to batériu a vysielací čas.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "chosen on the map": {
+    "value": "vybrané na mape",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "nárokovaný",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "líši sa",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "priamo",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "firmware {v}": {
+    "value": "firmvér {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "prvýkrát počuté za posledných 7 dní",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "voľné rozsahy",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "od firmvéru {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "z hlavného do druhého",
@@ -44492,6 +44783,11 @@
     "value": "výška m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "tu: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "navštívené hex bunky",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "žiadny repeater do {km} km",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "bez nahlásenej polohy",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "zatiaľ nevybrané",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "nenárokovaný",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "neprečítané",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "neposlaná",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "nič",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "nie je s čím porovnať",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "teraz",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "správne",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "rola",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "solár, sieť alebo batéria",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "niektoré druhy",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "zdroj",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "bolo {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "rádio tohto observera nevieme prečítať",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "tvoja poloha",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "tvoja poloha",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zero-hop",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "repeatery do {km} km: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "Reporty: {n}",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "Odlišné nastavenia: {n}. Skontroluj ich a potom ich zapíš do rádia.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "Odlišné nastavenia: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "Zmenené a spätne prečítané nastavenia: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} sa delí o miesto {place}",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: z {from} na {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} z {total} uzlov na mape",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Bolo počuť {v} advertov od {name}.",

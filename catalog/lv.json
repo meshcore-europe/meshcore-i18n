@@ -639,6 +639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 repeater within {km} km": {
+    "value": "1 retranslators {km} km rādiusā",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 report": {
     "value": "1 atskaite",
     "_ai": true,
@@ -664,10 +669,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 setting differs": {
+    "value": "1 iestatījums atšķiras",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "1 setting is different. Check it, then write it to your radio.": {
     "value": "1 iestatījums atšķiras. Pārbaudi to, tad ieraksti to savā radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "1 setting was changed and read back.": {
+    "value": "1 iestatījums ir mainīts un vēlreiz nolasīts.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "1 shown node has no known radio setting.": {
     "value": "1 parādītajam mezglam nav zināma radio iestatījuma.",
@@ -1494,6 +1509,11 @@
     "_ai": true,
     "_seeded": "2026-11-30"
   },
+  "A radio tool is running on this site: {text}. Stop it first, then set your radio.": {
+    "value": "Šajā vietnē darbojas radio rīks: {text}. Vispirms to apturi un tad iestati savu radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "A reaction to a message that is not in this view: older than what is loaded, or never heard here.": {
     "value": "Reakcija uz ziņu, kas nav šajā skatā: vecāka par ielādēto vai šeit nekad nav dzirdēta.",
     "_ai": true,
@@ -2099,6 +2119,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Add new contacts": {
+    "value": "Pievienot jaunus kontaktus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Add observer": {
     "value": "Pievienot novērotāju",
     "_ai": true,
@@ -2530,10 +2555,9 @@
     "_seeded": "2026-12-28"
   },
   "After 2 minutes no observer has heard your message. We go through 3 things, the most likely first.": {
-    "value": "Pēc 2 minūtēm neviens novērotājs nav dzirdējis tavu ziņu. Pārbaudām 4 lietas, sākot ar ticamāko.",
+    "value": "Pēc 2 minūtēm neviens novērotājs nav dzirdējis tavu ziņu. Pārbaudām 3 lietas, sākot ar ticamāko.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "15a5dd08"
+    "_seeded": "2026-12-29"
   },
   "After message {after}: {missing} missing, {dropped} held back by the repeater, {lost} lost on the way.": {
     "value": "Pēc ziņas {after}: {missing} trūkst, {dropped} aizturēja retranslators, {lost} pazuda ceļā.",
@@ -4350,6 +4374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Back to the answer": {
+    "value": "Atpakaļ uz atbildi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Back to the list": {
     "value": "Atpakaļ uz sarakstu",
     "_ai": true,
@@ -5440,6 +5469,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Change\u0004nx_hp_w_change": {
+    "value": "Mainīt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Change\u0004nx_rkb_col_change": {
     "value": "Izmaiņas",
     "_ai": true,
@@ -5815,6 +5849,11 @@
     "_ai": true,
     "_seeded": "2026-11-21"
   },
+  "Check your settings": {
+    "value": "Pārbaudi savus iestatījumus",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Check {name}": {
     "value": "Pārbaudīt {name}",
     "_ai": true,
@@ -5972,6 +6011,11 @@
   },
   "Choose your place": {
     "value": "Izvēlies savu vietu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Choose your place, and you see how many repeaters we heard near it.": {
+    "value": "Izvēlies savu vietu, un redzēsi, cik retranslatoru tuvumā esam dzirdējuši.",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -6905,6 +6949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect my radio here": {
+    "value": "Pieslēgt manu radio šeit",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connect radio": {
     "value": "Pieslēgt radio",
     "_ai": true,
@@ -6949,6 +6998,11 @@
     "value": "Pievieno savu radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Connect your radio\u0004nx_hp_rc_connect_h": {
+    "value": "Pieslēdz savu radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connect your radio if you want this trip to count on Ranking.": {
     "value": "Pievieno savu radio, ja vēlies, lai šis maršruts tiek ieskaitīts Reitingā.",
@@ -7000,6 +7054,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connected with {name}": {
+    "value": "Pieslēgts: {name}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Connected, but nothing heard in the last hour.": {
     "value": "Savienots, bet pēdējā stundā nekas nav dzirdēts.",
     "_ai": true,
@@ -7039,6 +7098,11 @@
     "value": "Savienojas ar tavu plati.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Connecting to your radio": {
+    "value": "Pieslēdzas tavam radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Connecting to {count} broker(s)…": {
     "value": "Savienojas ar {count} brokeriem…",
@@ -8865,8 +8929,18 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Done, back to Getting started": {
+    "value": "Gatavs, atpakaļ uz Darba sākšanu",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Done, next step": {
     "value": "Izdarīts, nākamais solis",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Done, on to step {n}": {
+    "value": "Gatavs, uz {n}. soli",
     "_ai": true,
     "_seeded": "2026-12-29"
   },
@@ -13830,6 +13904,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "I do it in the app myself": {
+    "value": "Izdarīšu to lietotnē",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "I hear nothing back myself": {
     "value": "Es neko nedzirdu atpakaļ",
     "_ai": true,
@@ -14606,10 +14685,9 @@
     "_seeded": "2026-11-02"
   },
   "Is your radio set up right?": {
-    "value": "Vai tavam radio ir tie paši iestatījumi?",
+    "value": "Vai tavs radio ir pareizi iestatīts?",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "7ea3972c"
+    "_seeded": "2026-12-29"
   },
   "Isle of Man": {
     "value": "Menas Sala",
@@ -15991,6 +16069,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Listen\u0004nx_hp_ht_p2": {
+    "value": "Klausīties",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Listening · {n} heard": {
     "value": "Klausās · dzirdēti {n}",
     "_ai": true,
@@ -17212,10 +17295,9 @@
     "_seeded": "2026-11-04"
   },
   "Map of Europe. Tap where your radio is. With a keyboard: move the map with the arrow keys and press Enter to take the centre.": {
-    "value": "Radio iestatījumu un reģionu karte. Pieskaries tur, kur atrodas tavs radio. Ar tastatūru: bīdi karti ar bulttaustiņiem un nospied Enter, lai ņemtu tās centru.",
+    "value": "Eiropas karte. Pieskaries tur, kur atrodas tavs radio. Ar tastatūru: bīdi karti ar bulttaustiņiem un nospied Enter, lai ņemtu centru.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "8906b1fd"
+    "_seeded": "2026-12-29"
   },
   "Map of Europe: radios heard in the last 24 hours and observers heard in the last hour, as of {time}.": {
     "value": "Eiropas karte: radio, kas dzirdēti pēdējās 24 stundās, un novērotāji, kas dzirdēti pēdējā stundā, uz {time}.",
@@ -21803,15 +21885,19 @@
     "_seeded": "2026-12-23"
   },
   "Not every message in #test gets an answer, so silence does not have to mean a fault. Are other channels silent too? Then go through these 3 things.": {
-    "value": "Ne katra ziņa kanālā #test saņem atbildi, tāpēc klusums nenozīmē, ka kaut kas ir bojāts. Vai arī citi kanāli klusē? Tad pārbaudi šīs 4 lietas.",
+    "value": "Ne katra ziņa kanālā #test saņem atbildi, tāpēc klusums nenozīmē, ka kaut kas ir bojāts. Vai arī citi kanāli klusē? Tad pārbaudi šīs 3 lietas.",
     "_ai": true,
-    "_seeded": "2026-12-29",
-    "_source": "cdbaeb39"
+    "_seeded": "2026-12-29"
   },
   "Not every row is an internet bridge. A room server or a bot next to the observer looks the same. Only rows marked \"Internet bridge, confirmed\" are known to be one.": {
     "value": "Ne katra rinda ir interneta tilts. Room server vai bots blakus novērotājam izskatās tāpat. Tikai rindas ar atzīmi \"Interneta tilts, apstiprināts\" noteikti ir tilti.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Not every setting arrived. This is what your radio holds now.": {
+    "value": "Ne visi iestatījumi nonāca galā. Lūk, kas tavā radio ir tagad.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Not every spot was checked in time.": {
     "value": "Ne visas vietas paspēja pārbaudīt laikā.",
@@ -22132,6 +22218,11 @@
     "value": "Nekas bojāts nav atrasts.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Nothing differs.": {
+    "value": "Nekas neatšķiras.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Nothing found for \"{q}\". Type a name, the start of a public key or an observer's airport code. A packet needs the first 6 characters of its hash.": {
     "value": "Pēc \"{q}\" nekas nav atrasts. Ieraksti nosaukumu, publiskās atslēgas sākumu vai novērotāja lidostas kodu. Paketei vajag pirmās 6 tās jaucējkoda rakstzīmes.",
@@ -26008,6 +26099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Place chosen. Tap somewhere else to move it.": {
+    "value": "Vieta izvēlēta. Pieskaries citur, lai to pārvietotu.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Place in the Ranking": {
     "value": "Vieta Ranking",
     "_ai": true,
@@ -26717,6 +26813,16 @@
     "value": "Ieraksti MeshCore savā platē no pārlūka, pa USB.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Put back what it was": {
+    "value": "Atjaunot to, kas bija",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Put back what {name} had?": {
+    "value": "Vai atjaunot to, kas bija radio {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Put the link on your site or pin it in your chat.": {
     "value": "Ieliec saiti savā vietnē vai piesprauž to savā tērzēšanā.",
@@ -27512,6 +27618,11 @@
     "value": "Nolasa tavu mezglu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Reading your radio": {
+    "value": "Nolasa tavu radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Reading your repeater's settings.": {
     "value": "Nolasa tava retranslatora iestatījumus.",
@@ -29528,6 +29639,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "SF{v}": {
+    "value": "SF{v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "SNR": {
     "value": "SNR",
     "_ai": true,
@@ -30293,6 +30409,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send\u0004nx_hp_ht_p1": {
+    "value": "Sūtīt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Send\u0004nx_rbt_p_send": {
     "value": "Sūtīt",
     "_ai": true,
@@ -30763,6 +30884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set 1 setting on {name}?": {
+    "value": "Vai izlabot 1 iestatījumu radio {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set a location (IATA) code first.": {
     "value": "Vispirms iestati atrašanās vietas (IATA) kodu.",
     "_ai": true,
@@ -30778,10 +30904,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Set it in the app": {
+    "value": "Iestati to lietotnē",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Set on the radio, not seen in its traffic: {list}.": {
     "value": "Iestatīts radio, bet nav redzams tā datplūsmā: {list}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set right": {
+    "value": "Izlabot",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set the airport nearest to you in your observer's settings, for example {counted}. Until then the analyser counts it under {counted}.": {
     "value": "Iestati sev tuvāko lidostu sava novērotāja iestatījumos, piemēram, {counted}. Līdz tam analizators to skaita zem {counted}.",
@@ -30812,6 +30948,16 @@
     "value": "Iestati noklusējuma reģionu (Default Region Scope) uz es-centro. Piešķir publiskajam kanālam reģionu es.",
     "_ai": true,
     "_seeded": "2026-12-12"
+  },
+  "Set these {n} right": {
+    "value": "Izlabot šos {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set this 1 right": {
+    "value": "Izlabot šo 1",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Set this channel's flood region scope": {
     "value": "Iestati šī kanāla flood reģiona tvērumu",
@@ -30867,6 +31013,16 @@
     "value": "Iestati savu radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Set up your radio\u0004nx_hp_st_h_step": {
+    "value": "Iestati savu radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "Set {n} settings on {name}?": {
+    "value": "Vai izlabot iestatījumus ({n}) radio {name}?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Sets a password that lets people log in with read-only access. Leave the password out to switch read-only logins off.": {
     "value": "Iestata paroli, ar kuru var pieteikties ar tikai lasīšanas piekļuvi. Izlaid paroli, lai izslēgtu tikai lasīšanas pieteikšanos.",
@@ -31037,6 +31193,11 @@
     "value": "Iestatījums",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Setting your radio": {
+    "value": "Iestata tavu radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Settings": {
     "value": "Iestatījumi",
@@ -31457,6 +31618,11 @@
     "value": "Īsākais maršruts, {hops}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Should be": {
+    "value": "Jābūt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Show": {
     "value": "Rādīt",
@@ -34783,6 +34949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The connection dropped while setting. We do not know what arrived. Connect again and we read your radio again.": {
+    "value": "Iestatīšanas laikā savienojums pārtrūka. Mēs nezinām, kas nonāca galā. Pieslēdzies vēlreiz, un mēs vēlreiz nolasīsim tavu radio.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The connection drops, and you connect again after about 10 seconds. The settings and contacts stay.": {
     "value": "Savienojums pārtrūkst, un pēc aptuveni 10 sekundēm tu pieslēdzies vēlreiz. Iestatījumi un kontakti paliek.",
     "_ai": true,
@@ -35082,6 +35253,11 @@
     "value": "Flood paketes, ko šis novērotājs dzirdēja pēdējās 30 dienās. Pakete, kas to sasniedza divreiz, tiek skaitīta vienreiz.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The frequency, bandwidth, spreading factor and region have to match the repeaters around you. If 1 of them differs, they may not hear you, or not pass your message on.": {
+    "value": "Frekvencei, joslas platumam, izkliedes koeficientam un reģionam jāsakrīt ar retranslatoriem ap tevi. Ja 1 no tiem atšķiras, tie var tevi nedzirdēt vai nepārsūtīt tavu ziņu tālāk.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The front of the rack: two switches above three servers.": {
     "value": "Statnes priekšpuse: divi komutatori virs trim serveriem.",
@@ -36053,6 +36229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The radio settings are those of {n} of the {m} repeaters within {km} km. With other settings you do not hear them and they do not hear you.": {
+    "value": "Šādus radio iestatījumus izmanto {n} no {m} retranslatoriem {km} km rādiusā. Ar citiem iestatījumiem tu nedzirdi tos un tie nedzird tevi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "The radio settings of the nodes did not load, so no node is cut by radio. Choose Radio in the top bar again to retry.": {
     "value": "Mezglu radio iestatījumi neielādējās, tāpēc neviens mezgls netiek atlasīts pēc radio. Lai mēģinātu vēlreiz, augšējā joslā vēlreiz izvēlies Radio.",
     "_ai": true,
@@ -36167,6 +36348,11 @@
     "value": "Retranslators atgriezās pie vecās versijas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The repeaters around your place do not all use the same settings. Choose the ones you want to hear. Your radio hears only the repeaters with the same numbers.": {
+    "value": "Retranslatori ap tavu vietu neizmanto visi vienus un tos pašus iestatījumus. Izvēlies tos, kurus vēlies dzirdēt. Tavs radio dzird tikai retranslatorus ar tādiem pašiem skaitļiem.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "The repeaters here pass on no region. Leave the region empty.": {
     "value": "Šejienes retranslatori nenodod tālāk nevienu reģionu. Atstāj reģionu tukšu.",
@@ -36953,6 +37139,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Chrome and Edge can, on a computer or an Android phone. In the app you set these values yourself.": {
+    "value": "Šī pārlūkprogramma nevar pieslēgties radio. Chrome un Edge var, datorā vai Android tālrunī. Lietotnē šīs vērtības ievadi ar roku.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "This browser cannot connect to a radio. Use Chrome on Android or on a laptop.": {
     "value": "Šis pārlūks nevar savienoties ar radio. Izmanto Chrome uz Android vai klēpjdatorā.",
     "_ai": true,
@@ -37097,6 +37288,11 @@
     "value": "Šis nav radio iestatījumu dublējums.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "This is not a companion radio": {
+    "value": "Šis nav companion radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This is not a live chat. We read feedback later and answer it here. Come back in this browser, or open your personal link, to read the answer.": {
     "value": "Šī nav tiešsaistes tērzēšana. Mēs atsauksmes lasām vēlāk un atbildam tepat. Atgriezies šajā pārlūkā vai atver savu personīgo saiti, lai izlasītu atbildi.",
@@ -39483,6 +39679,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Was": {
+    "value": "Bija",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Was asked": {
     "value": "Tika lūgts",
     "_ai": true,
@@ -39632,6 +39833,11 @@
     "value": "Mēs pārbaudām mesh tīklu…",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check the radio you send messages with. A repeater or a room server has settings of its own and is not set from this page.": {
+    "value": "Pārbaudām radio, ar kuru tu sūti ziņas. Retranslatoram vai room server ir savi iestatījumi, un to neiestata no šīs lapas.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We check this once a day, against what its neighbours heard in the last {days} d.": {
     "value": "Mēs to pārbaudām reizi dienā pēc tā, ko kaimiņi dzirdēja pēdējās {days} d.",
@@ -39898,6 +40104,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We heard no repeater within {km} km of your place in the last {days} days, so there is nothing to compare your radio settings with.": {
+    "value": "{km} km rādiusā no tavas vietas pēdējo {days} dienu laikā nedzirdējām nevienu retranslatoru, tāpēc nav ar ko salīdzināt tavus radio iestatījumus.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "We keep a packet for as long as the stored history reaches, so an older one is gone. Check that the hash is complete and has no typos.": {
     "value": "Mēs glabājam paketi tik ilgi, cik sniedzas saglabātā vēsture, tāpēc vecāka pakete ir zudusi. Pārbaudi, vai hash ir pilns un bez kļūdām.",
     "_ai": true,
@@ -39962,6 +40173,16 @@
     "value": "Valodu {language} izvēlējāmies pēc tava pārlūka iestatījumiem. Šeit vari valodu mainīt.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "We put your radio beside what the repeaters around you use.": {
+    "value": "Salīdzinām tavu radio ar to, ko izmanto retranslatori ap tevi.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "We read 5 settings from your radio and put them beside what your place uses. Nothing on your radio changes until you say so.": {
+    "value": "Nolasām 5 iestatījumus no tava radio un salīdzinām tos ar to, ko izmanto tavā vietā. Tavā radio nekas nemainās, kamēr tu to nepasaki.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "We read every wish and answer it on {feedback} in this browser (or at your personal link).": {
     "value": "Mēs izlasām katru vēlēšanos un atbildam uz to {feedback} šajā pārlūkā (vai tavā personīgajā saitē).",
@@ -40967,6 +41188,11 @@
     "value": "Kurus retranslatorus izmantoja šī pakete?",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Which repeaters do you want to hear?": {
+    "value": "Kurus retranslatorus vēlies dzirdēt?",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Which routes carry the traffic?": {
     "value": "Kuri maršruti nes datplūsmu?",
@@ -42423,6 +42649,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Your place:": {
+    "value": "Tava vieta:",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your position works the same way: we show what you set in your node. Set nothing, and we have nothing either. When you map coverage with your phone, we store map cells and never your GPS points.": {
     "value": "Ar tavu atrašanās vietu ir tāpat: mēs rādām to, ko tu iestatīji savā mezglā. Neiestati neko, un arī mums nav nekā. Kad tu kartē pārklājumu ar telefonu, mēs glabājam kartes šūnas un nekad tavus GPS punktus.",
     "_ai": true,
@@ -42452,6 +42683,11 @@
     "value": "Tavs radio",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio\u0004nx_hp_rc_col_have": {
+    "value": "Tavs radio",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio already has these settings.": {
     "value": "Tavā radio jau ir šie iestatījumi.",
@@ -42497,6 +42733,11 @@
     "value": "Tava radio dati paliek šajā ierīcē",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio did not answer.": {
+    "value": "Tavs radio neatbildēja.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio did not answer. Try again.": {
     "value": "Tavs radio neatbildēja. Mēģini vēlreiz.",
@@ -42593,6 +42834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Your radio is back on what it had.": {
+    "value": "Tavā radio atkal ir tas, kas bija.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is busy or not connected. Try again in a moment.": {
     "value": "Tavs radio ir aizņemts vai nav pieslēgts. Pēc brīža mēģini vēlreiz.",
     "_ai": true,
@@ -42608,10 +42854,20 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio is set up right.": {
+    "value": "Tavs radio ir pareizi iestatīts.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio is signing your trip.": {
     "value": "Tavs radio paraksta tavu maršrutu.",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Your radio is still loading its contacts and messages": {
+    "value": "Tavs radio vēl ielādē kontaktus un ziņas",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio keeps its settings.": {
     "value": "Tavs radio patur savus iestatījumus.",
@@ -42633,6 +42889,11 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Your radio passes messages on, and then it accepts only a few frequencies. Turn repeating off in the app first.": {
+    "value": "Tavs radio pārsūta ziņas tālāk, un tad tas pieņem tikai dažas frekvences. Vispirms izslēdz pārsūtīšanu lietotnē.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Your radio passes on every packet it can. That costs battery, and airtime for everyone near you. You can switch it off here.": {
     "value": "Tavs radio pārsūta katru paketi, ko var. Tas tērē akumulatoru, bet visiem tavā tuvumā ētera laiku. Šeit tu to vari izslēgt.",
     "_ai": true,
@@ -42642,6 +42903,11 @@
     "value": "Tavs radio priekšiestatījums",
     "_ai": true,
     "_seeded": "2026-11-04"
+  },
+  "Your radio refused: {settings}.": {
+    "value": "Tavs radio noraidīja: {settings}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio reports no GPS.": {
     "value": "Tavs radio neziņo, ka tam ir GPS.",
@@ -42687,6 +42953,11 @@
     "value": "Tavs radio vairs nerādīs {name}. Vari to atkal pievienot no šī saraksta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio switches at once. Afterwards you can put back what it was.": {
+    "value": "Tavs radio pārslēdzas uzreiz. Pēc tam vari atjaunot to, kas bija.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Your radio then passes on packets, like a repeater. That costs battery and airtime.": {
     "value": "Tad tavs radio pārsūta paketes kā retranslators. Tas tērē akumulatoru un ētera laiku.",
@@ -43648,6 +43919,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "chosen on the map": {
+    "value": "izvēlēta kartē",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "claimed": {
     "value": "pieteikts",
     "_ai": true,
@@ -43868,6 +44144,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "differs": {
+    "value": "atšķiras",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "direct": {
     "value": "tiešs",
     "_ai": true,
@@ -44078,6 +44359,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "firmware {v}": {
+    "value": "programmaparatūra {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "first heard in the last 7 days": {
     "value": "pirmo reizi dzirdēti pēdējās 7 dienās",
     "_ai": true,
@@ -44212,6 +44498,11 @@
     "value": "brīvas formas tvērumi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "from firmware {v}": {
+    "value": "no programmaparatūras {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "from main to second": {
     "value": "no galvenā uz otro",
@@ -44492,6 +44783,11 @@
     "value": "augstums m",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "here: {v}": {
+    "value": "šeit: {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "hex cells visited": {
     "value": "apmeklētās sešstūra šūnas",
@@ -45723,6 +46019,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "no repeater within {km} km": {
+    "value": "neviena retranslatora {km} km rādiusā",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "no reported position": {
     "value": "nav ziņotas atrašanās vietas",
     "_ai": true,
@@ -45928,6 +46229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not chosen yet": {
+    "value": "vēl nav izvēlēta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not claimed": {
     "value": "nav pieteikts",
     "_ai": true,
@@ -45993,6 +46299,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "not read": {
+    "value": "nav nolasīts",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "not sent": {
     "value": "nav nosūtīta",
     "_ai": true,
@@ -46017,6 +46328,11 @@
     "value": "neko",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "nothing to compare with": {
+    "value": "nav ar ko salīdzināt",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "now": {
     "value": "tagad",
@@ -47378,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "right": {
+    "value": "pareizi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "role": {
     "value": "loma",
     "_ai": true,
@@ -47702,6 +48023,11 @@
     "value": "saule, elektrotīkls vai akumulators",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "some kinds": {
+    "value": "daži veidi",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "source": {
     "value": "avots",
@@ -48558,6 +48884,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "was {v}": {
+    "value": "bija {v}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "we cannot read this observer's radio": {
     "value": "mēs nevaram nolasīt šī novērotāja radio",
     "_ai": true,
@@ -48827,6 +49158,11 @@
     "value": "tava atrašanās vieta",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "your location\u0004nx_hp_w_loc": {
+    "value": "tava atrašanās vieta",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "zero hop": {
     "value": "zero-hop",
@@ -52468,6 +52804,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} repeaters within {km} km": {
+    "value": "retranslatori {km} km rādiusā: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} reports": {
     "value": "{n} atskaites",
     "_ai": true,
@@ -52527,6 +52868,16 @@
     "value": "Atšķirīgi iestatījumi: {n}. Pārbaudi tos, tad ieraksti tos savā radio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "{n} settings differ": {
+    "value": "Atšķirīgi iestatījumi: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
+  "{n} settings were changed and read back.": {
+    "value": "Mainīti un vēlreiz nolasīti iestatījumi: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} share place {place}": {
     "value": "{n} dala {place}. vietu",
@@ -53113,6 +53464,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{setting}: from {from} to {to}": {
+    "value": "{setting}: no {from} uz {to}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{shown} of {total} nodes on the map": {
     "value": "{shown} no {total} mezgliem kartē",
     "_ai": true,
@@ -53298,10 +53654,20 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{v} MHz": {
+    "value": "{v} MHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{v} dB": {
     "value": "{v} dB",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{v} kHz": {
+    "value": "{v} kHz",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{v} of the adverts of {name} were heard.": {
     "value": "Dzirdēja {v} no {name} advertiem.",
