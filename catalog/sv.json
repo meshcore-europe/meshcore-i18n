@@ -4779,6 +4779,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Big screen": {
+    "value": "Stor skärm",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Bitrate": {
     "value": "Bithastighet",
     "_ai": true,
@@ -7878,6 +7883,11 @@
     "value": "Kunde inte uppdatera. Sidan försöker igen inom {n} s.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Could not update. These values are from {time}.": {
+    "value": "Det gick inte att uppdatera. Värdena är från {time}.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Count": {
     "value": "Antal",
@@ -13163,6 +13173,11 @@
     "value": "Hörda i dag",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard {when}": {
+    "value": "Hörd {when}",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Heard: {list}.": {
     "value": "Hörda: {list}.",
@@ -22324,6 +22339,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Not heard for a while": {
+    "value": "Inte hörd på ett tag",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Not heard for a while:": {
     "value": "Inte hörda på ett tag:",
     "_ai": true,
@@ -24883,6 +24903,11 @@
     "value": "Öppnar förfrågningarna som inte angav någon leverantör, senaste först.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Opens your starred items in a tab of their own": {
+    "value": "Öppnar det du har stjärnmärkt i en egen flik",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Operated by": {
     "value": "Drivs av",
@@ -28713,6 +28738,11 @@
     "value": "Vidarebefordrat till",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Relaying": {
+    "value": "Skickar vidare",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "Relaying · last own packet heard {when}": {
     "value": "Vidarebefordrar · senaste egna paket hört {when}",
@@ -33864,6 +33894,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Star a node or an observer, and it shows up here.": {
+    "value": "Stjärnmärk en nod eller observer så visas den här.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "Star {name}": {
     "value": "Stjärnmärk {name}",
     "_ai": true,
@@ -38378,6 +38413,11 @@
     "value": "Den här sidan börjar vid {window}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This page tries again in 2 minutes.": {
+    "value": "Sidan försöker igen om 2 minuter.",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "This page uses no filter or period.": {
     "value": "Den här sidan använder inget filter och ingen period.",
@@ -44689,6 +44729,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "battery\u0004nx_star_battery": {
+    "value": "batteri",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "battery voltage": {
     "value": "batterispänning",
     "_ai": true,
@@ -48068,6 +48113,11 @@
     "value": "paket, vart och ett räknat en gång",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "packets, last hour": {
+    "value": "paket, senaste timmen",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "packets: what your radio hears, with raw, SNR and RSSI. Every packet, node and map page reads it.": {
     "value": "packets: vad din radio hör, med raw, SNR och RSSI. Alla paket-, nod- och kartsidor läser den.",
@@ -52784,6 +52834,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} d\u0004nx_star_d": {
+    "value": "{n} d",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} d ago": {
     "value": "för {n} d sedan",
     "_ai": true,
@@ -52864,6 +52919,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} fine": {
+    "value": "{n} okej",
+    "_ai": true,
+    "_seeded": "2026-12-29"
+  },
   "{n} fine cells in this browser": {
     "value": "{n} fina celler i den här webbläsaren",
     "_ai": true,
@@ -52943,6 +53003,11 @@
     "value": "{n} timmar utan uppladdning",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} inactive": {
+    "value": "{n} inaktiva",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} infra nodes have no position and appear only in the graph view.": {
     "value": "{n} infranoder saknar position och visas bara i grafvyn.",
@@ -53108,6 +53173,11 @@
     "value": "{n} min",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} min\u0004nx_star_min": {
+    "value": "{n} min",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} min ago": {
     "value": "för {n} min sedan",
@@ -53378,6 +53448,11 @@
     "value": "{n} noder med detta ID har var och en signerat ett meddelande. Erbjudanden, förfrågningar och dataramar är inte signerade. Vilken som helst av dessa noder kan ha skickat en sådan ram.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} not heard for a while": {
+    "value": "{n} inte hörda på ett tag",
+    "_ai": true,
+    "_seeded": "2026-12-29"
   },
   "{n} not heard since {from}": {
     "value": "{n} inte hörda sedan {from}",
