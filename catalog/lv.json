@@ -2100,10 +2100,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "Add a channel key": {
+  "Add a channel": {
     "value": "Pievienot kanāla atslēgu",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "d9d906f9"
   },
   "Add a column": {
     "value": "Pievienot kolonnu",
@@ -5765,10 +5766,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Channel name (optional)": {
+  "Channel name, such as #gelderland": {
     "value": "Kanāla nosaukums (nav obligāts)",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "e11bb3a7"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanāls vai hash, piemēram, #ping vai 0x28",
@@ -26070,11 +26072,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Ielīmē 32 rakstzīmju kanāla atslēgu vai meshcore://channel/add saiti. Atslēgas paliek šajā pārlūkā.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paste a meshcore:// channel link": {
     "value": "Ielīmē meshcore:// kanāla saiti",
     "_ai": true,
@@ -39720,6 +39717,12 @@
     "value": "Ieraksti kanāla nosaukumu, kas sākas ar #. Atslēga izriet no nosaukuma, tāpēc tu saņem to pašu atslēgu, ko lietotnē.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
+    "value": "Ielīmē 32 rakstzīmju kanāla atslēgu vai meshcore://channel/add saiti. Atslēgas paliek šajā pārlūkā.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "ede5435b"
   },
   "Type a message": {
     "value": "Raksti ziņu",

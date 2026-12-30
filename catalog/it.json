@@ -2100,10 +2100,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "Add a channel key": {
+  "Add a channel": {
     "value": "Aggiungi una chiave di canale",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "d9d906f9"
   },
   "Add a column": {
     "value": "Aggiungi una colonna",
@@ -5765,10 +5766,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Channel name (optional)": {
+  "Channel name, such as #gelderland": {
     "value": "Nome del canale (facoltativo)",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "e11bb3a7"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Canale o hash, ad esempio #ping o 0x28",
@@ -26066,11 +26068,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Incolla una chiave di canale da 32 caratteri o un link meshcore://channel/add. Le chiavi restano in questo browser.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paste a meshcore:// channel link": {
     "value": "Incolla un link di canale meshcore://",
     "_ai": true,
@@ -39716,6 +39713,12 @@
     "value": "Scrivi un nome di canale che inizia con #. La chiave deriva dal nome, quindi ottieni la stessa chiave dell'app.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
+    "value": "Incolla una chiave di canale da 32 caratteri o un link meshcore://channel/add. Le chiavi restano in questo browser.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "ede5435b"
   },
   "Type a message": {
     "value": "Scrivi un messaggio",

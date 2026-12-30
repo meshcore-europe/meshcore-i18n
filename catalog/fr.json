@@ -2100,10 +2100,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "Add a channel key": {
+  "Add a channel": {
     "value": "Ajouter une clé de canal",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "d9d906f9"
   },
   "Add a column": {
     "value": "Ajouter une colonne",
@@ -5775,10 +5776,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Channel name (optional)": {
+  "Channel name, such as #gelderland": {
     "value": "Nom du canal (facultatif)",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "e11bb3a7"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Canal ou hash, par exemple #ping ou 0x28",
@@ -26120,11 +26122,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Colle une clé de canal de 32 caractères ou un lien meshcore://channel/add. Les clés restent dans ce navigateur.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paste a meshcore:// channel link": {
     "value": "Colle un lien de canal meshcore://",
     "_ai": true,
@@ -39800,6 +39797,12 @@
     "value": "Tape un nom de canal qui commence par #. La clé découle du nom, donc tu obtiens la même clé que l'application.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
+    "value": "Colle une clé de canal de 32 caractères ou un lien meshcore://channel/add. Les clés restent dans ce navigateur.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "ede5435b"
   },
   "Type a message": {
     "value": "Écris un message",

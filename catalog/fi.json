@@ -2100,10 +2100,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "Add a channel key": {
+  "Add a channel": {
     "value": "Lisää kanava-avain",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "d9d906f9"
   },
   "Add a column": {
     "value": "Lisää sarake",
@@ -5765,10 +5766,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Channel name (optional)": {
+  "Channel name, such as #gelderland": {
     "value": "Kanavan nimi (valinnainen)",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "e11bb3a7"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanava tai tiiviste, esimerkiksi #ping tai 0x28",
@@ -26070,11 +26072,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Liitä 32 merkin kanava-avain tai meshcore://channel/add-linkki. Avaimet pysyvät tässä selaimessa.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paste a meshcore:// channel link": {
     "value": "Liitä meshcore://-kanavalinkki",
     "_ai": true,
@@ -39720,6 +39717,12 @@
     "value": "Kirjoita kanavan nimi, joka alkaa #-merkillä. Avain johdetaan nimestä, joten saat saman avaimen kuin sovellus.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
+    "value": "Liitä 32 merkin kanava-avain tai meshcore://channel/add-linkki. Avaimet pysyvät tässä selaimessa.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "ede5435b"
   },
   "Type a message": {
     "value": "Kirjoita viesti",

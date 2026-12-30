@@ -2100,10 +2100,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "Add a channel key": {
+  "Add a channel": {
     "value": "Ychwanegu allwedd sianel",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "d9d906f9"
   },
   "Add a column": {
     "value": "Ychwanegu colofn",
@@ -5765,10 +5766,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
-  "Channel name (optional)": {
+  "Channel name, such as #gelderland": {
     "value": "Enw'r sianel (dewisol)",
     "_ai": true,
-    "_seeded": "2026-12-24"
+    "_seeded": "2026-12-24",
+    "_source": "e11bb3a7"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Sianel neu hash, fel #ping neu 0x28",
@@ -26065,11 +26067,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Gludo allwedd sianel 32 nod neu ddolen meshcore://channel/add. Mae allweddi'n aros yn y porwr hwn.",
-    "_ai": true,
-    "_seeded": "2026-12-24"
-  },
   "Paste a meshcore:// channel link": {
     "value": "Gludo dolen sianel meshcore://",
     "_ai": true,
@@ -39715,6 +39712,12 @@
     "value": "Teipia enw sianel sy'n dechrau gyda #. Mae'r allwedd yn deillio o'r enw, felly rwyt ti'n cael yr un allwedd â'r ap.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
+    "value": "Gludo allwedd sianel 32 nod neu ddolen meshcore://channel/add. Mae allweddi'n aros yn y porwr hwn.",
+    "_ai": true,
+    "_seeded": "2026-12-24",
+    "_source": "ede5435b"
   },
   "Type a message": {
     "value": "Teipia neges",

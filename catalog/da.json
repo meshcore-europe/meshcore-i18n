@@ -2100,10 +2100,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
-  "Add a channel key": {
+  "Add a channel": {
     "value": "Tilføj en kanalnøgle",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "d9d906f9"
   },
   "Add a column": {
     "value": "Tilføj en kolonne",
@@ -5765,10 +5766,11 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
-  "Channel name (optional)": {
+  "Channel name, such as #gelderland": {
     "value": "Kanalnavn (valgfrit)",
     "_ai": true,
-    "_seeded": "2026-12-23"
+    "_seeded": "2026-12-23",
+    "_source": "e11bb3a7"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanal eller hash, fx #ping eller 0x28",
@@ -26070,11 +26072,6 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
-  "Paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Indsæt en kanalnøgle på 32 tegn eller et meshcore://channel/add-link. Nøgler bliver i denne browser.",
-    "_ai": true,
-    "_seeded": "2026-12-23"
-  },
   "Paste a meshcore:// channel link": {
     "value": "Indsæt et meshcore://-kanallink",
     "_ai": true,
@@ -39720,6 +39717,12 @@
     "value": "Skriv et kanalnavn, der starter med #. Nøglen følger af navnet, så du får samme nøgle som appen.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
+    "value": "Indsæt en kanalnøgle på 32 tegn eller et meshcore://channel/add-link. Nøgler bliver i denne browser.",
+    "_ai": true,
+    "_seeded": "2026-12-23",
+    "_source": "ede5435b"
   },
   "Type a message": {
     "value": "Skriv en besked",
