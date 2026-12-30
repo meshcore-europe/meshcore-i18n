@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Meldinger som kommer fram",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Meldinger repeateren ikke sendte for å holde seg under sendegrensen sin. Telleren kommer fra den siste meldingen dens.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Ingen observatør, område eller flyplasskode med dette navnet, men det finnes:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Ingen observatører funnet",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Observatører målt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observatører i nærheten",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Fra det siste hoppet, direkte eller gjennom en repeater. Nærmere 0 er sterkere.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Av meldingene fra området kom {d} prosentpoeng {word} fram til {name} enn til {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Av nabopar som denne reléen ligger mellom i observerte ruter: andelen der ingen annen relé noen gang er sett gjøre det samme. Dette erstattet betweenness i denne poengsummen 2026-09-22, fordi halvparten av all trafikk sendes som flood og ikke velger noen rute. Stolpen dempes etter antall par, så en relé som betjener to par ikke kan rangeres over et knutepunkt. Tallene under den er rådataene.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "På en gjennomsnittlig dag kom {v} av meldingene fra området fram til {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "På batteri eller sol",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "De {k} dagene med {top} ble {hi} av adverts fra {name} hørt, de andre dagene {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "På de {k} dagene med {top} kom {hi} av meldingene fra området fram til {name}, de andre dagene {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "På de {k} dagene med {top} hørte {hi} av naboene til {name} den også, de andre dagene {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Én rad per observatør, én celle per dag, {from} til {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Én rad per observatør, én celle per dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Én rad per observatør, én celle per dag, {from} til {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Andre observatører ved {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Andre pakker",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "En del av den europeiske meshen.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Del av kanalmeldingene som observatørene med samme flyplasskode hørte. En tapt melding sier ikke hvorfor: rekkevidde, et filter eller en observatør som var av.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Del av kanalmeldingene som ble hørt nær hver observatør, per dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Del av kanalmeldingene som en observatør ved {place} hørte, per dag, {from} til {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Del av kanalmeldingene som en observatør ved {place} hørte. En tapt melding sier ikke hvorfor: rekkevidde, et filter eller en observatør som var av.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "En del av søket svarte ikke, så denne listen kan mangle treff. Prøv igjen om et minutt.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Skriv navnet på en observatør, et område eller en flyplasskode.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Skriv navnet på en observatør, eller starten på nøkkelen. Et stedsnavn fungerer når det står i navnet.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "meldinger som kommer fram",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "meldinger med region",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "par",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "del av alle meldinger i nærheten",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "en del av pakkene",
@@ -51143,6 +51218,11 @@
     "value": "flest hopp",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "flest meldinger som kom fram",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "flest naboer",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: flest meldinger kommer fram til {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: ingen etterspurte fragmenter i listen. Vis {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: {top} var den mest hørte pakketypen, {p} av alle.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} av meldingene kommer fram til {top}, den eneste observatøren som er målt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: {v} av meldingene hadde en region i en gjennomsnittlig time.",

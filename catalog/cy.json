@@ -19234,6 +19234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Messages that arrive": {
+    "value": "Negeseuon sy'n cyrraedd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Negeseuon na anfonodd yr ailadroddydd i aros o dan ei derfyn anfon. Daw'r cownter o'i neges ddiweddaraf.",
     "_ai": true,
@@ -21634,6 +21639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Dim arsylwr, ardal na chod maes awyr â'r enw hwn, ond mae:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Dim arsylwyr wedi'u canfod",
     "_ai": true,
@@ -23784,6 +23794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers measured": {
+    "value": "Arsylwyr a fesurwyd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Arsylwyr gerllaw",
     "_ai": true,
@@ -23963,6 +23978,11 @@
     "value": "O'r naid olaf, yn uniongyrchol neu trwy ailadroddydd. Mae'n gryfach po agosaf at 0 ydyw.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "O negeseuon ei ardal, cyrhaeddodd {d} pwynt canran {word} {name} nag {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "O'r parau cymdogion mae'r cyfnewidydd hwn rhyngddynt mewn llwybrau a welwyd, y gyfran lle na welwyd unrhyw gyfnewidydd arall yn gwneud yr un peth erioed. Disodlodd hyn betweenness yn y sgôr hon ar 2026-09-22, oherwydd mae hanner yr holl draffig yn gorlif ac nid yw'n dewis llwybr o gwbl. Mae'r bar wedi'i leddfu gan nifer y parau, felly ni all cyfnewidydd sy'n gwasanaethu dau bâr fod uwchlaw canolbwynt; y cyfrifon oddi tano yw'r ffigur crai.",
@@ -24199,6 +24219,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Ar ddiwrnod cyffredin, cyrhaeddodd {v} o negeseuon yr ardal {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Ar fatri neu solar",
     "_ai": true,
@@ -24373,6 +24398,11 @@
     "value": "Ar y {k} diwrnod gyda {top}, clywyd {hi} o adverts {name}, ar y diwrnodau eraill {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Ar y {k} diwrnod gyda {top}, cyrhaeddodd {hi} o negeseuon yr ardal {name}, ar y diwrnodau eraill {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Ar y {k} diwrnod gyda {top}, clywodd {hi} o gymdogion {name} ef hefyd, ar y diwrnodau eraill {lo}.",
@@ -24778,6 +24808,11 @@
     "value": "Un rhes i bob arsylwr, un gell i bob dydd, {from} i {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Un rhes i bob arsylwr, un gell i bob dydd, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Un rhes i bob arsylwr, un gell i bob dydd, {from} i {to}.",
@@ -25834,6 +25869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other observers near {place}": {
+    "value": "Arsylwyr eraill ger {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Pecynnau eraill",
     "_ai": true,
@@ -26613,6 +26653,26 @@
     "value": "Rhan o'r rhwyll Ewropeaidd.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Rhan o'r negeseuon sianel a glywodd yr arsylwyr â'r un cod maes awyr. Dydy neges a gollwyd ddim yn dweud pam: cyrhaeddiad, hidlydd, neu arsylwr oedd wedi'i ddiffodd.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Rhan o'r negeseuon sianel a glywyd ger pob arsylwr, y dydd, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Rhan o'r negeseuon sianel a glywodd arsylwr ger {place}, y dydd, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Rhan o'r negeseuon sianel a glywodd arsylwr ger {place}. Dydy neges a gollwyd ddim yn dweud pam: cyrhaeddiad, hidlydd, neu arsylwr oedd wedi'i ddiffodd.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Ni atebodd rhan o'r chwilio, felly gall y rhestr hon fethu canlyniadau. Rho gynnig arall arni mewn munud.",
@@ -40764,6 +40824,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Teipia enw arsylwr, ardal neu god maes awyr.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Teipia enw arsylwr, neu ddechrau ei allwedd. Mae tref yn gweithio pan fydd yn yr enw.",
     "_ai": true,
@@ -48479,6 +48544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "messages that arrive": {
+    "value": "negeseuon sy'n cyrraedd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "negeseuon gyda rhanbarth",
     "_ai": true,
@@ -49713,6 +49783,11 @@
     "value": "pâr",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "part of all messages nearby": {
+    "value": "rhan o'r holl negeseuon gerllaw",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "rhan o'r pecynnau",
@@ -51138,6 +51213,11 @@
     "value": "y nifer mwyaf o neidiau",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "the most messages that arrived": {
+    "value": "y mwyaf o negeseuon a gyrhaeddodd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "y nifer mwyaf o gymdogion",
@@ -54009,6 +54089,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: mae'r rhan fwyaf o negeseuon yn cyrraedd {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: dim darn a ofynnwyd yn y rhestr. Dangos {name}.",
     "_ai": true,
@@ -54308,6 +54393,11 @@
     "value": "{name}: {top} oedd y math o becyn a glywyd fwyaf, {p} ohonynt i gyd.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: mae {v} o'r negeseuon yn cyrraedd {top}, yr unig arsylwr a fesurwyd.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: roedd gan {v} o'r negeseuon ranbarth mewn awr gyffredin.",

@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Berjochten dy't oankomme",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Berjochten dy't de repeater net stjoerde om ûnder syn stjoerlimyt te bliuwen. De teller komt út syn lêste berjocht.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Gjin observer, gebiet of fleanfjildkoade mei dizze namme, mar der is:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Gjin observers fûn",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Mjitten observers",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observers yn de buert",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Fan de lêste hop, direkt of fia in repeater. Tichter by 0 is sterker.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Fan de berjochten út de omjouwing kaam by {name} {d} persintpunt {word} oan as by {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Fan de buorpearen dêr't dizze relay tusken sit yn waarnommen rûtes: it diel dêr't nea in oare relay itselde foar dien hat. Dit ferfong op 2026-09-22 betweenness yn dizze skoare, om't de helte fan alle ferkear flood is en hielendal gjin rûte kiest. De balke wurdt dempe troch it tal pearen, dus in relay mei twa pearen kin net heger komme as in hub. De tallen derûnder binne it rauwe sifer.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "By {name} kaam op in trochsneedlike dei {v} fan de berjochten út de omjouwing oan.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Op batterij of sinne",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "Op de {k} dagen mei {top} is {hi} fan de adverts fan {name} heard, op de oare dagen {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Op de {k} dagen mei {top} kaam {hi} fan de berjochten út de omjouwing oan by {name}, op de oare dagen {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Op de {k} dagen mei {top} hearde {hi} fan de buorlju fan {name} it ek, op de oare dagen {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Ien rige per observer, ien sel per dei, {from} oant {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Ien rige per observer, ien sel per dei, {from} oant {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Ien rige per observer, ien sel per dei, {from} oant {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Oare observers by {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Oare pakketten",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Underdiel fan de Europeeske mesh.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Diel fan de kanaalberjochten dat de observers mei deselde fleanfjildkoade hearden. In mist berjocht seit net wêrom: berik, in filter of in observer dy't út stie.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Diel fan de kanaalberjochten dy't yn de buert fan elke observer heard binne, per dei, {from} oant {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Diel fan de kanaalberjochten dat in observer by {place} hearde, per dei, {from} oant {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Diel fan de kanaalberjochten dat in observer by {place} hearde. In mist berjocht seit net wêrom: berik, in filter of in observer dy't út stie.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "In diel fan it sykjen joech gjin antwurd, dus dizze list kin resultaten misse. Besykje it oer in minút nochris.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Typ de namme fan in observer, in gebiet of in fleanfjildkoade.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Typ de namme fan in observer, of it begjin fan syn kaai. In plak wurket as it yn de namme stiet.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "berjochten dy't oankomme",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "berjochten mei in regio",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "pearen",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "diel fan alle berjochten yn de buert",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "diel fan de pakketten",
@@ -51143,6 +51218,11 @@
     "value": "de measte hops",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "de measte oankommen berjochten",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "de measte buorlju",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: de measte berjochten komme oan by {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: gjin frege fragmint yn de list. {name} sjen litte.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: {top} wie it meast hearde pakkettype, {p} fan allegear.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} fan de berjochten komt oan by {top}, de iennige mjitten observer.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: yn in gemiddelde oere hie {v} fan de berjochten in regio.",

@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Poruke koje stižu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Poruke koje repetitor nije poslao da bi ostao ispod svog ograničenja slanja. Brojač dolazi iz njegove poslednje poruke.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Nema observera, oblasti ni koda aerodroma sa tim imenom, ali ima:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Nema pronađenih observera",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Izmereni observeri",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observeri u blizini",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Od poslednjeg hopa, direktno ili preko repetitora. Bliže 0 je snažnije.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Od poruka iz okoline do {name} je stiglo {d} procentnih poena {word} nego do {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Od parova suseda između kojih ovaj relej stoji u uočenim rutama, udeo za koji nijedan drugi relej nije viđen da radi isto. Ovo je zamenilo betweenness u ovoj oceni 2026-09-22, jer se polovina sav saobraćaja šalje kao flood i ne bira nikakvu rutu. Traka je ublažena brojem parova, pa relej koji služi dva para ne može da nadmaši čvorište; brojevi ispod nje su sirova vrednost.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "U prosečnom danu do {name} je stiglo {v} poruka iz okoline.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Na bateriji ili solaru",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "U {k} dana sa {top} čulo se {hi} adverta čvora {name}, ostalih dana {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "U {k} dana sa {top} do {name} je stiglo {hi} poruka iz okoline, ostalih dana {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "U {k} dana sa {top}, {hi} suseda od {name} čulo je i njega, ostalih dana {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Jedan red po observeru, jedna ćelija po danu, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Jedan red po observeru, jedna ćelija po danu, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Jedan red po observeru, jedna ćelija po danu, od {from} do {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Drugi observeri kod {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Ostali paketi",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Deo evropske mesh mreže.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Deo poruka u kanalima koji su čuli observeri sa istim kodom aerodroma. Propuštena poruka ne govori zašto: domet, filter ili observer koji je bio isključen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Deo poruka u kanalima koje su se čule blizu svakog observera, po danu, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Deo poruka u kanalima koji je čuo observer kod {place}, po danu, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Deo poruka u kanalima koji je čuo observer kod {place}. Propuštena poruka ne govori zašto: domet, filter ili observer koji je bio isključen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Deo pretrage nije odgovorio, pa ovoj listi mogu da nedostaju rezultati. Pokušaj ponovo za minut.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Upiši naziv observera, oblast ili kod aerodroma.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Upiši ime observera ili početak njegovog ključa. Grad radi kada je u imenu.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "poruke koje stižu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "poruke sa regionom",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "parova",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "deo svih poruka u blizini",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "deo paketa",
@@ -51143,6 +51218,11 @@
     "value": "najviše hopova",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "najviše pristiglih poruka",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "najviše suseda",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: najviše poruka stiže do {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: nijedan traženi fragment nije na listi. Prikaži {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: {top} je bio najčešće čut tip paketa, {p} od svih.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} poruka stiže do {top}, jedinog izmerenog observera.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: u prosečnom satu {v} poruka imalo je region.",

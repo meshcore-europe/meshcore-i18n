@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Съобщения, които пристигат",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Съобщения, които ретранслаторът не е пратил, за да остане под лимита си за изпращане. Броячът е от последното му съобщение.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Няма наблюдател, район или код на летище с това име, но има:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Няма намерени наблюдатели",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Измерени наблюдатели",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Наблюдатели наблизо",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "От последния hop, директно или през ретранслатор. По-близо до 0 е по-силно.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "От съобщенията от района при {name} пристигнаха с {d} процентни пункта {word}, отколкото при {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "От двойките съседи, между които този ретранслиращ възел стои в наблюдаваните маршрути, делът, за който никога не е виждан друг възел да прави същото. От 2026-09-22 това замени betweenness в тази оценка, защото половината трафик е flood и не избира маршрут. Лентата е смекчена според броя двойки, така че възел с две двойки не може да изпревари център; числата под нея са суровата стойност.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "В среден ден {v} от съобщенията от района пристигнаха при {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "На батерия или слънце",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "В {k} дни с {top} бяха чути {hi} от обявленията на {name}, в останалите дни {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "В {k}-те дни с {top} {hi} от съобщенията от района пристигнаха при {name}, в останалите дни {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "В {k} дни с {top} {hi} от съседите на {name} също го чуваха, в останалите дни {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Един ред за всеки наблюдател, една клетка за всеки ден, от {from} до {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Един ред за всеки наблюдател, една клетка за всеки ден, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Един ред за всеки наблюдател, една клетка за всеки ден, от {from} до {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Други наблюдатели при {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Други пакети",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Част от европейската mesh мрежа.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Дял от съобщенията в каналите, чути от наблюдателите със същия код на летище. Пропуснато съобщение не казва защо: обхват, филтър или изключен наблюдател.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Дял от съобщенията в каналите, чути близо до всеки наблюдател, по дни, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Дял от съобщенията в каналите, които наблюдател при {place} е чул, по дни, от {from} до {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Дял от съобщенията в каналите, които наблюдател при {place} е чул. Пропуснато съобщение не казва защо: обхват, филтър или изключен наблюдател.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Част от търсенето не отговори, затова в списъка може да липсват резултати. Опитай отново след минута.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Напиши име на наблюдател, район или код на летище.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Въведи името на наблюдател или началото на ключа му. Град също става, ако е в името.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "съобщения, които пристигат",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "съобщения с регион",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "двойки",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "дял от всички съобщения наблизо",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "част от пакетите",
@@ -51143,6 +51218,11 @@
     "value": "най-много hop-ове",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "най-много пристигнали съобщения",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "най-много съседи",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: най-много съобщения пристигат при {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: няма поискан фрагмент в списъка. Покажи {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: {top} беше най-често чуваният тип пакет, {p} от всички.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} от съобщенията пристигат при {top}, единствения измерен наблюдател.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: в среден час {v} от съобщенията имаха регион.",

@@ -19234,6 +19234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Messages that arrive": {
+    "value": "Messaġġi li jaslu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Messaġġi li r-repeater ma bagħatx biex jibqa' taħt il-limitu tal-bgħit tiegħu. Il-counter ġej mill-aħħar messaġġ tiegħu.",
     "_ai": true,
@@ -21634,6 +21639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "M'hemmx observer, żona jew kodiċi tal-ajruport b'dan l-isem, imma hemm:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Ma nstab l-ebda observer",
     "_ai": true,
@@ -23784,6 +23794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers measured": {
+    "value": "Observers imkejla",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observers fil-qrib",
     "_ai": true,
@@ -23963,6 +23978,11 @@
     "value": "Tal-aħħar hop, direttament jew minn repeater. Eqreb lejn 0 huwa aktar b'saħħtu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Mill-messaġġi miż-żona, {d} punti perċentwali {word} waslu għand {name} milli għand {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Mill-pari ta' ġirien li dan ir-relay jinsab bejniethom f'rotot osservati, is-sehem li għalihom qatt ma deher relay ieħor jagħmel l-istess. Dan ħa post il-betweenness f'dan il-punteġġ fit-2026-09-22, għax nofs it-traffiku kollu jintbagħat bi flood u ma jagħżel l-ebda rotta. Il-bar jitnaqqas skont l-għadd ta' pari, għalhekk relay li jservi żewġ pari ma jistax jaqbeż hub; l-għadd taħtu hu ċ-ċifra mhux ipproċessata.",
@@ -24199,6 +24219,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "F'jum medju, {v} tal-messaġġi miż-żona waslu għand {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Fuq batterija jew solari",
     "_ai": true,
@@ -24373,6 +24398,11 @@
     "value": "Fil-{k} jiem b'{top}, instemgħu {hi} tal-adverts ta' {name}, fil-jiem l-oħra {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Fil-{k} jiem b'{top}, {hi} tal-messaġġi miż-żona waslu għand {name}, fil-jiem l-oħra {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Fil-{k} jiem b'{top}, {hi} mill-ġirien ta' {name} semgħuh ukoll, fil-jiem l-oħra {lo}.",
@@ -24778,6 +24808,11 @@
     "value": "Ringiela waħda għal kull observer, ċellola waħda għal kull jum, minn {from} sa {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Ringiela waħda għal kull observer, ċellola waħda għal kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Ringiela waħda għal kull observer, ċellola waħda għal kull jum, minn {from} sa {to}.",
@@ -25834,6 +25869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other observers near {place}": {
+    "value": "Observers oħra qrib {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Pakketti oħra",
     "_ai": true,
@@ -26613,6 +26653,26 @@
     "value": "Parti mill-mesh Ewropew.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Sehem mill-messaġġi tal-kanali li semgħu l-observers bl-istess kodiċi tal-ajruport. Messaġġ mitluf ma jgħidx għaliex: il-firxa, filtru jew observer li kien mitfi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Sehem mill-messaġġi tal-kanali li nstemgħu qrib kull observer, kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Sehem mill-messaġġi tal-kanali li sema' observer qrib {place}, kull jum, minn {from} sa {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Sehem mill-messaġġi tal-kanali li sema' observer qrib {place}. Messaġġ mitluf ma jgħidx għaliex: il-firxa, filtru jew observer li kien mitfi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Parti mit-tfittxija ma weġbitx, allura din il-lista tista' tkun nieqsa minn riżultati. Erġa' pprova fi ftit minuti.",
@@ -40764,6 +40824,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Ittajpja l-isem ta' observer, żona jew kodiċi tal-ajruport.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Ikteb l-isem ta' observer, jew il-bidu taċ-ċavetta tiegħu. Belt taħdem meta tkun fl-isem.",
     "_ai": true,
@@ -48479,6 +48544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "messages that arrive": {
+    "value": "messaġġi li jaslu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "messaġġi b'reġjun",
     "_ai": true,
@@ -49713,6 +49783,11 @@
     "value": "pari",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "part of all messages nearby": {
+    "value": "sehem mill-messaġġi kollha fil-qrib",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "parti mill-pakketti",
@@ -51138,6 +51213,11 @@
     "value": "l-aktar hops",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "the most messages that arrived": {
+    "value": "l-aktar messaġġi li waslu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "l-aktar ġirien",
@@ -54009,6 +54089,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: il-biċċa l-kbira tal-messaġġi jaslu għand {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: l-ebda framment mitlub fil-lista. Uri {name}.",
     "_ai": true,
@@ -54308,6 +54393,11 @@
     "value": "{name}: {top} kien l-aktar tip ta' pakkett li nstema', {p} minnhom kollha.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} tal-messaġġi jaslu għand {top}, l-uniku observer imkejjel.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: {v} tal-messaġġi kellhom reġjun f'siegħa medja.",

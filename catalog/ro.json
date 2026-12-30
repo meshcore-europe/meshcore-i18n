@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Mesaje care ajung",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Mesaje pe care repetorul nu le-a trimis ca să rămână sub limita de trimitere. Contorul vine din ultimul lui mesaj.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Niciun observator, zonă sau cod de aeroport cu acest nume, dar există:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Nu s-au găsit observatori",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Observatori măsurați",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observatori din apropiere",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Al ultimului salt, direct sau printr-un repetor. Mai aproape de 0 înseamnă mai puternic.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Din mesajele din zonă, la {name} au ajuns cu {d} puncte procentuale {word} decât la {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Dintre perechile de vecini între care stă acest releu în rutele observate, partea pentru care niciun alt releu nu a fost văzut făcând același lucru. Din 2026-09-22 a înlocuit centralitatea (betweenness) în acest scor, pentru că jumătate din trafic e trimis prin flood și nu alege nicio rută. Bara e atenuată după numărul de perechi, așa că un releu care servește două perechi nu poate depăși un nod central. Cifrele de sub ea sunt valorile brute.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Într-o zi obișnuită, {v} din mesajele din zonă au ajuns la {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Pe baterie sau solar",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "În cele {k} zile cu {top} s-au auzit {hi} din anunțurile lui {name}, în celelalte zile {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "În cele {k} zile cu {top}, {hi} din mesajele din zonă au ajuns la {name}, în celelalte zile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "În cele {k} zile cu {top}, {hi} dintre vecinii lui {name} l-au auzit și ei, în celelalte zile {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Un rând pentru fiecare observator, o celulă pentru fiecare zi, de la {from} la {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Un rând pentru fiecare observator, o celulă pentru fiecare zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Un rând pentru fiecare observator, o celulă pentru fiecare zi, de la {from} la {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Alți observatori lângă {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Alte pachete",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Parte din mesh-ul european.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Partea din mesajele de pe canale auzită de observatorii cu același cod de aeroport. Un mesaj pierdut nu spune de ce: raza de acțiune, un filtru sau un observator oprit.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Partea din mesajele de pe canale auzite lângă fiecare observator, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Partea din mesajele de pe canale pe care un observator de lângă {place} a auzit-o, pe zi, de la {from} la {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Partea din mesajele de pe canale pe care un observator de lângă {place} a auzit-o. Un mesaj pierdut nu spune de ce: raza de acțiune, un filtru sau un observator oprit.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "O parte din căutare nu a răspuns, așa că lista poate omite rezultate. Încearcă din nou peste un minut.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Scrie numele unui observator, o zonă sau un cod de aeroport.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Scrie numele unui observator sau începutul cheii lui. Merge și un oraș, dacă e în nume.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "mesaje care ajung",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "mesaje cu regiune",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "perechi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "parte din toate mesajele din apropiere",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "o parte din pachete",
@@ -51143,6 +51218,11 @@
     "value": "cele mai multe salturi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "cele mai multe mesaje ajunse",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "cei mai mulți vecini",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: cele mai multe mesaje ajung la {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: niciun fragment cerut în listă. Arată {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: {top} a fost tipul de pachet cel mai auzit, {p} din total.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} din mesaje ajung la {top}, singurul observator măsurat.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: {v} dintre mesaje au avut o regiune într-o oră obișnuită.",

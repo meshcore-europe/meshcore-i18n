@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Atkeliaujančios žinutės",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Žinutės, kurių retransliatorius nesiuntė, kad neviršytų siuntimo ribos. Skaitiklis paimtas iš jo naujausios žinutės.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Nėra stebėtojo, srities ar oro uosto kodo tokiu pavadinimu, bet yra:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Stebėtojų nerasta",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Išmatuoti stebėtojai",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Stebėtojai netoliese",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Paskutinio šuolio, tiesiogiai arba per retransliatorių. Arčiau 0 yra stipriau.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Iš apylinkės žinučių {name} pasiekė {d} procentinio punkto {word} nei {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Iš kaimynų porų, tarp kurių šis retransliatorius yra stebėtuose maršrutuose, dalis porų, kurioms niekada nematėme kito retransliatoriaus, darančio tą patį. 2026-09-22 šis rodiklis pakeitė tarpiškumą šiame įvertinime, nes pusė viso srauto siunčiama flood būdu ir maršruto nesirenka. Juosta slopinama pagal porų skaičių, todėl dvi poras aptarnaujantis retransliatorius negali aplenkti mazgo centro; skaičiai po ja yra neapdoroti duomenys.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Vidutinę dieną {name} pasiekė {v} apylinkės žinučių.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Baterija arba saulės energija",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "Per {k} dienas, kai buvo {top}, išgirsta {hi} mazgo {name} skelbimų, kitomis dienomis {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Per {k} d. su {top} {name} pasiekė {hi} apylinkės žinučių, kitomis dienomis {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Per {k} dienas, kai buvo {top}, {hi} {name} kaimynų taip pat girdėjo jį, kitomis dienomis {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Viena eilutė kiekvienam stebėtojui, vienas langelis kiekvienai dienai, nuo {from} iki {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Viena eilutė kiekvienam stebėtojui, vienas langelis kiekvienai dienai, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Viena eilutė kiekvienam stebėtojui, vienas langelis kiekvienai dienai, nuo {from} iki {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Kiti stebėtojai prie {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Kiti paketai",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Europos mesh tinklo dalis.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Kanalų žinučių dalis, kurią išgirdo stebėtojai su tuo pačiu oro uosto kodu. Praleista žinutė nepasako kodėl: ryšio nuotolis, filtras ar išjungtas stebėtojas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Kanalų žinučių, girdėtų netoli kiekvieno stebėtojo, dalis, per dieną, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Kanalų žinučių dalis, kurią išgirdo stebėtojas prie {place}, per dieną, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Kanalų žinučių dalis, kurią išgirdo stebėtojas prie {place}. Praleista žinutė nepasako kodėl: ryšio nuotolis, filtras ar išjungtas stebėtojas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Dalis paieškos neatsakė, todėl šiame sąraše gali trūkti rezultatų. Po minutės bandyk dar kartą.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Įvesk stebėtojo pavadinimą, sritį arba oro uosto kodą.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Įvesk stebėtojo pavadinimą arba jo rakto pradžią. Tinka ir miestas, jei jis yra pavadinime.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "atkeliaujančios žinutės",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "žinutės su regionu",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "poros",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "visų netoliese girdėtų žinučių dalis",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "dalis paketų",
@@ -51143,6 +51218,11 @@
     "value": "daugiausia šuolių",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "daugiausia atkeliavusių žinučių",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "daugiausia kaimynų",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: daugiausia žinučių pasiekia {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: sąraše nėra prašyto fragmento. Rodyti {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: dažniausiai girdėtas paketo tipas buvo {top}, {p} visų.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} žinučių pasiekia {top}, vienintelį išmatuotą stebėtoją.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: vidutinę valandą {v} žinučių turėjo regioną.",

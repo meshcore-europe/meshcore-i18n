@@ -19234,6 +19234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Messages that arrive": {
+    "value": "Iristen diren mezuak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Errepikagailuak bidalketa-mugaren azpitik egoteko bidali ez zituen mezuak. Kontagailua bere azken mezutik dator.",
     "_ai": true,
@@ -21634,6 +21639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Ez dago izen horretako behatzaile, eremu edo aireportu-koderik, baina hau bai:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Ez da behatzailerik aurkitu",
     "_ai": true,
@@ -23784,6 +23794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers measured": {
+    "value": "Neurtutako behatzaileak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Inguruko behatzaileak",
     "_ai": true,
@@ -23963,6 +23978,11 @@
     "value": "Azken jauziarena, zuzenean edo errepikagailu baten bidez. 0tik gertuago, indartsuago.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Inguruko mezuetatik, {d} ehuneko puntu {word} iritsi ziren {name}(e)ra {other}(e)ra baino.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Behatutako bideetan errele hau tartean duen auzokide-bikoteetatik, beste erreleren batek inoiz gauza bera egiten ikusi ez den bikoteen proportzioa. 2026-09-22an betweenness ordezkatu zuen puntuazio honetan, trafikoaren erdia flood bidez bidaltzen delako eta ez duelako biderik aukeratzen. Barra bikote kopuruaren arabera leuntzen da, beraz bi bikote zerbitzatzen dituen errele batek ezin du hub bat gainditu; azpiko zenbaketak zifra gordina dira.",
@@ -24199,6 +24219,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Egun arrunt batean, inguruko mezuen {v} iritsi zen {name}(e)ra.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Bateriarekin edo eguzkiarekin",
     "_ai": true,
@@ -24373,6 +24398,11 @@
     "value": "{top} izan zuten {k} egunetan, {name}(r)en iragarkien {hi} entzun zen, gainerako egunetan {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "{top} izan zuten {k} egunetan, inguruko mezuen {hi} iritsi zen {name}(e)ra, gainerako egunetan {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "{top} izan zuten {k} egunetan, {name}(r)en auzokideen {hi}(e)k hura ere entzun zuten, gainerako egunetan {lo}.",
@@ -24778,6 +24808,11 @@
     "value": "Errenkada bat behatzaile bakoitzeko, gelaxka bat egun bakoitzeko, {from} eta {to} artean.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Errenkada bat behatzaile bakoitzeko, gelaxka bat egun bakoitzeko, {from} eta {to} artean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Errenkada bat behatzaile bakoitzeko, gelaxka bat egun bakoitzeko, {from} eta {to} artean.",
@@ -25834,6 +25869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other observers near {place}": {
+    "value": "{place} inguruko beste behatzaileak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Beste pakete batzuk",
     "_ai": true,
@@ -26613,6 +26653,26 @@
     "value": "Europako mesh sarearen parte.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Aireportu-kode bereko behatzaileek entzundako kanal-mezuen zatia. Galdutako mezu batek ez du esaten zergatik: irismena, iragazki bat edo itzalita zegoen behatzaile bat.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Behatzaile bakoitzaren inguruan entzundako kanal-mezuen zatia, eguneko, {from} eta {to} artean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "{place} inguruko behatzaile batek entzundako kanal-mezuen zatia, eguneko, {from} eta {to} artean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "{place} inguruko behatzaile batek entzundako kanal-mezuen zatia. Galdutako mezu batek ez du esaten zergatik: irismena, iragazki bat edo itzalita zegoen behatzaile bat.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Bilaketaren zati batek ez du erantzun, beraz zerrenda honetan emaitzak falta daitezke. Saiatu berriro minutu batean.",
@@ -40764,6 +40824,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Idatzi behatzaile baten izena, eremu bat edo aireportu-kode bat.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Idatzi behatzaile baten izena edo bere gakoaren hasiera. Herri batek ere balio du izenean badago.",
     "_ai": true,
@@ -48479,6 +48544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "messages that arrive": {
+    "value": "iristen diren mezuak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "eskualdea duten mezuak",
     "_ai": true,
@@ -49713,6 +49783,11 @@
     "value": "bikote",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "part of all messages nearby": {
+    "value": "inguruko mezu guztien zatia",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "paketeen zati bat",
@@ -51138,6 +51213,11 @@
     "value": "jauzi gehien",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "the most messages that arrived": {
+    "value": "iritsitako mezu gehien",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "auzokide gehien",
@@ -54009,6 +54089,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: mezu gehienak {top}(e)ra iristen dira: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: ez dago eskatutako zatirik zerrendan. Erakutsi {name}.",
     "_ai": true,
@@ -54308,6 +54393,11 @@
     "value": "{name}: {top} izan zen gehien entzundako pakete mota, guztien {p}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: mezuen {v} {top}(e)ra iristen da, neurtutako behatzaile bakarrera.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: mezuen {v}k eskualde bat zuen batez besteko ordu batean.",

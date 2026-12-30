@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Kohale jõudvad sõnumid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Sõnumid, mida repiiter ei saatnud, et jääda oma saatmispiiri alla. Loendur pärineb tema viimasest sõnumist.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Sellise nimega vaatlejat, ala ega lennujaama koodi pole, aga on:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Vaatlejaid ei leitud",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Mõõdetud vaatlejad",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Vaatlejad lähedal",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Viimase hüppe oma, otse või repiiteri kaudu. Mida lähemal 0-le, seda tugevam.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Piirkonna sõnumitest jõudis sõlme {name} {d} protsendipunkti {word} kui sõlme {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Naaberpaaride hulgast, mille vahel see edastaja vaadeldud marsruutidel asub, osakaal, mille puhul pole kunagi nähtud teist edastajat sama tegemas. See asendas selles skooris vahelisuse 2026-09-22, sest pool kogu liiklusest on üleujutus ja ei vali üldse marsruuti. Riba on summutatud paaride arvuga, nii et kaht paari teenindav edastaja ei saa sõlmpunktist kõrgemale tõusta; selle all olevad arvud on toornäitaja.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Keskmisel päeval jõudis sõlme {name} {v} piirkonna sõnumitest.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Akul või päikesel",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "{k} päeval, mil oli {top}, kuuldi {hi} sõlme {name} kuulutustest, ülejäänud päevadel {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "{k} päeval, kui oli {top}, jõudis sõlme {name} {hi} piirkonna sõnumitest, teistel päevadel {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "{k} päeval, mil oli {top}, kuulis {hi} sõlme {name} naabritest ka seda, ülejäänud päevadel {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Üks rida vaatleja kohta, üks lahter päeva kohta, {from} kuni {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Üks rida vaatleja kohta, üks lahter päeva kohta, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Üks rida vaatleja kohta, üks lahter päeva kohta, {from} kuni {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Teised vaatlejad kohas {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Muud paketid",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Osa Euroopa võrgust.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Osa kanalisõnumitest, mida sama lennujaama koodiga vaatlejad kuulsid. Kaotatud sõnum ei ütle, miks: leviala, filter või vaatleja, mis oli väljas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Osa iga vaatleja lähedal kuuldud kanalisõnumitest, päevas, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Osa kanalisõnumitest, mida vaatleja kohas {place} kuulis, päevas, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Osa kanalisõnumitest, mida vaatleja kohas {place} kuulis. Kaotatud sõnum ei ütle, miks: leviala, filter või vaatleja, mis oli väljas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Osa otsingust ei vastanud, seega võib sellest loendist tulemusi puududa. Proovi minuti pärast uuesti.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Sisesta vaatleja nimi, ala või lennujaama kood.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Sisesta vaatleja nimi või selle võtme algus. Linn sobib, kui see on nimes.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "kohale jõudvad sõnumid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "piirkonnaga sõnumid",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "paari",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "osa kõigist lähedal kuuldud sõnumitest",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "osa pakettidest",
@@ -51143,6 +51218,11 @@
     "value": "kõige rohkem hüppeid",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "kõige rohkem kohale jõudnud sõnumeid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "kõige rohkem naabreid",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: kõige rohkem sõnumeid jõuab sõlme {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: loendis pole ühtegi küsitud fragmenti. Näita {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: kõige sagedamini kuuldud paketitüüp oli {top}, {p} kõigist.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} sõnumitest jõuab sõlme {top}, mis on ainus mõõdetud vaatleja.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: keskmisel tunnil oli piirkond märgitud {v} sõnumitest.",

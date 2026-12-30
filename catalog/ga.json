@@ -19234,6 +19234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Messages that arrive": {
+    "value": "Teachtaireachtaí a shroicheann",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Teachtaireachtaí nár sheol an t-athsheoltóir le fanacht faoina theorainn seolta. Tagann an t-áiritheoir óna theachtaireacht is déanaí.",
     "_ai": true,
@@ -21634,6 +21639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Níl aon bhreathnóir, limistéar ná cód aerfoirt leis an ainm seo, ach tá:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Níor aimsíodh breathnóir ar bith",
     "_ai": true,
@@ -23784,6 +23794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers measured": {
+    "value": "Breathnóirí a tomhaiseadh",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Breathnóirí in aice láimhe",
     "_ai": true,
@@ -23963,6 +23978,11 @@
     "value": "Den léim dheireanach, go díreach nó trí athsheoltóir. Níos gaire do 0 is ea is láidre.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "De theachtaireachtaí an cheantair, shroich {d} pointe céatadáin {word} {name} ná {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "As na péirí comharsan a bhfuil an t-athsheoltóir seo eatarthu i mbealaí breathnaithe, an sciar nach bhfacthas aon athsheoltóir eile riamh ag déanamh an rud céanna dóibh. Tháinig sé in áit betweenness sa scór seo ar 2026-09-22, mar go seoltar leath den trácht ar fad mar thuile agus ní roghnaíonn sé bealach ar bith. Maolaítear an barra de réir líon na bpéirí, mar sin ní féidir le hathsheoltóir a fhreastalaíonn ar dhá phéire dul thar mhol; is iad na comhaireamh faoi an figiúr amh.",
@@ -24199,6 +24219,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Ar lá meánach, shroich {v} de theachtaireachtaí an cheantair {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Ar cheallra nó grian",
     "_ai": true,
@@ -24373,6 +24398,11 @@
     "value": "Ar na {k} lá le {top}, chualathas {hi} d'fhógraí {name}, ar na laethanta eile {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Ar na {k} lá le {top}, shroich {hi} de theachtaireachtaí an cheantair {name}, ar na laethanta eile {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Ar na {k} lá le {top}, chuala {hi} de chomharsana {name} é freisin, ar na laethanta eile {lo}.",
@@ -24778,6 +24808,11 @@
     "value": "Ró amháin in aghaidh an bhreathnóra, cill amháin in aghaidh an lae, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Ró amháin in aghaidh an bhreathnóra, cill amháin in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Ró amháin in aghaidh an bhreathnóra, cill amháin in aghaidh an lae, {from} go {to}.",
@@ -25834,6 +25869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other observers near {place}": {
+    "value": "Breathnóirí eile gar do {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Paicéid eile",
     "_ai": true,
@@ -26613,6 +26653,26 @@
     "value": "Cuid den mhogalra Eorpach.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Cuid de na teachtaireachtaí cainéil a chuala na breathnóirí leis an gcód aerfoirt céanna. Ní deir teachtaireacht a cailleadh cén fáth: raon, scagaire, nó breathnóir a bhí múchta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Cuid de na teachtaireachtaí cainéil a cloiseadh gar do gach breathnóir, in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Cuid de na teachtaireachtaí cainéil a chuala breathnóir gar do {place}, in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Cuid de na teachtaireachtaí cainéil a chuala breathnóir gar do {place}. Ní deir teachtaireacht a cailleadh cén fáth: raon, scagaire, nó breathnóir a bhí múchta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Níor fhreagair cuid den chuardach, mar sin d'fhéadfadh torthaí a bheith in easnamh ón liosta seo. Bain triail eile as i gceann nóiméid.",
@@ -40764,6 +40824,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Clóscríobh ainm breathnóra, limistéar nó cód aerfoirt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Clóscríobh ainm breathnóra, nó tús a eochrach. Oibríonn baile má tá sé san ainm.",
     "_ai": true,
@@ -48479,6 +48544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "messages that arrive": {
+    "value": "teachtaireachtaí a shroicheann",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "teachtaireachtaí le réigiún",
     "_ai": true,
@@ -49713,6 +49783,11 @@
     "value": "péirí",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "part of all messages nearby": {
+    "value": "cuid de na teachtaireachtaí uile in aice láimhe",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "cuid de na paicéid",
@@ -51138,6 +51213,11 @@
     "value": "an líon is mó léimeanna",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "the most messages that arrived": {
+    "value": "an líon is mó teachtaireachtaí a shroich",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "an líon is mó comharsan",
@@ -54009,6 +54089,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: sroicheann an chuid is mó de na teachtaireachtaí {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: níl aon bhlúire iarrtha sa liosta. Taispeáin {name}.",
     "_ai": true,
@@ -54308,6 +54393,11 @@
     "value": "{name}: ba é {top} an cineál paicéid ba mhó a chualathas, {p} díobh go léir.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: sroicheann {v} de na teachtaireachtaí {top}, an t-aon bhreathnóir a tomhaiseadh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: bhí réigiún ag {v} de na teachtaireachtaí in uair mheánach.",

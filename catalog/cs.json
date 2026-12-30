@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Zprávy, které dorazí",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Zprávy, které repeater neposlal, aby nepřekročil svůj limit odesílání. Počítadlo pochází z jeho poslední zprávy.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Žádný observer, oblast ani kód letiště s tímto názvem, ale je tu:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Žádní observeři nenalezeni",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Změřené observery",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observery v okolí",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Z posledního skoku, přímo nebo přes repeater. Blíž k 0 je silnější.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Ze zpráv z okolí dorazilo k {name} o {d} procentních bodů {word} než k {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Podíl dvojic sousedů, mezi kterými tento přeposílač stojí ve zjištěných trasách a pro které se nikdy neukázal jiný přeposílač se stejnou rolí. V tomto skóre nahradil 2026-09-22 betweenness, protože polovina veškerého provozu jde floodem a žádnou trasu nevolí. Pruh je tlumený počtem dvojic, takže přeposílač pro dvě dvojice nemůže předběhnout uzlový bod; počty pod ním jsou surový údaj.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "V průměrný den dorazilo k {name} {v} zpráv z okolí.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Na baterii nebo solár",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "V {k} dnech s {top} bylo slyšet {hi} advertů od {name}, v ostatních dnech {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Ve {k} dnech s {top} dorazilo k {name} {hi} zpráv z okolí, v ostatních dnech {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "V {k} dnech s {top} ho slyšelo i {hi} sousedů {name}, v ostatních dnech {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Jeden řádek na observer, jedna buňka na den, od {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Jeden řádek na observer, jedna buňka na den, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Jeden řádek na observer, jedna buňka na den, od {from} do {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Další observery u {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Ostatní pakety",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Součást evropské mesh.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Část zpráv v kanálech, kterou slyšely observery se stejným kódem letiště. Zmeškaná zpráva neříká proč: dosah, filtr nebo vypnutý observer.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Část zpráv v kanálech slyšených poblíž každého observeru, za den, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Část zpráv v kanálech, kterou observer u {place} slyšel, za den, od {from} do {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Část zpráv v kanálech, kterou observer u {place} slyšel. Zmeškaná zpráva neříká proč: dosah, filtr nebo vypnutý observer.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Část hledání neodpověděla, takže v seznamu můžou chybět výsledky. Zkus to znovu za minutu.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Napiš název observeru, oblast nebo kód letiště.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Napiš název observeru nebo začátek jeho klíče. Funguje i město, pokud je v názvu.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "zprávy, které dorazí",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "zprávy s regionem",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "párů",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "část všech zpráv v okolí",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "část paketů",
@@ -51143,6 +51218,11 @@
     "value": "nejvíce skoky",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "nejvíce doručenými zprávami",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "nejvíce sousedy",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: nejvíc zpráv dorazí k {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: v seznamu není žádný vyžádaný fragment. Zobrazit {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: nejčastěji slyšeným typem paketu byl {top}, {p} ze všech.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} zpráv dorazí k {top}, jedinému změřenému observeru.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: za průměrnou hodinu mělo region {v} zpráv.",
