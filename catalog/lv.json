@@ -4539,6 +4539,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "Back to the link": {
+    "value": "Atpakaļ pie saites",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Back to the list": {
     "value": "Atpakaļ uz sarakstu",
     "_ai": true,
@@ -12489,6 +12494,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "From {from} ({a} m) to {to} ({b} m)": {
+    "value": "{from} ({a} m) – {to} ({b} m)",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From {from} to {to}": {
     "value": "No {from} uz {to}",
     "_ai": true,
@@ -13508,6 +13518,16 @@
     "value": "Siltuma karte",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heights of the land: the relief on the map, Line of sight and the longest links in the Visual lab.": {
+    "value": "Zemes augstumi: reljefs kartē, Tiešā redzamība un garākās saites Visual lab.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heights: {credit}.": {
+    "value": "Augstumi: {credit}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Held back": {
     "value": "Aizturētas",
@@ -14753,6 +14773,11 @@
     "value": "Kolonnā \"Attālums līdz katram novērotājam\" \"?\" nozīmē, ka maršruts nebija zināms, nekad nulli: nulle apgalvotu, ka mezgls dzirdēts tieši.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "In 1 hop": {
+    "value": "Ar 1 lēcienu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "In 30 days, with the Mapper or KiekR and your verified radio.": {
     "value": "30 dienās, ar Mapper vai KiekR un savu apstiprināto radio.",
@@ -16738,6 +16763,11 @@
     "value": "Savienojuma rezerve",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Link on show": {
+    "value": "Parādītā saite",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Link open": {
     "value": "Saite ir atvērta",
@@ -21059,6 +21089,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No link was long and free enough in the last 7 days.": {
+    "value": "Pēdējās 7 dienās neviena saite nebija pietiekami gara un brīva.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No links between repeaters measured in these days.": {
     "value": "Šajās dienās starp retranslatoriem nav izmērīta neviena saite.",
     "_ai": true,
@@ -23433,6 +23468,11 @@
     "value": "Lēcienu skaits, ar kuru pienāca visvairāk pakešu: {v} pie {name}, {d} pie {other}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Number {i} of {n}": {
+    "value": "Numurs {i} no {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Numbers for this list": {
     "value": "Skaitļi šim sarakstam",
@@ -27373,6 +27413,11 @@
     "value": "Atskaņo, kā ziņa izplatījās, secībā, kādā to dzirdēja novērotāji",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Play the {n}": {
+    "value": "Atskaņot visas {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Play {n} months": {
     "value": "Atskaņot {n} mēnešus",
@@ -31628,6 +31673,11 @@
     "value": "Redzētā daļa no sūtītā",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Seen {n} times in 7 days": {
+    "value": "Redzēta {n} reizes 7 dienās",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Select a cell to list the repeaters that share it.": {
     "value": "Izvēlies šūnu, lai redzētu retranslatorus, kam tā ir kopīga.",
@@ -37094,6 +37144,26 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "The longest links": {
+    "value": "Garākās saites",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The longest links are not ready yet. Try again later.": {
+    "value": "Garākās saites vēl nav gatavas. Mēģini vēlreiz vēlāk.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The longest links in {n} seconds, with a link to this page.": {
+    "value": "Garākās saites {n} sekundēs, ar saiti uz šo lapu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The longest links, seen from the side": {
+    "value": "Garākās saites, skatoties no sāniem",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The map cannot show this yet. The data only records what was received.": {
     "value": "Karte to vēl nevar parādīt. Dati reģistrē tikai to, kas saņemts.",
     "_ai": true,
@@ -38589,6 +38659,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The {n} longest links between 2 fixed radios, {dates}. Above you see where they are, below the land in between, with the curve of the earth. The heights are enlarged. A link counts when packets went both ways and no mountain is in the way on the height map. Each radio takes part once. Half of all links in Europe are shorter than {km} km. The places are rounded to about 5 km.": {
+    "value": "{n} garākās saites starp 2 stacionāriem radio, {dates}. Augšā redzi, kur tās ir, apakšā – zemi starp tām ar Zemes izliekumu. Augstumi ir palielināti. Saiti ieskaita, ja paketes gāja abos virzienos un augstumu kartē ceļā nav kalna. Katrs radio piedalās vienu reizi. Puse no visām saitēm Eiropā ir īsākas par {km} km. Vietas ir noapaļotas līdz apmēram 5 km.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The {n} newest changes.": {
     "value": "{n} jaunākās izmaiņas.",
     "_ai": true,
@@ -39019,6 +39094,11 @@
     "_ai": true,
     "_seeded": "2026-12-30"
   },
+  "This is how far a packet gets from radio to radio, when no mountain is in the way.": {
+    "value": "Tik tālu pakete tiek no radio līdz radio, ja ceļā nav kalna.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Šis nav radio iestatījumu dublējums.",
     "_ai": true,
@@ -39078,6 +39158,11 @@
     "value": "Šī saite vairs nedarbojas. Pieprasi jaunu e-pastu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This link of {km}, with a link to this page.": {
+    "value": "Šī saite, {km}, ar saiti uz šo lapu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This looks like a repeater or observer node, not a companion radio. Messaging and contacts are unavailable for it.": {
     "value": "Šis izskatās pēc retranslatora vai novērotāja mezgla, nevis companion radio. Ziņapmaiņa un kontakti tam nav pieejami.",
@@ -52118,6 +52203,11 @@
     "value": "{country} nav sava priekšiestatījuma MeshCore lietotnē. Tā lieto {preset}, priekšiestatījumu, ko MeshCore nosauc ES un Apvienotajai Karalistei.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "{country}, from {a} to {b} m high": {
+    "value": "{country}, no {a} līdz {b} m augstumam",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{crit} observers are off by an hour or more, {warn} more by five minutes or more.": {
     "value": "{crit} novērotāju pulksteņi atšķiras par stundu vai vairāk, vēl {warn} par piecām minūtēm vai vairāk.",
