@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "Níl i gcainéal haischlibe ach na litreacha a-z, digití agus fleiscíní. Má tá ainm eile i ndáiríre ar do chainéal, greamaigh a eochair.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "Fógraíonn nód sláintiúil méid aise seasmhach amháin; de ghnáth is ionann roinnt méideanna agus socruithe dochtearraí athraithe.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-24"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Don mhogalra iomlán amháin. Áirítear paicéad ag gach breathnóir a chuala é. Iarratais a théann tríd an mogalra iomlán amháin, agus na freagraí orthu.",
+    "value": "Áirítear paicéad ag gach breathnóir a chuala é. Iarratais a théann tríd an mesh ar fad amháin, agus na freagraí orthu. I gcás tíre nó ceantair: an méid a fuair na breathnóirí ansin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Áirítear paicéad uair amháin, is cuma cé mhéad breathnóir a chuala é. Do thír nó ceantar áirímid glacthaí, mar is féidir paicéad a chloisteáil i níos mó ná ceantar amháin.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-13"
   },
   "Add a channel": {
-    "value": "Cuir eochair chainéil leis",
+    "value": "Cuir cainéal leis",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Cuir colún leis",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Gach paicéad leis na scagairí seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Na comharsana roghnaithe go léir",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "Áirítear fógra uair amháin. Do thír nó ceantar áirímid glacthaí.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "Is é fógra an teachtaireacht a sheolann nód chun a rá go bhfuil sé ann. Seolann athsheoltóirí fógra tuile ar aghaidh, agus is féidir lenár mbreathnóirí é a chloisteáil.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Is é fógra an teachtaireacht a sheolann nód lena rá go bhfuil sé ann. Comhaireann sé seo na fógraí a chuala breathnóir, as na cinn ar chóir dó a sheoladh le {w} anuas. Comhaireann sé cineál amháin, tuile nó zero-hop, agus ainmníonn an cárta cé acu.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "Athraigh an t-ainm ar dtús, ansin seol ón aip é. Ní áirítear teachtaireacht chainéil.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Athraigh an t-ainm in aip do raidió agus sábháil é.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Athraigh na focail",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-11-02"
   },
   "Channel name, such as #gelderland": {
-    "value": "Ainm an chainéil (roghnach)",
+    "value": "Ainm cainéil, mar shampla #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Cainéal nó hais, mar shampla #ping nó 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Seiceáil an aeróg, an cábla agus an chumhacht tarchuir.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Seiceáil réigiún réamhshocraithe an nóid. Ní sheolann athsheoltóir nach bhfuil an réigiún sin ar eolas aige d'fhógra ar aghaidh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Seiceáil réigiún réamhshocraithe do raidió. Ní sheolann athsheoltóir nach bhfuil an réigiún sin ar eolas aige d'fhógra ar aghaidh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Seiceáil an litriú nó glan an cuardach.",
@@ -6456,6 +6488,11 @@
     "value": "Dún",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Dún",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Dún na cainéil",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connect another radio": {
+    "value": "Ceangail raidió eile",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Ceangail é ar an gcéad scáileán eile. Ansin cuir do cheist i gcomhrá nua.",
     "_ai": true,
@@ -7466,6 +7508,11 @@
     "value": "Cóipeáil nasc chuig an bpaicéad seo",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Copy message": {
+    "value": "Cóipeáil an teachtaireacht",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Cóipeáil aitheantas an bhreathnóra",
@@ -9047,6 +9094,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "Nach gcloiseann breathnóir ar bith eile an nód seo? Lig dó a fhógraí féin a thuairisciú trí MQTT. Is minic go mbíonn sé seo ar siúl cheana.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Ní réitíonn sé leis an méid a chloistear",
     "_ai": true,
@@ -10218,16 +10270,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Don mhogalra iomlán amháin. Áirítear gach glacadh ag breathnóir, go díreach agus trí athsheoltóirí.",
+    "value": "Áirítear gach glacadh ag breathnóir, go díreach agus trí athsheoltóirí. I gcás tíre nó ceantair: an méid a fuair na breathnóirí ansin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Don mhogalra iomlán amháin. Áirítear gach glacadh ag breathnóir.",
+    "value": "Áirítear gach glacadh ag breathnóir. I gcás tíre nó ceantair: an méid a fuair na breathnóirí ansin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Áirítear gach glacadh, go díreach agus trí athsheoltóirí. Baineann an SNR leis an léim dheireanach.",
@@ -11058,6 +11108,11 @@
     "value": "Aimsigh do nód",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Find your radio by name": {
+    "value": "Aimsigh do raidió de réir ainm",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Aimsigh d'athsheoltóir",
@@ -12314,6 +12369,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Full packet page": {
+    "value": "Leathanach iomlán an phaicéid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Lánscáileán",
     "_ai": true,
@@ -12484,6 +12544,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Get a new code": {
+    "value": "Faigh cód nua",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Faigh cód nua agus tabhair an t-ainm sin ar do nód.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Faigh raidió",
     "_ai": true,
@@ -12613,6 +12683,11 @@
     "value": "Tabhair rochtain dúinn ar chuntas MQTT nach féidir leis ach léamh. Ansin taispeántar do líonra beo ar an léarscáil. Nascaimid lenár n-aitheantas cliaint féin, mar sin ní théann sé i bhfeidhm ar do naisc féin.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Give your node this name for now": {
+    "value": "Tabhair an t-ainm seo ar do nód go fóill",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Tabhair réimír d'athsheoltóir nach n-úsáideann aon athsheoltóir in aice leat.",
@@ -13038,6 +13113,16 @@
     "value": "Cloiseadh mar {hops} léim, agus ní oireann {lead} acu. Ní oireann an chonair ach ag {entry}, an léim dheireanach roimh an mbreathnóir.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "Cloiste ag {time}, ach bhí an cód gearrtha",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "Cloiste ag {time}, le do sheanainm",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Cloiste ar ais ó 1 athsheoltóir",
@@ -14584,6 +14669,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "Sa CLI:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "San aip ar do companion",
     "_ai": true,
@@ -15099,6 +15189,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Is this yours?": {
+    "value": "An leatsa é?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "An leatsa é seo? Cruthaigh é",
     "_ai": true,
@@ -15113,6 +15208,16 @@
     "value": "An bhfuil do ghrúpa ar iarraidh?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "An bhfuil do raidió ceangailte le KiekR trí Bluetooth? Dícheangail ansin é ar dtús.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "An bhfuil do raidió ceangailte le haip eile trí Bluetooth? Dícheangail ansin é ar dtús.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "An bhfuil do raidió socraithe i gceart?",
@@ -15243,6 +15348,11 @@
     "value": "Ní chuireann sé aon rud ar aghaidh go dtí go bhfuil sé ar ais, agus tosaíonn a áiritheoirí ag 0. Fanann a shocruithe. Ní féidir leat atosú a stopadh.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "Seolann sé teachtaireachtaí téacs trí raidió, gan idirlíon.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "Is beag obair atá ann",
@@ -15753,6 +15863,11 @@
     "value": "Fógra deireanach",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last advert {date}": {
+    "value": "Fógra deireanach {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "Tuairteáil dheireanach: {date} ag {time}, sa tasc {task}.",
@@ -17274,6 +17389,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Féach níos faide siar",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Aimsigh bord nó líonra",
     "_ai": true,
@@ -18114,6 +18234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured place": {
+    "value": "Áit thomhaiste",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Suíomh tomhaiste",
     "_ai": true,
@@ -18423,6 +18548,11 @@
     "value": "MeshCore go hachomair",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore go hachomair",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "Is bogearraí foinse oscailte é MeshCore. Ligeann sé do raidiónna beaga tiomnaithe teachtaireachtaí a sheoladh ar aghaidh thar líonra mogalra. Oibríonn sé gan an t-idirlíon agus gan soláthraí tráchtála.",
@@ -19889,6 +20019,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Nua ag MeshCore?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "Nua le MeshCore? Tosaigh anseo.",
     "_ai": true,
@@ -20028,6 +20163,21 @@
     "value": "Gan aon ghníomhaíocht fós.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No advert for an hour": {
+    "value": "Gan fógra le huair an chloig",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "Gan fógra le {n} lá",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "Gan fógra le {n} uair an chloig",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "Ní raibh aon fhógra dlite le {w} anuas. Seolann sé ceann gach {every}.",
@@ -21164,6 +21314,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "Níl aon phaicéad anseo sna 10 nóiméad seo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "Níl paicéad ar bith sa chatagóir seo.",
     "_ai": true,
@@ -21183,6 +21338,11 @@
     "value": "Níor breathnaíodh paicéad ar bith",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Níl aon phaicéad le bealach aitheanta anseo fós.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "Níor chualathas aon phaicéad leis an aitheantas seoltóra seo gan conair san fhuinneog seo",
@@ -21808,6 +21968,11 @@
     "value": "Níor éiligh aon duine é. Fiafraigh i ngrúpa a cheantair:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Níor thomhais aon duine a áit fós. Tá an ponc san áit a ndeir sé féin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Níor thairg aon duine bróicéir fós.",
@@ -22949,6 +23114,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Now set the old name back.": {
+    "value": "Anois cuir an seanainm ar ais.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Anois cuir an seanainm ar ais:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Anois tapáil thart ar an áit a bhfuil do raidió.",
     "_ai": true,
@@ -23078,6 +23253,11 @@
     "value": "Méadrachtaí breathnóra: {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Observer nearby?": {
+    "value": "Breathnóir in aice láimhe?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "Scaoileadh an breathnóir.",
@@ -23558,6 +23738,11 @@
     "value": "Dochtearraí as líne do ghléasanna láimhe, don LilyGO T-LoRa Pager agus T-Deck, le loingseoireacht GPS agus teachtaireachtaí foirne thar MeshCore agus Meshtastic.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Older packets did not load.": {
+    "value": "Níor lódáil na paicéid níos sine.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "Tá iarratais níos sine gearrtha, mar sin is íosmhéideanna iad na huimhreacha seo, agus is féidir le cill 'níor iarradh' a rá nuair atá a hiarratas imithe.",
@@ -24370,10 +24555,9 @@
     "_seeded": "2026-12-24"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Ó fhógraí amháin, don mhogalra iomlán. Áirítear gach glacadh ag breathnóir.",
+    "value": "Ó fhógraí amháin. Áirítear gach glacadh ag breathnóir. I gcás tíre nó ceantair: an méid a fuair na breathnóirí ansin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Ó fhógraí amháin. Téann an raon siar go {since}.",
@@ -24426,10 +24610,9 @@
     "_seeded": "2026-12-24"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Don mhogalra iomlán amháin. Teachtaireachtaí i gcainéil amháin, fiú na cinn nach féidir linn a léamh.",
+    "value": "Teachtaireachtaí i gcainéil amháin, fiú na cinn nach féidir linn a léamh. I gcás tíre nó ceantair: na teachtaireachtaí a chuala na breathnóirí ansin.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "An t-aon nód leis an haise seo a chualathas san áit a roghnaigh tú",
@@ -24711,6 +24894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open channel": {
+    "value": "Oscail an cainéal",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Oscail na cainéil",
     "_ai": true,
@@ -24755,6 +24943,11 @@
     "value": "Oscail a leathanach breathnóra don stair",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Open its page": {
+    "value": "Oscail a leathanach",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Oscail an léarscáil",
@@ -24926,6 +25119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open the packet list": {
+    "value": "Oscail liosta na bpaicéad",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Oscail leathanach an tionscadail",
     "_ai": true,
@@ -25090,6 +25288,11 @@
     "value": "Nó roghnaigh \"{add}\", ansin \"{scan}\", agus scan an cód seo.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Nó déan é le cód",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Nó cuardaigh de réir cód poist",
@@ -25477,10 +25680,9 @@
     "_seeded": "2026-12-24"
   },
   "Packet list": {
-    "value": "Fotha paicéad",
+    "value": "Liosta paicéad",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Níor díchódaíodh an paicéad fós",
@@ -25491,6 +25693,11 @@
     "value": "Níor aimsíodh an paicéad.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packet of {time}": {
+    "value": "Paicéad ó {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Raon paicéad",
@@ -27111,6 +27318,11 @@
     "value": "Mód beacht",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Arbh fhearr leat gan ceangal?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Réimír",
@@ -29542,6 +29754,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported": {
+    "value": "Tuairiscithe",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Tuairiscithe ag breathnóirí",
     "_ai": true,
@@ -30172,6 +30389,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Route on the map": {
+    "value": "Bealach ar an léarscáil",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Pleanálaí bealaigh",
     "_ai": true,
@@ -30597,6 +30819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Sábháil an cód mar ainm, ansin seol fógra tuile nua.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Sábháil an pasfhocal nua",
     "_ai": true,
@@ -30758,10 +30985,9 @@
     "_seeded": "2026-11-02"
   },
   "Scroll back and see each packet on the map": {
-    "value": "An paicéad is nuaí ar barr",
+    "value": "Scrollaigh siar agus féach gach paicéad ar an léarscáil",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Cuardaigh",
@@ -31173,6 +31399,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send a flood advert": {
+    "value": "Seol fógra tuile",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Seol fógra tuile ón aip. Athraíonn an leathanach seo a luaithe a chloiseann breathnóir é.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Seol imoibriú thar an mogalra. Taispeánann MeshCore One agus meshcore-open é mar imoibriú faoin teachtaireacht seo.",
     "_ai": true,
@@ -31182,6 +31418,11 @@
     "value": "Seol teachtaireacht tástála",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Seol fógra zero-hop. Ní theastaíonn athsheoltóir uaidh, agus áirítear do bhreathnóir féin freisin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Seol fógra",
@@ -32488,6 +32729,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Taispeáin gach ceann ({n})",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Taispeáin gach ceann de na {n}",
     "_ai": true,
@@ -33678,6 +33924,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Ní sheolann roinnt athsheoltóirí ar aghaidh ach fógra amháin in aghaidh an nóid i roinnt laethanta. Seans go nglacfaidh athsheoltóir eile le do cheannsa.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Ní sheolann roinnt athsheoltóirí ar aghaidh ach fógra amháin in aghaidh an nóid i roinnt laethanta. An leatsa ceann acu? Seiceáil a theorainn fógraí.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Thairg duine éigin eile an bróicéir seo cheana. Iarr ról an bhróicéara air ar an bhfoireann.",
     "_ai": true,
@@ -34347,6 +34603,11 @@
     "value": "Fós gnóthach: stopann an réigiún is leithne freisin. Téann do réigiún féin tríd i gcónaí.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Faic fós tar éis cúpla nóiméad?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Fós gan aon rud? Cuir ceist ar do ghrúpa áitiúil",
@@ -35893,6 +36154,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The details did not load.": {
+    "value": "Níor lódáil na sonraí.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Níor lódáil na sonraí. Tapáil an ponc arís.",
     "_ai": true,
@@ -35947,6 +36213,16 @@
     "value": "Is mó an difríocht idir {from} agus {to}: seolann {hi} ansin {v} den am níos mó ná {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "Tá an ponc san áit thomhaiste, ní san áit a ndeir sé féin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "Tá an ponc san áit ar aimsíodh é ar an láthair, ní san áit a ndeir sé féin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "B'fhéidir nach ó raidió a tháinig an timthriall oibre sa chomhad níos sine seo, mar sin d'fhágamar ar lár é.",
@@ -36283,6 +36559,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "Ba é {when} dáta an fhógra dheireanaigh ón gcompánach seo. Ní athraíonn an leathanach seo ach nuair a chloiseann breathnóir ceann nua. Ní áirítear teachtaireachtaí cainéil: bíonn ainm orthu, ní eochair an nóid.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "Ba é {when} dáta an fhógra dheireanaigh a chualamar, leis an ainm {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Is é an léim dheireanach sa chonair an t-athsheoltóir a chuala an breathnóir féin. Taispeántar ID gearr a oireann do níos mó ná athsheoltóir amháin mar chód.",
     "_ai": true,
@@ -36587,6 +36873,11 @@
     "value": "Taispeántar ainm do raidió ar Ranking ansin, leis na cealla a dtugann tú cuairt orthu agus na hathsheoltóirí a sheiceálann tú.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "Ba é {name} an t-ainm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Is é an t-ainm a fheiceann tú anseo an ceann a sheolann do nód ina fhógra. Roghnaíonn tú féin é, mar sin roghnaigh ainm atá ceart go leor do chách.",
@@ -37132,6 +37423,11 @@
     "value": "Tá an scuaine lán anois: níor oir {rest} eile.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "An bealach is tapúla, gan ainm nua ná fógra.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "Tá leabhar teagmhálaithe an raidió lán",
@@ -37933,6 +38229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Ansin seol fógra tuile amháin eile. Go dtí go dtéann sé tríd, d'fhéadfadh raidiónna eile an cód a thaispeáint fós. Coinníonn an suíomh seo do sheanainm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Ansin tá gar á dhéanamh agat don mhogalra. Cabhraíonn do bhreathnóir leis an mogalra a mhapáil: feiceann tú féin agus gach duine eile cá n-éiríonn le teachtaireachtaí agus cá dtéann siad i bhfostú. Déanann sé sin an mogalra níos seasmhaí, agus bainimid go léir tairbhe as an lá a dtéann an t-idirlíon síos. Ní chuireann sé ar aghaidh ach an méid a fhaigheann gach raidió i raon ar aon nós. Ní féidir leis cainéal príobháideach ná teachtaireacht dhíreach a oscailt, mar sin is féidir labhairt go príobháideach fós. Coinnigh ar siúl é.",
     "_ai": true,
@@ -38118,6 +38419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "Ní féidir leis an mbrabhsálaí seo ceangal le raidió. Úsáid Chrome ar Android, nó Chrome nó Edge ar ríomhaire.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "Ní féidir leis an mbrabhsálaí seo ceangal le raidió. Úsáid Chrome nó Edge ar ríomhaire nó ar Android.",
     "_ai": true,
@@ -38192,6 +38498,11 @@
     "value": "Téann an chairt seo siar 30 lá.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This code has expired": {
+    "value": "Tá an cód seo imithe in éag",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "Is féidir leis an ordú seo an nód {name} a athrú. Níl a fhios againn an féidir leat é a chealú.",
@@ -38273,6 +38584,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This is another radio": {
+    "value": "Is raidió eile é seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "Ní théann na bealaí níos faide siar ná seo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Ní cúltaca de shocruithe raidió é seo.",
     "_ai": true,
@@ -38312,6 +38633,16 @@
     "value": "Seo eochair phríobháideach d'athsheoltóra. Is féidir le duine ar bith a bhfuil sí aige gníomhú mar d'athsheoltóir, mar sin coinnigh agat féin í. Rinne do bhrabhsálaí í, agus ní sheolann an leathanach seo áit ar bith í.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "Is é seo {capitals}, le ceannlitreacha. Is in {name} a chríochnaíonn daoine nua a bhfuil an aip MeshCore acu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "Is le {typed} an eochair seo, le ceannlitreacha. Bíonn cainéil haischlibe i litreacha beaga anseo, mar sin gheobhaidh tú {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "Is cóip é an eochair seo, truaillithe ag an raidió, d'fhógra ó {name}: tá {bits} dá 256 giotán smeachta agus ní fhíoraítear an síniú a thuilleadh. Níl an eochair seo ag aon raidió; níl an leathanach ann ach toisc gur uaslódáil breathnóir amháin an fráma truaillithe.",
@@ -38362,6 +38693,11 @@
     "value": "Tá an teachtaireacht nó an phróifíl seo imithe.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This needs no new name or advert.": {
+    "value": "Ní theastaíonn ainm nua ná fógra chuige seo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Fógraíonn an nód seo mar Chompánach ach athsheolann sé trácht nód eile mar athsheoltóir ({n} athsheoladh / 24 h). In MeshCore, ní athsheolann compánaigh de réir réamhshocraithe. Coinníonn sé sin an ródú glan agus coscann sé lúba tuile. Is é Off-Grid Repeat an t-aon chás ceadaithe: compánach a iompú ina athsheoltóir go sealadach chun bearnaí clúdaigh a líonadh, áit nach bhfuil athsheoltóir tiomnaithe ann. Ar nód buan, ní dhéanann sé ach an mogalra a thuileadh.",
@@ -38637,6 +38973,11 @@
     "value": "Is le cuntas eile an raidió seo. Dínasc ansin ar dtús é.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "Ní féidir leis an raidió seo síniú",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Ní féidir leis an raidió seo comharthaí bróicéara a shíniú ar an ngléas, mar sin caithfidh an brabhsálaí a eochair phríobháideach a léamh go háitiúil chun iad a shíniú. Fanann an eochair sa bhrabhsálaí seo, ní sheoltar áit ar bith í, agus glantar ón gcuimhne í díreach tar éis an tsínithe. An gceadaíonn tú é seo?",
@@ -38967,6 +39308,11 @@
     "value": "Go dtí anois",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Go dtí anois · {n} nua",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Chun labhairt le grúpa, déan cainéal príobháideach san aip MeshCore. Faigheann sé eochair rúnda, agus ní thugann tú í ach do na daoine ar mian leat labhairt leo. Ná cuir í i gcainéal poiblí riamh.",
@@ -39563,6 +39909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Try another spot.": {
+    "value": "Bain triail as áit eile.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Bain triail as focal eile nó glan scagaire. Comhcheangail focail le OR, AND agus NOT: repeater OR antenna NOT test.",
     "_ai": true,
@@ -39688,6 +40039,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Cineál",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Cineál",
     "_ai": true,
@@ -39714,10 +40070,9 @@
     "_seeded": "2026-11-02"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Greamaigh eochair chainéil 32 carachtar nó nasc meshcore://channel/add. Fanann eochracha sa bhrabhsálaí seo.",
+    "value": "Clóscríobh cainéal haischlibe, nó greamaigh eochair chainéil 32 carachtar nó nasc meshcore://channel/add. Fanann eochracha sa bhrabhsálaí seo.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Clóscríobh teachtaireacht",
@@ -40319,6 +40674,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Use a code": {
+    "value": "Úsáid cód",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Úsáid cábla sonraí. Ní dhéanann cáblaí áirithe ach luchtú.",
     "_ai": true,
@@ -40373,6 +40733,16 @@
     "value": "Úsáid emoji amháin nó dhá litir.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Úsáid an cód amháin mar ainm, ansin seol fógra tuile nua.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Úsáid an cód amháin. I ndiaidh d'ainm féin d'fhéadfaí é a ghearradh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Úsáid ár socruithe",
@@ -40499,15 +40869,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verified, this node is yours": {
+    "value": "Fíoraithe, is leatsa an nód seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Fíoraithe. Tá ról an oibreora agat anois. Is féidir leat ainm do nóid a athrú ar ais.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verify": {
+    "value": "Fíoraigh",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Fíoraigh é ina dhiaidh sin. Áirítear é nuair a bheidh an méid a chloiseann sé curtha ar aghaidh aige ar feadh 14 lá.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Fíoraigh le cód é ina ionad sin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Fíoraigh úinéireacht",
@@ -40518,6 +40903,21 @@
     "value": "Fíoraigh d'athsheoltóir féin",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Fíoraigh do raidió",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Fíoraigh {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "Fíoraigh {radio}?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Leagan",
@@ -40659,6 +41059,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Wait until we hear it": {
+    "value": "Fan go gcloisfimid é",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Ag fanacht",
     "_ai": true,
@@ -40778,6 +41183,11 @@
     "value": "Féach paicéid ag taisteal ó nód go nód de réir mar a chloiseann breathnóirí iad.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "Cuirimid {name} leis. I litreacha beaga, mar atá san aip MeshCore.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Léimid bróicéir ag an seoladh seo cheana. Iarr ról an bhróicéara air ar an bhfoireann.",
@@ -40913,6 +41323,11 @@
     "value": "Ní féidir linn pasfhocal a stóráil faoi láthair. Bain triail eile as níos déanaí, nó inis don fhoireann.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We check every 15 seconds.": {
+    "value": "Seiceálaimid gach 15 soicind.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Táimid ag seiceáil an mhogalra…",
@@ -42679,6 +43094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "An aistreoidh tú go {name}, i litreacha beaga? Is ansin amháin a chríochnaíonn daoine nua a bhfuil an aip MeshCore acu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Gaoth",
     "_ai": true,
@@ -43249,6 +43669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Is féidir leat an fhuinneog seo a dhúnadh. Cuirfidh an clog in iúl duit nuair a chloisfimid an cód.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Is féidir leat an fhuinneog seo a dhúnadh. Oibríonn an cód go dtí {time}, agus cuirfidh an clog in iúl duit nuair a chloisfimid é.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "Is féidir 5 thairiscint oscailte a bheith agat ag an am céanna. Tarraing ceann siar ar dtús.",
     "_ai": true,
@@ -43303,6 +43733,11 @@
     "value": "Roghnaíonn tú cá dtagann sé faoi [Fógraí].",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "Cheangail tú {radio}. Baineann an leathanach seo le {node}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Rialaíonn tú do chompánach ó do ghuthán nó do ríomhaire. Ansin seolann do chompánach do theachtaireachtaí trí raidió chuig an athsheoltóir is gaire. As sin, léimeann siad ó dhíon go díon go sroicheann siad an faighteoir. Clúdaíonn na raidiónna seo roinnt ciliméadar.",
@@ -43538,6 +43973,11 @@
     "value": "Grúpa óg MeshCore agus Meshtastic do thart ar 25 km timpeall an Steinhuder Meer siar ó Hanover, leis an gcainéal #mesh-stm agus an réigiún de-ni-stm.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "Fanann do bhreathnóir KiekR gan fíorú. Áirítear é mar a áiríodh roimhe.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "Do raidió MeshCore, i do phóca. Aip saor in aisce do iPhone agus Android is ea KiekR. Déanann sí péireáil le do raidió thar Bluetooth.",
@@ -44318,6 +44758,11 @@
     "value": "Socraíonn socruithe do raidió cé na raidiónna ar féidir leo labhairt le do cheann féin. Taispeánann Socrú na cinn le húsáid.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "Síníonn do raidió cód. Fanann a eochair phríobháideach ar an raidió.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "Síníonn do raidió cód. Fanann an eochair ar an raidió.",
@@ -45974,6 +46419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "ó {a} go {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "ó {date}",
     "_ai": true,
@@ -47074,6 +47524,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "live in this area": {
+    "value": "beo sa cheantar seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "grúpaí áitiúla",
     "_ai": true,
@@ -47793,6 +48248,11 @@
     "value": "gan úsáid ag aon athsheoltóir",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "not valid": {
+    "value": "neamhbhailí",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "faic",
@@ -50389,6 +50849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "bailí",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "trí",
     "_ai": true,
@@ -51934,6 +52399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "Tá {name} ar an liosta cheana. Ní theastaíonn eochair uait.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "Ceangailte: {name}",
     "_ai": true,
@@ -51998,6 +52468,16 @@
     "value": "Tá {name} ar do raidió.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "Is é {name} an aip KiekR ar fhón. Tá a heochair féin ag an aip, mar sin ní féidir í a fhíorú anseo. Is féidir do raidió a fhíorú.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "Is é {name} an aip KiekR ar fhón. Tá a heochair féin ag an aip, mar sin ní féidir í a fhíorú anseo. Is féidir do raidió a fhíorú: ceangail é agus tá tú réidh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "Is é {name} an cainéal is gnóthaí in {where}, le {n} teachtaireacht.",
@@ -54224,6 +54704,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "Tá {n} duine fós ag scríobh in {capitals}. Níl ar eolas ag an aip MeshCore ach {name}. An bhfuil aithne agat orthu? Iarr orthu aistriú.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} sa nóiméad",
     "_ai": true,
@@ -54979,6 +55464,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, laistigh de 100 m, socraithe ar an láthair {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, {km} km as seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "Níorbh fhéidir {p} % de na paicéid athsheolta a cheangal le hathsheoltóir amháin.",
     "_ai": true,
@@ -55038,6 +55533,11 @@
     "value": "{question}: faoi bhun {limit}",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "Is leatsa {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} glacadh/uair, {uniq} paicéad uathúil/uair (clúdach {ratio}x)",

@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "En hashtagkanal har bare bokstavene a-z, tall og bindestreker. Har kanalen din virkelig et annet navn, lim inn nøkkelen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "En sunn node annonserer én stabil hash-størrelse; flere størrelser betyr som regel endrede firmware-innstillinger.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-23"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Bare for hele meshet. En pakke telles hos hver observatør som hørte den. Bare forespørsler som går gjennom hele meshet, og svarene på dem.",
+    "value": "En pakke teller hos hver observatør som hørte den. Bare forespørsler som går gjennom hele meshet, og svarene på dem. For et land eller område: det observatørene der mottok.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "En pakke telles én gang, uansett hvor mange observatører som hørte den. For et land eller område teller vi mottak, fordi en pakke kan bli hørt i mer enn ett område.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-12"
   },
   "Add a channel": {
-    "value": "Legg til en kanalnøkkel",
+    "value": "Legg til en kanal",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Legg til en kolonne",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Alle pakker med disse filtrene",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Alle valgte naboer",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "En advert telles én gang. For et land eller område teller vi mottak.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "En advert er meldingen en node sender for å si at den finnes. Repeatere sender en flood-advert videre, så observatørene våre kan høre den.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "En advert er meldingen en node sender for å si at den finnes. Dette teller advertene en observatør hørte, av dem den skulle ha sendt de siste {w}. Det teller én type, flood eller zero-hop, og kortet sier hvilken.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "Endre navnet først, og send den så fra appen. En kanalmelding teller ikke.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Endre navnet i appen til radioen din og lagre det.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Endre ordene",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-10-26"
   },
   "Channel name, such as #gelderland": {
-    "value": "Kanalnavn (valgfritt)",
+    "value": "Kanalnavn, for eksempel #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanal eller hash, som #ping eller 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Sjekk antennen, kabelen og sendeeffekten.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Sjekk standardregionen til noden. En repeater som ikke kjenner den regionen, sender ikke adverten din videre.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Sjekk standardregionen til radioen din. En repeater som ikke kjenner den regionen, sender ikke adverten din videre.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Sjekk stavingen eller tøm søket.",
@@ -6456,6 +6488,11 @@
     "value": "Lukk",
     "_ai": true,
     "_seeded": "2026-10-28"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Lukk",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Lukk kanaler",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect another radio": {
+    "value": "Koble til en annen radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Koble den til på neste skjerm. Still deretter spørsmålet ditt i en ny chat.",
     "_ai": true,
@@ -7471,6 +7513,11 @@
     "value": "Kopier lenke til denne pakken",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Copy message": {
+    "value": "Kopier melding",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Kopier observatør-ID",
@@ -9052,6 +9099,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "Hører ingen annen observatør denne noden? La den melde sine egne adverter via MQTT. Det er ofte på allerede.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Stemmer ikke med det som høres",
     "_ai": true,
@@ -10223,16 +10275,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Bare for hele meshet. Hvert mottak hos en observatør telles, direkte og via repeatere.",
+    "value": "Hvert mottak hos en observatør teller, direkte og via repeatere. For et land eller område: det observatørene der mottok.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Bare for hele meshet. Hvert mottak hos en observatør telles.",
+    "value": "Hvert mottak hos en observatør teller. For et land eller område: det observatørene der mottok.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Hvert mottak teller, direkte og gjennom repeatere. SNR er fra det siste hoppet.",
@@ -11063,6 +11113,11 @@
     "value": "Finn noden din",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Find your radio by name": {
+    "value": "Finn radioen din etter navn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Finn repeateren din",
@@ -12319,6 +12374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Full packet page": {
+    "value": "Hele pakkesiden",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Fullskjerm",
     "_ai": true,
@@ -12489,6 +12549,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Get a new code": {
+    "value": "Hent en ny kode",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Hent en ny kode og gi noden din det navnet.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Skaff en radio",
     "_ai": true,
@@ -12618,6 +12688,11 @@
     "value": "Gi oss tilgang til en MQTT-konto som bare kan lese. Da vises ditt live-nettverk på kartet. Vi kobler til med vår egen klient-ID, så dine egne tilkoblinger påvirkes ikke.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Give your node this name for now": {
+    "value": "Gi noden din dette navnet inntil videre",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Gi repeateren din et prefiks som ingen repeater nær deg bruker.",
@@ -13043,6 +13118,16 @@
     "value": "Hørt som {hops} hopp, hvorav {lead} ikke passer. Stien passer først ved {entry}, det siste hoppet før observatøren.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "Hørt kl. {time}, men koden var kuttet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "Hørt kl. {time}, med det gamle navnet ditt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Hørt tilbake fra 1 repeater",
@@ -14589,6 +14674,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "I CLI:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "I appen på din companion",
     "_ai": true,
@@ -15104,6 +15194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Is this yours?": {
+    "value": "Er den din?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "Er denne din? Bevis det",
     "_ai": true,
@@ -15118,6 +15213,16 @@
     "value": "Mangler gruppa di?",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "Er radioen din koblet til KiekR via Bluetooth? Koble den fra der først.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "Er radioen din koblet til en annen app via Bluetooth? Koble den fra der først.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "Er radioen din riktig innstilt?",
@@ -15248,6 +15353,11 @@
     "value": "Noden sender ingenting videre før den er tilbake, og tellerne begynner på 0. Innstillingene blir værende. Du kan ikke stoppe en omstart.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "Det sender tekstmeldinger via radio, uten internett.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "Det krever lite arbeid",
@@ -15758,6 +15868,11 @@
     "value": "Siste advert",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last advert {date}": {
+    "value": "Siste advert {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "Siste krasj: {date} kl. {time}, i oppgaven {task}.",
@@ -17279,6 +17394,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Se lenger tilbake",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Slå opp et kort eller et nettverk",
     "_ai": true,
@@ -18119,6 +18239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured place": {
+    "value": "Målt sted",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Målt posisjon",
     "_ai": true,
@@ -18428,6 +18553,11 @@
     "value": "MeshCore kort fortalt",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore kort fortalt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore er programvare med åpen kildekode. Med den sender små, dedikerte radioer meldinger videre gjennom et mesh-nettverk. Det virker uten internett eller en kommersiell leverandør.",
@@ -19894,6 +20024,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Ny på MeshCore?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "Ny på MeshCore? Start her.",
     "_ai": true,
@@ -20033,6 +20168,21 @@
     "value": "Ingen aktivitet ennå.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No advert for an hour": {
+    "value": "Ingen advert på en time",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "Ingen advert på {n} dager",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "Ingen advert på {n} timer",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "Ingen advert var ventet de siste {w}. Den sender én hver {every}.",
@@ -21169,6 +21319,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "Ingen pakker her i disse 10 minuttene.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "Ingen pakker i denne kategorien.",
     "_ai": true,
@@ -21188,6 +21343,11 @@
     "value": "Ingen pakker observert",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Ingen pakker med kjent rute her ennå.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "Ingen pakker med denne avsender-ID-en hørt uten sti i dette tidsvinduet",
@@ -21813,6 +21973,11 @@
     "value": "Ingen har gjort krav på den. Spør i gruppen for området den står i:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Ingen har målt stedet ennå. Prikken er der den selv sier den er.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Ingen har tilbudt en broker ennå.",
@@ -22954,6 +23119,16 @@
     "_ai": true,
     "_seeded": "2026-10-26"
   },
+  "Now set the old name back.": {
+    "value": "Sett nå det gamle navnet tilbake.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Sett nå det gamle navnet tilbake:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Trykk nå omtrent der radioen din står.",
     "_ai": true,
@@ -23083,6 +23258,11 @@
     "value": "Observatørmålinger: {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Observer nearby?": {
+    "value": "Observatør i nærheten?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "Observatøren er frigitt.",
@@ -23563,6 +23743,11 @@
     "value": "Offline håndholdt firmware for LilyGO T-LoRa Pager og T-Deck, med GPS-navigasjon og lagmeldinger over MeshCore og Meshtastic.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "Older packets did not load.": {
+    "value": "Eldre pakker ble ikke lastet inn.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "Eldre forespørsler er kuttet, så tallene er minst disse, og en celle kan vise ikke forespurt når forespørselen er borte.",
@@ -24375,10 +24560,9 @@
     "_seeded": "2026-12-23"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Bare fra adverts, for hele meshet. Hvert mottak hos en observatør telles.",
+    "value": "Bare fra adverter. Hvert mottak hos en observatør teller. For et land eller område: det observatørene der mottok.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Bare fra adverts. Rekkevidden går tilbake til {since}.",
@@ -24431,10 +24615,9 @@
     "_seeded": "2026-12-23"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Bare for hele meshet. Bare meldinger i kanaler, også de vi ikke kan lese.",
+    "value": "Bare meldinger i kanaler, også de vi ikke kan lese. For et land eller område: meldingene observatørene der hørte.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "Eneste node med denne hashen som er hørt der du valgte",
@@ -24716,6 +24899,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open channel": {
+    "value": "Åpne kanal",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Åpne kanaler",
     "_ai": true,
@@ -24760,6 +24948,11 @@
     "value": "Åpne observatørsiden for historikken",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open its page": {
+    "value": "Åpne siden dens",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Åpne kart",
@@ -24931,6 +25124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open the packet list": {
+    "value": "Åpne pakkelisten",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Åpne prosjektsiden",
     "_ai": true,
@@ -25095,6 +25293,11 @@
     "value": "Eller velg \"{add}\" og så \"{scan}\", og skann denne koden.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Eller gjør det med en kode",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Eller søk etter postnummer",
@@ -25482,10 +25685,9 @@
     "_seeded": "2026-12-23"
   },
   "Packet list": {
-    "value": "Pakkestrøm",
+    "value": "Pakkeliste",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Pakken er ikke dekodet ennå",
@@ -25496,6 +25698,11 @@
     "value": "Fant ikke pakken.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packet of {time}": {
+    "value": "Pakke fra kl. {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Pakkerekkevidde",
@@ -27116,6 +27323,11 @@
     "value": "Presis modus",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Vil du helst ikke koble til?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Prefiks",
@@ -29547,6 +29759,11 @@
     "_ai": true,
     "_seeded": "2026-10-27"
   },
+  "Reported": {
+    "value": "Oppgitt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Rapportert av observatører",
     "_ai": true,
@@ -30177,6 +30394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Route on the map": {
+    "value": "Rute på kartet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Ruteplanlegger",
     "_ai": true,
@@ -30602,6 +30824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Lagre koden som navn, og send så en ny flood-advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Lagre det nye passordet",
     "_ai": true,
@@ -30763,10 +30990,9 @@
     "_seeded": "2026-10-26"
   },
   "Scroll back and see each packet on the map": {
-    "value": "Nyeste pakke øverst",
+    "value": "Rull tilbake og se hver pakke på kartet",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Søk",
@@ -31178,6 +31404,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send a flood advert": {
+    "value": "Send en flood-advert",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Send en flood-advert fra appen. Siden endrer seg så snart en observatør hører den.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Send en reaksjon over meshen. MeshCore One og meshcore-open viser den som en reaksjon under denne meldingen.",
     "_ai": true,
@@ -31187,6 +31423,11 @@
     "value": "Send en testmelding",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Send en zero-hop-advert. Den trenger ingen repeater, og din egen observatør teller også.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Send advert",
@@ -32493,6 +32734,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Vis alle {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Vis alle {n}",
     "_ai": true,
@@ -33683,6 +33929,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Noen repeatere sender bare én advert per node videre på flere dager. En annen repeater fanger kanskje opp din.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Noen repeatere sender bare én advert per node videre på flere dager. Er en av dem din? Sjekk advertgrensen på den.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Noen andre har allerede tilbudt denne brokeren. Be teamet om brokerrollen for den.",
     "_ai": true,
@@ -34352,6 +34608,11 @@
     "value": "Fortsatt travelt: den videste regionen stopper også. Din egen region slipper alltid gjennom.",
     "_ai": true,
     "_seeded": "2026-10-31"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Fortsatt ingenting etter noen minutter?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Fortsatt ingenting? Spør den lokale gruppen din",
@@ -35898,6 +36159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The details did not load.": {
+    "value": "Detaljene ble ikke lastet inn.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Detaljene ble ikke lastet. Trykk på prikken igjen.",
     "_ai": true,
@@ -35952,6 +36218,16 @@
     "value": "Forskjellen er størst mellom {from} og {to}: {hi} sender da {v} mer av tiden enn {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "Prikken er på det målte stedet, ikke der den selv sier den er.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "Prikken er der den ble funnet på stedet, ikke der den selv sier den er.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "Duty cycle i denne eldre filen kommer kanskje ikke fra en radio, så vi utelot den.",
@@ -36288,6 +36564,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "Den siste adverten fra denne companionen var {when}. Siden endrer seg bare når en observatør hører en ny. Kanalmeldinger teller ikke: de har med et navn, ikke nøkkelen til noden.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "Den siste adverten vi hørte var {when}, med navnet {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Det siste hoppet i stien er repeateren observatøren selv hørte. En kort ID som passer til flere repeatere, vises som en kode.",
     "_ai": true,
@@ -36592,6 +36878,11 @@
     "value": "Navnet på radioen din vises da på Rangering, med cellene du besøker og repeaterne du sjekker.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "Navnet var {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Navnet du ser her, er det noden din sender i sin advert. Du velger det selv, så velg et navn alle kan lese.",
@@ -37137,6 +37428,11 @@
     "value": "Køen er nå full: {rest} til fikk ikke plass.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "Den raskeste måten, uten nytt navn eller advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "Kontaktlisten på radioen er full",
@@ -37938,6 +38234,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Send så en flood-advert til. Til den kommer fram, kan andre radioer fortsatt vise koden. Dette nettstedet beholder det gamle navnet ditt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Da gjør du mesh en tjeneste. Observatøren din hjelper med å kartlegge mesh: du og alle andre ser hvor meldinger kommer fram og hvor de stopper opp. Det gjør mesh mer stabilt, og vi har alle nytte av det den dagen internett går ned. Den videresender bare det alle radioer innen rekkevidde mottar uansett. Den kan ikke åpne en privat kanal eller en direktemelding, så det er fortsatt mulig å snakke privat. La den stå på.",
     "_ai": true,
@@ -38123,6 +38424,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "Denne nettleseren kan ikke koble til en radio. Bruk Chrome på Android, eller Chrome eller Edge på en datamaskin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "Denne nettleseren kan ikke koble til en radio. Bruk Chrome eller Edge på en datamaskin eller på Android.",
     "_ai": true,
@@ -38197,6 +38503,11 @@
     "value": "Dette diagrammet går 30 dager tilbake.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This code has expired": {
+    "value": "Denne koden er utløpt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "Denne kommandoen kan endre {name}. Vi vet ikke om du kan angre det.",
@@ -38278,6 +38589,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This is another radio": {
+    "value": "Dette er en annen radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "Rutene går ikke lenger tilbake.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Dette er ikke en sikkerhetskopi av radioinnstillinger.",
     "_ai": true,
@@ -38317,6 +38638,16 @@
     "value": "Dette er repeaterens private nøkkel. Alle som har den kan opptre som repeateren din, så hold den for deg selv. Nettleseren din laget den, og denne siden sender den ingen steder.",
     "_ai": true,
     "_seeded": "2026-10-26"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "Dette er {capitals}, med store bokstaver. Nye med MeshCore-appen havner i {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "Denne nøkkelen hører til {typed}, med store bokstaver. Hashtagkanaler er med små bokstaver her, så du får {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "Denne nøkkelen er en kopi av en advert fra {name}, ødelagt over radio: {bits} av de 256 bitene er snudd, og signaturen verifiserer ikke lenger. Ingen radio har denne nøkkelen. Siden finnes bare fordi én observatør lastet opp den ødelagte rammen.",
@@ -38367,6 +38698,11 @@
     "value": "Denne meldingen eller profilen finnes ikke lenger.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This needs no new name or advert.": {
+    "value": "Det krever verken nytt navn eller advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Denne noden annonserer seg som companion, men videresender trafikk fra andre noder som en repeater ({n} videresendinger / 24 t). I MeshCore videresender companions ikke som standard. Det holder rutingen ryddig og hindrer flood-løkker. Det eneste godkjente unntaket er Off-Grid Repeat: du gjør en companion midlertidig om til repeater for å fylle hull i dekningen der det ikke finnes en egen repeater. På en fast node fyller den bare meshen med flood.",
@@ -38642,6 +38978,11 @@
     "value": "Denne radioen hører til en annen konto. Fjern tilknytningen der først.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "Denne radioen kan ikke signere",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Denne radioen kan ikke signere broker-tokens på enheten. Derfor må nettleseren lese den private nøkkelen lokalt for å signere dem. Nøkkelen blir i denne nettleseren, sendes aldri noe sted og slettes fra minnet rett etter signeringen. Vil du tillate dette?",
@@ -38972,6 +39313,11 @@
     "value": "Til nå",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Til nå · {n} nye",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "For å snakke med en gruppe lager du en privat kanal i MeshCore-appen. Den får en hemmelig nøkkel, og den gir du bare til dem du vil snakke med. Legg den aldri ut i en offentlig kanal.",
@@ -39568,6 +39914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Try another spot.": {
+    "value": "Prøv et annet sted.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Prøv et annet ord eller fjern et filter. Kombiner ord med OR, AND og NOT: repeater OR antenne NOT test.",
     "_ai": true,
@@ -39693,6 +40044,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Type",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Type",
     "_ai": true,
@@ -39719,10 +40075,9 @@
     "_seeded": "2026-10-26"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Lim inn en kanalnøkkel på 32 tegn eller en meshcore://channel/add-lenke. Nøklene blir værende i denne nettleseren.",
+    "value": "Skriv en hashtagkanal, eller lim inn en kanalnøkkel på 32 tegn eller en meshcore://channel/add-lenke. Nøklene blir værende i denne nettleseren.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Skriv en melding",
@@ -40324,6 +40679,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Use a code": {
+    "value": "Bruk en kode",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Bruk en datakabel. Noen kabler bare lader.",
     "_ai": true,
@@ -40378,6 +40738,16 @@
     "value": "Bruk én emoji eller to bokstaver.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Bruk bare koden som navn, og send så en ny flood-advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Bruk bare koden. Bak ditt eget navn kan den bli kuttet.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Bruk innstillingene våre",
@@ -40504,15 +40874,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Verified, this node is yours": {
+    "value": "Bekreftet, denne noden er din",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Verifisert. Du har nå operatørrollen. Du kan sette navnet på noden tilbake.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Verify": {
+    "value": "Bekreft",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Bekreft den etterpå. Den teller når den har sendt videre det den hører i 14 dager.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Bekreft den med en kode i stedet.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Bekreft eierskap",
@@ -40523,6 +40908,21 @@
     "value": "Bekreft din egen repeater",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Bekreft radioen din",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Bekreft {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "Bekrefte {radio}?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Versjon",
@@ -40664,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Wait until we hear it": {
+    "value": "Vent til vi hører den",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Venter",
     "_ai": true,
@@ -40783,6 +41188,11 @@
     "value": "Se pakker gå fra node til node mens observatører hører dem.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "Vi legger til {name}. Med små bokstaver, som i MeshCore-appen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Vi leser allerede en broker på denne adressen. Be teamet om brokerrollen for den.",
@@ -40918,6 +41328,11 @@
     "value": "Vi kan ikke lagre passord akkurat nå. Prøv igjen senere, eller si fra til teamet.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check every 15 seconds.": {
+    "value": "Vi sjekker hvert 15. sekund.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Vi sjekker meshen…",
@@ -42684,6 +43099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "Bytter du til {name}, med små bokstaver? Nye med MeshCore-appen havner bare der.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Vind",
     "_ai": true,
@@ -43254,6 +43674,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Du kan lukke dette vinduet. Bjella sier fra når vi har hørt koden.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Du kan lukke dette vinduet. Koden virker til kl. {time}, og bjella sier fra når vi har hørt den.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "Du kan ha 5 åpne tilbud om gangen. Trekk tilbake ett først.",
     "_ai": true,
@@ -43308,6 +43738,11 @@
     "value": "Du velger under [Varsler] hvor den kommer.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "Du koblet til {radio}. Denne siden handler om {node}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Du styrer companionen din fra telefonen eller datamaskinen. Companionen sender så meldingene dine via radio til nærmeste repeater. Derfra hopper de fra tak til tak til de når mottakeren. Disse radioene dekker flere kilometer.",
@@ -43543,6 +43978,11 @@
     "value": "Ung MeshCore- og Meshtastic-gruppe for omkring 25 km rundt Steinhuder Meer vest for Hannover, med kanalen #mesh-stm og regionen de-ni-stm.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "KiekR-observatøren din forblir ubekreftet. Den teller som før.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "Din MeshCore-radio, i lomma. KiekR er en gratis app for iPhone og Android. Den pares med radioen din over Bluetooth.",
@@ -44323,6 +44763,11 @@
     "value": "Radioinnstillingene dine avgjør hvilke radioer som kan snakke med din. Oppsett viser hvilke du skal bruke.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "Radioen din signerer en kode. Den private nøkkelen blir på radioen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "Radioen din signerer en kode. Nøkkelen blir på radioen.",
@@ -45979,6 +46424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "fra {a} til {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "fra {date}",
     "_ai": true,
@@ -47079,6 +47529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "live in this area": {
+    "value": "direkte i dette området",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "lokale grupper",
     "_ai": true,
@@ -47798,6 +48253,11 @@
     "value": "ikke brukt av noen repeater",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "not valid": {
+    "value": "ikke gyldig",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "ingenting",
@@ -50394,6 +50854,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "gyldig",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "via",
     "_ai": true,
@@ -51939,6 +52404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "{name} er allerede på listen. Du trenger ingen nøkkel.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "{name} er koblet til",
     "_ai": true,
@@ -52003,6 +52473,16 @@
     "value": "{name} er på radioen din.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "{name} er KiekR-appen på en telefon. Appen har sin egen nøkkel, så den kan ikke bekreftes her. Det kan radioen din.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "{name} er KiekR-appen på en telefon. Appen har sin egen nøkkel, så den kan ikke bekreftes her. Det kan radioen din: koble den til, så er du ferdig.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "{name} er den travleste kanalen i {where}, med {n} meldinger.",
@@ -54229,6 +54709,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "{n} personer skriver fortsatt i {capitals}. MeshCore-appen kjenner bare {name}. Kjenner du dem? Be dem bytte.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} per min",
     "_ai": true,
@@ -54984,6 +55469,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, innenfor 100 m, fastslått på stedet {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, {km} km herfra",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "{p} % av de videresendte pakkene kunne ikke knyttes til én repeater.",
     "_ai": true,
@@ -55043,6 +55538,11 @@
     "value": "{question}: under {limit}",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "{radio} er din",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} mottak/time, {uniq} unike pakker/time (dekning {ratio}x)",

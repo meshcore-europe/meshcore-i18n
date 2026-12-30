@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "Tēmtura kanālā ir tikai burti a-z, cipari un defises. Ja tavam kanālam tiešām ir cits nosaukums, ielīmē tā atslēgu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "Veselīgs mezgls izziņo vienu stabilu hash izmēru; vairāki izmēri parasti nozīmē mainītus programmaparatūras iestatījumus.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-23"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Tikai visam mesh tīklam. Pakete tiek skaitīta pie katra novērotāja, kas to dzirdēja. Tikai pieprasījumi, kas iet caur visu mesh tīklu, un atbildes uz tiem.",
+    "value": "Pakete skaitās pie katra novērotāja, kas to dzirdēja. Tikai pieprasījumi, kas iet cauri visam mesh, un atbildes uz tiem. Valstij vai apgabalam: ko uztvēra turienes novērotāji.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakete tiek skaitīta vienreiz, lai cik novērotāju to dzirdēja. Valstij vai apgabalam mēs skaitām uztveršanas, jo paketi var dzirdēt vairāk nekā vienā apgabalā.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-12"
   },
   "Add a channel": {
-    "value": "Pievienot kanāla atslēgu",
+    "value": "Pievienot kanālu",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Pievienot kolonnu",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Visas paketes ar šiem filtriem",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Visi izvēlētie kaimiņi",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "Advert tiek skaitīts vienreiz. Valstij vai apgabalam mēs skaitām uztveršanas.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "Advert ir ziņa, ar ko mezgls paziņo, ka tas eksistē. Retranslatori nodod flood advert tālāk, tāpēc mūsu novērotāji to var dzirdēt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Advert ir ziņa, ar ko mezgls paziņo, ka tas eksistē. Te skaitīti advert, ko dzirdēja novērotājs, no tiem, kas tam bija jāsūta pēdējā {w}. Tiek skaitīts viens veids, flood vai zero-hop, un kartīte norāda, kurš.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "Vispirms nomaini nosaukumu, tad nosūti to no lietotnes. Kanāla ziņa neskaitās.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Nomaini nosaukumu sava radio lietotnē un saglabā to.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Mainīt vārdus",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-11-02"
   },
   "Channel name, such as #gelderland": {
-    "value": "Kanāla nosaukums (nav obligāts)",
+    "value": "Kanāla nosaukums, piemēram, #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanāls vai hash, piemēram, #ping vai 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Pārbaudi antenu, kabeli un raidīšanas jaudu.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Pārbaudi mezgla noklusējuma reģionu. Retranslators, kas šo reģionu nepazīst, tavu advert tālāk nenodod.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Pārbaudi sava radio noklusējuma reģionu. Retranslators, kas šo reģionu nepazīst, tavu advert tālāk nenodod.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Pārbaudi rakstību vai notīri meklēšanu.",
@@ -6456,6 +6488,11 @@
     "value": "Aizvērt",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Aizvērt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Aizvērt kanālus",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect another radio": {
+    "value": "Savienot citu radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Savieno to nākamajā ekrānā. Tad uzdod jautājumu jaunā tērzēšanā.",
     "_ai": true,
@@ -7471,6 +7513,11 @@
     "value": "Kopēt saiti uz šo paketi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Copy message": {
+    "value": "Kopēt ziņu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Kopēt novērotāja ID",
@@ -9052,6 +9099,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "Vai šo mezglu nedzird neviens cits novērotājs? Ļauj tam pašam ziņot savus advert caur MQTT. Bieži tas jau ir ieslēgts.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Neatbilst tam, kas dzirdams",
     "_ai": true,
@@ -10223,16 +10275,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana, tieši un caur retranslatoriem.",
+    "value": "Skaitās katra novērotāja uztveršana, tieši un caur retranslatoriem. Valstij vai apgabalam: ko uztvēra turienes novērotāji.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Tikai visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
+    "value": "Skaitās katra novērotāja uztveršana. Valstij vai apgabalam: ko uztvēra turienes novērotāji.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Skaita katru uztveršanu, tieši un caur retranslatoriem. SNR ir no pēdējā lēciena.",
@@ -11063,6 +11113,11 @@
     "value": "Atrodi savu mezglu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Find your radio by name": {
+    "value": "Atrodi savu radio pēc nosaukuma",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Atrodi savu retranslatoru",
@@ -12319,6 +12374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Full packet page": {
+    "value": "Pilna paketes lapa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Pilnekrāns",
     "_ai": true,
@@ -12489,6 +12549,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Get a new code": {
+    "value": "Saņemt jaunu kodu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Saņem jaunu kodu un dod mezglam šo nosaukumu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Iegādājies radio",
     "_ai": true,
@@ -12618,6 +12688,11 @@
     "value": "Dod mums piekļuvi MQTT kontam, kas var tikai lasīt. Tad tavs tīkls tiešraidē parādās kartē. Mēs pievienojamies ar savu klienta ID, tāpēc tavi savienojumi netiek ietekmēti.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Give your node this name for now": {
+    "value": "Pagaidām dod mezglam šo nosaukumu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Piešķir savam retranslatoram prefiksu, ko neizmanto neviens retranslators tavā tuvumā.",
@@ -13043,6 +13118,16 @@
     "value": "Dzirdēts kā {hops} lēcieni, no kuriem {lead} neiederas. Ceļš iederas tikai pie {entry}, pēdējā lēciena pirms novērotāja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "Dzirdēts {time}, bet kods bija nogriezts",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "Dzirdēts {time}, ar tavu veco nosaukumu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Dzirdēta atpakaļ no 1 retranslatora",
@@ -14589,6 +14674,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "CLI:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "Lietotnē tavā companion",
     "_ai": true,
@@ -15104,6 +15194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Is this yours?": {
+    "value": "Vai tas ir tavs?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "Vai tas ir tavs? Pierādi to",
     "_ai": true,
@@ -15118,6 +15213,16 @@
     "value": "Tavas grupas nav sarakstā?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "Vai tavs radio ir savienots ar KiekR caur Bluetooth? Vispirms atvieno to tur.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "Vai tavs radio ir savienots ar citu lietotni caur Bluetooth? Vispirms atvieno to tur.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "Vai tavs radio ir pareizi iestatīts?",
@@ -15248,6 +15353,11 @@
     "value": "Kamēr tas nav atpakaļ, tas neko nepārsūta, un tā skaitītāji sākas no 0. Iestatījumi paliek. Restartēšanu tu nevari apturēt.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "Tas sūta īsziņas pa radio, bez interneta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "Darba ir maz",
@@ -15758,6 +15868,11 @@
     "value": "Pēdējais advert",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last advert {date}": {
+    "value": "Pēdējais advert {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "Pēdējā avārija: {date} plkst. {time}, uzdevumā {task}.",
@@ -17279,6 +17394,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Skatīties tālāk atpakaļ",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Atrodi plati vai tīklu",
     "_ai": true,
@@ -18119,6 +18239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured place": {
+    "value": "Izmērītā vieta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Izmērītā atrašanās vieta",
     "_ai": true,
@@ -18428,6 +18553,11 @@
     "value": "MeshCore īsumā",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore īsumā",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore ir atvērtā koda programmatūra, ar kuru mazi, īpaši radio nodod ziņas pa mesh tīklu. Tā darbojas bez interneta un bez komerciāla pakalpojumu sniedzēja.",
@@ -19894,6 +20024,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Pirmo reizi ar MeshCore?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "Tikai sāc ar MeshCore? Sāc šeit.",
     "_ai": true,
@@ -20033,6 +20168,21 @@
     "value": "Vēl nav aktivitātes.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No advert for an hour": {
+    "value": "Bez advert jau stundu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "Bez advert jau {n} d.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "Bez advert jau {n} h",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "Pēdējā {w} nebija jāsūta neviens advert. Tas sūta vienu ik pēc {every}.",
@@ -21169,6 +21319,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "Šajās 10 minūtēs šeit nav pakešu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "Šajā kategorijā nav pakešu.",
     "_ai": true,
@@ -21188,6 +21343,11 @@
     "value": "Nav novērotu pakešu",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Šeit vēl nav pakešu ar zināmu maršrutu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "Šajā laika logā nav pakešu ar šo sūtītāja ID, kas uztvertas bez ceļa",
@@ -21813,6 +21973,11 @@
     "value": "Neviens to nav pieteicis. Jautā tā apkaimes grupā:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Tā vietu vēl neviens nav izmērījis. Punkts ir tur, kur tas pats saka, ka ir.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Neviens vēl nav piedāvājis brokeri.",
@@ -22954,6 +23119,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Now set the old name back.": {
+    "value": "Tagad atliec veco nosaukumu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Tagad atliec veco nosaukumu:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Tagad pieskaries aptuveni tur, kur atrodas tavs radio.",
     "_ai": true,
@@ -23083,6 +23258,11 @@
     "value": "Novērotāja metrikas: {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Observer nearby?": {
+    "value": "Vai tuvumā ir novērotājs?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "Novērotājs atbrīvots.",
@@ -23563,6 +23743,11 @@
     "value": "Bezsaistes rokas ierīču programmaparatūra LilyGO T-LoRa Pager un T-Deck, ar GPS navigāciju un komandas ziņapmaiņu pa MeshCore un Meshtastic.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Older packets did not load.": {
+    "value": "Vecākas paketes neizdevās ielādēt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "Vecāki pieprasījumi ir nogriezti, tāpēc skaitļi ir vismaz šādi. Šūna var rādīt \"nav pieprasīts\", ja tās pieprasījuma vairs nav.",
@@ -24375,10 +24560,9 @@
     "_seeded": "2026-12-23"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Tikai no advertiem, visam mesh tīklam. Tiek skaitīta katra novērotāja uztveršana.",
+    "value": "Tikai no advert. Skaitās katra novērotāja uztveršana. Valstij vai apgabalam: ko uztvēra turienes novērotāji.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Tikai no advertiem. Sniedzamības dati ir kopš {since}.",
@@ -24431,10 +24615,9 @@
     "_seeded": "2026-12-23"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Tikai visam mesh tīklam. Tikai kanālu ziņas, arī tās, ko nevaram izlasīt.",
+    "value": "Tikai ziņas kanālos, arī tās, ko nevaram izlasīt. Valstij vai apgabalam: ziņas, ko dzirdēja turienes novērotāji.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "Vienīgais mezgls ar šo jaucējvērtību, kas uztverts tevis izvēlētajā vietā",
@@ -24716,6 +24899,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open channel": {
+    "value": "Atvērt kanālu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Atvērt kanālus",
     "_ai": true,
@@ -24760,6 +24948,11 @@
     "value": "Atver tā novērotāja lapu, lai redzētu vēsturi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open its page": {
+    "value": "Atvērt tā lapu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Atvērt karti",
@@ -24931,6 +25124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open the packet list": {
+    "value": "Atvērt pakešu sarakstu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Atvērt projekta lapu",
     "_ai": true,
@@ -25095,6 +25293,11 @@
     "value": "Vai izvēlies \"{add}\", tad \"{scan}\", un noskenē šo kodu.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Vai izdari to ar kodu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Vai meklē pēc pasta indeksa",
@@ -25482,10 +25685,9 @@
     "_seeded": "2026-12-23"
   },
   "Packet list": {
-    "value": "Pakešu plūsma",
+    "value": "Pakešu saraksts",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Pakete vēl nav atkodēta",
@@ -25496,6 +25698,11 @@
     "value": "Pakete nav atrasta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packet of {time}": {
+    "value": "Pakete plkst. {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Pakešu sasniedzamība",
@@ -27116,6 +27323,11 @@
     "value": "Precīzais režīms",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Labāk nesavienot?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Prefikss",
@@ -29547,6 +29759,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported": {
+    "value": "Paziņotā",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Ziņoja novērotāji",
     "_ai": true,
@@ -30177,6 +30394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Route on the map": {
+    "value": "Maršruts kartē",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Maršruta plānotājs",
     "_ai": true,
@@ -30602,6 +30824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Saglabā kodu kā nosaukumu, tad nosūti jaunu flood advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Saglabāt jauno paroli",
     "_ai": true,
@@ -30763,10 +30990,9 @@
     "_seeded": "2026-11-02"
   },
   "Scroll back and see each packet on the map": {
-    "value": "Jaunākā pakete augšā",
+    "value": "Ritini atpakaļ un skati katru paketi kartē",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Meklēt",
@@ -31178,6 +31404,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send a flood advert": {
+    "value": "Nosūti flood advert",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Nosūti no lietotnes flood advert. Šī lapa mainīsies, tiklīdz to dzirdēs novērotājs.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Nosūti reakciju pa mesh tīklu. MeshCore One un meshcore-open to rāda kā reakciju zem šīs ziņas.",
     "_ai": true,
@@ -31187,6 +31423,11 @@
     "value": "Nosūtīt izmēģinājuma ziņu",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Nosūti zero-hop advert. Tam nevajag retranslatoru, un skaitās arī tavs paša novērotājs.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Sūtīt advert",
@@ -32493,6 +32734,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Rādīt visus {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Rādīt visas {n}",
     "_ai": true,
@@ -33683,6 +33929,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Daži retranslatori vairākās dienās nodod tālāk tikai vienu advert no mezgla. Tavējo varbūt uztvers cits retranslators.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Daži retranslatori vairākās dienās nodod tālāk tikai vienu advert no mezgla. Vai kāds no tiem ir tavs? Pārbaudi tā advert limitu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Kāds cits jau piedāvāja šo brokeri. Palūdz komandai tā brokera lomu.",
     "_ai": true,
@@ -34352,6 +34608,11 @@
     "value": "Joprojām noslogots: apstājas arī plašākais reģions. Tavs reģions vienmēr iet cauri.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Pēc dažām minūtēm joprojām nekā?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Joprojām nekas? Pajautā savai vietējai grupai",
@@ -35898,6 +36159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The details did not load.": {
+    "value": "Detaļas neizdevās ielādēt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Detaļas neielādējās. Pieskaries punktam vēlreiz.",
     "_ai": true,
@@ -35952,6 +36218,16 @@
     "value": "Atšķirība ir vislielākā no {from} līdz {to}: {hi} tad raida par {v} laika vairāk nekā {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "Punkts ir izmērītajā vietā, nevis tur, kur tas pats saka, ka ir.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "Punkts ir tur, kur to atrada uz vietas, nevis tur, kur tas pats saka, ka ir.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "Darba cikls šajā vecākajā failā, iespējams, nav no radio, tāpēc mēs to izlaidām.",
@@ -36288,6 +36564,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "Šī companion pēdējais advert bija {when}. Šī lapa mainās tikai tad, kad novērotājs dzird jaunu. Kanālu ziņas neskaitās: tajās ir vārds, nevis mezgla atslēga.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "Pēdējais advert, ko dzirdējām, bija {when}, ar nosaukumu {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Pēdējais lēciens ceļā ir retranslators, ko novērotājs dzirdēja pats. Īss ID, kas atbilst vairākiem retranslatoriem, redzams kā kods.",
     "_ai": true,
@@ -36592,6 +36878,11 @@
     "value": "Tava radio nosaukums tad redzams Reitingā ar šūnām, ko apmeklē, un retranslatoriem, ko pārbaudi.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "Nosaukums bija {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Nosaukums, ko tu šeit redzi, ir tas, ko tavs mezgls sūta savā advert. Tu to izvēlies pats, tāpēc izvēlies nosaukumu, ko drīkst lasīt ikviens.",
@@ -37137,6 +37428,11 @@
     "value": "Rinda tagad ir pilna: vēl {rest} neietilpa.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "Ātrākais veids, bez jauna nosaukuma vai advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "Radio kontaktu saraksts ir pilns",
@@ -37938,6 +38234,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Tad nosūti vēl vienu flood advert. Kamēr tas nav nonācis galā, citi radio var joprojām rādīt kodu. Šī vietne saglabā tavu veco nosaukumu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Tad tu dari mesh tīklam labu. Tavs novērotājs palīdz kartēt mesh tīklu: tu un visi citi redz, kur ziņas nonāk galā un kur iestrēgst. Tas padara mesh tīklu stabilāku, un tas noder mums visiem dienā, kad pazūd internets. Tas pārsūta tikai to, ko tāpat saņem katrs radio darbības zonā. Tas nevar atvērt privātu kanālu vai tiešo ziņu, tāpēc privāta saruna joprojām ir iespējama. Turi to ieslēgtu.",
     "_ai": true,
@@ -38123,6 +38424,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "Šis pārlūks nevar savienoties ar radio. Izmanto Chrome Android ierīcē vai Chrome vai Edge datorā.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "Šī pārlūkprogramma nevar savienoties ar radio. Izmanto Chrome vai Edge datorā vai Android ierīcē.",
     "_ai": true,
@@ -38197,6 +38503,11 @@
     "value": "Šis grafiks aptver pēdējās 30 dienas.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This code has expired": {
+    "value": "Šī koda termiņš ir beidzies",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "Šī komanda var mainīt mezglu {name}. Mēs nezinām, vai tu to vari atsaukt.",
@@ -38278,6 +38589,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This is another radio": {
+    "value": "Šis ir cits radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "Tālāk atpakaļ maršrutu nav.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Šis nav radio iestatījumu dublējums.",
     "_ai": true,
@@ -38317,6 +38638,16 @@
     "value": "Šī ir tava retranslatora privātā atslēga. Ikviens, kam tā ir, var uzdoties par tavu retranslatoru, tāpēc paturi to pie sevis. To izveidoja tavs pārlūks, un šī lapa to nekur nesūta.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "Šis ir {capitals}, ar lielajiem burtiem. Jaunie MeshCore lietotnes lietotāji nonāk {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "Šī atslēga pieder {typed}, ar lielajiem burtiem. Tēmturu kanāli šeit ir ar mazajiem burtiem, tāpēc tu saņem {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "Šī atslēga ir radio sabojāta {name} advert kopija: {bits} no tās 256 bitiem ir apgriezti, un paraksts vairs neiztur pārbaudi. Neviens radio šo atslēgu nenes. Lapa pastāv tikai tāpēc, ka viens novērotājs augšupielādēja bojāto kadru.",
@@ -38367,6 +38698,11 @@
     "value": "Šīs ziņas vai profila vairs nav.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This needs no new name or advert.": {
+    "value": "Tam nevajag ne jaunu nosaukumu, ne advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Šis mezgls izsludina sevi kā companion, bet pārraida citu mezglu datplūsmu kā retranslators ({n} pārraides / 24 h). MeshCore tīklā companion pēc noklusējuma nepārraida: tā maršrutēšana paliek tīra un nerodas flood cilpas. Vienīgais atļautais gadījums ir Off-Grid Repeat: companion uz laiku pārvērš par retranslatoru, lai aizpildītu pārklājuma robus, kur nav atsevišķa retranslatora. Pastāvīgā mezglā tas tikai pārpludina mesh tīklu.",
@@ -38642,6 +38978,11 @@
     "value": "Šis radio pieder citam kontam. Vispirms atsaisti to tur.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "Šis radio nevar parakstīt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Šis radio nevar parakstīt brokeru marķierus ierīcē, tāpēc pārlūkam lokāli jānolasa tā privātā atslēga, lai tos parakstītu. Atslēga paliek šajā pārlūkā, netiek nekur sūtīta un tiek izdzēsta no atmiņas uzreiz pēc parakstīšanas. Atļaut to?",
@@ -38972,6 +39313,11 @@
     "value": "Uz tagad",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Uz tagad · jauni: {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Lai sarunātos ar grupu, izveido privātu kanālu MeshCore lietotnē. Tas saņem slepenu atslēgu, un tu to dod tikai tiem, ar kuriem gribi runāt. Nekad nepublicē to publiskā kanālā.",
@@ -39568,6 +39914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Try another spot.": {
+    "value": "Pamēģini citu vietu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Izmēģini citu vārdu vai notīri filtru. Apvieno vārdus ar OR, AND un NOT: repeater OR antenna NOT test.",
     "_ai": true,
@@ -39693,6 +40044,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Veids",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Veids",
     "_ai": true,
@@ -39719,10 +40075,9 @@
     "_seeded": "2026-11-02"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Ielīmē 32 rakstzīmju kanāla atslēgu vai meshcore://channel/add saiti. Atslēgas paliek šajā pārlūkā.",
+    "value": "Ieraksti tēmtura kanālu vai ielīmē 32 rakstzīmju kanāla atslēgu vai meshcore://channel/add saiti. Atslēgas paliek šajā pārlūkā.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Raksti ziņu",
@@ -40324,6 +40679,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Use a code": {
+    "value": "Izmantot kodu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Izmanto datu kabeli. Daži kabeļi tikai uzlādē.",
     "_ai": true,
@@ -40378,6 +40738,16 @@
     "value": "Izmanto vienu emoji vai divus burtus.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Kā nosaukumu izmanto tikai kodu, tad nosūti jaunu flood advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Izmanto tikai kodu. Aiz tava paša nosaukuma tas var tikt nogriezts.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Izmanto mūsu iestatījumus",
@@ -40504,15 +40874,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Verified, this node is yours": {
+    "value": "Apstiprināts, šis mezgls ir tavs",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Pārbaudīts. Tev tagad ir operatora loma. Vari atjaunot sava mezgla nosaukumu.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Verify": {
+    "value": "Apstiprināt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Pēc tam apstiprini to. Tas tiek ieskaitīts, kad 14 dienas ir nodevis tālāk dzirdēto.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Apstiprini to ar kodu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Apstiprināt piederību",
@@ -40523,6 +40908,21 @@
     "value": "Apstiprini savu retranslatoru",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Apstiprini savu radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Apstiprināt {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "Apstiprināt {radio}?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Versija",
@@ -40664,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Wait until we hear it": {
+    "value": "Pagaidi, līdz mēs to dzirdam",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Gaida",
     "_ai": true,
@@ -40783,6 +41188,11 @@
     "value": "Vēro, kā paketes ceļo no mezgla uz mezglu, kad novērotāji tās dzird.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "Pievienojam {name}. Ar mazajiem burtiem, kā MeshCore lietotnē.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Mēs jau lasām brokeri šajā adresē. Palūdz komandai tā brokera lomu.",
@@ -40918,6 +41328,11 @@
     "value": "Mēs pašlaik nevaram saglabāt paroli. Mēģini vēlāk vai pastāsti komandai.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check every 15 seconds.": {
+    "value": "Mēs pārbaudām ik pēc 15 sekundēm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Mēs pārbaudām mesh tīklu…",
@@ -42684,6 +43099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "Vai pāriesi uz {name}, ar mazajiem burtiem? Jaunie MeshCore lietotnes lietotāji nonāk tikai tur.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Vējš",
     "_ai": true,
@@ -43254,6 +43674,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Šo logu vari aizvērt. Zvaniņš tev paziņos, kad dzirdēsim kodu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Šo logu vari aizvērt. Kods darbojas līdz {time}, un zvaniņš tev paziņos, kad to dzirdēsim.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "Tev vienlaikus var būt 5 atvērti piedāvājumi. Vispirms atsauc vienu.",
     "_ai": true,
@@ -43308,6 +43738,11 @@
     "value": "Kur tā pienāk, tu izvēlies sadaļā [Paziņojumi].",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "Tu savienoji {radio}. Šī lapa ir par {node}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Tu vadi savu companion no telefona vai datora. Tavs companion pa radio nosūta tavas ziņas uz tuvāko retranslatoru. No turienes tās lēcienos pārvietojas no jumta uz jumtu, līdz sasniedz saņēmēju. Šie radio pārvar vairākus kilometrus.",
@@ -43543,6 +43978,11 @@
     "value": "Jauna MeshCore un Meshtastic grupa apmēram 25 km apkārtnē ap Steinhuder Meer uz rietumiem no Hannoveres, ar #mesh-stm kanālu un de-ni-stm reģionu.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "Tavs KiekR novērotājs paliek neapstiprināts. Tas skaitās tāpat kā iepriekš.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "Tavs MeshCore radio, tavā kabatā. KiekR ir bezmaksas lietotne iPhone un Android. Tā savienojas pārī ar tavu radio caur Bluetooth.",
@@ -44323,6 +44763,11 @@
     "value": "Tavi radio iestatījumi nosaka, kuri radio var sazināties ar tavējo. Iestatīšanā redzams, kurus izmantot.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "Tavs radio paraksta kodu. Tā privātā atslēga paliek radio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "Tavs radio paraksta kodu. Atslēga paliek radio.",
@@ -45979,6 +46424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "no {a} uz {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "no {date}",
     "_ai": true,
@@ -47079,6 +47529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "live in this area": {
+    "value": "tiešraidē šajā apgabalā",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "vietējās grupas",
     "_ai": true,
@@ -47798,6 +48253,11 @@
     "value": "neizmanto neviens retranslators",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "not valid": {
+    "value": "nederīgs",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "neko",
@@ -50394,6 +50854,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "derīgs",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "caur",
     "_ai": true,
@@ -51939,6 +52404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "{name} jau ir sarakstā. Atslēga tev nav vajadzīga.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "Radio {name} ir pieslēgts",
     "_ai": true,
@@ -52003,6 +52473,16 @@
     "value": "{name} ir tavā radio.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "{name} ir KiekR lietotne tālrunī. Lietotnei ir sava atslēga, tāpēc to šeit nevar apstiprināt. Tavu radio var.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "{name} ir KiekR lietotne tālrunī. Lietotnei ir sava atslēga, tāpēc to šeit nevar apstiprināt. Tavu radio var: savieno to, un gatavs.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "{name} ir noslogotākais kanāls {where} ar {n} ziņām.",
@@ -54229,6 +54709,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "Cilvēki, kas vēl raksta {capitals}: {n}. MeshCore lietotne zina tikai {name}. Vai pazīsti viņus? Palūdz pāriet.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} minūtē",
     "_ai": true,
@@ -54984,6 +55469,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, ar 100 m precizitāti, noteikts uz vietas {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, {km} km no šejienes",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "{p} % pārsūtīto pakešu neizdevās piesaistīt vienam retranslatoram.",
     "_ai": true,
@@ -55043,6 +55538,11 @@
     "value": "{question}: zem {limit}",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "{radio} ir tavs",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} uztveršanas/stundā, {uniq} unikālas paketes/stundā (pārklājums {ratio}x)",

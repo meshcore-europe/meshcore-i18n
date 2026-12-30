@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "Unha canle hashtag só ten letras a-z, cifras e guións. Se a túa canle ten de verdade outro nome, pega a súa chave.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "Un nodo san anuncia un tamaño de hash estable; varios tamaños adoitan indicar cambios na configuración do firmware.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-24"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Só para toda a malla. Un paquete conta en cada observador que o escoitou. Só as peticións que percorren toda a malla e as súas respostas.",
+    "value": "Un paquete conta en cada observador que o oíu. Só peticións que percorren toda a malla, e as súas respostas. Para un país ou unha zona: o que recibiron os observadores de alí.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Un paquete conta unha vez, sen importar cantos observadores o escoitasen. Nun país ou zona contamos recepcións, porque un paquete pode escoitarse en máis dunha zona.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-13"
   },
   "Add a channel": {
-    "value": "Engadir unha chave de canle",
+    "value": "Engadir unha canle",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Engadir unha columna",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Todos os paquetes con estes filtros",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Todos os veciños escollidos",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "Un anuncio conta unha vez. Nun país ou zona contamos recepcións.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "Un anuncio é a mensaxe que envía un nodo para dicir que existe. Os repetidores retransmiten un anuncio por inundación, así que os nosos observadores poden oílo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Un anuncio é a mensaxe que envía un nodo para dicir que existe. Isto conta os anuncios que oíu un observador, dos que debería ter enviado nos últimos {w}. Conta un só tipo, inundación ou cero saltos, e a tarxeta indica cal.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "Cambia primeiro o nome e despois envíao desde a app. Unha mensaxe de canle non conta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Cambia o nome na app da túa radio e gárdao.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Cambiar as palabras",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-11-02"
   },
   "Channel name, such as #gelderland": {
-    "value": "Nome da canle (opcional)",
+    "value": "Nome da canle, por exemplo #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Canle ou hash, como #ping ou 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Revisa a antena, o cable e a potencia de transmisión.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Mira a rexión predeterminada do nodo. Un repetidor que non coñece esa rexión non retransmite o teu anuncio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Mira a rexión predeterminada da túa radio. Un repetidor que non coñece esa rexión non retransmite o teu anuncio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Revisa a escrita ou borra a busca.",
@@ -6456,6 +6488,11 @@
     "value": "Pechar",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Pechar",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Pechar canles",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connect another radio": {
+    "value": "Conectar outra radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Conéctao na seguinte pantalla. Despois fai a túa pregunta nun chat novo.",
     "_ai": true,
@@ -7466,6 +7508,11 @@
     "value": "Copiar a ligazón a este paquete",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Copy message": {
+    "value": "Copiar mensaxe",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Copiar o id do observador",
@@ -9047,6 +9094,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "Ningún outro observador oe este nodo? Deixa que envíe os seus propios anuncios por MQTT. Moitas veces xa está activado.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Non coincide co que se escoita",
     "_ai": true,
@@ -10218,16 +10270,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Só para toda a malla. Conta cada recepción dun observador, directa e a través de repetidores.",
+    "value": "Conta cada recepción dun observador, directa e a través de repetidores. Para un país ou unha zona: o que recibiron os observadores de alí.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Só para toda a malla. Conta cada recepción dun observador.",
+    "value": "Conta cada recepción dun observador. Para un país ou unha zona: o que recibiron os observadores de alí.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Conta cada recepción, directa ou por repetidores. O SNR é o do último salto.",
@@ -11058,6 +11108,11 @@
     "value": "Busca o teu nodo",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Find your radio by name": {
+    "value": "Busca a túa radio polo nome",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Busca o teu repetidor",
@@ -12314,6 +12369,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Full packet page": {
+    "value": "Páxina completa do paquete",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Pantalla completa",
     "_ai": true,
@@ -12484,6 +12544,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Get a new code": {
+    "value": "Pedir un código novo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Pide un código novo e ponlle ese nome ao teu nodo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Consegue unha radio",
     "_ai": true,
@@ -12613,6 +12683,11 @@
     "value": "Dános acceso a unha conta MQTT que só poida ler. Así a túa rede en directo aparece no mapa. Conectámonos co noso propio client ID, así que as túas conexións non se ven afectadas.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Give your node this name for now": {
+    "value": "Ponlle este nome ao teu nodo por agora",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Dálle ao teu repetidor un prefixo que non use ningún repetidor preto de ti.",
@@ -13038,6 +13113,16 @@
     "value": "Escoitado con {hops} saltos, dos que {lead} non encaixan. A ruta só encaixa en {entry}, o último salto antes do observador.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "Oído ás {time}, pero o código estaba cortado",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "Oído ás {time}, co teu nome anterior",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Oída de volta de 1 repetidor",
@@ -14584,6 +14669,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "Na CLI:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "Na aplicación do teu companion",
     "_ai": true,
@@ -15099,6 +15189,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Is this yours?": {
+    "value": "É teu?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "É teu? Demóstrao",
     "_ai": true,
@@ -15113,6 +15208,16 @@
     "value": "Falta o teu grupo?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "A túa radio está conectada a KiekR por Bluetooth? Desconéctaa alí primeiro.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "A túa radio está conectada a outra app por Bluetooth? Desconéctaa alí primeiro.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "A túa radio está ben configurada?",
@@ -15243,6 +15348,11 @@
     "value": "O nodo non reenvía nada ata que volva, e os seus contadores comezan en 0. Os seus axustes mantéñense. Non podes deter un reinicio.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "Envía mensaxes de texto por radio, sen internet.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "Dá pouco traballo",
@@ -15753,6 +15863,11 @@
     "value": "Último anuncio",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last advert {date}": {
+    "value": "Último anuncio {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "Último fallo: o {date} ás {time}, na tarefa {task}.",
@@ -17274,6 +17389,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Mirar máis atrás",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Busca unha placa ou unha rede",
     "_ai": true,
@@ -18114,6 +18234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured place": {
+    "value": "Lugar medido",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Posición medida",
     "_ai": true,
@@ -18423,6 +18548,11 @@
     "value": "MeshCore en breve",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore en breve",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore é software de código aberto. Permite que radios pequenas e dedicadas pasen mensaxes por unha rede en malla. Funciona sen internet e sen un provedor comercial.",
@@ -19889,6 +20019,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Es novo en MeshCore?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "Primeira vez con MeshCore? Comeza aquí.",
     "_ai": true,
@@ -20028,6 +20163,21 @@
     "value": "Aínda non hai actividade.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No advert for an hour": {
+    "value": "Sen anuncios desde hai unha hora",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "Sen anuncios desde hai {n} días",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "Sen anuncios desde hai {n} horas",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "Non tocaba ningún anuncio nos últimos {w}. Envía un cada {every}.",
@@ -21164,6 +21314,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "Aquí non hai paquetes nestes 10 minutos.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "Non hai paquetes nesta categoría.",
     "_ai": true,
@@ -21183,6 +21338,11 @@
     "value": "Non se observaron paquetes",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Aquí aínda non hai paquetes cunha ruta coñecida.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "Non hai paquetes con este ID de quen envía escoitados sen ruta nesta xanela",
@@ -21808,6 +21968,11 @@
     "value": "Ninguén o reclamou. Pregunta no grupo da súa zona:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Ninguén mediu aínda o seu lugar. O punto está onde el di que está.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Ninguén ofreceu aínda un broker.",
@@ -22949,6 +23114,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Now set the old name back.": {
+    "value": "Agora volve poñer o nome anterior.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Agora volve poñer o nome anterior:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Agora toca máis ou menos onde está a túa radio.",
     "_ai": true,
@@ -23078,6 +23253,11 @@
     "value": "Métricas do observador: {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Observer nearby?": {
+    "value": "Un observador preto?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "Observador liberado.",
@@ -23558,6 +23738,11 @@
     "value": "Firmware de man sen conexión para o LilyGO T-LoRa Pager e o T-Deck, con navegación GPS e mensaxes de equipo por MeshCore e Meshtastic.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Older packets did not load.": {
+    "value": "Os paquetes anteriores non se cargaron.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "As solicitudes máis antigas están cortadas, así que os números son polo menos estes, e unha cela pode dicir non pedido cando a súa solicitude xa non está.",
@@ -24370,10 +24555,9 @@
     "_seeded": "2026-12-24"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Só a partir de anuncios, para toda a malla. Conta cada recepción dun observador.",
+    "value": "Só a partir de anuncios. Conta cada recepción dun observador. Para un país ou unha zona: o que recibiron os observadores de alí.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Só a partir de anuncios. O alcance remóntase a {since}.",
@@ -24426,10 +24610,9 @@
     "_seeded": "2026-12-24"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Só para toda a malla. Só mensaxes en canles, tamén as que non podemos ler.",
+    "value": "Só mensaxes en canles, tamén as que non podemos ler. Para un país ou unha zona: as mensaxes que oíron os observadores de alí.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "Único nodo con este hash escoitado onde escolliches",
@@ -24711,6 +24894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open channel": {
+    "value": "Abrir canle",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Abrir canles",
     "_ai": true,
@@ -24755,6 +24943,11 @@
     "value": "Abre a súa páxina de observador para ver o historial",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Open its page": {
+    "value": "Abrir a súa páxina",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Abrir o mapa",
@@ -24926,6 +25119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open the packet list": {
+    "value": "Abrir a lista de paquetes",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Abrir a páxina do proxecto",
     "_ai": true,
@@ -25090,6 +25288,11 @@
     "value": "Ou escolle \"{add}\" e despois \"{scan}\", e escanea este código.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Ou faino cun código",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Ou busca por código postal",
@@ -25477,10 +25680,9 @@
     "_seeded": "2026-12-24"
   },
   "Packet list": {
-    "value": "Fluxo de paquetes",
+    "value": "Lista de paquetes",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Paquete aínda sen descodificar",
@@ -25491,6 +25693,11 @@
     "value": "Non se atopou o paquete.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packet of {time}": {
+    "value": "Paquete das {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Alcance dos paquetes",
@@ -27111,6 +27318,11 @@
     "value": "Modo preciso",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Prefires non conectala?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Prefixo",
@@ -29542,6 +29754,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported": {
+    "value": "Indicado",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Comunicado por observadores",
     "_ai": true,
@@ -30172,6 +30389,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Route on the map": {
+    "value": "Ruta no mapa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Planificador de rutas",
     "_ai": true,
@@ -30597,6 +30819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Garda o código como nome e envía outro anuncio por inundación.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Gardar o novo contrasinal",
     "_ai": true,
@@ -30758,10 +30985,9 @@
     "_seeded": "2026-11-02"
   },
   "Scroll back and see each packet on the map": {
-    "value": "O paquete máis novo arriba",
+    "value": "Desprázate cara atrás e mira cada paquete no mapa",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Buscar",
@@ -31173,6 +31399,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send a flood advert": {
+    "value": "Envía un anuncio por inundación",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Envía un anuncio por inundación desde a app. Esta páxina cambia en canto un observador o oe.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Envía unha reacción pola malla. MeshCore One e meshcore-open móstrana como reacción baixo esta mensaxe.",
     "_ai": true,
@@ -31182,6 +31418,11 @@
     "value": "Enviar unha mensaxe de proba",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Envía un anuncio de cero saltos. Non necesita repetidor, e o teu propio observador tamén conta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Enviar anuncio",
@@ -32488,6 +32729,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Amosar os {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Amosar os {n}",
     "_ai": true,
@@ -33678,6 +33924,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Algúns repetidores só retransmiten un anuncio por nodo en varios días. Quizais outro repetidor colla o teu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Algúns repetidores só retransmiten un anuncio por nodo en varios días. Un deles é teu? Mira o seu límite de anuncios.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Outra persoa xa ofreceu este broker. Pídelle ao equipo o rol de broker para el.",
     "_ai": true,
@@ -34347,6 +34603,11 @@
     "value": "Segue ocupado: a rexión máis ampla tamén se para. A túa rexión sempre pasa.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Aínda nada despois duns minutos?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Aínda nada? Pregunta ao teu grupo local",
@@ -35893,6 +36154,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The details did not load.": {
+    "value": "Os detalles non se cargaron.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Os detalles non cargaron. Toca o punto outra vez.",
     "_ai": true,
@@ -35947,6 +36213,16 @@
     "value": "A diferenza é maior entre {from} e {to}: {hi} emite entón un {v} do tempo máis ca {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "O punto está no lugar medido, non onde el di que está.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "O punto está onde se atopou no sitio, non onde el di que está.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "Pode que o ciclo de traballo deste ficheiro máis antigo non veña dunha radio, así que o deixamos fóra.",
@@ -36283,6 +36559,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "O último anuncio deste companion foi o {when}. Esta páxina só cambia cando un observador oe un novo. As mensaxes de canle non contan: levan un nome, non a chave do nodo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "O último anuncio que oímos foi o {when}, co nome {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "O último salto da ruta é o repetidor que oíu o propio observador. Un ID curto que encaixa con varios repetidores aparece como código.",
     "_ai": true,
@@ -36587,6 +36873,11 @@
     "value": "O nome da túa radio aparece entón no Ranking, coas celas que visitas e os repetidores que comprobas.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "O nome era {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "O nome que ves aquí é o que o teu nodo envía no seu anuncio. Elíxelo ti, así que escolle un nome que todo o mundo poida ler.",
@@ -37132,6 +37423,11 @@
     "value": "A cola xa está chea: {rest} máis non couberon.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "O máis rápido, sen nome novo nin anuncio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "A axenda de contactos da radio está chea",
@@ -37933,6 +38229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Despois envía outro anuncio por inundación. Ata que chegue, outras radios poden seguir amosando o código. Este sitio conserva o teu nome anterior.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Entón estás a facerlle un favor á malla. O teu observador axuda a mapear a malla: ti e todos vedes onde chegan as mensaxes e onde se atascan. Iso fai a malla máis estable, e todos gañamos o día que caia internet. Só reenvía o que calquera radio ao seu alcance recibe igualmente. Non pode abrir unha canle privada nin unha mensaxe directa, así que falar en privado segue sendo posible. Mantéño acendido.",
     "_ai": true,
@@ -38118,6 +38419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "Este navegador non se pode conectar a unha radio. Usa Chrome en Android, ou Chrome ou Edge nun ordenador.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "Este navegador non pode conectarse a unha radio. Usa Chrome ou Edge nun ordenador ou en Android.",
     "_ai": true,
@@ -38192,6 +38498,11 @@
     "value": "Este gráfico abrangue os últimos 30 días.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This code has expired": {
+    "value": "Este código caducou",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "Este comando pode modificar {name}. Non sabemos se podes desfacelo.",
@@ -38273,6 +38584,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This is another radio": {
+    "value": "Esta é outra radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "As rutas non chegan máis atrás.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Isto non é unha copia de seguranza de axustes de radio.",
     "_ai": true,
@@ -38312,6 +38633,16 @@
     "value": "Esta é a chave privada do teu repetidor. Quen a teña pode actuar como o teu repetidor, así que gárdaa só para ti. Creouna o teu navegador, e esta páxina non a envía a ningures.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "Esta é {capitals}, con maiúsculas. A xente nova coa app MeshCore acaba en {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "Esta chave é de {typed}, con maiúsculas. Aquí as canles hashtag van en minúsculas, así que obtés {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "Esta chave é unha copia dun anuncio de {name} corrompida pola radio: {bits} dos seus 256 bits están invertidos e a sinatura xa non se verifica. Ningunha radio leva esta chave. A páxina existe só porque un observador enviou a trama corrupta.",
@@ -38362,6 +38693,11 @@
     "value": "Esta mensaxe ou perfil xa non existe.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This needs no new name or advert.": {
+    "value": "Non fai falta un nome novo nin un anuncio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Este nodo anúnciase como Companion pero retransmite o tráfico doutros nodos como un repetidor ({n} retransmisións / 24 h). En MeshCore, os companions non repiten por defecto: así o enrutamento queda limpo e evítanse bucles de inundación. O único caso aceptado é Off-Grid Repeat: converter temporalmente un companion nun repetidor para cubrir ocos de cobertura onde non hai un repetidor dedicado. Nun nodo permanente inunda a malla.",
@@ -38637,6 +38973,11 @@
     "value": "Esta radio pertence a outra conta. Desvincúlaa alí primeiro.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "Esta radio non pode asinar",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Esta radio non pode asinar tokens de broker no dispositivo, así que o navegador ten que ler a súa chave privada en local para asinalos. A chave queda neste navegador, nunca se envía a ningures e bórrase da memoria xusto despois de asinar. Permites isto?",
@@ -38967,6 +39308,11 @@
     "value": "A agora",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Ir a agora · {n} novos",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Para falar cun grupo, crea unha canle privada na app de MeshCore. Recibe unha chave secreta, e só lla dás ás persoas coas que queres falar. Nunca a publiques nunha canle pública.",
@@ -39563,6 +39909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Try another spot.": {
+    "value": "Proba noutro sitio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Proba outra palabra ou quita un filtro. Combina palabras con OR, AND e NOT: repeater OR antenna NOT test.",
     "_ai": true,
@@ -39688,6 +40039,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Tipo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Tipo",
     "_ai": true,
@@ -39714,10 +40070,9 @@
     "_seeded": "2026-11-02"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Pega unha chave de canle de 32 caracteres ou unha ligazón meshcore://channel/add. As chaves quedan neste navegador.",
+    "value": "Escribe unha canle hashtag, ou pega unha chave de canle de 32 caracteres ou unha ligazón meshcore://channel/add. As chaves quedan neste navegador.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Escribe unha mensaxe",
@@ -40319,6 +40674,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Use a code": {
+    "value": "Usar un código",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Usa un cable de datos. Algúns cables só cargan.",
     "_ai": true,
@@ -40373,6 +40733,16 @@
     "value": "Usa un emoji ou dúas letras.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Usa só o código como nome e envía outro anuncio por inundación.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Usa só o código. Detrás do teu propio nome pode quedar cortado.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Usa a nosa configuración",
@@ -40499,15 +40869,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verified, this node is yours": {
+    "value": "Verificado, este nodo é teu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Verificado. Agora tes o rol de operador. Xa podes devolverlle ao teu nodo o seu nome.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verify": {
+    "value": "Verificar",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Despois verifícao. Conta cando leva 14 días transmitindo o que oe.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Verifícaa cun código.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Verificar a propiedade",
@@ -40518,6 +40903,21 @@
     "value": "Verifica o teu propio repetidor",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Verifica a túa radio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Verificar {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "Verificar {radio}?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Versión",
@@ -40659,6 +41059,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Wait until we hear it": {
+    "value": "Agarda ata que o oiamos",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Agardando",
     "_ai": true,
@@ -40778,6 +41183,11 @@
     "value": "Mira como viaxan os paquetes de nodo en nodo segundo os escoitan os observadores.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "Engadimos {name}. En minúsculas, como na app MeshCore.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Xa lemos un broker neste enderezo. Pídelle ao equipo o rol de broker para el.",
@@ -40913,6 +41323,11 @@
     "value": "Agora non podemos gardar un contrasinal. Téntao máis tarde ou avisa ao equipo.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We check every 15 seconds.": {
+    "value": "Comprobámolo cada 15 segundos.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Estamos comprobando a malla…",
@@ -42679,6 +43094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "Pásaste a {name}, en minúsculas? A xente nova coa app MeshCore só acaba aí.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Vento",
     "_ai": true,
@@ -43249,6 +43669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Podes pechar esta xanela. A campá avísate cando oiamos o código.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Podes pechar esta xanela. O código vale ata as {time}, e a campá avísate cando o oiamos.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "Podes ter 5 ofertas abertas á vez. Retira primeiro unha.",
     "_ai": true,
@@ -43303,6 +43733,11 @@
     "value": "Escolles onde che chega en [Avisos].",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "Conectaches {radio}. Esta páxina trata de {node}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Controlas o teu companion desde o teléfono ou o ordenador. Despois o teu companion envía as túas mensaxes por radio ao repetidor máis próximo. Desde alí saltan de tellado en tellado ata chegar ao destinatario. Estas radios cobren varios quilómetros.",
@@ -43538,6 +43973,11 @@
     "value": "Grupo novo de MeshCore e Meshtastic para uns 25 km arredor do Steinhuder Meer, ao oeste de Hannover, coa canle #mesh-stm e a rexión de-ni-stm.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "O teu observador KiekR segue sen verificar. Conta igual que antes.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "A túa radio MeshCore, no peto. KiekR é unha app gratuíta para iPhone e Android. Emparéllase coa túa radio por Bluetooth.",
@@ -44318,6 +44758,11 @@
     "value": "A configuración da túa radio decide que radios poden falar coa túa. Configuración mostra a que debes usar.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "A túa radio asina un código. A súa chave privada queda na radio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "A túa radio asina un código. A chave queda na radio.",
@@ -45974,6 +46419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "de {a} a {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "desde o {date}",
     "_ai": true,
@@ -47074,6 +47524,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "live in this area": {
+    "value": "en directo nesta zona",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "grupos locais",
     "_ai": true,
@@ -47793,6 +48248,11 @@
     "value": "non usado por ningún repetidor",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "not valid": {
+    "value": "non válida",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "nada",
@@ -50389,6 +50849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "válida",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "vía",
     "_ai": true,
@@ -51934,6 +52399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "{name} xa está na lista. Non necesitas unha chave.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "Radio conectada: {name}",
     "_ai": true,
@@ -51998,6 +52468,16 @@
     "value": "{name} está na túa radio.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "{name} é a app KiekR nun teléfono. A app ten a súa propia chave, así que non se pode verificar aquí. A túa radio si.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "{name} é a app KiekR nun teléfono. A app ten a súa propia chave, así que non se pode verificar aquí. A túa radio si: conéctaa e listo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "{name} é a canle con máis actividade en {where}, con {n} mensaxes.",
@@ -54224,6 +54704,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "{n} persoas aínda escriben en {capitals}. A app MeshCore só coñece {name}. Coñécelas? Pídelles que cambien.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} por min",
     "_ai": true,
@@ -54979,6 +55464,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, a menos de 100 m, fixado no sitio o {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, a {km} km de aquí",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "O {p} % dos paquetes retransmitidos non se puido asignar a un só repetidor.",
     "_ai": true,
@@ -55038,6 +55533,11 @@
     "value": "{question}: por debaixo de {limit}",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "{radio} é túa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} recepcións/hora, {uniq} paquetes únicos/hora (cobertura {ratio}x)",
