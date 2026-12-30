@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Įvertis pagal paketų skaičių ir dydį, su radijo nustatymais, kuriuos praneša dauguma ten esančių stebėtojų. Visam tinklui paketas skaičiuojamas kartą, be pakartojimų; šaliai ar sričiai skaičiuojamas kiekvienas priėmimas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Tai įvertis. SNR turi tik atkeliavę paketai, todėl silpnas ryšys čia atrodo geresnis, nei yra. Tik ryšiai su stebėtojais, viena kryptimi, nuo 5 priėmimų.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average SNR": {
+    "value": "Vidutinis SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "Vidutinis SNR paskutiniame šuolyje",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "Vidutinis visų priėmimų SNR, per dieną, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "Vidutinis visų priėmimų SNR, per valandą, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "Vidutinis SNR {mean} dB, svyruoja {sd} dB aukštyn ir žemyn, per {n} priėmimų be tarpinio retransliatoriaus.",
@@ -8494,6 +8514,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Data per packet type": {
+    "value": "Duomenys pagal paketo tipą",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Duomenimis paremti pasiūlymai, kur naujas retransliatorius ar stebėtojas padėtų mesh tinklui. Surikiuoti, su parodytais motyvais.",
     "_ai": true,
@@ -9998,6 +10023,11 @@
     "value": "Eterio laikas, kurį filtras sutaupė mesh tinklui, apytiksliai",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Apytikslės eterio minutės, per dieną, pagal paketo tipą, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Apskaičiuota vieta",
@@ -14563,6 +14593,11 @@
     "value": "ID dydžiai",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Visų mazgų ID dydžiai",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Retransliatorių ID dydžiai",
@@ -22534,6 +22569,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Mazgai, kuriuos girdėjo stebėtojai, pagal ID dydį, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Mazgai, pasiūlę šią kampaniją: {total}. Turi visus {pages} puslapius: {held}.",
     "_ai": true,
@@ -23809,6 +23849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Paskutinio šuolio, tiesiogiai arba per retransliatorių. 0 dB yra įprasta reikšmė.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Paskutinio šuolio, tiesiogiai arba per retransliatorių. Arčiau 0 yra stipriau.",
     "_ai": true,
@@ -24658,6 +24703,11 @@
     "value": "Viena eilutė dviem retransliatoriams, vienas langelis dienai, nuo {from} iki {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Viena eilutė paketo tipui, vienas langelis dienai su vidutiniu SNR, nuo {from} iki {to}. Stipresnė spalva reiškia geresnį signalą.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Viena sekundė rodo {amount}.",
@@ -30934,6 +30984,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR per dieną",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR kiekvienam šuoliui",
     "_ai": true,
@@ -30953,6 +31008,11 @@
     "value": "SNR pagal stebėtoją",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR pagal paketo tipą",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "SNR tendencija",
@@ -34039,6 +34099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Visų paketų dydis kB, per dieną, pagal paketo tipą, nuo {from} iki {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Taško, skrendančio nuo siuntėjo iki gavėjo, dydis kartu su apskritimu aplink jį",
     "_ai": true,
@@ -36884,6 +36949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "Didžiausias ID, su kuriuo mazgas siuntė skelbimą, koks jis žinomas dabar, taip pat ir ankstesnėms dienoms.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "Didžiausias ID, su kuriuo retransliatorius siuntė skelbimą, koks jis žinomas dabar, taip pat ir ankstesnėms dienoms.",
     "_ai": true,
@@ -38464,6 +38534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Skaičiuojamas visas paketas kartu su antrašte. Visam tinklui paketas skaičiuojamas kartą; šaliai ar sričiai skaičiuojamas kiekvienas priėmimas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "Visas laikotarpis per {n} sek., su nuoroda į šį puslapį.",
     "_ai": true,
@@ -39539,6 +39614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Eterio laikas pagal paketo tipą",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Laikotarpis",
     "_ai": true,
@@ -40528,6 +40608,11 @@
     "value": "Tipai iš adreso: {list}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Types of packet": {
+    "value": "Paketų tipai",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Turkija",
@@ -45724,6 +45809,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "an estimate, in minutes per day": {
+    "value": "įvertis, minutėmis per dieną",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "čia papildomas stebėtojas duotų daugiausia",
     "_ai": true,
@@ -45873,6 +45963,11 @@
     "value": "vidutinis RSSI",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "vidutinis SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "vidutinis SNR ir priėmimai per valandą, {window}",
@@ -47319,6 +47414,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "kaip gerai viskas atkeliauja",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "kaip gerai jis girdi kiekvieną kaimyną",
     "_ai": true,
@@ -47514,6 +47614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "kB per dieną",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "kilometrais",
     "_ai": true,
@@ -47663,6 +47768,11 @@
     "value": "ką tik",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz juostos plotis",
@@ -48153,6 +48263,16 @@
     "value": "min. {min}, maks. {max}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "minute": {
+    "value": "min.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "min.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "daugiau",
@@ -50664,6 +50784,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "aukščiausias SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "aukščiausias oro slėgis",
     "_ai": true,
@@ -51508,6 +51633,11 @@
     "value": "kurie retransliatoriai daugiausia persiunčia vienas kitam",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "kuris tipas atkeliauja geriausiai",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "iš ko jis išgirdo paketą",
@@ -53499,6 +53629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "{name} vidutiniškai priėmė esant {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: pusė ryšių trumpesni nei {half} km, 9 iš 10 trumpesni nei {most} km.",
     "_ai": true,
@@ -53584,6 +53719,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "Per {k} valandas, kai buvo {top}, vidutinis {name} SNR buvo {hi} dB, kitomis valandomis {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: per {k} val. su {top} buvo aktyvūs {hi} stebėtojų, kitomis valandomis {lo}.",
     "_ai": true,
@@ -53628,6 +53768,11 @@
     "value": "{name}: aiškaus skirtumo nuo aplinkinių nėra",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: per šias {days} d. nieko nebuvo priimta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: stebėtojai daugiausia paketų girdi tarp {from} ir {to}: {v} per valandą, palyginti su {low} {lowAt}.",
@@ -53754,6 +53899,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "Per {k} dienas, kai buvo {top}, vidutinis {name} SNR buvo {hi} dB, kitomis dienomis {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: per {k} d. su {top} buvo 1 mazgas, kitomis dienomis {lo}.",
     "_ai": true,
@@ -53873,6 +54023,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: {top} atkeliavo vidutiniškai {v} dB, tai vienintelis girdėtas tipas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: geriausiai atkeliavo {top}, vidutiniškai {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: daugiausia duomenų užėmė {top}, {p} visų baitų.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: daugiausia eterio laiko užėmė {top}, {p} viso laiko.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: judriausias kanalas buvo {top}, su {n} žinutėmis per {days} d.",
@@ -55918,6 +56088,11 @@
     "value": "{p} % persiųstų paketų nepavyko priskirti vienam retransliatoriui.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "{p} visų mazgų naudoja {top} dydžio ID.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "{p} priėmimų",

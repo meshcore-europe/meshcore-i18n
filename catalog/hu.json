@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Becslés a csomagok számából és méretéből, azokkal a rádióbeállításokkal, amelyeket az ottani megfigyelők többsége jelent. A teljes hálózatnál egy csomag egyszer számít, az ismétlései nélkül; egy országnál vagy területnél minden vétel számít.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Becslés. Csak a megérkezett csomagoknak van SNR-je, ezért egy gyenge kapcsolat itt jobbnak látszik, mint amilyen. Csak megfigyelőkhöz vezető kapcsolatok, egy irányban, 5 vételtől.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average SNR": {
+    "value": "Átlagos SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "Átlagos SNR az utolsó ugrásnál",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "Az összes vétel átlagos SNR-je, naponta, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "Az összes vétel átlagos SNR-je, óránként, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "Átlagos SNR {mean} dB, {sd} dB-t ingadozik fel és le, {n} átjátszó nélkül hallott vétel alapján.",
@@ -8494,6 +8514,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Data per packet type": {
+    "value": "Adat csomagtípusonként",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Adatokon alapuló javaslatok arra, hol segítene a meshnek egy új átjátszó vagy megfigyelő. Rangsorolva, az indoklással együtt.",
     "_ai": true,
@@ -9998,6 +10023,11 @@
     "value": "Adásidő, amelyet a szűrő megtakarított a mesh-nek, becslés",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Becsült adásidő percben, naponta, csomagtípusonként, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Becsült pozíció",
@@ -14563,6 +14593,11 @@
     "value": "ID-méretek",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Az összes csomópont ID-méretei",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Az átjátszók ID-méretei",
@@ -22534,6 +22569,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Csomópontok, amelyeket megfigyelők hallottak, ID-méret szerint, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "A kampányt felajánló csomópontok: {total}. Mind a(z) {pages} oldallal rendelkezik: {held}.",
     "_ai": true,
@@ -23809,6 +23849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Az utolsó ugrásé, közvetlenül vagy átjátszón át. A 0 dB szokásos érték.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Az utolsó ugrásé, közvetlenül vagy átjátszón át. A 0-hoz közelebbi érték erősebb.",
     "_ai": true,
@@ -24658,6 +24703,11 @@
     "value": "Átjátszópáronként egy sor, naponta egy cella, {from} és {to} között.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Csomagtípusonként egy sor, naponta egy cella az átlagos SNR-rel, {from} és {to} között. Az erősebb szín jobb jelet jelent.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Egy másodperc {amount} időt mutat.",
@@ -30934,6 +30984,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR naponta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR ugrásonként",
     "_ai": true,
@@ -30953,6 +31008,11 @@
     "value": "SNR megfigyelőnként",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR csomagtípusonként",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "SNR alakulása",
@@ -34039,6 +34099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Az összes csomag mérete kB-ban, naponta, csomagtípusonként, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "A küldőtől a vevőig repülő pont mérete, a körülötte lévő körrel",
     "_ai": true,
@@ -36884,6 +36949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "A legnagyobb ID, amellyel egy csomópont advertet küldött, ahogy most ismerjük, a korábbi napokra is.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "A legnagyobb ID, amellyel egy átjátszó advertet küldött, ahogy most ismerjük, a korábbi napokra is.",
     "_ai": true,
@@ -38464,6 +38534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "A teljes csomag számít, a fejléccel együtt. A teljes hálózatnál egy csomag egyszer számít; egy országnál vagy területnél minden vétel számít.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "A teljes időszak {n} másodpercben, az oldalra mutató linkkel.",
     "_ai": true,
@@ -39539,6 +39614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Adásidő csomagtípusonként",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Időtartam",
     "_ai": true,
@@ -40528,6 +40608,11 @@
     "value": "Típusok a címből: {list}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Types of packet": {
+    "value": "Csomagtípusok",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Törökország",
@@ -45724,6 +45809,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "an estimate, in minutes per day": {
+    "value": "becslés, percben, naponta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "egy újabb megfigyelő itt adja a legtöbbet",
     "_ai": true,
@@ -45873,6 +45963,11 @@
     "value": "átlagos RSSI",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "átlagos SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "átlagos SNR és vételek óránként, {window}",
@@ -47319,6 +47414,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "milyen jól érkezik minden",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "milyen jól hallja az egyes szomszédokat",
     "_ai": true,
@@ -47514,6 +47614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "kB-ban, naponta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "kilométerben",
     "_ai": true,
@@ -47663,6 +47768,11 @@
     "value": "az imént",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz sávszélesség",
@@ -48153,6 +48263,16 @@
     "value": "min. {min}, max. {max}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "minute": {
+    "value": "perc",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "perc",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "többet",
@@ -50664,6 +50784,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "a legmagasabb SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "a legmagasabb légnyomás",
     "_ai": true,
@@ -51508,6 +51633,11 @@
     "value": "mely átjátszók adnak át egymásnak a legtöbbet",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "melyik típus érkezik a legjobban",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "kitől hallotta a csomagot",
@@ -53499,6 +53629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "{name} átlagosan {v} dB-mel vett.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: a kapcsolatok fele rövidebb {half} km-nél, 10-ből 9 rövidebb {most} km-nél.",
     "_ai": true,
@@ -53584,6 +53719,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "Azon a {k} órában, amikor {top} volt, {name} átlagos SNR-je {hi} dB volt, a többi órában {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: azon a(z) {k} órában, amikor {top} volt, {hi} megfigyelő volt aktív, a többi órában {lo}.",
     "_ai": true,
@@ -53628,6 +53768,11 @@
     "value": "{name}: nincs egyértelmű különbség a közeliekhez képest",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: ebben a(z) {days} napban semmi sem érkezett.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: a megfigyelők {from} és {to} között hallják a legtöbb csomagot: óránként {v}, szemben a(z) {lowAt} időpontbeli {low} értékkel.",
@@ -53754,6 +53899,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "Azon a {k} napon, amikor {top} volt, {name} átlagos SNR-je {hi} dB volt, a többi napon {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: azon a(z) {k} napon, amikor {top} volt, 1 csomópont volt, a többi napon {lo}.",
     "_ai": true,
@@ -53873,6 +54023,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: {top} átlagosan {v} dB-lel érkezett, ez volt az egyetlen hallott típus.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: {top} érkezett a legjobban, átlagosan {v} dB-lel.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: {top} vitte a legtöbb adatot, az összes bájt {p} részét.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: {top} vitte a legtöbb adásidőt, az összes {p} részét.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: {top} volt a legforgalmasabb csatorna, {n} üzenettel {days} nap alatt.",
@@ -55918,6 +56088,11 @@
     "value": "A továbbított csomagok {p} %-át nem lehetett egyetlen átjátszóhoz kötni.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "Az összes csomópont {p} része {top} méretű ID-t használ.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "a vételek {p} része",

@@ -3369,6 +3369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Une estimation d'après le nombre de paquets et leur taille, avec les réglages radio que la plupart des observateurs y signalent. Pour tout le réseau, un paquet compte une fois, sans ses répétitions ; pour un pays ou une zone, chaque réception compte.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Une estimation. Seuls les paquets arrivés ont un SNR, donc une liaison faible paraît ici meilleure qu'en réalité. Seulement les liaisons vers des observateurs, dans un sens, à partir de 5 réceptions.",
     "_ai": true,
@@ -4379,10 +4384,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average SNR": {
+    "value": "SNR moyen",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "SNR moyen au dernier saut",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "SNR moyen de toutes les réceptions, par jour, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "SNR moyen de toutes les réceptions, par heure, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "SNR moyen {mean} dB, varie de {sd} dB vers le haut et vers le bas, sur {n} réceptions entendues sans répéteur entre eux.",
@@ -8504,6 +8524,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Data per packet type": {
+    "value": "Données par type de paquet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Suggestions fondées sur les données : où un nouveau répéteur ou observateur aiderait le maillage. Classées, avec le raisonnement affiché.",
     "_ai": true,
@@ -10023,6 +10048,11 @@
     "value": "Temps d'antenne que le filtre a économisé au maillage, estimé",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Minutes d'antenne estimées, par jour, par type de paquet, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Position estimée",
@@ -14588,6 +14618,11 @@
     "value": "Tailles d'ID",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Tailles d'ID de tous les nœuds",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Tailles d'ID des répéteurs",
@@ -22584,6 +22619,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Nœuds que des observateurs ont entendus, par taille d'ID, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Nœuds qui ont proposé cette campagne : {total}. Détenant les {pages} pages : {held}.",
     "_ai": true,
@@ -23859,6 +23899,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Du dernier saut, directement ou par un répéteur. 0 dB est une valeur normale.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Du dernier saut, directement ou par un répéteur. Plus c'est proche de 0, plus c'est fort.",
     "_ai": true,
@@ -24708,6 +24753,11 @@
     "value": "Une ligne pour deux répéteurs, une case par jour, du {from} au {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Une ligne par type de paquet, une case par jour avec le SNR moyen, du {from} au {to}. Une couleur plus forte veut dire un meilleur signal.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Une seconde montre {amount}.",
@@ -30989,6 +31039,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR par jour",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR par saut",
     "_ai": true,
@@ -31008,6 +31063,11 @@
     "value": "SNR par observateur",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR par type de paquet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "Tendance du SNR",
@@ -34114,6 +34174,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Taille de tous les paquets en kB, par jour, par type de paquet, du {from} au {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Taille du point qui va de l'émetteur au récepteur, avec le cercle autour",
     "_ai": true,
@@ -36964,6 +37029,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "Le plus grand ID avec lequel un nœud a envoyé une annonce, tel que nous le connaissons maintenant, aussi pour les jours d'avant.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "Le plus grand ID avec lequel un répéteur a envoyé une annonce, tel que nous le connaissons maintenant, aussi pour les jours d'avant.",
     "_ai": true,
@@ -38544,6 +38614,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Le paquet entier compte, en-tête compris. Pour tout le réseau, un paquet compte une fois ; pour un pays ou une zone, chaque réception compte.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "Toute la période en {n} secondes, avec un lien vers cette page.",
     "_ai": true,
@@ -39619,6 +39694,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Temps d'antenne par type de paquet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Période",
     "_ai": true,
@@ -40608,6 +40688,11 @@
     "value": "Types depuis l'adresse : {list}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Types of packet": {
+    "value": "Types de paquet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Türkiye",
@@ -45804,6 +45889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "an estimate, in minutes per day": {
+    "value": "une estimation, en minutes par jour",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "un observateur de plus apporte le plus ici",
     "_ai": true,
@@ -45953,6 +46043,11 @@
     "value": "RSSI moyen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "SNR moyen",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "SNR moyen et réceptions par heure, {window}",
@@ -47399,6 +47494,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "à quel point tout arrive bien",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "à quel point il entend chaque voisin",
     "_ai": true,
@@ -47594,6 +47694,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "en kB par jour",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "en kilomètres",
     "_ai": true,
@@ -47743,6 +47848,11 @@
     "value": "à l'instant",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz de bande passante",
@@ -48233,6 +48343,16 @@
     "value": "min {min}, max {max}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "minute": {
+    "value": "minute",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "minutes",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "de plus",
@@ -50744,6 +50864,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "le SNR le plus élevé",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "la pression atmosphérique la plus élevée",
     "_ai": true,
@@ -51588,6 +51713,11 @@
     "value": "quels répéteurs se transmettent le plus",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "quel type arrive le mieux",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "de qui il a entendu le paquet",
@@ -53579,6 +53709,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "{name} a reçu à {v} dB en moyenne.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name} : la moitié des liaisons font moins de {half} km, 9 sur 10 moins de {most} km.",
     "_ai": true,
@@ -53664,6 +53799,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "Les {k} heures avec {top}, le SNR moyen de {name} était de {hi} dB, les autres heures {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name} : pendant les {k} heures avec {top}, {hi} observateurs étaient actifs, pendant les autres heures {lo}.",
     "_ai": true,
@@ -53708,6 +53848,11 @@
     "value": "{name} : pas de différence claire avec les observateurs proches",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name} : rien n'a été reçu pendant ces {days} jours.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name} : les observateurs entendent le plus de paquets entre {from} et {to} : {v} par heure, contre {low} à {lowAt}.",
@@ -53834,6 +53979,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "Les {k} jours avec {top}, le SNR moyen de {name} était de {hi} dB, les autres jours {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name} : les {k} jours avec {top}, il y avait 1 nœud, les autres jours {lo}.",
     "_ai": true,
@@ -53953,6 +54103,26 @@
     "value": "{name} : {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name} : {top} est arrivé avec {v} dB en moyenne, le seul type entendu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name} : {top} est arrivé le mieux, avec {v} dB en moyenne.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name} : {top} a pris le plus de données, {p} de tous les octets.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name} : {top} a pris le plus de temps d'antenne, {p} du total.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name} : {top} était le canal le plus actif, avec {n} messages en {days} jours.",
@@ -55998,6 +56168,11 @@
     "value": "{p} % des paquets relayés n'ont pas pu être attribués à un seul répéteur.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "{p} de tous les nœuds utilisent des ID de {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "{p} des réceptions",

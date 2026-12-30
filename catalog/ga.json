@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Meastachán ó líon na bpaicéad agus a méid, leis na socruithe raidió a thuairiscíonn formhór na mbreathnóirí ansin. Don líonra iomlán áirítear paicéad uair amháin, gan a chuid athsheoltaí; do thír nó ceantar áirítear gach glacadh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Meastachán. Níl SNR ach ag paicéid a tháinig, mar sin breathnaíonn nasc lag níos fearr anseo ná mar atá sé. Naisc le breathnóirí amháin, i dtreo amháin, ó 5 ghlacadh.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average SNR": {
+    "value": "Meán-SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "Meán-SNR ag an léim dheireanach",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "Meán-SNR na nglacthaí go léir, in aghaidh an lae, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "Meán-SNR na nglacthaí go léir, in aghaidh na huaire, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "Meán SNR {mean} dB, athraíonn sé {sd} dB suas agus síos, thar {n} glacadh a chualathas gan athsheoltóir eatarthu.",
@@ -8489,6 +8509,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Data per packet type": {
+    "value": "Sonraí de réir cineál paicéid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Moltaí bunaithe ar shonraí faoin áit a gcabhródh athsheoltóir nó breathnóir nua leis an mogalra. Rangaithe, agus an réasúnaíocht le feiceáil.",
     "_ai": true,
@@ -9993,6 +10018,11 @@
     "value": "Am craolta a shábháil an scagaire don mhogalra, measta",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Nóiméid chraolta mheasta, in aghaidh an lae, de réir cineál paicéid, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Suíomh measta",
@@ -14558,6 +14588,11 @@
     "value": "Méideanna ID",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Méideanna ID na nód go léir",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Méideanna ID na n-athsheoltóirí",
@@ -22529,6 +22564,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Nóid a chuala breathnóirí, de réir méid ID, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Nóid a thairg an feachtas seo: {total}. Gach ceann de na {pages} leathanach acu: {held}.",
     "_ai": true,
@@ -23804,6 +23844,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Den léim dheireanach, go díreach nó trí athsheoltóir. Is gnáthluach é 0 dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Den léim dheireanach, go díreach nó trí athsheoltóir. Níos gaire do 0 is ea is láidre.",
     "_ai": true,
@@ -24653,6 +24698,11 @@
     "value": "Ró amháin do gach dhá athsheoltóir, cill amháin sa lá, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Ró amháin do gach cineál paicéid, cill amháin sa lá leis an meán-SNR, {from} go {to}. Is ionann dath níos láidre agus comhartha níos fearr.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Taispeánann soicind amháin {amount}.",
@@ -30929,6 +30979,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR sa lá",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR in aghaidh na léime",
     "_ai": true,
@@ -30948,6 +31003,11 @@
     "value": "SNR de réir breathnóra",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR de réir cineál paicéid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "Treocht SNR",
@@ -34034,6 +34094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Méid na bpaicéad go léir in kB, in aghaidh an lae, de réir cineál paicéid, {from} go {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Méid an phoinc a eitlíonn ón seoltóir go dtí an glacadóir, leis an gciorcal timpeall air",
     "_ai": true,
@@ -36879,6 +36944,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "An ID is mó lenar sheol nód fógra, mar is eol dúinn anois é, do na laethanta roimhe sin freisin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "An ID is mó lenar sheol athsheoltóir fógra, mar is eol dúinn anois é, do na laethanta roimhe sin freisin.",
     "_ai": true,
@@ -38459,6 +38529,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Áirítear an paicéad iomlán, an ceanntásc san áireamh. Don líonra iomlán áirítear paicéad uair amháin; do thír nó ceantar áirítear gach glacadh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "An tréimhse iomlán in {n} soicind, le nasc chuig an leathanach seo.",
     "_ai": true,
@@ -39534,6 +39609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Am craolta de réir cineál paicéid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Raon ama",
     "_ai": true,
@@ -40523,6 +40603,11 @@
     "value": "Cineálacha ón seoladh: {list}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Types of packet": {
+    "value": "Cineálacha paicéid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "An Tuirc",
@@ -45719,6 +45804,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "an estimate, in minutes per day": {
+    "value": "meastachán, i nóiméid in aghaidh an lae",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "is anseo is mó a chuireann breathnóir breise leis",
     "_ai": true,
@@ -45868,6 +45958,11 @@
     "value": "meán-RSSI",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "meán-SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "meán-SNR agus glacthaí in aghaidh na huaire, {window}",
@@ -47314,6 +47409,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "cé chomh maith is a thagann gach rud isteach",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "cé chomh maith a chloiseann sé gach comharsa",
     "_ai": true,
@@ -47509,6 +47609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "in kB in aghaidh an lae",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "i gciliméadair",
     "_ai": true,
@@ -47658,6 +47763,11 @@
     "value": "anois díreach",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz leithead banda",
@@ -48148,6 +48258,16 @@
     "value": "íos {min}, uas {max}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "minute": {
+    "value": "nóiméad",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "nóiméad",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "níos mó",
@@ -50659,6 +50779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "an SNR is airde",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "an t-aerbhrú is airde",
     "_ai": true,
@@ -51503,6 +51628,11 @@
     "value": "cé na hathsheoltóirí is mó a sheolann ar aghaidh chuig a chéile",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "cén cineál is fearr a thagann isteach",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "cé uaidh ar chuala sé an paicéad",
@@ -53494,6 +53624,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "Ghlac {name} ag {v} dB ar an meán.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: tá leath na naisc níos giorra ná {half} km, 9 as 10 níos giorra ná {most} km.",
     "_ai": true,
@@ -53579,6 +53714,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "Ar na {k} uair le {top}, ba é {hi} dB meán-SNR {name}, ar na huaireanta eile {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: sna {k} uair le {top}, bhí {hi} breathnóir gníomhach, sna huaireanta eile {lo}.",
     "_ai": true,
@@ -53623,6 +53763,11 @@
     "value": "{name}: gan difríocht shoiléir leis an gceantar",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: ní bhfuarthas aon rud sna {days} lá seo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: cloiseann breathnóirí an líon is mó paicéad idir {from} agus {to}: {v} in aghaidh na huaire, i gcoinne {low} ag {lowAt}.",
@@ -53749,6 +53894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "Ar na {k} lá le {top}, ba é {hi} dB meán-SNR {name}, ar na laethanta eile {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: ar na {k} lá le {top}, bhí 1 nód ann, ar na laethanta eile {lo}.",
     "_ai": true,
@@ -53868,6 +54018,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: tháinig {top} isteach le {v} dB ar an meán, an t-aon chineál a chualathas.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: is é {top} is fearr a tháinig isteach, le {v} dB ar an meán.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: is é {top} a thóg an méid is mó sonraí, {p} de na bearta go léir.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: is é {top} a thóg an t-am craolta is mó, {p} den iomlán.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: ba é {top} an cainéal ba ghnóthaí, le {n} teachtaireacht i {days} lá.",
@@ -55913,6 +56083,11 @@
     "value": "Níorbh fhéidir {p} % de na paicéid athsheolta a cheangal le hathsheoltóir amháin.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "Úsáideann {p} de na nóid go léir ID de {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "{p} de na glacthaí",
