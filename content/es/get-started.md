@@ -84,7 +84,7 @@ Después ponle un nombre a tu nodo. Todos en la malla pueden verlo, así que dej
 3. **Dale tiempo a tu lista de contactos.** Alguien aparece ahí cuando su anuncio te llega. Los repetidores envían un anuncio por inundación cada 47 horas por defecto, así que una lista vacía el primer día es normal.
 4. **Añade a alguien a mano.** No hace falta esperar a un anuncio: escanea el código QR de su nodo con la app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) muestra uno en la página de cada nodo que ha oído.
 5. **Envía un mensaje privado.** Abre un contacto y escribe. La otra persona también tiene que tenerte como contacto.
-6. **Añade un canal.** Toca los 3 puntos de arriba a la derecha en la app, elige *Add Channel* y luego *Join a Hashtag Channel*, y escribe el nombre. Usa `#test` para hacer pruebas. Tu [grupo local](/community/) sabe qué canales están activos cerca de ti, como `#nl`.
+6. **Añade un canal.** Toca los 3 puntos de arriba a la derecha en la app, elige *Añadir canal* y luego *Unirse a un canal hashtag*, y escribe el nombre. Usa `#test` para hacer pruebas. Tu [grupo local](/community/) sabe qué canales están activos cerca de ti, como `#nl`.
 
 ¿Quieres conocer a los demás en persona? Mira los [encuentros](/meetings/) cerca de ti.
 

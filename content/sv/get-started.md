@@ -84,7 +84,7 @@ Använder ditt område inga regioner? Lämna fältet tomt.
 3. **Ge kontaktlistan tid.** Någon dyker upp där när deras advert når dig. Repeatrar skickar som standard en flood-advert var 47:e timme, så en tom lista första dagen är normalt.
 4. **Lägg till någon för hand.** Du behöver inte vänta på en advert: skanna QR-koden för deras nod med appen. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) visar en på sidan för varje nod den har hört.
 5. **Skicka ett privat meddelande.** Öppna en kontakt och skriv. Den andra personen måste också ha dig som kontakt.
-6. **Lägg till en kanal.** Tryck på de 3 prickarna uppe till höger i appen, välj *Add Channel* och sedan *Join a Hashtag Channel*, och skriv namnet. Använd `#test` för att prova dig fram. Din [lokala grupp](/community/) vet vilka kanaler som är aktiva nära dig, som `#nl`.
+6. **Lägg till en kanal.** Tryck på de 3 prickarna uppe till höger i appen, välj *Lägg till kanal* och sedan *Gå med i en hashtagkanal*, och skriv namnet. Använd `#test` för att prova dig fram. Din [lokala grupp](/community/) vet vilka kanaler som är aktiva nära dig, som `#nl`.
 
 Vill du träffa de andra på riktigt? Se [träffarna](/meetings/) nära dig.
 
