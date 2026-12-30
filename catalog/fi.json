@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Arvio pakettien määrästä ja koosta niillä radioasetuksilla, jotka useimmat sikäläiset tarkkailijat ilmoittavat. Koko verkossa paketti lasketaan kerran ilman toistoja; maalle tai alueelle lasketaan jokainen vastaanotto.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Arvio. Vain perille tulleilla paketeilla on SNR, joten heikko yhteys näyttää tässä paremmalta kuin on. Vain yhteydet tarkkailijoihin, yhteen suuntaan, 5 vastaanotosta alkaen.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average SNR": {
+    "value": "Keskimääräinen SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "Keskimääräinen SNR viimeisellä hypyllä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "Kaikkien vastaanottojen keskimääräinen SNR, päivässä, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "Kaikkien vastaanottojen keskimääräinen SNR, tunnissa, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "SNR:n keskiarvo {mean} dB, vaihtelee {sd} dB ylös ja alas, {n} vastaanotosta ilman välissä olevaa toistinta.",
@@ -8494,6 +8514,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Data per packet type": {
+    "value": "Data pakettityypin mukaan",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Dataan perustuvat ehdotukset siitä, missä uusi toistin tai tarkkailija auttaisi meshiä. Järjestetty paremmuusjärjestykseen, perustelut näkyvissä.",
     "_ai": true,
@@ -9998,6 +10023,11 @@
     "value": "Lähetysaika, jonka suodatin on säästänyt meshiltä, arvio",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Arvioitu lähetysaika minuutteina, päivässä, pakettityypin mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Arvioitu sijainti",
@@ -14563,6 +14593,11 @@
     "value": "ID-koot",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Kaikkien solmujen ID-koot",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Toistinten ID-koot",
@@ -22534,6 +22569,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Tarkkailijoiden kuulemat solmut ID-koon mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Tätä kampanjaa tarjonneet solmut: {total}. Kaikki {pages} sivua hallussa: {held}.",
     "_ai": true,
@@ -23809,6 +23849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Viimeisen hypyn, suoraan tai toistimen kautta. 0 dB on tavallinen arvo.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Viimeisen hypyn, suoraan tai toistimen kautta. Mitä lähempänä 0:aa, sitä vahvempi.",
     "_ai": true,
@@ -24658,6 +24703,11 @@
     "value": "Yksi rivi kahta toistinta kohti, yksi ruutu päivää kohti, {from}–{to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Yksi rivi pakettityyppiä kohti, yksi ruutu päivää kohti ja siinä keskimääräinen SNR, {from}–{to}. Vahvempi väri on parempi signaali.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Yksi sekunti näyttää {amount}.",
@@ -30934,6 +30984,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR päivässä",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR hypyittäin",
     "_ai": true,
@@ -30953,6 +31008,11 @@
     "value": "SNR tarkkailijoittain",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR pakettityypin mukaan",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "SNR-trendi",
@@ -34039,6 +34099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Kaikkien pakettien koko kilotavuina (kB), päivässä, pakettityypin mukaan, {from}–{to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Lähettäjältä vastaanottajalle lentävän pisteen koko ympyröineen",
     "_ai": true,
@@ -36884,6 +36949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "Suurin ID, jolla solmu on lähettänyt ilmoituksen, sellaisena kuin sen nyt tunnemme, myös aiemmille päiville.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "Suurin ID, jolla toistin on lähettänyt ilmoituksen, sellaisena kuin sen nyt tunnemme, myös aiemmille päiville.",
     "_ai": true,
@@ -38464,6 +38534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Mukaan lasketaan koko paketti otsikkoineen. Koko verkossa paketti lasketaan kerran; maalle tai alueelle lasketaan jokainen vastaanotto.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "Koko ajanjakso {n} sekunnissa, mukana linkki tälle sivulle.",
     "_ai": true,
@@ -39539,6 +39614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Lähetysaika pakettityypin mukaan",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Aikaväli",
     "_ai": true,
@@ -40528,6 +40608,11 @@
     "value": "Tyypit osoitteesta: {list}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Types of packet": {
+    "value": "Pakettityypit",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Turkki",
@@ -45724,6 +45809,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "an estimate, in minutes per day": {
+    "value": "arvio, minuutteina päivässä",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "lisätarkkailija hyödyttää täällä eniten",
     "_ai": true,
@@ -45873,6 +45963,11 @@
     "value": "keskimääräinen RSSI",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "keskimääräinen SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "keskimääräinen SNR ja vastaanotot tunnissa, {window}",
@@ -47319,6 +47414,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "kuinka hyvin kaikki tulee perille",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "kuinka hyvin se kuulee kunkin naapurin",
     "_ai": true,
@@ -47514,6 +47614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "kB päivässä",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "kilometreinä",
     "_ai": true,
@@ -47663,6 +47768,11 @@
     "value": "juuri nyt",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz kaistanleveys",
@@ -48153,6 +48263,16 @@
     "value": "min {min}, max {max}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "minute": {
+    "value": "minuutti",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "minuuttia",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "enemmän",
@@ -50664,6 +50784,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "korkein SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "korkein ilmanpaine",
     "_ai": true,
@@ -51508,6 +51633,11 @@
     "value": "mitkä toistimet välittävät eniten toisilleen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "mikä tyyppi tulee parhaiten perille",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "keneltä se kuuli paketin",
@@ -53499,6 +53629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "{name} vastaanotti keskimäärin {v} dB:n voimakkuudella.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: puolet yhteyksistä on lyhyempiä kuin {half} km, 9/10 lyhyempiä kuin {most} km.",
     "_ai": true,
@@ -53584,6 +53719,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "Niinä {k} tuntina, joina oli {top}, solmun {name} keskimääräinen SNR oli {hi} dB, muina tunteina {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: niinä {k} tuntina, joina oli {top}, aktiivisia tarkkailijoita oli {hi}, muina tunteina {lo}.",
     "_ai": true,
@@ -53628,6 +53768,11 @@
     "value": "{name}: ei selvää eroa lähiseutuun",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: näiden {days} päivän aikana ei vastaanotettu mitään.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: tarkkailijat kuulevat eniten paketteja välillä {from}–{to}: {v} tunnissa, kun niitä on {lowAt} {low}.",
@@ -53754,6 +53899,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "Niinä {k} päivänä, joina oli {top}, solmun {name} keskimääräinen SNR oli {hi} dB, muina päivinä {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: niinä {k} päivänä, joina oli {top}, solmuja oli 1, muina päivinä {lo}.",
     "_ai": true,
@@ -53873,6 +54023,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: {top} tuli perille keskimäärin {v} dB:n tasolla ja oli ainoa kuultu tyyppi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: parhaiten tuli perille {top}, keskimäärin {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: eniten dataa vei {top}, {p} kaikista tavuista.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: eniten lähetysaikaa vei {top}, {p} koko ajasta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: vilkkain kanava oli {top}, {n} viestiä {days} päivässä.",
@@ -55918,6 +56088,11 @@
     "value": "{p} % välitetyistä paketeista ei voitu kohdistaa yhteen toistimeen.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "{p} kaikista solmuista käyttää ID:itä, joiden koko on {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "{p} vastaanotoista",

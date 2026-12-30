@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Pakete kopurutik eta haien tamainatik egindako zenbatespena, hango behatzaile gehienek jakinarazten dituzten irrati-ezarpenekin. Sare osorako pakete bat behin zenbatzen da, errepikapenik gabe; herrialde edo eremu baterako harrera bakoitza zenbatzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Estimazio bat. Iritsitako paketeek bakarrik dute SNR, beraz lotura ahul bat hemen dena baino hobea dirudi. Behatzaileekiko loturak bakarrik, norabide batean, 5 harreratik aurrera.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average SNR": {
+    "value": "Batez besteko SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "Batez besteko SNR azken jauzian",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "Harrera guztien batez besteko SNRa, eguneko, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "Harrera guztien batez besteko SNRa, orduko, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "Batez besteko SNR {mean} dB, {sd} dB gora eta behera mugitzen da, tartean errepikagailurik gabe entzundako {n} harreratan.",
@@ -8489,6 +8509,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Data per packet type": {
+    "value": "Datuak pakete motaren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Datuetan oinarritutako iradokizunak, errepikagailu edo behatzaile berri batek mesh sareari non lagunduko liokeen jakiteko. Sailkatuta, arrazoiak erakutsita.",
     "_ai": true,
@@ -9993,6 +10018,11 @@
     "value": "Iragazkiak mesh sareari aurreztutako aireko denbora, estimatua",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Aireko minutuen zenbatespena, eguneko, pakete motaren arabera, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Kokapen estimatua",
@@ -14558,6 +14588,11 @@
     "value": "ID tamainak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Nodo guztien ID tamainak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Errepikagailuen ID tamainak",
@@ -22529,6 +22564,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Behatzaileek entzundako nodoak, ID tamainaren arabera, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Kanpaina hau eskaini duten nodoak: {total}. {pages} orri guztiak dituztenak: {held}.",
     "_ai": true,
@@ -23804,6 +23844,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Azken jauziarena, zuzenean edo errepikagailu baten bidez. 0 dB balio normala da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Azken jauziarena, zuzenean edo errepikagailu baten bidez. 0tik gertuago, indartsuago.",
     "_ai": true,
@@ -24653,6 +24698,11 @@
     "value": "Lerro bat bi errepikagailuko, gelaxka bat eguneko, {from} - {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Lerro bat pakete motako, gelaxka bat eguneko batez besteko SNRarekin, {from} - {to}. Kolore indartsuagoa seinale hobea da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Segundo batek {amount} erakusten du.",
@@ -30929,6 +30979,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR eguneko",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR jauzi bakoitzeko",
     "_ai": true,
@@ -30948,6 +31003,11 @@
     "value": "SNR behatzaileko",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR pakete motaren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "SNR joera",
@@ -34034,6 +34094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Pakete guztien tamaina kB-tan, eguneko, pakete motaren arabera, {from} - {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Igorletik hartzailera hegan doan puntuaren tamaina, inguruko zirkuluarekin",
     "_ai": true,
@@ -36879,6 +36944,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "Nodo batek iragarki bat bidaltzeko erabili duen ID handiena, orain ezagutzen dugun bezala, aurreko egunetarako ere bai.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "Errepikagailu batek iragarki bat bidaltzeko erabili duen ID handiena, orain ezagutzen dugun bezala, aurreko egunetarako ere bai.",
     "_ai": true,
@@ -38459,6 +38529,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Pakete osoa zenbatzen da, goiburua barne. Sare osorako pakete bat behin zenbatzen da; herrialde edo eremu baterako harrera bakoitza zenbatzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "Aldi osoa {n} segundotan, orri honetarako estekarekin.",
     "_ai": true,
@@ -39534,6 +39609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Aireko denbora pakete motaren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Denbora-tartea",
     "_ai": true,
@@ -40523,6 +40603,11 @@
     "value": "Helbideko motak: {list}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Types of packet": {
+    "value": "Pakete motak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Turkia",
@@ -45719,6 +45804,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "an estimate, in minutes per day": {
+    "value": "zenbatespena, minututan eguneko",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "behatzaile gehigarri batek hemen ematen du gehien",
     "_ai": true,
@@ -45868,6 +45958,11 @@
     "value": "batez besteko RSSI",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "batez besteko SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "batez besteko SNR eta harrerak orduko, {window}",
@@ -47314,6 +47409,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "zein ondo iristen den dena",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "bizilagun bakoitza zein ondo entzuten duen",
     "_ai": true,
@@ -47509,6 +47609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "kB-tan eguneko",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "kilometrotan",
     "_ai": true,
@@ -47658,6 +47763,11 @@
     "value": "oraintxe",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz banda-zabalera",
@@ -48148,6 +48258,16 @@
     "value": "gutx. {min}, geh. {max}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "minute": {
+    "value": "minutu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "minutu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "gehiago",
@@ -50659,6 +50779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "SNR altuena",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "airearen presio altuena",
     "_ai": true,
@@ -51503,6 +51628,11 @@
     "value": "zein errepikagailuk birbidaltzen dioten elkarri gehien",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "zein mota iristen den hobekien",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "nori entzun zion paketea",
@@ -53494,6 +53624,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "{name}(e)k {v} dB-tan jaso zuen batez beste.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: loturen erdiak {half} km baino laburragoak dira, 10etik 9 {most} km baino laburragoak.",
     "_ai": true,
@@ -53579,6 +53714,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "{top} izan zuten {k} orduetan, {name}(r)en batez besteko SNR {hi} dB izan zen, gainerako orduetan {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: {top} izan zuten {k} orduetan, {hi} behatzaile egon ziren aktibo, beste orduetan {lo}.",
     "_ai": true,
@@ -53623,6 +53763,11 @@
     "value": "{name}: alde argirik ez ingurukoekin",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: ez zen ezer jaso {days} egun hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: behatzaileek pakete gehien {from} eta {to} artean entzuten dituzte: {v} orduko, {lowAt}-etan {low}-ren aldean.",
@@ -53749,6 +53894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "{top} izan zuten {k} egunetan, {name}(r)en batez besteko SNR {hi} dB izan zen, gainerako egunetan {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: {top} izan zuten {k} egunetan, nodo 1 zegoen, beste egunetan {lo}.",
     "_ai": true,
@@ -53868,6 +54018,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: {top} batez beste {v} dB-rekin iritsi zen, entzundako mota bakarra.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: {top} iritsi zen hobekien, batez beste {v} dB-rekin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: {top} motak hartu zituen datu gehien, byte guztien {p}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: {top} motak hartu zuen aireko denbora gehien, guztiaren {p}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: {top} izan zen kanal lanpetuena, {n} mezurekin {days} egunetan.",
@@ -55913,6 +56083,11 @@
     "value": "Birbidalitako paketeen % {p} ezin izan da errepikagailu bakar bati esleitu.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "Nodo guztien {p} ID hauekin dabil: {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "harreren {p}",

@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Hinnang pakettide arvu ja suuruse põhjal, raadioseadetega, millest sealsed vaatlejad enamasti teatavad. Kogu võrgu puhul loeb pakett üks kord, ilma kordusteta; riigi või ala puhul loeb iga vastuvõtt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Hinnang. SNR on ainult kohale jõudnud pakettidel, seega paistab nõrk ühendus siin parem, kui see on. Ainult ühendused vaatlejatega, ühes suunas, alates 5 vastuvõtust.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Average SNR": {
+    "value": "Keskmine SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "Keskmine SNR viimasel hüppel",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "Kõigi vastuvõttude keskmine SNR, päevas, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "Kõigi vastuvõttude keskmine SNR, tunnis, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "Keskmine SNR {mean} dB, kõigub {sd} dB üles ja alla, {n} vastuvõtu põhjal ilma vahepealse repiitrita.",
@@ -8494,6 +8514,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Data per packet type": {
+    "value": "Andmed paketitüübi järgi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Andmetel põhinevad soovitused, kus uus repiiter või vaatleja võrku aitaks. Järjestatud, koos põhjendusega.",
     "_ai": true,
@@ -9998,6 +10023,11 @@
     "value": "Eetriaeg, mille filter on võrgule säästnud, hinnanguliselt",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Hinnanguline eetriaeg minutites, päevas, paketitüübi järgi, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Hinnanguline asukoht",
@@ -14563,6 +14593,11 @@
     "value": "ID suurused",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Kõigi sõlmede ID suurused",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Repiiterite ID suurused",
@@ -22534,6 +22569,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Sõlmed, mida vaatlejad kuulsid, ID suuruse järgi, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Sõlmed, mis seda kampaaniat pakkusid: {total}. Hoiavad kõiki {pages} lehte: {held}.",
     "_ai": true,
@@ -23809,6 +23849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "Viimase hüppe oma, otse või repiiteri kaudu. 0 dB on tavaline väärtus.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "Viimase hüppe oma, otse või repiiteri kaudu. Mida lähemal 0-le, seda tugevam.",
     "_ai": true,
@@ -24658,6 +24703,11 @@
     "value": "Üks rida kahe repiiteri kohta, üks lahter päeva kohta, {from} kuni {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Üks rida paketitüübi kohta, üks lahter päeva kohta keskmise SNR-iga, {from} kuni {to}. Tugevam värv tähendab paremat signaali.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Üks sekund näitab {amount}.",
@@ -30934,6 +30984,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR päevas",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR hüppe kohta",
     "_ai": true,
@@ -30953,6 +31008,11 @@
     "value": "SNR vaatleja kaupa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR paketitüübi järgi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "SNR-i trend",
@@ -34039,6 +34099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Kõigi pakettide suurus kB-des, päevas, paketitüübi järgi, {from} kuni {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Saatjalt vastuvõtjale lendava punkti suurus koos seda ümbritseva ringiga",
     "_ai": true,
@@ -36884,6 +36949,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "Suurim ID, millega sõlm on kuulutuse saatnud, nii nagu me seda praegu teame, ka varasemate päevade kohta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "Suurim ID, millega repiiter on kuulutuse saatnud, nii nagu me seda praegu teame, ka varasemate päevade kohta.",
     "_ai": true,
@@ -38464,6 +38534,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Arvesse läheb terve pakett koos päisega. Kogu võrgu puhul loeb pakett üks kord; riigi või ala puhul loeb iga vastuvõtt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "Kogu periood {n} sekundiga, koos lingiga sellele lehele.",
     "_ai": true,
@@ -39539,6 +39614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Eetriaeg paketitüübi järgi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Ajavahemik",
     "_ai": true,
@@ -40528,6 +40608,11 @@
     "value": "Tüübid aadressist: {list}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Types of packet": {
+    "value": "Paketitüübid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Türgi",
@@ -45724,6 +45809,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "an estimate, in minutes per day": {
+    "value": "hinnang, minutites päevas",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "lisavaatleja annab siin kõige rohkem juurde",
     "_ai": true,
@@ -45873,6 +45963,11 @@
     "value": "keskmine RSSI",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "keskmine SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "keskmine SNR ja vastuvõtte tunnis, {window}",
@@ -47319,6 +47414,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "kui hästi kõik kohale jõuab",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "kui hästi ta iga naabrit kuuleb",
     "_ai": true,
@@ -47514,6 +47614,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "kB päevas",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "kilomeetrites",
     "_ai": true,
@@ -47663,6 +47768,11 @@
     "value": "äsja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz ribalaius",
@@ -48153,6 +48263,16 @@
     "value": "min {min}, max {max}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "minute": {
+    "value": "minut",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "minutit",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "rohkem",
@@ -50664,6 +50784,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "kõrgeim SNR",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "kõrgeim õhurõhk",
     "_ai": true,
@@ -51508,6 +51633,11 @@
     "value": "millised repiiterid üksteisele kõige rohkem edastavad",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "milline tüüp jõuab kohale kõige paremini",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "kellelt ta paketi kuulis",
@@ -53499,6 +53629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "{name} võttis vastu keskmiselt {v} dB juures.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: pooled ühendused on lühemad kui {half} km, 9 10-st lühemad kui {most} km.",
     "_ai": true,
@@ -53584,6 +53719,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "{k} tunnil, mil oli {top}, oli sõlme {name} keskmine SNR {hi} dB, ülejäänud tundidel {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: {k} tunnil, kus oli {top}, oli aktiivseid vaatlejaid {hi}, teistel tundidel {lo}.",
     "_ai": true,
@@ -53628,6 +53768,11 @@
     "value": "{name}: ümbrusega selget vahet pole",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: nende {days} päeva jooksul ei võetud midagi vastu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: vaatlejad kuulevad kõige rohkem pakette ajavahemikus {from} kuni {to}: {v} tunnis, võrreldes {low}-ga kell {lowAt}.",
@@ -53754,6 +53899,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "{k} päeval, mil oli {top}, oli sõlme {name} keskmine SNR {hi} dB, ülejäänud päevadel {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: {k} päeval, kus oli {top}, oli 1 sõlm, teistel päevadel {lo}.",
     "_ai": true,
@@ -53873,6 +54023,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: {top} jõudis kohale keskmiselt {v} dB-ga ja oli ainus kuuldud tüüp.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: kõige paremini jõudis kohale {top}, keskmiselt {v} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: kõige rohkem andmeid võttis {top}, {p} kõigist baitidest.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: kõige rohkem eetriaega võttis {top}, {p} kogu ajast.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: kõige aktiivsem kanal oli {top}, {n} sõnumiga {days} päeva jooksul.",
@@ -55918,6 +56088,11 @@
     "value": "{p} % edastatud pakettidest ei saanud ühe repiiteriga siduda.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "{p} kõigist sõlmedest kasutab ID-sid suurusega {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "{p} vastuvõttudest",

@@ -3364,6 +3364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "An estimate from the number of packets and their size, with the radio settings most observers there report. For the whole mesh a packet counts once, so repeats are not in it; for a country or area every reception counts.": {
+    "value": "Amcangyfrif o nifer y pecynnau a'u maint, gyda'r gosodiadau radio y mae'r rhan fwyaf o arsylwyr yno yn eu hadrodd. Ar gyfer y rhwydwaith cyfan mae pecyn yn cyfrif unwaith, heb ei ailadroddiadau; ar gyfer gwlad neu ardal mae pob derbyniad yn cyfrif.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "An estimate. Only packets that arrived have an SNR, so a weak link looks better here than it is. Only links to observers, in one direction, from 5 receptions.": {
     "value": "Amcangyfrif. Dim ond pecynnau a gyrhaeddodd sydd ag SNR, felly mae cyswllt gwan yn edrych yn well yma nag ydyw. Dim ond cysylltiadau ag arsylwyr, i un cyfeiriad, o 5 derbyniad.",
     "_ai": true,
@@ -4374,10 +4379,25 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Average SNR": {
+    "value": "SNR cyfartalog",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Average SNR at the last hop": {
     "value": "SNR cyfartalog ar y naid olaf",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Average SNR of all receptions, per day, {from} to {to}.": {
+    "value": "SNR cyfartalog pob derbyniad, y dydd, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Average SNR of all receptions, per hour, {from} to {to}.": {
+    "value": "SNR cyfartalog pob derbyniad, yr awr, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Average SNR {mean} dB, moves {sd} dB up and down, over {n} receptions heard with no repeater in between.": {
     "value": "SNR cyfartalog {mean} dB, yn symud {sd} dB i fyny ac i lawr, dros {n} derbyniad a glywyd heb ailadroddydd rhyngddynt.",
@@ -8489,6 +8509,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Data per packet type": {
+    "value": "Data yn ôl math o becyn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Data-driven suggestions for where a new repeater or observer would help the mesh. Ranked, with the reasoning shown.": {
     "value": "Awgrymiadau wedi'u seilio ar ddata ar gyfer lle byddai ailadroddydd neu arsylwr newydd yn helpu'r rhwyll. Wedi'u rhestru yn ôl safle, gyda'r rhesymeg i'w gweld.",
     "_ai": true,
@@ -9993,6 +10018,11 @@
     "value": "Amser darlledu a arbedodd yr hidlydd i'r rhwyll, amcangyfrif",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Estimated minutes on air, per day and type of packet, {from} to {to}.": {
+    "value": "Amcangyfrif o funudau ar yr awyr, y dydd, yn ôl math o becyn, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Estimated position": {
     "value": "Safle amcangyfrifedig",
@@ -14558,6 +14588,11 @@
     "value": "Meintiau ID",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "ID sizes of all nodes": {
+    "value": "Meintiau ID pob nod",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "ID sizes of repeaters": {
     "value": "Meintiau ID ailadroddwyr",
@@ -22529,6 +22564,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Nodes that observers heard, per ID size, {from} to {to}.": {
+    "value": "Nodau a glywodd arsylwyr, yn ôl maint ID, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Nodes that offered this campaign: {total}. Holding all {pages} pages: {held}.": {
     "value": "Nodau a gynigiodd yr ymgyrch hon: {total}. Yn dal pob un o'r {pages} tudalen: {held}.",
     "_ai": true,
@@ -23804,6 +23844,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Of the last hop, directly or over a repeater. 0 dB is a normal value.": {
+    "value": "O'r naid olaf, yn uniongyrchol neu trwy ailadroddydd. Mae 0 dB yn werth arferol.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Of the last hop, directly or over a repeater. Closer to 0 is stronger.": {
     "value": "O'r naid olaf, yn uniongyrchol neu trwy ailadroddydd. Mae'n gryfach po agosaf at 0 ydyw.",
     "_ai": true,
@@ -24653,6 +24698,11 @@
     "value": "Un rhes i bob dau ailadroddydd, un gell y dydd, {from} i {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per type of packet, one cell per day with the average SNR, {from} to {to}. A stronger colour is a better signal.": {
+    "value": "Un rhes i bob math o becyn, un gell y dydd gyda'r SNR cyfartalog, {from} i {to}. Lliw cryfach yw signal gwell.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One second shows {amount}.": {
     "value": "Mae un eiliad yn dangos {amount}.",
@@ -30929,6 +30979,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "SNR per day": {
+    "value": "SNR y dydd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "SNR per hop": {
     "value": "SNR fesul naid",
     "_ai": true,
@@ -30948,6 +31003,11 @@
     "value": "SNR fesul arsylwr",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "SNR per packet type": {
+    "value": "SNR yn ôl math o becyn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "SNR trend": {
     "value": "Tuedd SNR",
@@ -34034,6 +34094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Size of all packets in kB, per day and type of packet, {from} to {to}.": {
+    "value": "Maint yr holl becynnau mewn kB, y dydd, yn ôl math o becyn, {from} i {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Size of the dot that flies from sender to receiver, with the circle around it": {
     "value": "Maint y dot sy'n hedfan o'r anfonwr i'r derbynnydd, gyda'r cylch o'i gwmpas",
     "_ai": true,
@@ -36879,6 +36944,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The largest ID a node sent an advert with, as we know it now, also for the days before.": {
+    "value": "Yr ID mwyaf yr anfonodd nod advert ag ef, fel rydym yn ei adnabod nawr, hefyd ar gyfer y diwrnodau cynt.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The largest ID a repeater sent an advert with, as we know it now, also for the days before.": {
     "value": "Yr ID mwyaf yr anfonodd ailadroddydd advert ag ef, fel rydym yn ei adnabod nawr, hefyd ar gyfer y diwrnodau cynt.",
     "_ai": true,
@@ -38459,6 +38529,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The whole packet counts, header included. For the whole mesh a packet counts once; for a country or area every reception counts.": {
+    "value": "Mae'r pecyn cyfan yn cyfrif, gan gynnwys y pennyn. Ar gyfer y rhwydwaith cyfan mae pecyn yn cyfrif unwaith; ar gyfer gwlad neu ardal mae pob derbyniad yn cyfrif.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The whole period in {n} seconds, with a link to this page.": {
     "value": "Y cyfnod cyfan mewn {n} eiliad, gyda dolen i'r dudalen hon.",
     "_ai": true,
@@ -39534,6 +39609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Time on air per packet type": {
+    "value": "Amser ar yr awyr yn ôl math o becyn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Time range": {
     "value": "Cyfnod amser",
     "_ai": true,
@@ -40523,6 +40603,11 @@
     "value": "Mathau o'r cyfeiriad: {list}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Types of packet": {
+    "value": "Mathau o becynnau",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Türkiye": {
     "value": "Twrci",
@@ -45719,6 +45804,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "an estimate, in minutes per day": {
+    "value": "amcangyfrif, mewn munudau y dydd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "an extra observer adds the most here": {
     "value": "mae arsylwr ychwanegol yn ychwanegu fwyaf yma",
     "_ai": true,
@@ -45868,6 +45958,11 @@
     "value": "RSSI cyfartalog",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "average SNR": {
+    "value": "SNR cyfartalog",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "average SNR and receptions per hour, {window}": {
     "value": "SNR cyfartalog a derbyniadau yr awr, {window}",
@@ -47314,6 +47409,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "how well everything arrives": {
+    "value": "pa mor dda mae popeth yn cyrraedd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "how well it hears each neighbour": {
     "value": "pa mor dda mae'n clywed pob cymydog",
     "_ai": true,
@@ -47509,6 +47609,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "in kB per day": {
+    "value": "mewn kB y dydd",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "in kilometres": {
     "value": "mewn cilometrau",
     "_ai": true,
@@ -47658,6 +47763,11 @@
     "value": "newydd ddigwydd",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "kB": {
+    "value": "kB",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "kHz bandwidth": {
     "value": "kHz lled band",
@@ -48148,6 +48258,16 @@
     "value": "isaf {min}, uchaf {max}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "minute": {
+    "value": "munud",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "minutes": {
+    "value": "munud",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "more": {
     "value": "mwy",
@@ -50659,6 +50779,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "the highest SNR": {
+    "value": "yr SNR uchaf",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "the highest air pressure": {
     "value": "y gwasgedd aer uchaf",
     "_ai": true,
@@ -51503,6 +51628,11 @@
     "value": "pa ailadroddwyr sy'n pasio'r mwyaf ymlaen i'w gilydd",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "which type arrives best": {
+    "value": "pa fath sy'n cyrraedd orau",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "who it heard the packet from": {
     "value": "gan bwy y clywodd y pecyn",
@@ -53494,6 +53624,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: everything arrived at {v} dB on average.": {
+    "value": "Derbyniodd {name} ar {v} dB ar gyfartaledd.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: half of the links are shorter than {half} km, 9 in 10 shorter than {most} km.": {
     "value": "{name}: mae hanner y cysylltiadau yn fyrrach na {half} km, 9 o bob 10 yn fyrrach na {most} km.",
     "_ai": true,
@@ -53579,6 +53714,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: in the {k} hours with {top}, the average SNR was {hi} dB, in the other hours {lo} dB.": {
+    "value": "Yn y {k} awr gyda {top}, SNR cyfartalog {name} oedd {hi} dB, yn yr oriau eraill {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: in the {k} hours with {top}, {hi} observers were active, in the other hours {lo}.": {
     "value": "{name}: yn y {k} awr gyda {top}, roedd {hi} arsylwr yn weithredol, yn yr oriau eraill {lo}.",
     "_ai": true,
@@ -53623,6 +53763,11 @@
     "value": "{name}: dim gwahaniaeth clir â'r rhai gerllaw",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "{name}: nothing was received in these {days} days.": {
+    "value": "{name}: ni dderbyniwyd dim yn y {days} diwrnod hyn.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: observers hear the most packets between {from} and {to}: {v} an hour, against {low} at {lowAt}.": {
     "value": "{name}: mae arsylwyr yn clywed y mwyaf o becynnau rhwng {from} a {to}: {v} yr awr, yn erbyn {low} am {lowAt}.",
@@ -53749,6 +53894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: on the {k} days with {top}, the average SNR was {hi} dB, on the other days {lo} dB.": {
+    "value": "Ar y {k} diwrnod gyda {top}, SNR cyfartalog {name} oedd {hi} dB, ar y diwrnodau eraill {lo} dB.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: on the {k} days with {top}, there was 1 node, on the other days {lo}.": {
     "value": "{name}: ar y {k} diwrnod gyda {top}, roedd 1 nod, ar y diwrnodau eraill {lo}.",
     "_ai": true,
@@ -53868,6 +54018,26 @@
     "value": "{name}: {state}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {top} arrived at {v} dB on average, the only type that was heard.": {
+    "value": "{name}: cyrhaeddodd {top} gyda {v} dB ar gyfartaledd, yr unig fath a glywyd.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} arrived best, at {v} dB on average.": {
+    "value": "{name}: {top} gyrhaeddodd orau, gyda {v} dB ar gyfartaledd.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most data, {p} of all bytes.": {
+    "value": "{name}: {top} gymerodd y mwyaf o ddata, {p} o'r holl feitiau.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name}: {top} took the most time on air, {p} of the total.": {
+    "value": "{name}: {top} gymerodd y mwyaf o amser ar yr awyr, {p} o'r cyfanswm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {top} was the busiest channel, with {n} messages in {days} days.": {
     "value": "{name}: {top} oedd y sianel brysuraf, gyda {n} neges mewn {days} diwrnod.",
@@ -55913,6 +56083,11 @@
     "value": "Ni ellid priodoli {p} % o'r pecynnau a drosglwyddwyd i un ailadroddydd.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{p} of all nodes use IDs of {top}.": {
+    "value": "Mae {p} o'r holl nodau yn defnyddio ID o {top}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{p} of receptions": {
     "value": "{p} o dderbyniadau",
