@@ -449,6 +449,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 more repeater": {
+    "value": "Še 1 repetitor",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "1 more repeater here: {names}.": {
     "value": "Še 1 repetitor tukaj: {names}.",
     "_ai": true,
@@ -9719,6 +9724,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each place is where a repeater stands that heard it. Where it drove is not shown.": {
+    "value": "Vsako mesto je tam, kjer stoji repetitor, ki ga je slišal. Kje je vozil sam, ni prikazano.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Each prefix must be 1 to 3 bytes (2, 4 or 6 hex characters):": {
     "value": "Vsaka predpona mora imeti od 1 do 3 bajte (2, 4 ali 6 znakov hex):",
     "_ai": true,
@@ -13299,6 +13309,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Heard at 1 place": {
+    "value": "Slišan na 1 mestu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {n} places": {
+    "value": "Slišan na {n} mestih",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Heard at {time}, but the code was cut off": {
     "value": "Slišano ob {time}, a je bila koda odrezana",
     "_ai": true,
@@ -16363,6 +16383,11 @@
     "value": "Zadnjih {range}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last {range} · moves": {
+    "value": "Zadnjih {range} · se premika",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last {range} · this node reports a position": {
     "value": "Zadnjih {range} · to vozlišče sporoča položaj",
@@ -22033,6 +22058,11 @@
     "value": "V zadnjih {range} ga ni prvi slišal noben repetitor z znanim položajem, zato ocene ni.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No repeater with a known position heard it first in the last {range}.": {
+    "value": "V zadnjih {range} ga ni prvi slišal noben repetitor z znanim položajem.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No repeaters under {byte}. This prefix is free.": {
     "value": "Pod {byte} ni repetitorjev. Ta predpona je prosta.",
@@ -46859,6 +46889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "earlier": {
+    "value": "prej",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "east": {
     "value": "vzhod",
     "_ai": true,
@@ -47379,6 +47414,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "heard once": {
+    "value": "slišan enkrat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "heard recently": {
     "value": "nedavno slišani",
     "_ai": true,
@@ -47398,6 +47438,11 @@
     "value": "slišano {ago}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard {n} times": {
+    "value": "slišan {n}-krat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "heard {when}": {
     "value": "slišano {when}",
@@ -54918,6 +54963,11 @@
     "value": "Še {n} posredovanih paketov in pride na {place}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} more repeaters": {
+    "value": "Še {n} repetitorjev",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} more repeaters are in the list.": {
     "value": "Na seznamu je še več repetitorjev: {n}.",

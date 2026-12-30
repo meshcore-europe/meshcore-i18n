@@ -449,6 +449,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "1 more repeater": {
+    "value": "Vielä 1 toistin",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "1 more repeater here: {names}.": {
     "value": "Tässä on vielä 1 toistin: {names}.",
     "_ai": true,
@@ -9719,6 +9724,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Each place is where a repeater stands that heard it. Where it drove is not shown.": {
+    "value": "Jokainen paikka on siinä, missä sen kuullut toistin sijaitsee. Sen omaa ajoreittiä ei näytetä.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Each prefix must be 1 to 3 bytes (2, 4 or 6 hex characters):": {
     "value": "Jokaisen etuliitteen on oltava 1–3 tavua (2, 4 tai 6 hex-merkkiä):",
     "_ai": true,
@@ -13299,6 +13309,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Heard at 1 place": {
+    "value": "Kuultu 1 paikassa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {n} places": {
+    "value": "Kuultu {n} paikassa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Heard at {time}, but the code was cut off": {
     "value": "Kuultu klo {time}, mutta koodi oli katkennut",
     "_ai": true,
@@ -16363,6 +16383,11 @@
     "value": "Viimeiset {range}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last {range} · moves": {
+    "value": "Viimeiset {range} · liikkuu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last {range} · this node reports a position": {
     "value": "Viimeiset {range} · tämä solmu ilmoittaa sijainnin",
@@ -22033,6 +22058,11 @@
     "value": "Yksikään toistin, jonka sijainti tunnetaan, ei kuullut sitä ensin viimeisen {range} aikana, joten arviota ei ole.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No repeater with a known position heard it first in the last {range}.": {
+    "value": "Yksikään toistin, jonka sijainti tunnetaan, ei kuullut sitä ensin viimeisen {range} aikana.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No repeaters under {byte}. This prefix is free.": {
     "value": "Ei toistimia kohdassa {byte}. Tämä etuliite on vapaa.",
@@ -46859,6 +46889,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "earlier": {
+    "value": "aiemmin",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "east": {
     "value": "itä",
     "_ai": true,
@@ -47379,6 +47414,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "heard once": {
+    "value": "kuultu kerran",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "heard recently": {
     "value": "kuultu äskettäin",
     "_ai": true,
@@ -47398,6 +47438,11 @@
     "value": "kuultu {ago}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "heard {n} times": {
+    "value": "kuultu {n} kertaa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "heard {when}": {
     "value": "kuultu {when}",
@@ -54918,6 +54963,11 @@
     "value": "{n} välitettyä pakettia lisää nostaa sen sijalle {place}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} more repeaters": {
+    "value": "Vielä {n} toistinta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} more repeaters are in the list.": {
     "value": "Luettelossa on vielä {n} toistinta.",
