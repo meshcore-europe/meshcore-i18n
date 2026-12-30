@@ -82,7 +82,7 @@ A környéked nem használ régiókat? Hagyd üresen a mezőt.
 3. **Adj időt a kapcsolatlistádnak.** Valaki akkor jelenik meg rajta, amikor az advertje eljut hozzád. Az átjátszók alapból 47 óránként küldenek flood advertet, ezért az első napon természetes, ha üres a lista.
 4. **Vegyél fel valakit kézzel.** Nem kell advertre várnod: olvasd be az alkalmazással a csomópontja QR-kódját. A [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) minden hallott csomópont oldalán mutat egyet.
 5. **Küldj privát üzenetet.** Nyiss meg egy kapcsolatot, és írj. A másik embernél is szerepelned kell a kapcsolatok között.
-6. **Adj hozzá egy csatornát.** Koppints az appban a jobb felső sarokban lévő 3 pontra, válaszd az *Add Channel*, majd a *Join a Hashtag Channel* menüpontot, és írd be a nevet. Próbálkozáshoz használd a `#test` csatornát. A [helyi csoportod](/community/) tudja, mely csatornák aktívak a közeledben, például `#nl`.
+6. **Adj hozzá egy csatornát.** Koppints az appban a jobb felső sarokban lévő 3 pontra, válaszd a *Csatorna hozzáadása*, majd a *Csatlakozás #hashtag csatornához* menüpontot, és írd be a nevet. Próbálkozáshoz használd a `#test` csatornát. A [helyi csoportod](/community/) tudja, mely csatornák aktívak a közeledben, például `#nl`.
 
 Szeretnél személyesen találkozni a többiekkel? Nézd meg a közeledben lévő [találkozókat](/meetings/).
 

@@ -83,7 +83,7 @@ La teva zona no fa servir regions? Deixa el camp buit.
 3. **Dona temps a la llista de contactes.** Algú hi apareix quan el seu anunci t'arriba. Per defecte els repetidors envien un anunci flood cada 47 hores, així que una llista buida el primer dia és normal.
 4. **Afegeix algú a mà.** No cal esperar un anunci: escaneja el codi QR del seu node amb l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) en mostra un a la pàgina de cada node que ha sentit.
 5. **Envia un missatge privat.** Obre un contacte i escriu. L'altra persona també t'ha de tenir com a contacte.
-6. **Afegeix un canal.** Toca els 3 punts de dalt a la dreta de l'app, tria *Add Channel* i després *Join a Hashtag Channel*, i escriu el nom. Fes servir `#test` per fer proves. El teu [grup local](/community/) sap quins canals estan actius a prop teu, com ara `#nl`.
+6. **Afegeix un canal.** Toca els 3 punts de dalt a la dreta de l'app, tria *Afegeix un canal* i després *Uneix-te a un canal d'etiquetes*, i escriu el nom. Fes servir `#test` per fer proves. El teu [grup local](/community/) sap quins canals estan actius a prop teu, com ara `#nl`.
 
 Vols conèixer els altres en persona? Mira les [trobades](/meetings/) a prop teu.
 

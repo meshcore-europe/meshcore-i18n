@@ -84,7 +84,7 @@ La tua zona non usa regioni? Lascia il campo vuoto.
 3. **Dai tempo alla tua lista dei contatti.** Qualcuno vi compare quando il suo annuncio ti raggiunge. I ripetitori inviano un annuncio flood ogni 47 ore per impostazione predefinita, quindi una lista vuota il primo giorno è normale.
 4. **Aggiungi qualcuno a mano.** Non devi aspettare un annuncio: scansiona il codice QR del suo nodo con l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ne mostra uno nella pagina di ogni nodo che ha sentito.
 5. **Invia un messaggio privato.** Apri un contatto e scrivi. Anche l'altra persona deve averti come contatto.
-6. **Aggiungi un canale.** Tocca i 3 puntini in alto a destra nell'app, scegli *Add Channel* e poi *Join a Hashtag Channel*, e scrivi il nome. Usa `#test` per fare prove. Il tuo [gruppo locale](/community/) sa quali canali sono attivi vicino a te, come `#nl`.
+6. **Aggiungi un canale.** Tocca i 3 puntini in alto a destra nell'app, scegli *Aggiungi Canale* e poi *Unisciti a un canale Hashtag*, e scrivi il nome. Usa `#test` per fare prove. Il tuo [gruppo locale](/community/) sa quali canali sono attivi vicino a te, come `#nl`.
 
 Vuoi incontrare gli altri di persona? Guarda gli [incontri](/meetings/) vicino a te.
 

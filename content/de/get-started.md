@@ -84,7 +84,7 @@ Nutzt deine Gegend keine Regionen? Lass das Feld leer.
 3. **Gib deiner Kontaktliste Zeit.** Jemand erscheint dort, sobald sein Advert dich erreicht. Repeater senden standardmäßig alle 47 Stunden einen Flood-Advert, eine leere Liste am ersten Tag ist also normal.
 4. **Füge jemanden von Hand hinzu.** Du musst nicht auf einen Advert warten: Scanne den QR-Code des Knotens mit der App. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) zeigt einen auf der Seite jedes Knotens, den es gehört hat.
 5. **Sende eine private Nachricht.** Öffne einen Kontakt und schreib. Die andere Person muss dich auch als Kontakt haben.
-6. **Füg einen Kanal hinzu.** Tipp in der App oben rechts auf die 3 Punkte, wähle *Add Channel* und dann *Join a Hashtag Channel* und gib den Namen ein. Zum Ausprobieren nimmst du `#test`. Deine [lokale Gruppe](/community/) weiß, welche Kanäle in deiner Nähe aktiv sind, etwa `#nl`.
+6. **Füg einen Kanal hinzu.** Tipp in der App oben rechts auf die 3 Punkte, wähle *Kanal hinzufügen* und dann *Einem Hashtag-Kanal beitreten* und gib den Namen ein. Zum Ausprobieren nimmst du `#test`. Deine [lokale Gruppe](/community/) weiß, welche Kanäle in deiner Nähe aktiv sind, etwa `#nl`.
 
 Willst du die anderen persönlich treffen? Sieh dir die [Treffen](/meetings/) in deiner Nähe an.
 

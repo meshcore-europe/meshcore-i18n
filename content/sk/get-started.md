@@ -82,7 +82,7 @@ Tvoje okolie regióny nepoužíva? Nechaj pole prázdne.
 3. **Daj zoznamu kontaktov čas.** Niekto sa v ňom objaví, keď k tebe dorazí jeho advert. Repeatery posielajú flood advert predvolene každých 47 hodín, takže prázdny zoznam v prvý deň je normálny.
 4. **Pridaj niekoho ručne.** Na advert nemusíš čakať: naskenuj aplikáciou QR kód jeho uzla. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) ho ukazuje na stránke každého uzla, ktorý počul.
 5. **Pošli súkromnú správu.** Otvor kontakt a píš. Aj druhý človek ťa musí mať medzi kontaktmi.
-6. **Pridaj kanál.** Ťukni na 3 bodky vpravo hore v aplikácii, vyber *Add Channel* a potom *Join a Hashtag Channel* a napíš názov. Na skúšanie použi `#test`. Tvoja [miestna skupina](/community/) vie, ktoré kanály sú v tvojom okolí aktívne, napríklad `#nl`.
+6. **Pridaj kanál.** Ťukni na 3 bodky vpravo hore v aplikácii, vyber *Pridať kanál* a potom *Pripojiť sa k hashtagovému kanálu* a napíš názov. Na skúšanie použi `#test`. Tvoja [miestna skupina](/community/) vie, ktoré kanály sú v tvojom okolí aktívne, napríklad `#nl`.
 
 Chceš sa s ostatnými stretnúť naživo? Pozri [stretnutia](/meetings/) vo svojom okolí.
 

@@ -84,7 +84,7 @@ Zona ta nu folosește regiuni? Lasă câmpul gol.
 3. **Lasă timp listei tale de contacte.** Cineva apare acolo când anunțul său ajunge la tine. Implicit, repetoarele trimit un anunț flood la fiecare 47 de ore, așa că o listă goală în prima zi este normală.
 4. **Adaugă pe cineva de mână.** Nu trebuie să aștepți un anunț: scanează cu aplicația codul QR al nodului său. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) arată unul pe pagina fiecărui nod pe care l-a auzit.
 5. **Trimite un mesaj privat.** Deschide un contact și scrie. Și cealaltă persoană trebuie să te aibă în contacte.
-6. **Adaugă un canal.** Atinge cele 3 puncte din dreapta sus în aplicație, alege *Add Channel* și apoi *Join a Hashtag Channel* și tastează numele. Folosește `#test` pentru încercări. [Grupul tău local](/community/) știe ce canale sunt active în zona ta, cum ar fi `#nl`.
+6. **Adaugă un canal.** Atinge cele 3 puncte din dreapta sus în aplicație, alege *Adaugă canal* și apoi *Alătura-te unui canal hashtag* și tastează numele. Folosește `#test` pentru încercări. [Grupul tău local](/community/) știe ce canale sunt active în zona ta, cum ar fi `#nl`.
 
 Vrei să-i cunoști pe ceilalți față în față? Vezi [întâlnirile](/meetings/) din apropierea ta.
 

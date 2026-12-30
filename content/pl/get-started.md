@@ -84,7 +84,7 @@ Twoja okolica nie używa regionów? Zostaw pole puste.
 3. **Daj liście kontaktów trochę czasu.** Ktoś pojawia się na niej, gdy dotrze do ciebie jego ogłoszenie. Przekaźniki domyślnie wysyłają ogłoszenie flood co 47 godzin, więc pusta lista pierwszego dnia jest normalna.
 4. **Dodaj kogoś ręcznie.** Nie musisz czekać na ogłoszenie: zeskanuj aplikacją kod QR jego węzła. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) pokazuje taki kod na stronie każdego węzła, który usłyszał.
 5. **Wyślij wiadomość prywatną.** Otwórz kontakt i napisz. Druga osoba też musi mieć cię w kontaktach.
-6. **Dodaj kanał.** Stuknij 3 kropki w prawym górnym rogu aplikacji, wybierz *Add Channel*, potem *Join a Hashtag Channel* i wpisz nazwę. Do prób używaj `#test`. Twoja [lokalna grupa](/community/) wie, które kanały są aktywne w twojej okolicy, na przykład `#nl`.
+6. **Dodaj kanał.** Stuknij 3 kropki w prawym górnym rogu aplikacji, wybierz *Dodaj kanał*, potem *Dołącz do kanału hashtagowego* i wpisz nazwę. Do prób używaj `#test`. Twoja [lokalna grupa](/community/) wie, które kanały są aktywne w twojej okolicy, na przykład `#nl`.
 
 Chcesz poznać innych osobiście? Zobacz [spotkania](/meetings/) w pobliżu.
 

@@ -84,7 +84,7 @@ Ta zone n'utilise pas de régions ? Laisse le champ vide.
 3. **Laisse du temps à ta liste de contacts.** Quelqu'un y apparaît dès que son annonce t'atteint. Par défaut, les répéteurs envoient une annonce en diffusion toutes les 47 heures, donc une liste vide le premier jour est normale.
 4. **Ajoute quelqu'un à la main.** Tu n'as pas à attendre une annonce : scanne le code QR de son nœud avec l'app. [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) en affiche un sur la page de chaque nœud qu'il a entendu.
 5. **Envoie un message privé.** Ouvre un contact et écris. L'autre personne doit aussi t'avoir comme contact.
-6. **Ajoute un canal.** Touche les 3 points en haut à droite de l'application, choisis *Add Channel* puis *Join a Hashtag Channel*, et tape le nom. Sers-toi de `#test` pour faire des essais. Ton [groupe local](/community/) sait quels canaux sont actifs près de chez toi, comme `#nl`.
+6. **Ajoute un canal.** Touche les 3 points en haut à droite de l'application, choisis *Ajouter un canal* puis *Rejoindre un canal Hashtag*, et tape le nom. Sers-toi de `#test` pour faire des essais. Ton [groupe local](/community/) sait quels canaux sont actifs près de chez toi, comme `#nl`.
 
 Envie de rencontrer les autres en vrai ? Regarde les [rencontres](/meetings/) près de chez toi.
 

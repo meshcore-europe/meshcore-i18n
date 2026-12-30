@@ -84,7 +84,7 @@ A tua zona não usa regiões? Deixa o campo vazio.
 3. **Dá tempo à tua lista de contactos.** Alguém aparece lá quando o seu anúncio chega até ti. Os repetidores enviam um anúncio flood a cada 47 horas por omissão, por isso uma lista vazia no primeiro dia é normal.
 4. **Adiciona alguém à mão.** Não tens de esperar por um anúncio: lê o código QR do nó dessa pessoa com a app. O [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) mostra um na página de cada nó que ouviu.
 5. **Envia uma mensagem privada.** Abre um contacto e escreve. A outra pessoa também tem de te ter como contacto.
-6. **Adiciona um canal.** Toca nos 3 pontos no canto superior direito da app, escolhe *Add Channel* e depois *Join a Hashtag Channel*, e escreve o nome. Usa `#test` para experimentar. O teu [grupo local](/community/) sabe que canais estão ativos perto de ti, como `#nl`.
+6. **Adiciona um canal.** Toca nos 3 pontos no canto superior direito da app, escolhe *Adicionar Canal* e depois *Juntar-se a um Canal Hashtag*, e escreve o nome. Usa `#test` para experimentar. O teu [grupo local](/community/) sabe que canais estão ativos perto de ti, como `#nl`.
 
 Queres conhecer os outros pessoalmente? Vê os [encontros](/meetings/) perto de ti.
 

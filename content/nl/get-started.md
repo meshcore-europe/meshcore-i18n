@@ -84,7 +84,7 @@ Gebruikt je omgeving geen regio's? Laat het veld dan leeg.
 3. **Geef je contactenlijst de tijd.** Iemand verschijnt erin zodra je een advert van diegene ontvangt. Repeaters sturen standaard elke 47 uur een flood-advert. Een lege lijst op de eerste dag is dus normaal.
 4. **Voeg iemand met de hand toe.** Je hoeft niet op een advert te wachten: scan de QR-code van de node met de app. Op [meshcore-analyzer.eu](https://meshcore-analyzer.eu/#nodes) staat er een op de pagina van elke node die daar gehoord is.
 5. **Stuur een privébericht.** Open een contact en schrijf. De ander moet jou ook als contact hebben.
-6. **Voeg een kanaal toe.** Tik rechtsboven in de app op de 3 puntjes, kies *Add Channel* en daarna *Join a Hashtag Channel*, en typ de naam. Wil je iets uitproberen, gebruik dan `#test`. Je [lokale groep](/community/) weet welke kanalen bij jou in de buurt actief zijn, zoals `#nl`.
+6. **Voeg een kanaal toe.** Tik rechtsboven in de app op de 3 puntjes, kies *Kanaal toevoegen* en daarna *Deelnemen aan een hashtag-kanaal*, en typ de naam. Wil je iets uitproberen, gebruik dan `#test`. Je [lokale groep](/community/) weet welke kanalen bij jou in de buurt actief zijn, zoals `#nl`.
 
 Wil je de anderen in het echt ontmoeten? Bekijk de [bijeenkomsten](/meetings/) bij jou in de buurt.
 
