@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "Kanal hashtag għandu biss l-ittri a-z, ċifri u sing. Jekk il-kanal tiegħek tassew għandu isem ieħor, waħħal iċ-ċavetta tiegħu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "Node f'saħħtu jirreklama daqs tal-hash wieħed u stabbli; diversi daqsijiet normalment ifissru settings tal-firmware mibdula.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-24"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Għall-mesh kollu biss. Pakkett jgħodd għand kull observer li semgħu. Talbiet li jgħaddu mill-mesh kollu biss, u t-tweġibiet għalihom.",
+    "value": "Pakkett jgħodd għand kull observer li semgħu. Biss talbiet li jgħaddu mill-mesh kollu, u r-risposti għalihom. Għal pajjiż jew żona: dak li rċevew l-observers hemmhekk.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakkett jgħodd darba, ikun kemm ikun in-numru ta' observers li semgħuh. Għal pajjiż jew żona ngħoddu r-riċevimenti, għax pakkett jista' jinstema' f'aktar minn żona waħda.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-13"
   },
   "Add a channel": {
-    "value": "Żid ċavetta tal-kanal",
+    "value": "Żid kanal",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Żid kolonna",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Il-pakketti kollha b'dawn il-filtri",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Il-ġirien kollha magħżula",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "Advert jgħodd darba. Għal pajjiż jew żona ngħoddu r-riċevimenti.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "Advert huwa l-messaġġ li node jibgħat biex jgħid li jeżisti. Ir-repeaters jgħaddu flood advert, u hekk l-observers tagħna jistgħu jisimgħuh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Advert huwa l-messaġġ li node jibgħat biex jgħid li jeżisti. Dan jgħodd l-adverts li semgħu l-observers, mill-adverts li kellu jibgħat fl-aħħar {w}. Jgħodd tip wieħed, flood jew zero-hop, u l-karta ssemmi liema.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "L-ewwel ibdel l-isem, imbagħad ibagħtu mill-app. Messaġġ ta' kanal ma jgħoddx.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Ibdel l-isem fl-app tar-radju tiegħek u ssejvjah.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Biddel il-kliem",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-11-02"
   },
   "Channel name, such as #gelderland": {
-    "value": "Isem il-kanal (mhux obbligatorju)",
+    "value": "Isem tal-kanal, bħal #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanal jew hash, bħal #ping jew 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Iċċekkja l-antenna, il-kejbil u l-qawwa tat-trażmissjoni.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Iċċekkja r-reġjun default tan-node. Repeater li ma jafx b'dak ir-reġjun ma jgħaddix l-advert tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Iċċekkja r-reġjun default tar-radju tiegħek. Repeater li ma jafx b'dak ir-reġjun ma jgħaddix l-advert tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Iċċekkja l-ortografija jew ħassar it-tfittxija.",
@@ -6456,6 +6488,11 @@
     "value": "Agħlaq",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Agħlaq",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Agħlaq il-kanali",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connect another radio": {
+    "value": "Qabbad radju ieħor",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Qabbdu fl-iskrin li jmiss. Imbagħad staqsi l-mistoqsija tiegħek f'chat ġdid.",
     "_ai": true,
@@ -7466,6 +7508,11 @@
     "value": "Ikkopja l-link għal dan il-pakkett",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Copy message": {
+    "value": "Ikkopja l-messaġġ",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Ikkopja l-id tal-observer",
@@ -9047,6 +9094,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "L-ebda observer ieħor ma jisma' dan in-node? Ħallih jirrapporta l-adverts tiegħu stess permezz ta' MQTT. Spiss dan ikun diġà mixgħul.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Ma jaqbilx ma' dak li jinstema'",
     "_ai": true,
@@ -10218,16 +10270,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Għall-mesh kollu biss. Kull riċeviment minn observer jgħodd, direttament u permezz ta' repeaters.",
+    "value": "Kull riċezzjoni ta' observer tgħodd, diretta u permezz ta' repeaters. Għal pajjiż jew żona: dak li rċevew l-observers hemmhekk.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Għall-mesh kollu biss. Kull riċeviment minn observer jgħodd.",
+    "value": "Kull riċezzjoni ta' observer tgħodd. Għal pajjiż jew żona: dak li rċevew l-observers hemmhekk.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Kull riċeviment jgħodd, direttament u minn repeaters. L-SNR huwa tal-aħħar hop.",
@@ -11058,6 +11108,11 @@
     "value": "Sib in-node tiegħek",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Find your radio by name": {
+    "value": "Sib ir-radju tiegħek b'ismu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Sib ir-repeater tiegħek",
@@ -12314,6 +12369,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Full packet page": {
+    "value": "Paġna sħiħa tal-pakkett",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Skrin sħiħ",
     "_ai": true,
@@ -12484,6 +12544,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Get a new code": {
+    "value": "Ġib kodiċi ġdid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Ġib kodiċi ġdid u agħti dak l-isem lin-node tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Ikseb radju",
     "_ai": true,
@@ -12613,6 +12683,11 @@
     "value": "Agħtina aċċess għal kont MQTT li jista' jaqra biss. In-netwerk live tiegħek imbagħad jidher fuq il-mappa. Aħna nikkonnettjaw bil-client ID tagħna, għalhekk il-konnessjonijiet tiegħek ma jintlaqtux.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Give your node this name for now": {
+    "value": "Għalissa agħti dan l-isem lin-node tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Agħti lir-repeater tiegħek prefiss li l-ebda repeater qribek ma juża.",
@@ -13038,6 +13113,16 @@
     "value": "Instema' bħala {hops} hops, li minnhom {lead} ma jaqblux. Il-path jaqbel biss f'{entry}, l-aħħar hop qabel l-observer.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "Instema' fi {time}, iżda l-kodiċi kien maqtugħ",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "Instema' fi {time}, bl-isem l-antik tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Instema' lura minn repeater 1",
@@ -14584,6 +14669,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "Fis-CLI:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "Fl-app fuq il-companion tiegħek",
     "_ai": true,
@@ -15099,6 +15189,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Is this yours?": {
+    "value": "Dan tiegħek?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "Tiegħek dan? Ipprovah",
     "_ai": true,
@@ -15113,6 +15208,16 @@
     "value": "Il-grupp tiegħek mhux hawn?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "Ir-radju tiegħek imqabbad ma' KiekR permezz ta' Bluetooth? L-ewwel skonnettjah hemm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "Ir-radju tiegħek imqabbad ma' app oħra permezz ta' Bluetooth? L-ewwel skonnettjah hemm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "Ir-radju tiegħek issettjat tajjeb?",
@@ -15243,6 +15348,11 @@
     "value": "Ma jgħaddi xejn sakemm jerġa' lura, u l-counters tiegħu jibdew minn 0. Is-settings tiegħu jibqgħu. Ma tistax twaqqaf restart.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "Jibgħat messaġġi bir-radju, mingħajr internet.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "Jieħu ftit xogħol",
@@ -15753,6 +15863,11 @@
     "value": "L-aħħar advert",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last advert {date}": {
+    "value": "L-aħħar advert {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "L-aħħar crash: {date} fil-{time}, fit-task {task}.",
@@ -17274,6 +17389,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Ħares iktar lura",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Fittex board jew network",
     "_ai": true,
@@ -18114,6 +18234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured place": {
+    "value": "Post imkejjel",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Pożizzjoni mkejla",
     "_ai": true,
@@ -18423,6 +18548,11 @@
     "value": "MeshCore fil-qosor",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore fil-qosor",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore huwa software open source li jħalli radjijiet żgħar u apposta jgħaddu messaġġi f'netwerk mesh. Jaħdem mingħajr l-internet u mingħajr fornitur kummerċjali.",
@@ -19889,6 +20019,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Ġdid għal MeshCore?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "L-ewwel darba b'MeshCore? Ibda minn hawn.",
     "_ai": true,
@@ -20028,6 +20163,21 @@
     "value": "Għad m'hemm l-ebda attività.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No advert for an hour": {
+    "value": "L-ebda advert għal siegħa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "L-ebda advert għal {n} jum",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "L-ebda advert għal {n} siegħa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "L-ebda advert ma kien dovut fl-aħħar {w}. Jibgħat wieħed kull {every}.",
@@ -21164,6 +21314,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "L-ebda pakkett hawn f'dawn l-10 minuti.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "L-ebda pakkett f'din il-kategorija.",
     "_ai": true,
@@ -21183,6 +21338,11 @@
     "value": "L-ebda pakkett osservat",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Għad m'hawnx pakketti b'rotta magħrufa hawn.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "L-ebda pakkett b'dan l-ID ta' min jibgħat mismugħ mingħajr path f'din it-tieqa",
@@ -21808,6 +21968,11 @@
     "value": "Ħadd ma talbu. Staqsi fil-grupp taż-żona tiegħu:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Ħadd għadu ma kejjel il-post tiegħu. It-tikka qiegħda fejn jgħid li qiegħed.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Ħadd għadu ma offra broker.",
@@ -22949,6 +23114,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Now set the old name back.": {
+    "value": "Issa erġa' poġġi l-isem l-antik.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Issa erġa' poġġi l-isem l-antik:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Issa tektek bejn wieħed u ieħor fejn qiegħed ir-radju tiegħek.",
     "_ai": true,
@@ -23078,6 +23253,11 @@
     "value": "Metriċi tal-observer: {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Observer nearby?": {
+    "value": "Hemm observer fil-qrib?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "L-observer ġie meħlus.",
@@ -23558,6 +23738,11 @@
     "value": "Firmware offline għal apparat tal-idejn, għal-LilyGO T-LoRa Pager u T-Deck, b'navigazzjoni GPS u messaġġi tat-tim fuq MeshCore u Meshtastic.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Older packets did not load.": {
+    "value": "Il-pakketti eqdem ma tgħabbewx.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "It-talbiet eqdem huma maqtugħa, għalhekk in-numri huma mill-inqas dawn. Ċellula tista' tgħid mhux mitlub meta t-talba tagħha m'għadhiex hemm.",
@@ -24370,10 +24555,9 @@
     "_seeded": "2026-12-24"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Mill-adverts biss, għall-mesh kollu. Kull riċeviment minn observer jgħodd.",
+    "value": "Biss mill-adverts. Kull riċezzjoni ta' observer tgħodd. Għal pajjiż jew żona: dak li rċevew l-observers hemmhekk.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Minn adverts biss. Il-firxa tmur lura sa {since}.",
@@ -24426,10 +24610,9 @@
     "_seeded": "2026-12-24"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Għall-mesh kollu biss. Messaġġi fil-kanali biss, anke dawk li ma nistgħux naqraw.",
+    "value": "Biss messaġġi fil-kanali, anke dawk li ma nistgħux naqraw. Għal pajjiż jew żona: il-messaġġi li semgħu l-observers hemmhekk.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "L-uniku node b'dan il-hash li nstema' fejn għażilt",
@@ -24711,6 +24894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open channel": {
+    "value": "Iftaħ il-kanal",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Iftaħ il-kanali",
     "_ai": true,
@@ -24755,6 +24943,11 @@
     "value": "Iftaħ il-paġna tal-observer tiegħu għall-istorja",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Open its page": {
+    "value": "Iftaħ il-paġna tiegħu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Iftaħ il-mappa",
@@ -24926,6 +25119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open the packet list": {
+    "value": "Iftaħ il-lista tal-pakketti",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Iftaħ il-paġna tal-proġett",
     "_ai": true,
@@ -25090,6 +25288,11 @@
     "value": "Jew agħżel \"{add}\", imbagħad \"{scan}\", u skennja dan il-kodiċi.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Jew agħmilha b'kodiċi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Jew fittex bil-kodiċi postali",
@@ -25477,10 +25680,9 @@
     "_seeded": "2026-12-24"
   },
   "Packet list": {
-    "value": "Feed tal-pakketti",
+    "value": "Lista tal-pakketti",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Il-pakkett għadu mhux dekodifikat",
@@ -25491,6 +25693,11 @@
     "value": "Il-pakkett ma nstabx.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packet of {time}": {
+    "value": "Pakkett ta' {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Medda tal-pakketti",
@@ -27111,6 +27318,11 @@
     "value": "Modalità preċiża",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Tippreferi ma tqabbdux?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Prefiss",
@@ -29542,6 +29754,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported": {
+    "value": "Irrappurtat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Irrappurtati minn observers",
     "_ai": true,
@@ -30172,6 +30389,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Route on the map": {
+    "value": "Rotta fuq il-mappa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Pjanifikatur tar-rotta",
     "_ai": true,
@@ -30597,6 +30819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Issejvja l-kodiċi bħala l-isem, imbagħad ibgħat flood advert ġdid.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Issejvja l-password il-ġdida",
     "_ai": true,
@@ -30758,10 +30985,9 @@
     "_seeded": "2026-11-02"
   },
   "Scroll back and see each packet on the map": {
-    "value": "L-aħħar pakkett fuq nett",
+    "value": "Skrollja lura u ara kull pakkett fuq il-mappa",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Fittex",
@@ -31173,6 +31399,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send a flood advert": {
+    "value": "Ibgħat flood advert",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Ibgħat flood advert mill-app. Din il-paġna tinbidel malli observer jisimgħu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Ibgħat reazzjoni fuq il-mesh. MeshCore One u meshcore-open juruha bħala reazzjoni taħt dan il-messaġġ.",
     "_ai": true,
@@ -31182,6 +31418,11 @@
     "value": "Ibgħat messaġġ ta' prova",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Ibgħat zero-hop advert. M'għandux bżonn repeater, u l-observer tiegħek stess jgħodd ukoll.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Ibgħat advert",
@@ -32488,6 +32729,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Uri t-{n} kollha",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Uri l-{n} kollha",
     "_ai": true,
@@ -33678,6 +33924,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Xi repeaters jgħaddu advert wieħed biss għal kull node f'diversi jiem. Forsi repeater ieħor jaqbad tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Xi repeaters jgħaddu advert wieħed biss għal kull node f'diversi jiem. Wieħed minnhom huwa tiegħek? Iċċekkja l-limitu tal-adverts tiegħu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Xi ħadd ieħor diġà offra dan il-broker. Itlob lit-tim ir-rwol tal-broker għalih.",
     "_ai": true,
@@ -34347,6 +34603,11 @@
     "value": "Għadu okkupat: ir-reġjun l-aktar wiesa' jieqaf ukoll. Ir-reġjun tiegħek dejjem jgħaddi.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Għadu xejn wara ftit minuti?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Għadu xejn? Staqsi lill-grupp lokali tiegħek",
@@ -35893,6 +36154,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The details did not load.": {
+    "value": "Id-dettalji ma tgħabbewx.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Id-dettalji ma llowdjawx. Agħfas fuq it-tikka għal darb'oħra.",
     "_ai": true,
@@ -35947,6 +36213,16 @@
     "value": "Id-differenza hija l-akbar bejn {from} u {to}: {hi} imbagħad jibgħat {v} tal-ħin aktar minn {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "It-tikka qiegħda fil-post imkejjel, mhux fejn jgħid li qiegħed.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "It-tikka qiegħda fejn instab fuq il-post, mhux fejn jgħid li qiegħed.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "Id-duty cycle f'dan il-fajl eqdem jista' ma jkunx ġej minn radju, għalhekk ħallejnieh barra.",
@@ -36283,6 +36559,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "L-aħħar advert ta' dan il-companion kien {when}. Din il-paġna tinbidel biss meta observer jisma' wieħed ġdid. Il-messaġġi tal-kanali ma jgħoddux: iġorru isem, mhux iċ-ċavetta tan-node.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "L-aħħar advert li smajna kien {when}, bl-isem {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "L-aħħar hop fil-path huwa r-repeater li sema' l-observer stess. ID qasir li jaqbel ma' aktar repeaters jintwera bħala kodiċi.",
     "_ai": true,
@@ -36587,6 +36873,11 @@
     "value": "L-isem tar-radju tiegħek imbagħad jidher fuq Ranking, maċ-ċelel li żżur u r-repeaters li tiċċekkja.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "L-isem kien {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "L-isem li tara hawn hu dak li n-node tiegħek jibgħat fl-advert tiegħu. Tagħżlu int, għalhekk agħżel isem li kulħadd jista' jaqra.",
@@ -37132,6 +37423,11 @@
     "value": "Il-kju issa mimli: {rest} oħra ma daħlux.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "L-aktar mod mgħaġġel, mingħajr isem ġdid jew advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "Il-ktieb tal-kuntatti tar-radju huwa mimli",
@@ -37933,6 +38229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Imbagħad ibgħat flood advert ieħor. Sakemm jgħaddi, radjijiet oħra jistgħu jibqgħu juru l-kodiċi. Dan is-sit iżomm l-isem l-antik tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Allura qed tagħmel pjaċir lill-mesh. L-observer tiegħek jgħin jimmappja l-mesh: int u kulħadd taraw fejn il-messaġġi jaslu u fejn jeħlu. Dan jagħmel il-mesh iktar stabbli, u lkoll nibbenefikaw fil-jum li l-internet jaqa'. Jgħaddi biss dak li kull radju fil-medda jirċievi xorta waħda. Ma jistax jiftaħ kanal privat jew messaġġ dirett, għalhekk titkellem privatament jibqa' possibbli. Żommu mixgħul.",
     "_ai": true,
@@ -38118,6 +38419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "Dan il-browser ma jistax jaqbad ma' radju. Uża Chrome fuq Android, jew Chrome jew Edge fuq kompjuter.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "Dan il-browser ma jistax jaqbad ma' radju. Uża Chrome jew Edge fuq kompjuter jew fuq Android.",
     "_ai": true,
@@ -38192,6 +38498,11 @@
     "value": "Din il-grafika tmur lura 30 jum.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This code has expired": {
+    "value": "Dan il-kodiċi skada",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "Dan il-kmand jista' jibdel in-node {name}. Ma nafux jekk tistax treġġgħu lura.",
@@ -38273,6 +38584,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This is another radio": {
+    "value": "Dan huwa radju ieħor",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "Ir-rotot ma jmorrux iktar lura.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Dan mhux backup tas-settings ta' radju.",
     "_ai": true,
@@ -38312,6 +38633,16 @@
     "value": "Din hija ċ-ċavetta privata tar-repeater tiegħek. Kull min għandu din iċ-ċavetta jista' jaġixxi bħala r-repeater tiegħek, għalhekk żommha għalik. Il-browser tiegħek għamilha, u din il-paġna ma tibgħatha mkien.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "Dan huwa {capitals}, b'ittri kbar. Nies ġodda bl-app MeshCore jispiċċaw f'{name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "Din iċ-ċavetta hija ta' {typed}, b'ittri kbar. Hawn il-kanali hashtag huma b'ittri żgħar, allura tieħu {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "Din iċ-ċavetta hija kopja ta' advert minn {name} li r-radju korrompa: {bits} mill-256 bit tagħha huma maqluba u l-firma ma tivverifikax aktar. L-ebda radju ma għandu din iċ-ċavetta. Il-paġna teżisti biss għax observer wieħed tella' l-frame korrott.",
@@ -38362,6 +38693,11 @@
     "value": "Dan il-messaġġ jew profil ma għadux hemm.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This needs no new name or advert.": {
+    "value": "Għal dan m'għandekx bżonn isem ġdid jew advert.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Dan in-node jirreklama ruħu bħala Companion iżda qed jgħaddi t-traffiku ta' nodes oħra bħal repeater ({n} relays / 24 h). F'MeshCore, il-companions ma jirrepetux b'mod awtomatiku. Dan iżomm ir-routing nadif u jevita loops ta' flood. L-uniku każ approvat hu Off-Grid Repeat: tibdel companion temporanjament f'repeater biex timla lakuni fil-kopertura fejn m'hemmx repeater apposta. Fuq node permanenti, dan jagħmel flood fil-mesh.",
@@ -38637,6 +38973,11 @@
     "value": "Dan ir-radju huwa ta' kont ieħor. L-ewwel ħoll ir-rabta hemmhekk.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "Dan ir-radju ma jistax jiffirma",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Dan ir-radju ma jistax jiffirma tokens tal-broker fuq l-apparat, allura l-browser irid jaqra ċ-ċavetta privata tiegħu lokalment biex jiffirmahom. Iċ-ċavetta tibqa' f'dan il-browser u qatt ma tintbagħat x'imkien. Titħassar mill-memorja eżatt wara l-iffirmar. Tippermetti dan?",
@@ -38967,6 +39308,11 @@
     "value": "Għal issa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Għal issa · {n} ġodda",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Biex titkellem ma' grupp, agħmel kanal privat fl-app ta' MeshCore. Jieħu ċavetta sigrieta, u tagħtiha biss lin-nies li trid titkellem magħhom. Qatt tippostjaha f'kanal pubbliku.",
@@ -39563,6 +39909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Try another spot.": {
+    "value": "Ipprova post ieħor.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Ipprova kelma oħra jew neħħi filtru. Għaqqad il-kliem b'OR, AND u NOT: repeater OR antenna NOT test.",
     "_ai": true,
@@ -39688,6 +40039,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Tip",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Tip",
     "_ai": true,
@@ -39714,10 +40070,9 @@
     "_seeded": "2026-11-02"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Waħħal ċavetta tal-kanal ta' 32 karattru jew link meshcore://channel/add. Iċ-ċwievet jibqgħu f'dan il-browser.",
+    "value": "Ikteb kanal hashtag, jew waħħal ċavetta tal-kanal ta' 32 karattru jew link meshcore://channel/add. Iċ-ċwievet jibqgħu f'dan il-browser.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Ikteb messaġġ",
@@ -40319,6 +40674,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Use a code": {
+    "value": "Uża kodiċi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Uża kejbil tad-data. Xi kejbils jiċċarġjaw biss.",
     "_ai": true,
@@ -40373,6 +40733,16 @@
     "value": "Uża emoji waħda jew żewġ ittri.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Uża l-kodiċi biss bħala l-isem, imbagħad ibgħat flood advert ġdid.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Uża l-kodiċi biss. Wara ismek stess jista' jinqata'.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Uża s-settings tagħna",
@@ -40499,15 +40869,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verified, this node is yours": {
+    "value": "Ivverifikat, dan in-node huwa tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Ivverifikat. Issa għandek ir-rwol ta' operatur. Tista' terġa' tagħti lin-node tiegħek isem ta' qabel.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verify": {
+    "value": "Ivverifika",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Ivverifikah wara. Jgħodd meta jkun għadda dak li jisma' għal 14-il jum.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Minflok, ivverifikah b'kodiċi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Ivverifika s-sjieda",
@@ -40518,6 +40903,21 @@
     "value": "Ivverifika r-repeater tiegħek",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Ivverifika r-radju tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Ivverifika {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "Tivverifika {radio}?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Verżjoni",
@@ -40659,6 +41059,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Wait until we hear it": {
+    "value": "Stenna sakemm nisimgħuh",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Qed jistenna",
     "_ai": true,
@@ -40778,6 +41183,11 @@
     "value": "Segwi l-pakketti jivvjaġġaw minn node għal node hekk kif l-observers jisimgħuhom.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "Inżidu {name}. B'ittri żgħar, bħal fl-app MeshCore.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Diġà naqraw broker f'dan l-indirizz. Itlob lit-tim ir-rwol tal-broker għalih.",
@@ -40913,6 +41323,11 @@
     "value": "Ma nistgħux naħżnu password bħalissa. Erġa' pprova aktar tard, jew għid lit-tim.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We check every 15 seconds.": {
+    "value": "Niċċekkjaw kull 15-il sekonda.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Qed niċċekkjaw il-mesh…",
@@ -42679,6 +43094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "Taqleb għal {name}, b'ittri żgħar? Nies ġodda bl-app MeshCore jispiċċaw hemm biss.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Riħ",
     "_ai": true,
@@ -43249,6 +43669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Tista' tagħlaq din it-tieqa. Il-qanpiena tgħarrfek meta nisimgħu l-kodiċi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Tista' tagħlaq din it-tieqa. Il-kodiċi jaħdem sa {time}, u l-qanpiena tgħarrfek meta nisimgħuh.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "Tista' jkollok 5 offerti miftuħa kull darba. L-ewwel irtira waħda.",
     "_ai": true,
@@ -43303,6 +43733,11 @@
     "value": "Tagħżel fejn jasal taħt [Avviżi].",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "Qabbadt {radio}. Din il-paġna hija dwar {node}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Int tikkontrolla l-companion tiegħek mit-telefon jew mill-kompjuter. Imbagħad il-companion tiegħek jibgħat il-messaġġi tiegħek bir-radju lill-eqreb repeater. Minn hemm jaqbżu minn bejt għal bejt sakemm jilħqu lil min jirċevihom. Dawn ir-radjijiet jaqsmu diversi kilometri.",
@@ -43538,6 +43973,11 @@
     "value": "Grupp ġdid ta' MeshCore u Meshtastic għal madwar 25 km mal-Steinhuder Meer, fil-punent ta' Hanover, bil-kanal #mesh-stm u r-reġjun de-ni-stm.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "L-observer KiekR tiegħek jibqa' mhux ivverifikat. Jibqa' jgħodd bħal qabel.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "Ir-radju MeshCore tiegħek, fil-but. KiekR hija app b'xejn għal iPhone u Android. Tingħaqad mar-radju tiegħek permezz ta' Bluetooth.",
@@ -44318,6 +44758,11 @@
     "value": "Is-settings tar-radju tiegħek jiddeċiedu liema radjijiet jistgħu jitkellmu ma' tiegħek. Setup juri liema għandek tuża.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "Ir-radju tiegħek jiffirma kodiċi. Iċ-ċavetta privata tiegħu tibqa' fuq ir-radju.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "Ir-radju tiegħek jiffirma kodiċi. Iċ-ċavetta tibqa' fuq ir-radju.",
@@ -45974,6 +46419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "minn {a} għal {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "minn {date}",
     "_ai": true,
@@ -47074,6 +47524,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "live in this area": {
+    "value": "dirett f'din iż-żona",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "gruppi lokali",
     "_ai": true,
@@ -47793,6 +48248,11 @@
     "value": "mhux użat minn ebda repeater",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "not valid": {
+    "value": "mhux validu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "xejn",
@@ -50389,6 +50849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "validu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "permezz ta'",
     "_ai": true,
@@ -51934,6 +52399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "{name} diġà qiegħed fil-lista. M'għandekx bżonn ċavetta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "Imqabbad: {name}",
     "_ai": true,
@@ -51998,6 +52468,16 @@
     "value": "{name} jinsab fuq ir-radju tiegħek.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "{name} hija l-app KiekR fuq mowbajl. L-app għandha ċavetta tagħha, allura ma tistax tiġi vverifikata hawn. Ir-radju tiegħek jista'.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "{name} hija l-app KiekR fuq mowbajl. L-app għandha ċavetta tagħha, allura ma tistax tiġi vverifikata hawn. Ir-radju tiegħek jista': qabbdu u lest.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "{name} huwa l-kanal l-iktar attiv f'{where}, b'{n} messaġġi.",
@@ -54224,6 +54704,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "{n} persuni għadhom jiktbu f'{capitals}. L-app MeshCore taf biss b'{name}. Tafhom? Itlobhom jaqilbu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} kull minuta",
     "_ai": true,
@@ -54979,6 +55464,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, sa 100 m, stabbilit fuq il-post fi {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, {km} km minn hawn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "{p} % tal-pakketti mgħoddija ma setgħux jintrabtu ma' repeater wieħed.",
     "_ai": true,
@@ -55038,6 +55533,11 @@
     "value": "{question}: 'l isfel minn {limit}",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "{radio} huwa tiegħek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} riċevimenti/siegħa, {uniq} pakketti uniċi/siegħa (kopertura {ratio}x)",

@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "Hashtag-kanalis on ainult tähed a-z, numbrid ja sidekriipsud. Kui su kanalil on tõesti teine nimi, kleebi selle võti.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "Terve sõlm kuulutab üht stabiilset räsisuurust; mitu suurust tähendab tavaliselt muudetud püsivara seadeid.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-23"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Ainult kogu võrgu kohta. Pakett loeb iga vaatleja juures, kes seda kuulis. Ainult päringud, mis lähevad läbi kogu võrgu, ja vastused neile.",
+    "value": "Pakett läheb arvesse iga vaatleja juures, kes seda kuulis. Ainult päringud, mis läbivad kogu meshi, ja vastused neile. Riigi või piirkonna puhul: mida sealsed vaatlejad vastu võtsid.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakett loeb üks kord, olenemata sellest, mitu vaatlejat seda kuulis. Riigi või ala puhul loeme vastuvõtte, sest paketti võidakse kuulda mitmes alas.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-12"
   },
   "Add a channel": {
-    "value": "Lisa kanali võti",
+    "value": "Lisa kanal",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Lisa veerg",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Kõik nende filtritega paketid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Kõik valitud naabrid",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "Kuulutus loeb üks kord. Riigi või ala puhul loeme vastuvõtte.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "Kuulutus on sõnum, millega sõlm teatab, et see on olemas. Repiiterid saadavad üleujutuskuulutuse edasi, nii et meie vaatlejad saavad seda kuulda.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Kuulutus on sõnum, millega sõlm teatab, et ta on olemas. See loeb kuulutusi, mida vaatleja kuulis, nendest, mis see oleks pidanud viimase {w} jooksul saatma. See loeb üht liiki, üleujutus või null hüpet, ja kaart nimetab, kumba.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "Muuda enne nimi ja saada see siis rakendusest. Kanalisõnum ei loe.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Muuda nime oma raadio rakenduses ja salvesta see.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Muuda sõnu",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-11-02"
   },
   "Channel name, such as #gelderland": {
-    "value": "Kanali nimi (valikuline)",
+    "value": "Kanali nimi, näiteks #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanal või räsi, näiteks #ping või 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Kontrolli antenni, kaablit ja saatevõimsust.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Kontrolli sõlme vaikimisi piirkonda. Repiiter, mis seda piirkonda ei tunne, ei saada su kuulutust edasi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Kontrolli oma raadio vaikimisi piirkonda. Repiiter, mis seda piirkonda ei tunne, ei saada su kuulutust edasi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Kontrolli kirjapilti või tühjenda otsing.",
@@ -6456,6 +6488,11 @@
     "value": "Sulge",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Sulge",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Sulge kanalid",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Connect another radio": {
+    "value": "Ühenda teine raadio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Ühenda see järgmisel ekraanil. Siis küsi oma küsimus uues vestluses.",
     "_ai": true,
@@ -7471,6 +7513,11 @@
     "value": "Kopeeri selle paketi link",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Copy message": {
+    "value": "Kopeeri sõnum",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Kopeeri vaatleja ID",
@@ -9052,6 +9099,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "Kas ükski teine vaatleja ei kuule seda sõlme? Lase tal oma kuulutused ise MQTT kaudu saata. See on sageli juba sees.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Ei klapi sellega, mida kuuldakse",
     "_ai": true,
@@ -10223,16 +10275,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Ainult kogu võrgu kohta. Loeb iga vaatleja vastuvõtt, otse ja repiitrite kaudu.",
+    "value": "Iga vaatleja vastuvõtt läheb arvesse, otse ja repiiterite kaudu. Riigi või piirkonna puhul: mida sealsed vaatlejad vastu võtsid.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Ainult kogu võrgu kohta. Loeb iga vaatleja vastuvõtt.",
+    "value": "Iga vaatleja vastuvõtt läheb arvesse. Riigi või piirkonna puhul: mida sealsed vaatlejad vastu võtsid.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Arvesse läheb iga vastuvõtt, nii otse kui ka repiiterite kaudu. SNR on viimase hüppe oma.",
@@ -11063,6 +11113,11 @@
     "value": "Leia oma sõlm",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Find your radio by name": {
+    "value": "Otsi oma raadiot nime järgi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Leia oma repiiter",
@@ -12319,6 +12374,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Full packet page": {
+    "value": "Paketi täielik leht",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Täisekraan",
     "_ai": true,
@@ -12489,6 +12549,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Get a new code": {
+    "value": "Võta uus kood",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Võta uus kood ja anna oma sõlmele see nimi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Hangi raadio",
     "_ai": true,
@@ -12618,6 +12688,11 @@
     "value": "Anna meile ligipääs MQTT kontole, mis saab ainult lugeda. Siis ilmub sinu otsevõrk kaardile. Me ühendume oma kliendi ID-ga, nii et sinu enda ühendusi see ei mõjuta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Give your node this name for now": {
+    "value": "Anna oma sõlmele esialgu see nimi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Anna oma repiiterile prefiks, mida ükski sinu lähedal olev repiiter ei kasuta.",
@@ -13043,6 +13118,16 @@
     "value": "Kuuldud {hops} hüppena, millest {lead} ei sobi. Teekond sobib alles {entry} juures, mis on viimane hüpe enne vaatlejat.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "Kuuldud kell {time}, aga kood oli ära lõigatud",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "Kuuldud kell {time}, sinu vana nimega",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Kuuldud tagasi 1 repiiterilt",
@@ -14589,6 +14674,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "CLI-s:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "Rakenduses sinu companionil",
     "_ai": true,
@@ -15104,6 +15194,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Is this yours?": {
+    "value": "Kas see on sinu oma?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "Kas see on sinu? Tõesta seda",
     "_ai": true,
@@ -15118,6 +15213,16 @@
     "value": "Kas sinu grupp on puudu?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "Kas su raadio on Bluetoothi kaudu KiekR-iga ühendatud? Katkesta ühendus enne seal.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "Kas su raadio on Bluetoothi kaudu mõne teise rakendusega ühendatud? Katkesta ühendus enne seal.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "Kas su raadio on õigesti seadistatud?",
@@ -15248,6 +15353,11 @@
     "value": "Sõlm ei edasta midagi, kuni see on tagasi, ja selle loendurid algavad 0-st. Seaded jäävad alles. Taaskäivitust sa peatada ei saa.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "See saadab tekstisõnumeid raadio teel, ilma internetita.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "See võtab vähe tööd",
@@ -15758,6 +15868,11 @@
     "value": "Viimane kuulutus",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Last advert {date}": {
+    "value": "Viimane kuulutus {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "Viimane krahh: {date} kell {time}, ülesandes {task}.",
@@ -17279,6 +17394,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Vaata kaugemale tagasi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Otsi plaati või võrku",
     "_ai": true,
@@ -18119,6 +18239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Measured place": {
+    "value": "Mõõdetud koht",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Mõõdetud asukoht",
     "_ai": true,
@@ -18428,6 +18553,11 @@
     "value": "MeshCore lühidalt",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore lühidalt",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore on avatud lähtekoodiga tarkvara, millega väikesed spetsiaalsed raadiod edastavad sõnumeid läbi võrgu. See töötab ilma interneti ja kommertsteenuse pakkujata.",
@@ -19894,6 +20024,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Uus MeshCore'is?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "Uus MeshCore'is? Alusta siit.",
     "_ai": true,
@@ -20033,6 +20168,21 @@
     "value": "Tegevust veel pole.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No advert for an hour": {
+    "value": "Kuulutust pole olnud tund aega",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "Kuulutust pole olnud {n} päeva",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "Kuulutust pole olnud {n} tundi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "Viimase {w} jooksul polnud ühtegi kuulutust oodata. See saadab ühe iga {every} järel.",
@@ -21169,6 +21319,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "Nende 10 minuti jooksul pole siin pakette.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "Selles kategoorias pole pakette.",
     "_ai": true,
@@ -21188,6 +21343,11 @@
     "value": "Pakette pole vaadeldud",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Siin pole veel teadaoleva teekonnaga pakette.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "Selles ajaaknas pole selle saatja ID-ga pakette, mida kuuldi ilma teekonnata",
@@ -21813,6 +21973,11 @@
     "value": "Keegi ei ole seda enda nimele võtnud. Küsi selle piirkonna rühmast:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Keegi pole tema kohta veel mõõtnud. Punkt on seal, kus ta enda väitel on.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Keegi pole veel brokerit pakkunud.",
@@ -22954,6 +23119,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Now set the old name back.": {
+    "value": "Pane nüüd vana nimi tagasi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Pane nüüd vana nimi tagasi:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Nüüd puuduta umbes seda kohta, kus su raadio asub.",
     "_ai": true,
@@ -23083,6 +23258,11 @@
     "value": "Vaatleja näitajad: {name}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Observer nearby?": {
+    "value": "Kas vaatleja on lähedal?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "Vaatleja vabastatud.",
@@ -23563,6 +23743,11 @@
     "value": "Võrguühenduseta pihuseadme püsivara LilyGO T-LoRa Pagerile ja T-Deckile, GPS-navigeerimise ja meeskonnasõnumitega üle MeshCore'i ja Meshtasticu.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Older packets did not load.": {
+    "value": "Vanemaid pakette ei õnnestunud laadida.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "Vanemad päringud on ära lõigatud, seega on arvud vähemalt nii suured. Lahter võib näidata „pole küsitud”, kui selle päring on kadunud.",
@@ -24375,10 +24560,9 @@
     "_seeded": "2026-12-23"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Ainult kuulutustest, kogu võrgu kohta. Loeb iga vaatleja vastuvõtt.",
+    "value": "Ainult kuulutustest. Iga vaatleja vastuvõtt läheb arvesse. Riigi või piirkonna puhul: mida sealsed vaatlejad vastu võtsid.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Ainult kuulutustest. Ulatuse andmed ulatuvad tagasi kuni {since}.",
@@ -24431,10 +24615,9 @@
     "_seeded": "2026-12-23"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Ainult kogu võrgu kohta. Ainult kanalite sõnumid, ka need, mida me lugeda ei saa.",
+    "value": "Ainult kanalite sõnumid, ka need, mida me lugeda ei saa. Riigi või piirkonna puhul: sõnumid, mida sealsed vaatlejad kuulsid.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "Ainus selle räsiga sõlm, mida sinu valitud kohas kuuldi",
@@ -24716,6 +24899,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open channel": {
+    "value": "Ava kanal",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Ava kanalid",
     "_ai": true,
@@ -24760,6 +24948,11 @@
     "value": "Ajaloo nägemiseks ava selle vaatleja leht",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Open its page": {
+    "value": "Ava selle leht",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Ava kaart",
@@ -24931,6 +25124,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Open the packet list": {
+    "value": "Ava pakettide loend",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Ava projekti leht",
     "_ai": true,
@@ -25095,6 +25293,11 @@
     "value": "Või vali \"{add}\" ja siis \"{scan}\" ning skanni see kood.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Või tee seda koodiga",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Või otsi postiindeksi järgi",
@@ -25482,10 +25685,9 @@
     "_seeded": "2026-12-23"
   },
   "Packet list": {
-    "value": "Pakettide voog",
+    "value": "Pakettide loend",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Pakett pole veel dekodeeritud",
@@ -25496,6 +25698,11 @@
     "value": "Paketti ei leitud.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packet of {time}": {
+    "value": "Pakett kell {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Paketi ulatus",
@@ -27116,6 +27323,11 @@
     "value": "Täpne režiim",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Kas ei soovi ühendada?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Eesliide",
@@ -29547,6 +29759,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported": {
+    "value": "Teatatud",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Vaatlejate teatatud",
     "_ai": true,
@@ -30177,6 +30394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Route on the map": {
+    "value": "Teekond kaardil",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Marsruudi planeerija",
     "_ai": true,
@@ -30602,6 +30824,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Salvesta kood nimena ja saada siis uus üleujutuskuulutus.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Salvesta uus parool",
     "_ai": true,
@@ -30763,10 +30990,9 @@
     "_seeded": "2026-11-02"
   },
   "Scroll back and see each packet on the map": {
-    "value": "Uusim pakett on üleval",
+    "value": "Keri tagasi ja vaata iga paketti kaardil",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Otsi",
@@ -31178,6 +31404,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Send a flood advert": {
+    "value": "Saada üleujutuskuulutus",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Saada rakendusest üleujutuskuulutus. See leht muutub kohe, kui mõni vaatleja seda kuuleb.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Saada reaktsioon üle võrgu. MeshCore One ja meshcore-open näitavad seda reaktsioonina selle sõnumi all.",
     "_ai": true,
@@ -31187,6 +31423,11 @@
     "value": "Saada proovisõnum",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Saada null hüppe kuulutus. See ei vaja repiiterit ja ka sinu enda vaatleja läheb arvesse.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Saada kuulutus",
@@ -32493,6 +32734,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Näita kõiki {n}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Näita kõiki {n}",
     "_ai": true,
@@ -33683,6 +33929,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Mõni repiiter saadab mitme päeva jooksul edasi ainult ühe kuulutuse sõlme kohta. Teine repiiter võib sinu oma kinni püüda.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Mõni repiiter saadab mitme päeva jooksul edasi ainult ühe kuulutuse sõlme kohta. Kas üks neist on sinu oma? Kontrolli selle kuulutuste piirangut.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Keegi teine on selle brokeri juba pakkunud. Küsi meeskonnalt selle jaoks brokeri rolli.",
     "_ai": true,
@@ -34352,6 +34608,11 @@
     "value": "Endiselt hõivatud: ka kõige laiem piirkond peatub. Sinu oma piirkond liigub alati edasi.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Kas mõne minuti pärast ikka mitte midagi?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Ikka mitte midagi? Küsi oma kohalikult grupilt",
@@ -35898,6 +36159,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "The details did not load.": {
+    "value": "Üksikasju ei õnnestunud laadida.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Üksikasjad ei laadinud. Puuduta täppi uuesti.",
     "_ai": true,
@@ -35952,6 +36218,16 @@
     "value": "Erinevus on suurim vahemikus {from} kuni {to}: {hi} saadab siis {v} ajast rohkem kui {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "Punkt on mõõdetud kohas, mitte seal, kus ta enda väitel on.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "Punkt on seal, kust ta kohapeal leiti, mitte seal, kus ta enda väitel on.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "Selle vanema faili töötsükkel ei pruugi pärineda raadiost, seega jätsime selle välja.",
@@ -36288,6 +36564,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "Selle companioni viimane kuulutus oli {when}. See leht muutub alles siis, kui mõni vaatleja kuuleb uut. Kanalisõnumid ei loe: need kannavad nime, mitte sõlme võtit.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "Viimane kuulutus, mida kuulsime, oli {when}, nimega {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Teekonna viimane hüpe on repiiter, mida vaatleja ise kuulis. Lühike ID, mis sobib mitmele repiiterile, on näidatud koodina.",
     "_ai": true,
@@ -36592,6 +36878,11 @@
     "value": "Sinu raadio nimi on siis edetabelis koos ruutudega, mida külastad, ja repiiteritega, mida kontrollid.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "Nimi oli {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Nimi, mida siin näed, on see, mille sinu sõlm oma kuulutuses saadab. Valid selle ise, seega vali nimi, mida kõik tohivad lugeda.",
@@ -37137,6 +37428,11 @@
     "value": "Järjekord on nüüd täis: veel {rest} ei mahtunud.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "Kiireim viis, ilma uue nime ja kuulutuseta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "Raadio kontaktiraamat on täis",
@@ -37938,6 +38234,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Saada siis veel üks üleujutuskuulutus. Kuni see kohale jõuab, võivad teised raadiod ikka koodi näidata. See sait hoiab alles su vana nime.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Siis teed võrgule teene. Sinu vaatleja aitab võrku kaardistada: sina ja kõik teised näevad, kus sõnumid läbi jõuavad ja kus need kinni jäävad. See teeb võrgu stabiilsemaks ja meil kõigil on sellest kasu päeval, mil internet maha läheb. See edastab ainult seda, mida iga levialas olev raadio niikuinii vastu võtab. See ei saa avada privaatset kanalit ega otsesõnumit, seega jääb privaatne suhtlus võimalikuks. Hoia see sees.",
     "_ai": true,
@@ -38123,6 +38424,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "See brauser ei saa raadioga ühendust luua. Kasuta Chrome'i Androidis või Chrome'i või Edge'i arvutis.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "See brauser ei saa raadioga ühendust luua. Kasuta Chrome'i või Edge'i arvutis või Androidis.",
     "_ai": true,
@@ -38197,6 +38503,11 @@
     "value": "See graafik ulatub 30 päeva tagasi.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This code has expired": {
+    "value": "See kood on aegunud",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "See käsk võib sõlme {name} muuta. Me ei tea, kas saad selle tagasi võtta.",
@@ -38278,6 +38589,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "This is another radio": {
+    "value": "See on teine raadio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "Teekonnad ei ulatu kaugemale tagasi.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "See ei ole raadioseadete varukoopia.",
     "_ai": true,
@@ -38317,6 +38638,16 @@
     "value": "See on sinu repiiteri privaatvõti. Igaüks, kellel see on, saab tegutseda sinu repiiterina, seega hoia see endale. Selle lõi sinu brauser ja see leht ei saada seda kuhugi.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "See on {capitals}, suurtähtedega. Uued MeshCore'i rakenduse kasutajad jõuavad kanalisse {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "See võti kuulub kanalile {typed}, suurtähtedega. Siin on hashtag-kanalid väiketähtedega, seega saad {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "See võti on raadioteel rikutud koopia sõlme {name} kuulutusest: {bits} selle 256 bitist on ümber pööratud ja allkiri ei kinnitu enam. Ükski raadio ei kanna seda võtit. Leht on olemas ainult seetõttu, et üks vaatleja laadis rikutud kaadri üles.",
@@ -38367,6 +38698,11 @@
     "value": "Seda sõnumit või profiili enam pole.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "This needs no new name or advert.": {
+    "value": "Selleks pole vaja uut nime ega kuulutust.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "See sõlm kuulutab end companionina (rakendusega seotud raadio), aga edastab teiste sõlmede liiklust nagu repiiter ({n} edastust / 24 h). MeshCore'is ei edasta companionid vaikimisi: nii püsib marsruutimine puhas ja üleujutuse silmuseid ei teki. Ainus lubatud juhtum on Off-Grid Repeat: companion muudetakse ajutiselt repiiteriks, et täita leviauke, kus eraldi repiiterit pole. Püsival sõlmel see ainult ujutab võrgu üle.",
@@ -38642,6 +38978,11 @@
     "value": "See raadio kuulub teisele kontole. Eemalda seos enne seal.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "See raadio ei saa allkirjastada",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "See raadio ei saa brokeri tokeneid seadmes allkirjastada, seega peab brauser lugema kohalikult selle privaatvõtme, et neid allkirjastada. Võti jääb sellesse brauserisse, seda ei saadeta kuhugi ja see kustutatakse mälust kohe pärast allkirjastamist. Kas lubad seda?",
@@ -38972,6 +39313,11 @@
     "value": "Praegusesse hetke",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Praegusesse aega · {n} uut",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Grupiga suhtlemiseks tee MeshCore'i rakenduses privaatne kanal. See saab salajase võtme ja sina annad selle ainult inimestele, kellega tahad suhelda. Ära postita seda kunagi avalikku kanalisse.",
@@ -39568,6 +39914,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Try another spot.": {
+    "value": "Proovi teist kohta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Proovi teist sõna või eemalda filter. Ühenda sõnad OR, AND ja NOT abil: repeater OR antenna NOT test.",
     "_ai": true,
@@ -39693,6 +40044,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Tüüp",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Tüüp",
     "_ai": true,
@@ -39719,10 +40075,9 @@
     "_seeded": "2026-11-02"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Kleebi 32-märgiline kanali võti või meshcore://channel/add link. Võtmed jäävad sellesse brauserisse.",
+    "value": "Kirjuta hashtag-kanal või kleebi 32-märgiline kanali võti või meshcore://channel/add link. Võtmed jäävad sellesse brauserisse.",
     "_ai": true,
-    "_seeded": "2026-12-23",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Kirjuta sõnum",
@@ -40324,6 +40679,11 @@
     "_ai": true,
     "_seeded": "2026-12-12"
   },
+  "Use a code": {
+    "value": "Kasuta koodi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Kasuta andmekaablit. Mõni kaabel ainult laeb.",
     "_ai": true,
@@ -40378,6 +40738,16 @@
     "value": "Kasuta üht emojit või kaht tähte.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Kasuta nimena ainult koodi ja saada siis uus üleujutuskuulutus.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Kasuta ainult koodi. Sinu enda nime järel võidakse see ära lõigata.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Kasuta meie seadistusi",
@@ -40504,15 +40874,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Verified, this node is yours": {
+    "value": "Kinnitatud, see sõlm on sinu oma",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Kinnitatud. Sul on nüüd operaatori roll. Võid oma sõlme nime tagasi muuta.",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Verify": {
+    "value": "Kinnita",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Seejärel kinnita see. See läheb arvesse, kui on 14 päeva edastanud, mida kuuleb.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Kinnita see hoopis koodiga.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Kinnita omandiõigus",
@@ -40523,6 +40908,21 @@
     "value": "Kinnita oma repiiter",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Kinnita oma raadio",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Kinnita {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "Kas kinnitada {radio}?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Versioon",
@@ -40664,6 +41064,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Wait until we hear it": {
+    "value": "Oota, kuni me seda kuuleme",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Ootel",
     "_ai": true,
@@ -40783,6 +41188,11 @@
     "value": "Vaata, kuidas paketid liiguvad sõlmest sõlme, kui vaatlejad neid kuulevad.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "Lisame kanali {name}. Väiketähtedega, nagu MeshCore'i rakenduses.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Me loeme sellel aadressil juba brokerit. Küsi meeskonnalt selle jaoks brokeri rolli.",
@@ -40918,6 +41328,11 @@
     "value": "Me ei saa praegu parooli salvestada. Proovi hiljem uuesti või anna meeskonnale teada.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "We check every 15 seconds.": {
+    "value": "Kontrollime iga 15 sekundi järel.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Kontrollime võrku…",
@@ -42684,6 +43099,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "Kas tuled üle kanalisse {name}, väiketähtedega? Uued MeshCore'i rakenduse kasutajad jõuavad ainult sinna.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Tuul",
     "_ai": true,
@@ -43254,6 +43674,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Võid selle akna sulgeda. Kell annab teada, kui oleme koodi kuulnud.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Võid selle akna sulgeda. Kood kehtib kella {time}-ni ja kell annab teada, kui oleme seda kuulnud.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "Sul võib korraga olla 5 avatud pakkumist. Võta esmalt üks tagasi.",
     "_ai": true,
@@ -43308,6 +43738,11 @@
     "value": "Kuhu see jõuab, valid jaotises [Teated].",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "Ühendasid raadio {radio}. See leht on sõlme {node} kohta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Sa juhid oma companion'i telefonist või arvutist. Seejärel saadab companion sinu sõnumid raadio teel lähimale repiitrile. Sealt liiguvad need katuselt katusele, kuni jõuavad saajani. Need raadiod ületavad mitu kilomeetrit.",
@@ -43543,6 +43978,11 @@
     "value": "Noor MeshCore'i ja Meshtasticu grupp umbes 25 km raadiuses Steinhuder Meeri ümber Hannoverist läänes, kanali #mesh-stm ja piirkonnaga de-ni-stm.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "Sinu KiekR-i vaatleja jääb kinnitamata. See läheb arvesse nagu enne.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "Sinu MeshCore raadio, sinu taskus. KiekR on tasuta rakendus iPhone'ile ja Androidile. See seotakse sinu raadioga Bluetoothi kaudu.",
@@ -44323,6 +44763,11 @@
     "value": "Sinu raadioseadistused määravad, millised raadiod saavad sinu omaga rääkida. Seadistus näitab, milliseid kasutada.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "Sinu raadio allkirjastab koodi. Selle privaatvõti jääb raadiosse.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "Sinu raadio allkirjastab koodi. Võti jääb raadiosse.",
@@ -45979,6 +46424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "{a} – {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "alates {date}",
     "_ai": true,
@@ -47079,6 +47529,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "live in this area": {
+    "value": "otse selles piirkonnas",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "kohalikku gruppi",
     "_ai": true,
@@ -47798,6 +48253,11 @@
     "value": "ei kasuta ükski repiiter",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "not valid": {
+    "value": "ei kehti",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "mitte midagi",
@@ -50394,6 +50854,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "kehtiv",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "läbi",
     "_ai": true,
@@ -51939,6 +52404,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "{name} on juba loendis. Sa ei vaja võtit.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "{name} on ühendatud",
     "_ai": true,
@@ -52003,6 +52473,16 @@
     "value": "{name} on sinu raadios.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "{name} on KiekR-i rakendus telefonis. Rakendusel on oma võti, seega ei saa seda siin kinnitada. Sinu raadiot saab.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "{name} on KiekR-i rakendus telefonis. Rakendusel on oma võti, seega ei saa seda siin kinnitada. Sinu raadiot saab: ühenda see ja ongi valmis.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "{name} on kõige aktiivsem kanal piirkonnas {where}, {n} sõnumiga.",
@@ -54229,6 +54709,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "{n} inimest kirjutab ikka veel kanalis {capitals}. MeshCore'i rakendus tunneb ainult kanalit {name}. Kas tunned neid? Palu neil üle tulla.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} minutis",
     "_ai": true,
@@ -54984,6 +55469,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, 100 m täpsusega, kohapeal kindlaks tehtud {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, {km} km siit",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "{p} % edastatud pakettidest ei saanud ühe repiiteriga siduda.",
     "_ai": true,
@@ -55043,6 +55538,11 @@
     "value": "{question}: alla {limit}",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "{radio} on sinu oma",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} vastuvõttu/tund, {uniq} unikaalset paketti/tund (katvus {ratio}x)",

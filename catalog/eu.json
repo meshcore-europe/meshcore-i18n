@@ -1229,6 +1229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "A hashtag channel has only the letters a-z, digits and hyphens. If your channel really has another name, paste its key.": {
+    "value": "Hashtag kanal batek a-z letrak, zifrak eta marratxoak bakarrik ditu. Zure kanalak benetan beste izen bat badu, itsatsi haren gakoa.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "A healthy node advertises one stable hash size; several sizes usually mean changed firmware settings.": {
     "value": "Nodo osasuntsu batek hash tamaina egonkor bakarra iragartzen du; hainbat tamainak firmware ezarpenak aldatu direla esan ohi du.",
     "_ai": true,
@@ -1460,10 +1465,9 @@
     "_seeded": "2026-12-24"
   },
   "A packet counts at each observer that heard it. Only requests that go through the whole mesh, and the answers to them. For a country or area: what observers there received.": {
-    "value": "Mesh sare osorako bakarrik. Pakete bat entzun zuen behatzaile bakoitzean zenbatzen da. Mesh sare osotik igarotzen diren eskaerak bakarrik, eta horien erantzunak.",
+    "value": "Pakete bat entzun duen behatzaile bakoitzean zenbatzen da. Mesh osoa zeharkatzen duten eskaerak bakarrik, eta haien erantzunak. Herrialde edo eremu baterako: hango behatzaileek jaso zutena.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "7991fa22"
+    "_seeded": "2026-12-30"
   },
   "A packet counts once, however many observers heard it. For a country or area we count receptions, because a packet can be heard in more than one area.": {
     "value": "Pakete bat behin zenbatzen da, zenbat behatzailek entzun duten kontuan hartu gabe. Herrialde edo eremu baterako harrerak zenbatzen ditugu, pakete bat eremu batean baino gehiagotan entzun daitekeelako.",
@@ -2101,10 +2105,9 @@
     "_seeded": "2026-12-13"
   },
   "Add a channel": {
-    "value": "Gehitu kanal-gako bat",
+    "value": "Gehitu kanal bat",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d9d906f9"
+    "_seeded": "2026-12-30"
   },
   "Add a column": {
     "value": "Gehitu zutabe bat",
@@ -3011,6 +3014,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "All packets with these filters": {
+    "value": "Iragazki hauek dituzten pakete guztiak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "All picked neighbours": {
     "value": "Aukeratutako bizilagun guztiak",
     "_ai": true,
@@ -3275,6 +3283,11 @@
     "value": "Iragarki bat behin zenbatzen da. Herrialde edo eremu baterako harrerak zenbatzen ditugu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "An advert is the message a node sends to say it exists. Repeaters pass a flood advert on, so our observers can hear it.": {
+    "value": "Iragarkia nodo batek existitzen dela esateko bidaltzen duen mezua da. Errepikagailuek flood iragarkia aurrera bidaltzen dute, eta horrela gure behatzaileek entzun dezakete.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "An advert is the message a node sends to say it exists. This counts the adverts an observer heard, out of the ones it should have sent in the last {w}. It counts one kind, flood or zero hop, and the card names which.": {
     "value": "Iragarkia nodo batek existitzen dela esateko bidaltzen duen mezua da. Honek behatzaile batek entzundako iragarkiak zenbatzen ditu, azken {w} tartean bidali behar zituenetatik. Mota bat zenbatzen du, flood edo zero jauzi, eta txartelak zein den adierazten du.",
@@ -5656,6 +5669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Change the name first, then send it from the app. A channel message does not count.": {
+    "value": "Aldatu lehenik izena, eta gero bidali aplikaziotik. Kanaleko mezu batek ez du balio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Change the name in the app of your radio and save it.": {
+    "value": "Aldatu izena zure irratiaren aplikazioan eta gorde.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Change the words": {
     "value": "Aldatu hitzak",
     "_ai": true,
@@ -5767,10 +5790,9 @@
     "_seeded": "2026-11-02"
   },
   "Channel name, such as #gelderland": {
-    "value": "Kanalaren izena (aukerakoa)",
+    "value": "Kanalaren izena, adibidez #gelderland",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "e11bb3a7"
+    "_seeded": "2026-12-30"
   },
   "Channel or hash, such as #ping or 0x28": {
     "value": "Kanala edo hasha, adibidez #ping edo 0x28",
@@ -5971,6 +5993,16 @@
     "value": "Egiaztatu antena, kablea eta igorpen-potentzia.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Check the default region of the node. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Begiratu nodoaren eskualde lehenetsia. Eskualde hori ezagutzen ez duen errepikagailuak ez du zure iragarkia aurrera bidaltzen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Check the default region of your radio. A repeater that does not know that region does not pass your advert on.": {
+    "value": "Begiratu zure irratiaren eskualde lehenetsia. Eskualde hori ezagutzen ez duen errepikagailuak ez du zure iragarkia aurrera bidaltzen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Check the spelling or clear the search.": {
     "value": "Egiaztatu idazkera edo garbitu bilaketa.",
@@ -6456,6 +6488,11 @@
     "value": "Itxi",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Close\u0004nx_mtick_close": {
+    "value": "Itxi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Close channels": {
     "value": "Itxi kanalak",
@@ -7087,6 +7124,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Connect another radio": {
+    "value": "Konektatu beste irrati bat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Connect it on the next screen. Then ask your question in a new chat.": {
     "value": "Konektatu hurrengo pantailan. Gero egin zure galdera txat berri batean.",
     "_ai": true,
@@ -7466,6 +7508,11 @@
     "value": "Kopiatu pakete honen esteka",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Copy message": {
+    "value": "Kopiatu mezua",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Copy observer id": {
     "value": "Kopiatu behatzailearen IDa",
@@ -9047,6 +9094,11 @@
     "_ai": true,
     "_seeded": "2026-11-11"
   },
+  "Does no other observer hear this node? Let it report its own adverts over MQTT. This is often on already.": {
+    "value": "Beste behatzailerik ez du nodo hau entzuten? Utzi bere iragarkiak berak bidaltzen MQTT bidez. Askotan aktibatuta egoten da jada.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Does not match what is heard": {
     "value": "Ez dator bat entzuten denarekin",
     "_ai": true,
@@ -10218,16 +10270,14 @@
     "_seeded": "2026-12-28"
   },
   "Every reception by an observer counts, directly and over repeaters. For a country or area: what observers there received.": {
-    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira, zuzenean eta errepikagailuen bidez.",
+    "value": "Behatzaile baten harrera bakoitzak balio du, zuzenean eta errepikagailuen bidez. Herrialde edo eremu baterako: hango behatzaileek jaso zutena.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "d237c239"
+    "_seeded": "2026-12-30"
   },
   "Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Mesh sare osorako bakarrik. Behatzaile baten harrera guztiak zenbatzen dira.",
+    "value": "Behatzaile baten harrera bakoitzak balio du. Herrialde edo eremu baterako: hango behatzaileek jaso zutena.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "bd6e4e64"
+    "_seeded": "2026-12-30"
   },
   "Every reception counts, directly and over repeaters. The SNR is that of the last hop.": {
     "value": "Harrera bakoitza zenbatzen da, zuzenean eta errepikagailuen bidez. SNR azken jauziarena da.",
@@ -11058,6 +11108,11 @@
     "value": "Aurkitu zure nodoa",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Find your radio by name": {
+    "value": "Bilatu zure irratia izenaren arabera",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Find your repeater": {
     "value": "Bilatu zure errepikagailua",
@@ -12314,6 +12369,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Full packet page": {
+    "value": "Paketearen orri osoa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Full screen": {
     "value": "Pantaila osoa",
     "_ai": true,
@@ -12484,6 +12544,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Get a new code": {
+    "value": "Lortu kode berri bat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Get a new code and give your node that name.": {
+    "value": "Lortu kode berri bat eta eman izen hori zure nodoari.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Get a radio": {
     "value": "Lortu irrati bat",
     "_ai": true,
@@ -12613,6 +12683,11 @@
     "value": "Eman iezaguzu irakurtzeko soilik den MQTT kontu baterako sarbidea. Orduan zure sare bizia mapan agertzen da. Gure bezero IDarekin konektatzen gara, beraz zure konexioei ez die eragiten.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Give your node this name for now": {
+    "value": "Eman izen hau zure nodoari oraingoz",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Give your repeater a prefix that no repeater near you uses.": {
     "value": "Eman zure errepikagailuari inguruko beste errepikagailu batek erabiltzen ez duen aurrizki bat.",
@@ -13038,6 +13113,16 @@
     "value": "{hops} jauzirekin entzuna, horietatik {lead} bat ez datoz. Bidea {entry}-n bakarrik dator bat, behatzailearen aurreko azken jauzian.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard at {time}, but the code was cut off": {
+    "value": "{time}: entzunda, baina kodea moztuta zegoen",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard at {time}, with your old name": {
+    "value": "{time}: entzunda, zure izen zaharrarekin",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard back from 1 repeater": {
     "value": "Itzuleran entzunda: errepikagailu 1",
@@ -14584,6 +14669,11 @@
     "_ai": true,
     "_seeded": "2026-11-04"
   },
+  "In the CLI:": {
+    "value": "CLIan:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "In the app on your companion": {
     "value": "Zure companion-aren aplikazioan",
     "_ai": true,
@@ -15099,6 +15189,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Is this yours?": {
+    "value": "Zurea da?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Is this yours? Prove it": {
     "value": "Zurea da? Frogatu",
     "_ai": true,
@@ -15113,6 +15208,16 @@
     "value": "Zure taldea falta da?",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Is your radio connected to KiekR over Bluetooth? Disconnect it there first.": {
+    "value": "Zure irratia KiekR-ekin konektatuta dago Bluetooth bidez? Deskonektatu lehenik han.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Is your radio connected to another app over Bluetooth? Disconnect it there first.": {
+    "value": "Zure irratia beste aplikazio batekin konektatuta dago Bluetooth bidez? Deskonektatu lehenik han.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Is your radio set up right?": {
     "value": "Ondo konfiguratuta dago zure irratia?",
@@ -15243,6 +15348,11 @@
     "value": "Ez du ezer birbidaltzen berriro martxan egon arte, eta haren kontagailuak 0tik hasten dira. Ezarpenak gorde egiten dira. Ezin duzu berrabiarazte bat gelditu.",
     "_ai": true,
     "_seeded": "2026-12-27"
+  },
+  "It sends text messages by radio, without the internet.": {
+    "value": "Testu-mezuak irratiz bidaltzen ditu, internetik gabe.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "It takes little work": {
     "value": "Lan gutxi eskatzen du",
@@ -15753,6 +15863,11 @@
     "value": "Azken iragarkia",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Last advert {date}": {
+    "value": "Azken iragarkia: {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Last crash: {date} at {time}, in the task {task}.": {
     "value": "Azken kraskadura: {date}, {time}etan, {task} atazan.",
@@ -17274,6 +17389,11 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "Look further back": {
+    "value": "Begiratu atzerago",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Look up a board or a network": {
     "value": "Bilatu plaka edo sare bat",
     "_ai": true,
@@ -18114,6 +18234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Measured place": {
+    "value": "Neurtutako lekua",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Measured position": {
     "value": "Neurtutako kokapena",
     "_ai": true,
@@ -18423,6 +18548,11 @@
     "value": "MeshCore laburrean",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "MeshCore in short\u0004nx_hero_new_link": {
+    "value": "MeshCore labur",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "MeshCore is open source software that lets small, dedicated radios pass messages across a mesh network. It works without the internet or a commercial provider.": {
     "value": "MeshCore kode irekiko softwarea da: irrati txiki eta berariazkoek mezuak mesh sare batean zehar pasatzen dituzte. Internetik edo hornitzaile komertzialik gabe dabil.",
@@ -19889,6 +20019,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "New to MeshCore?\u0004nx_hero_new_q": {
+    "value": "Berria MeshCore-n?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "New to MeshCore? Start here.": {
     "value": "Berria zara MeshCore-n? Hasi hemen.",
     "_ai": true,
@@ -20028,6 +20163,21 @@
     "value": "Ez dago jarduerarik oraindik.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No advert for an hour": {
+    "value": "Ordubete iragarkirik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} days": {
+    "value": "{n} egun iragarkirik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "No advert for {n} hours": {
+    "value": "{n} ordu iragarkirik gabe",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No advert was due in the last {w}. It sends one every {every}.": {
     "value": "Ez zen iragarkirik egokitu azken {w} tartean. {every} behin bidaltzen du bat.",
@@ -21164,6 +21314,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No packets here in these 10 minutes.": {
+    "value": "Ez dago paketerik hemen 10 minutu hauetan.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No packets in this category.": {
     "value": "Ez dago paketerik kategoria honetan.",
     "_ai": true,
@@ -21183,6 +21338,11 @@
     "value": "Ez da paketerik behatu",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "No packets with a known route here yet.": {
+    "value": "Oraindik ez dago hemen ibilbide ezaguneko paketerik.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "No packets with this sender ID heard without a path in this window": {
     "value": "Ez da igorle-ID hau duen biderik gabeko paketerik entzun leiho honetan",
@@ -21808,6 +21968,11 @@
     "value": "Inork ez du erreklamatu. Galdetu bere inguruko taldean:",
     "_ai": true,
     "_seeded": "2026-12-28"
+  },
+  "Nobody has measured its place yet. The dot is where it says it is.": {
+    "value": "Inork ez du oraindik haren lekua neurtu. Puntua berak dagoela dioen lekuan dago.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Nobody has offered a broker yet.": {
     "value": "Inork ez du brokerrik eskaini oraindik.",
@@ -22949,6 +23114,16 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Now set the old name back.": {
+    "value": "Orain jarri berriro izen zaharra.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Now set the old name back:": {
+    "value": "Orain jarri berriro izen zaharra:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Now tap about where your radio is.": {
     "value": "Orain sakatu gutxi gorabehera zure irratia dagoen lekuan.",
     "_ai": true,
@@ -23078,6 +23253,11 @@
     "value": "Behatzailearen metrikak: {name}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Observer nearby?": {
+    "value": "Behatzailerik gertu?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Observer released.": {
     "value": "Behatzailea askatu da.",
@@ -23558,6 +23738,11 @@
     "value": "Lineaz kanpoko esku-firmwarea LilyGO T-LoRa Pager eta T-Deck gailuetarako, GPS nabigazioarekin eta talde-mezularitzarekin MeshCore eta Meshtastic bidez.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Older packets did not load.": {
+    "value": "Pakete zaharragoak ez dira kargatu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Older requests are cut, so the numbers are at least these, and a cell can say not asked when its request is gone.": {
     "value": "Eskaera zaharragoak moztuta daude, beraz zenbakiak gutxienez hauek dira, eta gelaxka batek eskatu gabe esan dezake bere eskaera desagertu denean.",
@@ -24370,10 +24555,9 @@
     "_seeded": "2026-12-24"
   },
   "Only from adverts. Every reception by an observer counts. For a country or area: what observers there received.": {
-    "value": "Iragarkietatik bakarrik, mesh sare osorako. Behatzaile baten harrera guztiak zenbatzen dira.",
+    "value": "Iragarkietatik bakarrik. Behatzaile baten harrera bakoitzak balio du. Herrialde edo eremu baterako: hango behatzaileek jaso zutena.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "6bc0a9f4"
+    "_seeded": "2026-12-30"
   },
   "Only from adverts. Reach goes back to {since}.": {
     "value": "Iragarkietatik bakarrik. Irismena {since} arte doa atzera.",
@@ -24426,10 +24610,9 @@
     "_seeded": "2026-12-24"
   },
   "Only messages in channels, also the ones we cannot read. For a country or area: the messages heard by observers there.": {
-    "value": "Mesh sare osorako bakarrik. Kanaletako mezuak bakarrik, irakur ezin ditugunak ere bai.",
+    "value": "Kanaletako mezuak bakarrik, irakurri ezin ditugunak ere bai. Herrialde edo eremu baterako: hango behatzaileek entzundako mezuak.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "10d8a498"
+    "_seeded": "2026-12-30"
   },
   "Only node with this hash heard where you picked": {
     "value": "Hash hau duen nodo bakarra, zuk aukeratutako lekuan entzuna",
@@ -24711,6 +24894,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open channel": {
+    "value": "Ireki kanala",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open channels": {
     "value": "Ireki kanalak",
     "_ai": true,
@@ -24755,6 +24943,11 @@
     "value": "Ireki bere behatzaile orria historia ikusteko",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Open its page": {
+    "value": "Ireki haren orria",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Open map": {
     "value": "Ireki mapa",
@@ -24926,6 +25119,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Open the packet list": {
+    "value": "Ireki paketeen zerrenda",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Open the project page": {
     "value": "Ireki proiektuaren orria",
     "_ai": true,
@@ -25090,6 +25288,11 @@
     "value": "Edo aukeratu \"{add}\" eta gero \"{scan}\", eta eskaneatu kode hau.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Or do it with a code": {
+    "value": "Edo egin kode batekin",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Or search by postcode": {
     "value": "Edo bilatu posta-kodearen arabera",
@@ -25477,10 +25680,9 @@
     "_seeded": "2026-12-24"
   },
   "Packet list": {
-    "value": "Pakete-jarioa",
+    "value": "Paketeen zerrenda",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "c0f2548c"
+    "_seeded": "2026-12-30"
   },
   "Packet not decoded yet": {
     "value": "Paketea oraindik ez da deskodetu",
@@ -25491,6 +25693,11 @@
     "value": "Ez da paketea aurkitu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packet of {time}": {
+    "value": "Paketea, {time}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packet reach": {
     "value": "Paketeen irismena",
@@ -27111,6 +27318,11 @@
     "value": "Modu zehatza",
     "_ai": true,
     "_seeded": "2026-12-25"
+  },
+  "Prefer not to connect?": {
+    "value": "Nahiago duzu ez konektatu?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Prefix": {
     "value": "Aurrizkia",
@@ -29542,6 +29754,11 @@
     "_ai": true,
     "_seeded": "2026-11-02"
   },
+  "Reported": {
+    "value": "Berak emana",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Reported by observers": {
     "value": "Behatzaileek jakinarazita",
     "_ai": true,
@@ -30172,6 +30389,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Route on the map": {
+    "value": "Ibilbidea mapan",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Route planner": {
     "value": "Ibilbide-planifikatzailea",
     "_ai": true,
@@ -30597,6 +30819,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Save the code as the name, then send a new flood advert.": {
+    "value": "Gorde kodea izen gisa, eta bidali beste flood iragarki bat.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Save the new password": {
     "value": "Gorde pasahitz berria",
     "_ai": true,
@@ -30758,10 +30985,9 @@
     "_seeded": "2026-11-02"
   },
   "Scroll back and see each packet on the map": {
-    "value": "Pakete berriena goian",
+    "value": "Joan atzera eta ikusi pakete bakoitza mapan",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "1eced04e"
+    "_seeded": "2026-12-30"
   },
   "Search": {
     "value": "Bilatu",
@@ -31173,6 +31399,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Send a flood advert": {
+    "value": "Bidali flood iragarki bat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Send a flood advert from the app. This page changes once an observer hears it.": {
+    "value": "Bidali flood iragarki bat aplikaziotik. Orri hau aldatu egingo da behatzaile batek entzun bezain laster.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Send a reaction over the mesh. MeshCore One and meshcore-open show it as a reaction under this message.": {
     "value": "Bidali erreakzio bat mesh sarearen bidez. MeshCore One-k eta meshcore-open-ek mezu honen azpian erakusten dute erreakzio gisa.",
     "_ai": true,
@@ -31182,6 +31418,11 @@
     "value": "Bidali probako mezu bat",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Send a zero hop advert. It needs no repeater, and your own observer counts too.": {
+    "value": "Bidali zero jauziko iragarki bat. Ez du errepikagailurik behar, eta zure behatzaileak ere balio du.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Send advert": {
     "value": "Bidali iragarkia",
@@ -32488,6 +32729,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Show all {n}\u0004nx_mtick_all": {
+    "value": "Erakutsi {n}ak",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Show all {n}\u0004nx_os_all": {
     "value": "Erakutsi {n}ak",
     "_ai": true,
@@ -33678,6 +33924,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "Some repeaters pass on only one advert per node in several days. Another repeater may pick yours up.": {
+    "value": "Errepikagailu batzuek nodo bakoitzeko iragarki bakarra bidaltzen dute aurrera hainbat egunetan. Agian beste errepikagailu batek jasoko du zurea.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Some repeaters pass on only one advert per node in several days. Is one of them yours? Check its advert limit.": {
+    "value": "Errepikagailu batzuek nodo bakoitzeko iragarki bakarra bidaltzen dute aurrera hainbat egunetan. Horietako bat zurea da? Begiratu haren iragarki-muga.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Somebody else already offered this broker. Ask the team for the broker role for it.": {
     "value": "Beste norbaitek eskaini du broker hau dagoeneko. Eskatu taldeari haren broker-rola.",
     "_ai": true,
@@ -34347,6 +34603,11 @@
     "value": "Oraindik lanpetuta: eskualde zabalena ere gelditzen da. Zure eskualdea beti pasatzen da.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "Still nothing after a few minutes?": {
+    "value": "Oraindik ezer ez minutu batzuen ondoren?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Still nothing? Ask your local group": {
     "value": "Oraindik ezer ez? Galdetu zure tokiko taldeari",
@@ -35893,6 +36154,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "The details did not load.": {
+    "value": "Xehetasunak ez dira kargatu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The details did not load. Tap the dot again.": {
     "value": "Xehetasunak ez dira kargatu. Sakatu puntua berriro.",
     "_ai": true,
@@ -35947,6 +36213,16 @@
     "value": "Aldea {from} eta {to} artean da handiena: orduan {hi}-k denboraren {v} gehiago igortzen du {lo}-k baino.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The dot is at the measured place, not where it says it is.": {
+    "value": "Puntua neurtutako lekuan dago, ez berak dagoela dioen lekuan.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The dot is where it was found on site, not where it says it is.": {
+    "value": "Puntua lekuan bertan aurkitu zuten tokian dago, ez berak dagoela dioen lekuan.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The duty cycle in this older file may not come from a radio, so we left it out.": {
     "value": "Baliteke fitxategi zaharrago honetako duty cycle-a irrati batetik ez etortzea, beraz kanpoan utzi dugu.",
@@ -36283,6 +36559,16 @@
     "_ai": true,
     "_seeded": "2026-12-27"
   },
+  "The last advert of this companion was on {when}. This page only changes when an observer hears a new one. Channel messages do not count: they carry a name, not the key of the node.": {
+    "value": "Companion honen azken iragarkia: {when}. Orri hau behatzaile batek berri bat entzuten duenean bakarrik aldatzen da. Kanaletako mezuek ez dute balio: izen bat daramate, ez nodoaren gakoa.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "The last advert we heard was on {when}, with the name {name}.": {
+    "value": "Entzun genuen azken iragarkia: {when}, {name} izenarekin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "The last hop in the path is the repeater the observer heard itself. A short ID that fits more repeaters is shown as a code.": {
     "value": "Bideko azken jauzia behatzaileak berak entzun zuen errepikagailua da. Errepikagailu bati baino gehiagori dagokion ID laburra kode gisa agertzen da.",
     "_ai": true,
@@ -36587,6 +36873,11 @@
     "value": "Orduan zure irratiaren izena Ranking-en agertzen da, bisitatzen dituzun gelaxkekin eta egiaztatzen dituzun errepikagailuekin.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The name was {name}.": {
+    "value": "Izena {name} zen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The name you see here is the one your node sends in its advert. You choose it yourself, so pick a name everyone may read.": {
     "value": "Hemen ikusten duzun izena zure nodoak bere iragarkian bidaltzen duena da. Zuk zeuk aukeratzen duzu, beraz aukeratu edonork irakur dezakeen izen bat.",
@@ -37132,6 +37423,11 @@
     "value": "Ilara beteta dago orain: beste {rest} ez dira sartu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "The quickest way, without a new name or an advert.": {
+    "value": "Modurik azkarrena, izen berririk eta iragarkirik gabe.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "The radio contact book is full": {
     "value": "Irratiaren kontaktu-zerrenda beteta dago",
@@ -37933,6 +38229,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Then send one more flood advert. Until it gets through, other radios may still show the code. This site keeps your old name.": {
+    "value": "Gero bidali beste flood iragarki bat. Iritsi arte, beste irrati batzuek kodea erakusten jarrai dezakete. Gune honek zure izen zaharra gordetzen du.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Then you are doing the mesh a favour. Your observer helps map the mesh: you and everyone else see where messages get through and where they get stuck. That makes the mesh more stable, and we all benefit on the day the internet goes down. It forwards only what every radio in range receives anyway. It cannot open a private channel or a direct message, so talking privately stays possible. Do keep it on.": {
     "value": "Orduan mesede bat egiten diozu mesh sareari. Zure behatzaileak mesh sarea mapatzen laguntzen du: zuk eta beste guztiek ikusten duzue non iristen diren mezuak eta non gelditzen diren. Horrek mesh sarea egonkorrago egiten du, eta denok irabazten dugu internet erortzen den egunean. Irismenean dagoen irrati orok jasotzen duena bakarrik birbidaltzen du. Ezin du kanal pribatu bat edo mezu zuzen bat ireki, beraz pribatuan hitz egitea posible da oraindik. Mantendu piztuta.",
     "_ai": true,
@@ -38118,6 +38419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This browser cannot connect to a radio. Use Chrome on Android, or Chrome or Edge on a computer.": {
+    "value": "Nabigatzaile hau ezin da irrati batera konektatu. Erabili Chrome Android-en, edo Chrome edo Edge ordenagailu batean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This browser cannot connect to a radio. Use Chrome or Edge on a computer or on Android.": {
     "value": "Nabigatzaile hau ezin da irrati batera konektatu. Erabili Chrome edo Edge ordenagailu batean edo Android gailu batean.",
     "_ai": true,
@@ -38192,6 +38498,11 @@
     "value": "Grafiko honek 30 egun atzera egiten du.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This code has expired": {
+    "value": "Kode hau iraungi da",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This command can change {name}. We do not know whether you can undo it.": {
     "value": "Komando honek {name} nodoa alda dezake. Ez dakigu desegin dezakezun.",
@@ -38273,6 +38584,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "This is another radio": {
+    "value": "Hau beste irrati bat da",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This is as far back as routes go.": {
+    "value": "Ibilbideak ez doaz atzerago.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "This is not a backup of radio settings.": {
     "value": "Hau ez da irrati-ezarpenen segurtasun-kopia bat.",
     "_ai": true,
@@ -38312,6 +38633,16 @@
     "value": "Hau zure errepikagailuaren gako pribatua da. Gako hau duen edonork zure errepikagailuaren izenean joka dezake, beraz gorde zeuretzat. Zure nabigatzaileak sortu du, eta orri honek ez du inora bidaltzen.",
     "_ai": true,
     "_seeded": "2026-11-02"
+  },
+  "This is {capitals}, with capitals. New people with the MeshCore app end up in {name}.": {
+    "value": "Hau {capitals} da, maiuskulekin. MeshCore aplikazioa duten jende berria {name} kanalera iristen da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "This key belongs to {typed}, with capitals. Hashtag channels are lowercase here, so you get {name}.": {
+    "value": "Gako hau {typed} kanalarena da, maiuskulekin. Hemen hashtag kanalak minuskulaz doaz; beraz, {name} lortuko duzu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This key is a radio-corrupted copy of an advert from {name}: {bits} of its 256 bits are flipped and the signature no longer verifies. No radio carries this key; the page exists only because one observer uploaded the corrupt frame.": {
     "value": "Gako hau {name}(r)en iragarki baten irratiz hondatutako kopia da: bere 256 bitetatik {bits} aldatuta daude eta sinadura ez da egiaztatzen. Ez dago gako hau duen irratirik. Orri hau behatzaile batek hondatutako framea igo zuelako baino ez dago.",
@@ -38362,6 +38693,11 @@
     "value": "Mezu edo profil hau jada ez dago.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "This needs no new name or advert.": {
+    "value": "Horretarako ez da izen berririk edo iragarkirik behar.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This node advertises as a Companion but is relaying other nodes' traffic like a repeater ({n} relays / 24 h). In MeshCore, companions don't repeat by default - it keeps routing clean and prevents flood loops. The one sanctioned case is Off-Grid Repeat: temporarily turning a companion into a repeater to fill coverage gaps where no dedicated repeater exists. On a permanent node it just floods the mesh.": {
     "value": "Nodo honek Companion gisa iragartzen du bere burua, baina beste nodoen trafikoa errelebatzen ari da errepikagailu bat bezala ({n} errelebo / 24 h). MeshCore-n, companion-ek ez dute errepikatzen lehenespenez: horrela bideratzea garbi mantentzen da eta flood begiztak saihesten dira. Onartutako kasu bakarra Off-Grid Repeat da: companion bat aldi baterako errepikagailu bihurtzea, errepikagailu dedikaturik ez dagoen estaldura-hutsuneak betetzeko. Nodo iraunkor batean mesh sarea flood bidez gainezka egiten du.",
@@ -38637,6 +38973,11 @@
     "value": "Irrati hau beste kontu batena da. Kendu lotura han lehenik.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "This radio cannot sign": {
+    "value": "Irrati honek ezin du sinatu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "This radio cannot sign broker tokens on-device, so the browser must read its private key locally to sign them. The key stays in this browser, is never sent anywhere, and is wiped from memory right after signing. Allow this?": {
     "value": "Irrati honek ezin ditu broker-tokenak gailuan sinatu, beraz nabigatzaileak haren gako pribatua lokalki irakurri behar du sinatzeko. Gakoa nabigatzaile honetan geratzen da eta ez da inora bidaltzen. Sinatu ondoren berehala ezabatzen da memoriatik. Baimendu nahi duzu?",
@@ -38967,6 +39308,11 @@
     "value": "Orainera",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "To now · {n} new": {
+    "value": "Orainera · {n} berri",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "To talk with a group, make a private channel in the MeshCore app. It gets a secret key, and you give that only to the people you want to talk with. Never post it in a public channel.": {
     "value": "Talde batekin hitz egiteko, sortu kanal pribatu bat MeshCore aplikazioan. Gako sekretu bat jasotzen du, eta hitz egin nahi duzun jendeari bakarrik ematen diozu. Ez argitaratu inoiz kanal publiko batean.",
@@ -39563,6 +39909,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Try another spot.": {
+    "value": "Saiatu beste leku batean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Try another word or clear a filter. Combine words with OR, AND and NOT: repeater OR antenna NOT test.": {
     "value": "Saiatu beste hitz batekin edo kendu iragazki bat. Konbinatu hitzak OR, AND eta NOT erabiliz: repeater OR antenna NOT test.",
     "_ai": true,
@@ -39688,6 +40039,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type\u0004nx_mtick_type": {
+    "value": "Mota",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type\u0004nx_rbt_kind": {
     "value": "Mota",
     "_ai": true,
@@ -39714,10 +40070,9 @@
     "_seeded": "2026-11-02"
   },
   "Type a hashtag channel, or paste a 32-character channel key or a meshcore://channel/add link. Keys stay in this browser.": {
-    "value": "Itsatsi 32 karaktereko kanal-gako bat edo meshcore://channel/add esteka bat. Gakoak nabigatzaile honetan geratzen dira.",
+    "value": "Idatzi hashtag kanal bat, edo itsatsi 32 karaktereko kanal-gako bat edo meshcore://channel/add esteka bat. Gakoak nabigatzaile honetan geratzen dira.",
     "_ai": true,
-    "_seeded": "2026-12-24",
-    "_source": "ede5435b"
+    "_seeded": "2026-12-30"
   },
   "Type a message": {
     "value": "Idatzi mezu bat",
@@ -40319,6 +40674,11 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
+  "Use a code": {
+    "value": "Erabili kode bat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Use a data cable. Some cables only charge.": {
     "value": "Erabili datu-kable bat. Kable batzuek kargatu bakarrik egiten dute.",
     "_ai": true,
@@ -40373,6 +40733,16 @@
     "value": "Erabili emoji bat edo bi letra.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Use only the code as the name, then send a new flood advert.": {
+    "value": "Erabili kodea bakarrik izen gisa, eta bidali beste flood iragarki bat.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Use only the code. Behind your own name it may get cut off.": {
+    "value": "Erabili kodea bakarrik. Zure izenaren atzean moztuta gera daiteke.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Use our settings": {
     "value": "Erabili gure ezarpenak",
@@ -40499,15 +40869,30 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verified, this node is yours": {
+    "value": "Egiaztatuta, nodo hau zurea da",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verified. You now hold the operator role. You can set the name of your node back.": {
     "value": "Egiaztatuta. Orain operadore-rola duzu. Zure nodoaren izena lehengora itzul dezakezu.",
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Verify": {
+    "value": "Egiaztatu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Verify it after that. It counts once it has passed on what it hears for 14 days.": {
     "value": "Gero, egiaztatu. Entzuten duena 14 egunez bidali ondoren zenbatzen da.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify it with a code instead.": {
+    "value": "Egiaztatu kode batekin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Verify ownership": {
     "value": "Egiaztatu jabetza",
@@ -40518,6 +40903,21 @@
     "value": "Egiaztatu zure errepikagailua",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "Verify your radio": {
+    "value": "Egiaztatu zure irratia",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}": {
+    "value": "Egiaztatu {radio}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Verify {radio}?": {
+    "value": "{radio} egiaztatu?",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Version": {
     "value": "Bertsioa",
@@ -40659,6 +41059,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Wait until we hear it": {
+    "value": "Itxaron entzun arte",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Waiting": {
     "value": "Zain",
     "_ai": true,
@@ -40778,6 +41183,11 @@
     "value": "Ikusi paketeak nodoz nodo nola doazen, behatzaileek entzun ahala.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We add {name}. In lowercase, as in the MeshCore app.": {
+    "value": "{name} gehituko dugu. Minuskulaz, MeshCore aplikazioan bezala.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We already read a broker at this address. Ask the team for the broker role for it.": {
     "value": "Helbide honetako broker bat dagoeneko irakurtzen dugu. Eskatu taldeari haren broker-rola.",
@@ -40913,6 +41323,11 @@
     "value": "Ezin dugu pasahitzik gorde une honetan. Saiatu berriro geroago, edo esan taldeari.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "We check every 15 seconds.": {
+    "value": "15 segundoro begiratzen dugu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "We check the mesh…": {
     "value": "Mesh sarea egiaztatzen ari gara…",
@@ -42679,6 +43094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Will you switch to {name}, in lowercase? New people with the MeshCore app only end up there.": {
+    "value": "{name} kanalera pasatuko zara, minuskulaz? MeshCore aplikazioa duten jende berria hara bakarrik iristen da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Wind": {
     "value": "Haizea",
     "_ai": true,
@@ -43249,6 +43669,16 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "You can close this window. The bell tells you when we heard the code.": {
+    "value": "Leiho hau itxi dezakezu. Kanpaiak abisatuko dizu kodea entzuten dugunean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "You can close this window. The code works until {time}, and the bell tells you when we heard it.": {
+    "value": "Leiho hau itxi dezakezu. Kodeak {time} arte balio du, eta kanpaiak abisatuko dizu entzuten dugunean.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "You can have 5 open offers at a time. Withdraw one first.": {
     "value": "5 eskaintza ireki izan ditzakezu aldi berean. Erretiratu bat lehenik.",
     "_ai": true,
@@ -43303,6 +43733,11 @@
     "value": "Non jaso aukeratzeko, joan [Jakinarazpenak] atalera.",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "You connected {radio}. This page is about {node}.": {
+    "value": "{radio} konektatu duzu. Orri hau {node} nodoari buruzkoa da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "You control your companion from your phone or computer. Your companion then sends your messages by radio to the nearest repeater. From there they hop from roof to roof until they reach the recipient. These radios bridge several kilometres.": {
     "value": "Zure companion-a telefonotik edo ordenagailutik kontrolatzen duzu. Gero zure companion-ak mezuak irratiz bidaltzen ditu errepikagailu hurbilenera. Handik teilatutik teilatura jauzi egiten dute hartzailearengana iritsi arte. Irrati hauek hainbat kilometro gainditzen dituzte.",
@@ -43538,6 +43973,11 @@
     "value": "MeshCore eta Meshtastic talde gaztea Hannoverretik mendebaldera dagoen Steinhuder Meer inguruko 25 km-rako, #mesh-stm kanalarekin eta de-ni-stm eskualdearekin.",
     "_ai": true,
     "_seeded": "2026-11-24"
+  },
+  "Your KiekR observer stays not verified. It keeps counting as before.": {
+    "value": "Zure KiekR behatzailea egiaztatu gabe geratzen da. Lehen bezala zenbatzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your MeshCore radio, in your pocket. KiekR is a free app for iPhone and Android. It pairs with your radio over Bluetooth.": {
     "value": "Zure MeshCore irratia, zure poltsikoan. KiekR doako aplikazioa da iPhone eta Androidentzat. Zure irratiarekin Bluetooth bidez parekatzen da.",
@@ -44318,6 +44758,11 @@
     "value": "Zure irrati-ezarpenek erabakitzen dute zein irratik hitz egin dezaketen zurearekin. Konfigurazioak erabili beharrekoak erakusten ditu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Your radio signs a code. Its private key stays on the radio.": {
+    "value": "Zure irratiak kode bat sinatzen du. Haren gako pribatua irratian geratzen da.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Your radio signs a code. The key stays on the radio.": {
     "value": "Zure irratiak kode bat sinatzen du. Gakoa irratian geratzen da.",
@@ -45974,6 +46419,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "from {a} to {b}": {
+    "value": "{a} – {b}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "from {date}": {
     "value": "noiztik: {date}",
     "_ai": true,
@@ -47074,6 +47524,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "live in this area": {
+    "value": "zuzenean eremu honetan",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "local groups": {
     "value": "talde lokal",
     "_ai": true,
@@ -47793,6 +48248,11 @@
     "value": "ez du errepikagailu batek ere erabiltzen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "not valid": {
+    "value": "baliogabea",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "nothing": {
     "value": "ezer ez",
@@ -50389,6 +50849,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "valid\u0004nx_mtick_sig_ok": {
+    "value": "baliozkoa",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "via": {
     "value": "honen bidez",
     "_ai": true,
@@ -51934,6 +52399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name} is already in the list. You do not need a key.": {
+    "value": "{name} zerrendan dago jada. Ez duzu gakorik behar.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name} is connected": {
     "value": "{name} konektatuta dago",
     "_ai": true,
@@ -51998,6 +52468,16 @@
     "value": "{name} zure irratian dago.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can.": {
+    "value": "{name} telefono bateko KiekR aplikazioa da. Aplikazioak bere gakoa du; beraz, ezin da hemen egiaztatu. Zure irratia bai.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{name} is the KiekR app on a phone. The app has its own key, so it cannot be verified here. Your radio can: connect it, and you are done.": {
+    "value": "{name} telefono bateko KiekR aplikazioa da. Aplikazioak bere gakoa du; beraz, ezin da hemen egiaztatu. Zure irratia bai: konektatu, eta kito.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name} is the busiest channel in {where}, with {n} messages.": {
     "value": "{name} da {where} eskualdeko kanal okupatuena, {n} mezurekin.",
@@ -54224,6 +54704,11 @@
     "_ai": true,
     "_seeded": "2026-12-29"
   },
+  "{n} people still write in {capitals}. The MeshCore app only knows {name}. Do you know them? Ask them to switch.": {
+    "value": "{n} pertsonak oraindik {capitals} kanalean idazten dute. MeshCore aplikazioak {name} bakarrik ezagutzen du. Ezagutzen dituzu? Eskatu aldatzeko.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} per min": {
     "value": "{n} minutuko",
     "_ai": true,
@@ -54979,6 +55464,16 @@
     "_ai": true,
     "_seeded": "2026-12-25"
   },
+  "{pos}, within 100 m, fixed on site on {date}": {
+    "value": "{pos}, 100 m-ko tartean, lekuan bertan finkatua: {date}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "{pos}, {km} km from here": {
+    "value": "{pos}, hemendik {km} km-ra",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{p} % of the relayed packets could not be placed on one repeater.": {
     "value": "Birbidalitako paketeen % {p} ezin izan da errepikagailu bakar bati esleitu.",
     "_ai": true,
@@ -55038,6 +55533,11 @@
     "value": "{question}: {limit} baino beherago",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "{radio} is yours": {
+    "value": "{radio} zurea da",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{recv} receptions/hour, {uniq} unique packets/hour (coverage {ratio}x)": {
     "value": "{recv} harrera/ordu, {uniq} pakete bakar/ordu (estaldura {ratio}x)",
