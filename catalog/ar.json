@@ -19289,6 +19289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "الرسائل التي تصل",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "رسائل لم يرسلها المكرّر ليبقى تحت حدّ الإرسال. يأتي العدّاد من أحدث رسائله.",
     "_ai": true,
@@ -21689,6 +21694,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "لا يوجد مراقب أو منطقة أو رمز مطار بهذا الاسم، لكن يوجد:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "لم يُعثر على مراقبين",
     "_ai": true,
@@ -23839,6 +23849,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "المراقبون المقيسون",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "مراقبون قريبون",
     "_ai": true,
@@ -24018,6 +24033,11 @@
     "value": "للقفزة الأخيرة، مباشرة أو عبر مكرّر. الأقرب إلى 0 أقوى.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "من رسائل منطقته، وصل إلى {name} {d} نقطة مئوية {word} مقارنةً بـ {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "من أزواج الجيران التي يقع بينها هذا المرحّل في المسارات المرصودة، هذه حصة الأزواج التي لم يُرَ فيها مرحّل آخر يؤدي الدور نفسه. حلّت محل مقياس البينية في هذه الدرجة في 2026-09-22. السبب أن نصف الحركة كلها flood ولا تختار أي مسار. يُخفَّف الشريط حسب عدد الأزواج، فلا يتقدّم مرحّل يخدم زوجين على مركز رئيسي. الأعداد تحته هي الرقم الخام.",
@@ -24254,6 +24274,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "في يوم عادي، وصل {v} من رسائل المنطقة إلى {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "على البطارية أو الطاقة الشمسية",
     "_ai": true,
@@ -24428,6 +24453,11 @@
     "value": "في الأيام الـ {k} ذات {top}، سُمع {hi} من إشعارات {name}، وفي الأيام الأخرى {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "في الأيام الـ {k} ذات {top}، وصل {hi} من رسائل المنطقة إلى {name}، وفي الأيام الأخرى {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "في الأيام الـ {k} ذات {top}، سمع {hi} من جيران {name} العقدة أيضًا، وفي الأيام الأخرى {lo}.",
@@ -24833,6 +24863,11 @@
     "value": "صف لكل مراقب، وخلية لكل يوم، من {from} إلى {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "صف لكل مراقب، وخلية لكل يوم، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "صف لكل مراقب، وخلية لكل يوم، من {from} إلى {to}.",
@@ -25889,6 +25924,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "مراقبون آخرون قرب {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "حزم أخرى",
     "_ai": true,
@@ -26668,6 +26708,26 @@
     "value": "جزء من الشبكة الأوروبية.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "جزء رسائل القنوات الذي سمعه المراقبون ذوو رمز المطار نفسه. الرسالة الفائتة لا تبيّن السبب: المدى، أو مرشّح، أو مراقب كان متوقفًا.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "جزء رسائل القنوات المسموعة قرب كل مراقب، لكل يوم، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "جزء رسائل القنوات الذي سمعه مراقب قرب {place}، لكل يوم، من {from} إلى {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "جزء رسائل القنوات الذي سمعه مراقب قرب {place}. الرسالة الفائتة لا تبيّن السبب: المدى، أو مرشّح، أو مراقب كان متوقفًا.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "لم يستجب جزء من البحث، لذا قد تنقص هذه القائمة بعض النتائج. حاول مرة أخرى بعد دقيقة.",
@@ -40849,6 +40909,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "اكتب اسم مراقب أو منطقة أو رمز مطار.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "اكتب اسم مراقب، أو بداية مفتاحه. اسم البلدة يعمل إذا كان في الاسم.",
     "_ai": true,
@@ -48564,6 +48629,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "الرسائل التي تصل",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "رسائل مع منطقة",
     "_ai": true,
@@ -49798,6 +49868,11 @@
     "value": "أزواج",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "جزء من كل الرسائل القريبة",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "جزء من الحزم",
@@ -51223,6 +51298,11 @@
     "value": "أكبر عدد من القفزات",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "أكثر رسائل واصلة",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "أكبر عدد من الجيران",
@@ -54094,6 +54174,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: تصل معظم الرسائل إلى {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: لا يوجد جزء مطلوب في القائمة. اعرض {name}.",
     "_ai": true,
@@ -54393,6 +54478,11 @@
     "value": "{name}: كان {top} أكثر أنواع الحزم سماعًا، بنسبة {p} منها كلها.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: يصل {v} من الرسائل إلى {top}، وهو المراقب الوحيد المقيس.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: {v} من الرسائل كانت لها منطقة في ساعة عادية.",

@@ -19235,6 +19235,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Messaggi che arrivano",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Messaggi che il ripetitore non ha inviato per restare sotto il suo limite di invio. Il contatore viene dal suo messaggio più recente.",
     "_ai": true,
@@ -21635,6 +21640,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Nessun observer, area o codice aeroporto con questo nome, ma c'è:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Nessun observer trovato",
     "_ai": true,
@@ -23785,6 +23795,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Observer misurati",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observer vicini",
     "_ai": true,
@@ -23964,6 +23979,11 @@
     "value": "Dell'ultimo hop, diretto o tramite un ripetitore. Più vicino a 0 è più forte.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Dei messaggi della zona, a {name} sono arrivati {d} punti percentuali {word} che a {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Tra le coppie di vicini tra cui questo relay si trova nei percorsi osservati, la quota per cui non si è mai visto un altro relay fare lo stesso. Ha sostituito la betweenness in questo punteggio il 2026-09-22, perché metà di tutto il traffico va in flood e non sceglie alcun percorso. La barra è smorzata dal numero di coppie, quindi un relay che serve due coppie non può superare un hub; i conteggi sotto sono il dato grezzo.",
@@ -24200,6 +24220,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "In un giorno medio, {v} dei messaggi della zona è arrivato a {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "A batteria o solare",
     "_ai": true,
@@ -24374,6 +24399,11 @@
     "value": "Nei {k} giorni con {top} è stato sentito {hi} degli annunci di {name}, negli altri giorni {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Nei {k} giorni con {top}, a {name} è arrivato il {hi} dei messaggi della zona, negli altri giorni il {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Nei {k} giorni con {top}, {hi} dei vicini di {name} lo hanno sentito a loro volta, negli altri giorni {lo}.",
@@ -24779,6 +24809,11 @@
     "value": "Una riga per observer, una cella per giorno, dal {from} al {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Una riga per observer, una cella per giorno, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Una riga per observer, una cella per giorno, dal {from} al {to}.",
@@ -25835,6 +25870,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Altri observer vicino a {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Altri pacchetti",
     "_ai": true,
@@ -26614,6 +26654,26 @@
     "value": "Parte della mesh europea.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Parte dei messaggi dei canali sentiti dagli observer con lo stesso codice aeroporto. Un messaggio perso non dice perché: portata, un filtro o un observer spento.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Parte dei messaggi dei canali sentiti vicino a ogni observer, per giorno, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Parte dei messaggi dei canali che un observer vicino a {place} ha sentito, per giorno, dal {from} al {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Parte dei messaggi dei canali che un observer vicino a {place} ha sentito. Un messaggio perso non dice perché: portata, un filtro o un observer spento.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Una parte della ricerca non ha risposto, quindi in questo elenco possono mancare risultati. Riprova tra un minuto.",
@@ -40765,6 +40825,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Scrivi il nome di un observer, un'area o un codice aeroporto.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Digita il nome di un observer, o l'inizio della sua chiave. Una città funziona se è nel nome.",
     "_ai": true,
@@ -48480,6 +48545,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "messaggi che arrivano",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "messaggi con una regione",
     "_ai": true,
@@ -49714,6 +49784,11 @@
     "value": "coppie",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "parte di tutti i messaggi vicini",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "parte dei pacchetti",
@@ -51139,6 +51214,11 @@
     "value": "il maggior numero di hop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "il maggior numero di messaggi arrivati",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "il maggior numero di vicini",
@@ -54010,6 +54090,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: la maggior parte dei messaggi arriva a {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: nessun frammento richiesto nell'elenco. Mostra {name}.",
     "_ai": true,
@@ -54309,6 +54394,11 @@
     "value": "{name}: {top} è stato il tipo di pacchetto più sentito, il {p} del totale.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} dei messaggi arriva a {top}, l'unico observer misurato.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: in un'ora media il {v} dei messaggi aveva una regione.",

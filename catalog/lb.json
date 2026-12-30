@@ -19234,6 +19234,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Messages that arrive": {
+    "value": "Messagen, déi ukommen",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Messagen, déi de Repeater net geschéckt huet, fir ënner senger Sendlimit ze bleiwen. De Compteur kënnt aus sengem leschte Message.",
     "_ai": true,
@@ -21634,6 +21639,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Keen Observer, Gebitt oder Fluchhafecode mat dësem Numm, mee et gëtt:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Keng Observere fonnt",
     "_ai": true,
@@ -23784,6 +23794,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Observers measured": {
+    "value": "Gemoossen Observeren",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Observeren an der Géigend",
     "_ai": true,
@@ -23963,6 +23978,11 @@
     "value": "Vum leschten Hop, direkt oder iwwer e Repeater. Méi no un 0 ass méi staark.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Vun de Messagen aus der Ëmgéigend sinn bei {name} {d} Prozentpunkten {word} ukomm wéi bei {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Vun den Noperpairen, tëschent deenen dëse Relais an observéierte Weeër steet: den Undeel, fir deen ni en anere Relais gesi gouf, deen datselwecht mécht. Dëse Wäert huet de 2026-09-22 d'Betweenness an dësem Score ersat. D'Hallschent vum ganzen Traffic gëtt nämlech per Flood geschéckt a wielt guer kee Wee. De Balke gëtt no der Zuel vun de Paire gedämpft: e Relais fir zwee Paire kann en Hub net iwwerhuelen. D'Zuelen ënnendrënner sinn de rauen Wäert.",
@@ -24199,6 +24219,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Bei {name} sinn op engem duerchschnëttlechen Dag {v} vun de Messagen aus der Ëmgéigend ukomm.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Op Batterie oder Solar",
     "_ai": true,
@@ -24373,6 +24398,11 @@
     "value": "Un den {k} Deeg mat {top} goufen {hi} vun den Adverts vun {name} héieren, un den aneren Deeg {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Un den {k} Deeg mat {top} sinn {hi} vun de Messagen aus der Ëmgéigend bei {name} ukomm, un den aneren Deeg {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Un de {k} Deeg mat {top} hunn {hi} vun den Noperen vun {name} et och héieren, un deenen aneren Deeg {lo}.",
@@ -24778,6 +24808,11 @@
     "value": "Eng Rei pro Observer, eng Zell pro Dag, {from} bis {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Eng Rei pro Observer, eng Zell pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Eng Rei pro Observer, eng Zell pro Dag, {from} bis {to}.",
@@ -25834,6 +25869,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Other observers near {place}": {
+    "value": "Aner Observeren bei {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Aner Paketen",
     "_ai": true,
@@ -26613,6 +26653,26 @@
     "value": "Deel vum europäesche Mesh.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Deel vun de Kanalmessagen, déi d'Observeren mam selwechte Fluchhafecode héieren hunn. E verpasste Message seet net firwat: Reechwäit, e Filter oder en Observer, deen aus war.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Deel vun de Kanalmessagen, déi an der Géigend vun all Observer héiert goufen, pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Deel vun de Kanalmessagen, déi en Observer bei {place} héieren huet, pro Dag, {from} bis {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Deel vun de Kanalmessagen, déi en Observer bei {place} héieren huet. E verpasste Message seet net firwat: Reechwäit, e Filter oder en Observer, deen aus war.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "En Deel vun der Sich huet net geäntwert, also kënnen an dëser Lëscht Resultater feelen. Probéier et an enger Minutt nach eng Kéier.",
@@ -40764,6 +40824,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Tipp den Numm vun engem Observer, e Gebitt oder e Fluchhafecode.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Tipp den Numm vun engem Observer oder den Ufank vu sengem Schlëssel. Eng Uertschaft geet, wann se am Numm steet.",
     "_ai": true,
@@ -48479,6 +48544,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "messages that arrive": {
+    "value": "Messagen, déi ukommen",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "Messagen mat Regioun",
     "_ai": true,
@@ -49713,6 +49783,11 @@
     "value": "Pairen",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "part of all messages nearby": {
+    "value": "Deel vun alle Messagen an der Géigend",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "en Deel vun de Paketen",
@@ -51138,6 +51213,11 @@
     "value": "de meeschten Hops",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "the most messages that arrived": {
+    "value": "déi meescht ukomm Messagen",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "de meeschten Noperen",
@@ -54009,6 +54089,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: déi meescht Messagen kommen bei {top} un: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: kee gefrote Fragment an der Lëscht. {name} weisen.",
     "_ai": true,
@@ -54308,6 +54393,11 @@
     "value": "{name}: {top} war de Pakettyp, deen am meeschten héieren gouf, {p} vun allen.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} vun de Messagen kommen bei {top} un, dem eenzege gemoossenen Observer.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: an enger duerchschnëttlecher Stonn haten {v} vun de Messagen eng Regioun.",

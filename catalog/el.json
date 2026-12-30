@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Μηνύματα που φτάνουν",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Μηνύματα που ο αναμεταδότης δεν έστειλε για να μείνει κάτω από το όριο αποστολής του. Ο μετρητής προέρχεται από το τελευταίο του μήνυμα.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Δεν υπάρχει παρατηρητής, περιοχή ή κωδικός αεροδρομίου με αυτό το όνομα, αλλά υπάρχει:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Δεν βρέθηκαν παρατηρητές",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Παρατηρητές με μέτρηση",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Κοντινοί παρατηρητές",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Του τελευταίου άλματος, απευθείας ή μέσω αναμεταδότη. Πιο κοντά στο 0 είναι πιο δυνατό.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "Από τα μηνύματα της περιοχής, {d} ποσοστιαίες μονάδες {word} έφτασαν στον {name} απ' ό,τι στον {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Από τα ζεύγη γειτόνων ανάμεσα στα οποία βρίσκεται αυτός ο αναμεταδότης στις παρατηρημένες διαδρομές, το ποσοστό για το οποίο δεν φάνηκε ποτέ άλλος αναμεταδότης να κάνει το ίδιο. Αντικατέστησε το betweenness σε αυτή τη βαθμολογία στις 2026-09-22, επειδή η μισή κίνηση είναι flood και δεν επιλέγει καμία διαδρομή. Η μπάρα μετριάζεται από τον αριθμό των ζευγών, ώστε ένας αναμεταδότης που εξυπηρετεί δύο ζεύγη να μην ξεπερνά έναν κεντρικό κόμβο. Οι μετρήσεις από κάτω είναι το ακατέργαστο νούμερο.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Σε μια μέση μέρα, {v} των μηνυμάτων της περιοχής έφτασαν στον {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Με μπαταρία ή ηλιακή",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "Τις {k} ημέρες με {top} ακούστηκε το {hi} των adverts του {name}, τις άλλες ημέρες το {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Τις {k} μέρες με {top}, {hi} των μηνυμάτων της περιοχής έφτασαν στον {name}, τις άλλες μέρες {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Τις {k} ημέρες με {top}, το {hi} των γειτόνων του {name} το άκουσε επίσης, τις άλλες ημέρες το {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Μία σειρά ανά παρατηρητή, ένα κελί ανά ημέρα, {from} έως {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Μία σειρά ανά παρατηρητή, ένα κελί ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Μία σειρά ανά παρατηρητή, ένα κελί ανά ημέρα, {from} έως {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Άλλοι παρατηρητές κοντά στο {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Άλλα πακέτα",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Μέρος του ευρωπαϊκού mesh.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Μέρος των μηνυμάτων καναλιών που άκουσαν οι παρατηρητές με τον ίδιο κωδικό αεροδρομίου. Ένα χαμένο μήνυμα δεν λέει γιατί: εμβέλεια, ένα φίλτρο ή ένας παρατηρητής που ήταν κλειστός.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Μέρος των μηνυμάτων καναλιών που ακούστηκαν κοντά σε κάθε παρατηρητή, ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Μέρος των μηνυμάτων καναλιών που άκουσε ένας παρατηρητής κοντά στο {place}, ανά ημέρα, {from} έως {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Μέρος των μηνυμάτων καναλιών που άκουσε ένας παρατηρητής κοντά στο {place}. Ένα χαμένο μήνυμα δεν λέει γιατί: εμβέλεια, ένα φίλτρο ή ένας παρατηρητής που ήταν κλειστός.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Μέρος της αναζήτησης δεν απάντησε, οπότε σε αυτή τη λίστα μπορεί να λείπουν αποτελέσματα. Δοκίμασε ξανά σε ένα λεπτό.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Γράψε το όνομα ενός παρατηρητή, μια περιοχή ή έναν κωδικό αεροδρομίου.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Γράψε το όνομα ενός παρατηρητή ή την αρχή του κλειδιού του. Μια πόλη λειτουργεί όταν είναι στο όνομα.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "μηνύματα που φτάνουν",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "μηνύματα με περιοχή",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "ζεύγη",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "μέρος όλων των μηνυμάτων κοντά",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "μέρος των πακέτων",
@@ -51143,6 +51218,11 @@
     "value": "τα περισσότερα άλματα",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "τα περισσότερα μηνύματα που έφτασαν",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "τους περισσότερους γείτονες",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: τα περισσότερα μηνύματα φτάνουν στον {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: κανένα ζητούμενο τμήμα στη λίστα. Δείξε τον {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: ο πιο συχνός τύπος πακέτου ήταν το {top}, το {p} όλων.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} των μηνυμάτων φτάνουν στον {top}, τον μόνο παρατηρητή με μέτρηση.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: το {v} των μηνυμάτων είχε περιοχή σε μια μέση ώρα.",

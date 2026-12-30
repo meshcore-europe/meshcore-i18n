@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Повідомлення, що доходять",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Повідомлення, які ретранслятор не надіслав, щоб не перевищити свій ліміт надсилання. Лічильник береться з його останнього повідомлення.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Немає спостерігача, району чи коду аеропорту з такою назвою, але є:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Спостерігачів не знайдено",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Виміряні спостерігачі",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Спостерігачі поруч",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Останнього hop, напряму або через ретранслятор. Ближче до 0 означає сильніше.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "З повідомлень з околиць до {name} дійшло на {d} процентних пунктів {word}, ніж до {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Частка пар сусідів, між якими цей ретранслятор стоїть у спостережених маршрутах, для яких жодного іншого ретранслятора не бачили в тій самій ролі. 2026-09-22 вона замінила betweenness у цій оцінці, бо половина трафіку йде через flood і взагалі не обирає маршрут. Смугу послаблено за кількістю пар, тож ретранслятор для двох пар не може обійти вузловий центр; числа під нею показують сирі дані.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "У середній день до {name} дійшло {v} повідомлень з околиць.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Від батареї або сонця",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "У {k} днів, коли {top}, почули {hi} анонсів {name}, в інші дні {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "У {k} днів з {top} до {name} дійшло {hi} повідомлень з околиць, в інші дні {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "У {k} днів, коли {top}, {hi} сусідів {name} теж чули його, в інші дні {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Один рядок на спостерігача, одна клітинка на день, з {from} по {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Один рядок на спостерігача, одна клітинка на день, з {from} по {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Один рядок на спостерігача, одна клітинка на день, з {from} по {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Інші спостерігачі біля {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Інші пакети",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Частина європейської мережі.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Частка повідомлень у каналах, яку почули спостерігачі з тим самим кодом аеропорту. Пропущене повідомлення не каже чому: дальність, фільтр або вимкнений спостерігач.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Частка повідомлень у каналах, почутих поблизу кожного спостерігача, за добу, з {from} по {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Частка повідомлень у каналах, яку почув спостерігач біля {place}, за добу, з {from} по {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Частка повідомлень у каналах, яку почув спостерігач біля {place}. Пропущене повідомлення не каже чому: дальність, фільтр або вимкнений спостерігач.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Частина пошуку не відповіла, тож у списку можуть бракувати результатів. Спробуй ще раз за хвилину.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Введи назву спостерігача, район або код аеропорту.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Введи назву спостерігача або початок його ключа. Місто теж підійде, якщо воно є в назві.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "повідомлення, що доходять",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "повідомлення з регіоном",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "пари",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "частка всіх повідомлень поблизу",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "частина пакетів",
@@ -51143,6 +51218,11 @@
     "value": "найбільше hop",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "найбільше повідомлень, що дійшли",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "найбільше сусідів",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: найбільше повідомлень доходить до {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: у списку немає запитаного фрагмента. Показати {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: найчастіше чутим типом пакета був {top}, {p} від усіх.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} повідомлень доходить до {top}, єдиного виміряного спостерігача.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: у середню годину {v} повідомлень мали регіон.",

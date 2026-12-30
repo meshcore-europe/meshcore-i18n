@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Megérkező üzenetek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Üzenetek, amelyeket az átjátszó nem küldött el, hogy a küldési korlátja alatt maradjon. A számláló a legutóbbi üzenetéből származik.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Nincs ilyen nevű megfigyelő, terület vagy repülőtérkód, de van:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Nem található megfigyelő",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Mért megfigyelők",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Közeli megfigyelők",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "Az utolsó ugrásé, közvetlenül vagy átjátszón át. A 0-hoz közelebbi érték erősebb.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "A környék üzeneteiből {name} esetében {d} százalékponttal {word} érkezett meg, mint {other} esetében.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Azoknak a szomszédpároknak az aránya, amelyek között ez a továbbító a megfigyelt útvonalakon áll, és amelyeknél soha nem láttunk más továbbítót ugyanezt tenni. 2026-09-22-én váltotta fel a betweenness mutatót ebben a pontszámban, mert a forgalom fele flood, és egyáltalán nem választ útvonalat. A sávot a párok száma tompítja, így egy két párt kiszolgáló továbbító nem előzhet meg egy csomópontot. Az alatta lévő számok a nyers értékek.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Egy átlagos napon a környék üzeneteinek {v} része érkezett meg ide: {name}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "Akkumulátorról vagy napelemről",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "Azon a {k} napon, amikor {top} volt, {name} advertjeinek {hi} részét hallották, a többi napon {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "Azon a(z) {k} napon, amikor {top} volt, a környék üzeneteinek {hi} része érkezett meg ide: {name}, a többi napon {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "Azon a {k} napon, amikor {top} volt, {name} szomszédai közül {hi} őt is hallotta, a többi napon {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Megfigyelőnként egy sor, naponta egy cella, {from} és {to} között.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Megfigyelőnként egy sor, naponta egy cella, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Megfigyelőnként egy sor, naponta egy cella, {from} és {to} között.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "További megfigyelők {place} közelében",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Egyéb csomagok",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Az európai mesh része.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "A csatornaüzenetek azon része, amelyet az azonos repülőtérkódú megfigyelők hallottak. Egy kimaradt üzenet nem árulja el az okát: hatótáv, szűrő vagy kikapcsolt megfigyelő.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Az egyes megfigyelők közelében hallott csatornaüzenetek aránya, naponta, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "A csatornaüzenetek azon része, amelyet egy megfigyelő {place} közelében hallott, naponta, {from} és {to} között.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "A csatornaüzenetek azon része, amelyet egy megfigyelő {place} közelében hallott. Egy kimaradt üzenet nem árulja el az okát: hatótáv, szűrő vagy kikapcsolt megfigyelő.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "A keresés egy része nem válaszolt, ezért a listából hiányozhatnak találatok. Próbáld újra egy perc múlva.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Írd be egy megfigyelő nevét, egy területet vagy egy repülőtérkódot.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Írd be egy megfigyelő nevét vagy a kulcsa elejét. Település is működik, ha szerepel a névben.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "megérkező üzenetek",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "régióval ellátott üzenetek",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "pár",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "a közelben hallott összes üzenet része",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "a csomagok egy része",
@@ -51143,6 +51218,11 @@
     "value": "a legtöbb ugrás",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "a legtöbb megérkezett üzenet",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "a legtöbb szomszéd",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: a legtöbb üzenet ide érkezik meg: {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: nincs kért töredék a listában. {name} mutatása.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: {top} volt a leggyakrabban hallott csomagtípus, az összes {p} része.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: az üzenetek {v} része ide érkezik meg: {top}, az egyetlen mért megfigyelő.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: egy átlagos órában az üzenetek {v} része volt régióval ellátva.",

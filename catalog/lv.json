@@ -19239,6 +19239,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Messages that arrive": {
+    "value": "Ziņas, kas pienāk",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Messages the repeater did not send to stay under its send limit. The counter comes from its latest message.": {
     "value": "Ziņas, ko retranslators nenosūtīja, lai paliktu zem sava sūtīšanas limita. Skaitītājs ņemts no tā jaunākās ziņas.",
     "_ai": true,
@@ -21639,6 +21644,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "No observer, area or airport code with this name, but:": {
+    "value": "Nav novērotāja, apgabala vai lidostas koda ar šādu nosaukumu, bet ir:",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "No observers found": {
     "value": "Novērotāji nav atrasti",
     "_ai": true,
@@ -23789,6 +23799,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Observers measured": {
+    "value": "Izmērītie novērotāji",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Observers nearby": {
     "value": "Novērotāji tuvumā",
     "_ai": true,
@@ -23968,6 +23983,11 @@
     "value": "No pēdējā lēciena, tieši vai caur retranslatoru. Tuvāk 0 ir stiprāk.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Of the messages from its area, {d} percentage points {word} arrived at {name} than at {other}.": {
+    "value": "No apkārtnes ziņām pie {name} pienāca par {d} procentpunktiem {word} nekā pie {other}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Of the neighbour pairs this relay sits between in observed routes, the share for which no other relay was ever seen doing the same. It replaced betweenness in this score on 2026-09-22, because half of all traffic is flooded and picks no route at all. The bar is damped by the number of pairs, so a relay serving two pairs cannot outrank a hub; the counts under it are the raw figure.": {
     "value": "Daļa no kaimiņu pāriem, starp kuriem šis pārraidītājs atrodas novērotajos maršrutos, kuriem neviens cits pārraidītājs nekad nav redzēts darām to pašu. 2026-09-22 tas šajā vērtējumā aizstāja starpniecības rādītāju, jo puse no visas datplūsmas iet kā flood un maršrutu nemaz neizvēlas. Joslu mazina pāru skaits, tāpēc pārraidītājs, kas apkalpo divus pārus, nevar apsteigt mezglu punktu; skaitļi zem tās ir neapstrādātā vērtība.",
@@ -24204,6 +24224,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "On an average day, {v} of the messages from the area arrived at {name}.": {
+    "value": "Vidējā dienā pie {name} pienāca {v} no apkārtnes ziņām.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "On battery or solar": {
     "value": "No akumulatora vai saules",
     "_ai": true,
@@ -24378,6 +24403,11 @@
     "value": "{k} dienās ar {top} dzirdēja {hi} no {name} advertiem, pārējās dienās {lo}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "On the {k} days with {top}, {hi} of the messages from the area arrived at {name}, on the other days {lo}.": {
+    "value": "{k} dienās ar {top} pie {name} pienāca {hi} no apkārtnes ziņām, pārējās dienās {lo}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "On the {k} days with {top}, {hi} of the neighbours of {name} heard it too, on the other days {lo}.": {
     "value": "{k} dienās ar {top} {hi} no {name} kaimiņiem arī to dzirdēja, pārējās dienās {lo}.",
@@ -24783,6 +24813,11 @@
     "value": "Viena rinda katram novērotājam, viena šūna katrai dienai, no {from} līdz {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_arrive_rows": {
+    "value": "Viena rinda katram novērotājam, viena šūna katrai dienai, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "One row per observer, one cell per day, {from} to {to}.\u0004nx_dl_sub_hears": {
     "value": "Viena rinda katram novērotājam, viena šūna katrai dienai, no {from} līdz {to}.",
@@ -25839,6 +25874,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Other observers near {place}": {
+    "value": "Citi novērotāji pie {place}",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Other packets": {
     "value": "Citas paketes",
     "_ai": true,
@@ -26618,6 +26658,26 @@
     "value": "Daļa no Eiropas mesh tīkla.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Part of the channel messages heard by the observers with the same airport code. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Daļa no kanālu ziņām, ko dzirdēja novērotāji ar to pašu lidostas kodu. Neuztverta ziņa nepasaka, kāpēc: attālums, filtrs vai izslēgts novērotājs.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages heard near each observer, per day, {from} to {to}.": {
+    "value": "Daļa no kanālu ziņām, kas dzirdētas katra novērotāja tuvumā, dienā, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard, per day, {from} to {to}.": {
+    "value": "Daļa no kanālu ziņām, ko novērotājs pie {place} dzirdēja, dienā, no {from} līdz {to}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Part of the channel messages that an observer near {place} heard. A missed message does not say why: range, a filter, or an observer that was off.": {
+    "value": "Daļa no kanālu ziņām, ko novērotājs pie {place} dzirdēja. Neuztverta ziņa nepasaka, kāpēc: attālums, filtrs vai izslēgts novērotājs.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Part of the search did not answer, so this list can miss results. Try again in a minute.": {
     "value": "Daļa meklēšanas neatbildēja, tāpēc šajā sarakstā var trūkt rezultātu. Mēģini vēlreiz pēc minūtes.",
@@ -40769,6 +40829,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Type the name of an observer, an area or an airport code.": {
+    "value": "Ieraksti novērotāja nosaukumu, apgabalu vai lidostas kodu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Type the name of an observer, or the start of its key. A town works when it is in the name.": {
     "value": "Ieraksti novērotāja nosaukumu vai tā atslēgas sākumu. Der arī pilsēta, ja tā ir nosaukumā.",
     "_ai": true,
@@ -48484,6 +48549,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "messages that arrive": {
+    "value": "ziņas, kas pienāk",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "messages with a region": {
     "value": "ziņas ar reģionu",
     "_ai": true,
@@ -49718,6 +49788,11 @@
     "value": "pāri",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "part of all messages nearby": {
+    "value": "daļa no visām tuvumā dzirdētajām ziņām",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "part of the packets": {
     "value": "daļa pakešu",
@@ -51143,6 +51218,11 @@
     "value": "visvairāk lēcieniem",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "the most messages that arrived": {
+    "value": "visvairāk pienākušajām ziņām",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "the most neighbours": {
     "value": "visvairāk kaimiņiem",
@@ -54014,6 +54094,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{name}: most messages arrive at {top}: {v}.": {
+    "value": "{name}: visvairāk ziņu pienāk pie {top}: {v}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{name}: no asked fragment in the list. Show {name}.": {
     "value": "{name}: sarakstā nav neviena jautāta fragmenta. Rādīt {name}.",
     "_ai": true,
@@ -54313,6 +54398,11 @@
     "value": "{name}: visbiežāk dzirdētais pakešu veids bija {top}, {p} no visām.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{name}: {v} of the messages arrive at {top}, the only observer measured.": {
+    "value": "{name}: {v} no ziņām pienāk pie {top}, vienīgā izmērītā novērotāja.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{name}: {v} of the messages had a region in an average hour.": {
     "value": "{name}: vidējā stundā {v} ziņu bija ar reģionu.",
