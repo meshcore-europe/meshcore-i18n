@@ -12424,6 +12424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "من المُرسِل نفسه، دون أي قفزة",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "من الفريق وراء هذا المحلّل",
     "_ai": true,
@@ -13408,6 +13413,16 @@
     "value": "سمعه مباشرةً",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "سمعتها هذه العقدة مباشرة",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "سمعها هذا المكرر مباشرة",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "سمعها {name} مباشرة",
@@ -26379,6 +26394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "حزم سمعها أحد هؤلاء المراقبين دون أي مكرّر بينهما.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "الحزم التي وصلت إلى المراقب تالفة، يوميًا، من {from} إلى {to}.",
     "_ai": true,
@@ -26388,6 +26408,11 @@
     "value": "الحزم التي وصلت إلى المراقب تالفة، لكل ساعة، من {from} إلى {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "حزم سمعها هذا المراقب دون أي مكرّر بينهما.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "الحزم التي أوقفها مرشّح المراقب، يوميًا، من {from} إلى {to}.",
@@ -42339,6 +42364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "لا نعرف إلا الحزم التي مرّرها بعد ذلك.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "نعرض فقط الحزم التي نتأكد أنها مرّت بهذا المكرر.",
     "_ai": true,
@@ -55414,6 +55444,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} حزمة تلقّاها هذا المكرر من المُرسِل نفسه في {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} حزمة مرّرها هذا المكرر في {span}.",
     "_ai": true,
@@ -55448,6 +55483,11 @@
     "value": "استُبعدت {n} حزمة من قبل بدء عدّ البايتات من البايتات وزمن البث.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} حزمة تلقّاها هذا المكرر من المُرسِل نفسه في {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} حزمة مرّرها هذا المكرر في {span}.",
@@ -56718,6 +56758,11 @@
     "value": "{where}، آخر {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}، مباشرة إلى {name}: {messages} و{adverts} في {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}، عبر {name}: {messages} و{adverts} في {span}.",

@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "От самия подател, без скокове",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "От екипа зад този анализатор",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Чут директно от",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Чути директно от този възел",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Чути директно от този ретранслатор",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Чуто директно от {name}",
@@ -26329,6 +26344,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Пакети, които някой от тези наблюдатели е чул без ретранслатор по средата.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Пакети, стигнали до наблюдателя повредени, по дни, от {from} до {to}.",
     "_ai": true,
@@ -26338,6 +26358,11 @@
     "value": "Пакети, стигнали до наблюдателя повредени, по часове, от {from} до {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Пакети, които този наблюдател е чул без ретранслатор по средата.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Пакети, спрени от филтъра на наблюдателя, по дни, от {from} до {to}.",
@@ -42259,6 +42284,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Знаем само за пакетите, които след това е препратил.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Показваме само пакети, за които е сигурно, че е бил този ретранслатор.",
     "_ai": true,
@@ -55334,6 +55364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} пакет за {span}, който този ретранслатор е получил от самия подател.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} пакет, препратен от този ретранслатор за {span}.",
     "_ai": true,
@@ -55368,6 +55403,11 @@
     "value": "{n} пакета отпреди преброяването на байтове не са включени в Байтове и Ефирно време.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} пакета за {span}, които този ретранслатор е получил от самия подател.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} пакета, препратени от този ретранслатор за {span}.",
@@ -56638,6 +56678,11 @@
     "value": "{where}, последни {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, директно до {name}: {messages} и {adverts} за {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, през {name}: {messages} и {adverts} за {span}.",

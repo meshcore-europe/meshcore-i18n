@@ -12394,6 +12394,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Igorlearengandik bertatik, zero jauzi",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Analizatzaile honen atzeko taldearen partez",
     "_ai": true,
@@ -13378,6 +13383,16 @@
     "value": "Zuzenean entzun dutenak",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard directly by this node": {
+    "value": "Nodo honek zuzenean entzunda",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Errepikagailu honek zuzenean entzunda",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "{name}-(e)k zuzenean entzuna",
@@ -26324,6 +26339,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Behatzaile hauetako batek tartean errepikagailurik gabe entzun dituen paketeak.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Behatzailera hondatuta iritsitako paketeak, eguneko, {from} eta {to} artean.",
     "_ai": true,
@@ -26333,6 +26353,11 @@
     "value": "Behatzailera hautsita iritsitako paketeak, orduka, {from}-tik {to}-ra.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Behatzaile honek tartean errepikagailurik gabe entzun dituen paketeak.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Behatzailearen iragazkiak geldiarazitako paketeak, eguneko, {from} eta {to} artean.",
@@ -42254,6 +42279,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Gero birbidali dituen paketeak baino ez ditugu ezagutzen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Errepikagailu hau izan zela ziur dakigun paketeak bakarrik erakusten ditugu.",
     "_ai": true,
@@ -55329,6 +55359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "Pakete {n} jaso du errepikagailu honek igorlearengandik zuzenean {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "Pakete {n} birbidali du errepikagailu honek {span}.",
     "_ai": true,
@@ -55363,6 +55398,11 @@
     "value": "Byteak zenbatu aurreko {n} pakete Byteak eta Aireko denbora kanpo geratzen dira.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pakete jaso ditu errepikagailu honek igorlearengandik zuzenean {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} pakete birbidali ditu errepikagailu honek {span}.",
@@ -56633,6 +56673,11 @@
     "value": "{where}, azken {window}",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, zuzenean {name}(e)ra: {messages} eta {adverts} {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, {name} bidez: {messages} eta {adverts} {span}.",

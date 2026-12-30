@@ -12394,6 +12394,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Ón seoltóir féin, gan léim ar bith",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Ón bhfoireann taobh thiar den anailíseoir seo",
     "_ai": true,
@@ -13378,6 +13383,16 @@
     "value": "Cloiste go díreach ag",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard directly by this node": {
+    "value": "Cloiste go díreach ag an nód seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Cloiste go díreach ag an athsheoltóir seo",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Cloiste go díreach ag {name}",
@@ -26324,6 +26339,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Paicéid a chuala ceann de na breathnóirí seo gan athsheoltóir eatarthu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Paicéid a shroich an breathnóir briste, in aghaidh an lae, {from} go {to}.",
     "_ai": true,
@@ -26333,6 +26353,11 @@
     "value": "Paicéid a shroich an breathnóir briste, in aghaidh na huaire, {from} go {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Paicéid a chuala an breathnóir seo gan athsheoltóir eatarthu.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Paicéid a stop scagaire an bhreathnóra, in aghaidh an lae, {from} go {to}.",
@@ -42254,6 +42279,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Níl ar eolas againn ach na paicéid a d'athsheol sé ina dhiaidh sin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Ní thaispeánaimid ach paicéid nuair atáimid cinnte gurbh é an t-athsheoltóir seo a bhí ann.",
     "_ai": true,
@@ -55329,6 +55359,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} phaicéad in {span} a fuair an t-athsheoltóir seo ón seoltóir féin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} phaicéad in {span} a d'athsheol an t-athsheoltóir seo.",
     "_ai": true,
@@ -55363,6 +55398,11 @@
     "value": "Tá {n} paicéad ó sular comhaireadh bearta fágtha amach as Bearta agus Am craolta.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paicéad in {span} a fuair an t-athsheoltóir seo ón seoltóir féin.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} paicéad in {span} a d'athsheol an t-athsheoltóir seo.",
@@ -56633,6 +56673,11 @@
     "value": "{where}, na {window} deiridh",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, díreach chuig {name}: {messages} agus {adverts} in {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, trí {name}: {messages} agus {adverts} in {span}.",

@@ -12424,6 +12424,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "De l'expéditeur lui-même, zéro saut",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "De la part de l'équipe derrière cet analyseur",
     "_ai": true,
@@ -13408,6 +13413,16 @@
     "value": "Entendu directement par",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Entendus directement par ce nœud",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Entendus directement par ce répéteur",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Entendu directement par {name}",
@@ -26379,6 +26394,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Paquets que l'un de ces observateurs a entendus sans répéteur intermédiaire.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Paquets arrivés endommagés chez l'observateur, par jour, du {from} au {to}.",
     "_ai": true,
@@ -26388,6 +26408,11 @@
     "value": "Paquets arrivés corrompus chez l'observateur, par heure, du {from} au {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Paquets que cet observateur a entendus sans répéteur intermédiaire.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Paquets bloqués par le filtre de l'observateur, par jour, du {from} au {to}.",
@@ -42339,6 +42364,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Nous ne connaissons que les paquets qu'il a relayés ensuite.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Nous montrons seulement les paquets pour lesquels il est certain que c'était ce répéteur.",
     "_ai": true,
@@ -55414,6 +55444,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paquet que ce répéteur a reçu de l'expéditeur lui-même sur {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} paquet relayé par ce répéteur sur {span}.",
     "_ai": true,
@@ -55448,6 +55483,11 @@
     "value": "{n} paquets d'avant le comptage des octets sont exclus d'Octets et de Temps d'antenne.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paquets que ce répéteur a reçus de l'expéditeur lui-même sur {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} paquets relayés par ce répéteur sur {span}.",
@@ -56718,6 +56758,11 @@
     "value": "{where}, derniers {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, directement vers {name} : {messages} et {adverts} sur {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, via {name} : {messages} et {adverts} sur {span}.",
