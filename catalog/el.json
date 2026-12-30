@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Από τον ίδιο τον αποστολέα, κανένα άλμα",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Από την ομάδα πίσω από αυτόν τον analyser",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Ακούστηκε άμεσα από",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Ακούστηκαν απευθείας από αυτόν τον κόμβο",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Ακούστηκαν απευθείας από αυτόν τον αναμεταδότη",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Ακούστηκε απευθείας από {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Πακέτα που ένας από αυτούς τους παρατηρητές άκουσε χωρίς αναμεταδότη ενδιάμεσα.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Πακέτα που έφτασαν χαλασμένα στον παρατηρητή, ανά ημέρα, {from} έως {to}.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Πακέτα που έφτασαν χαλασμένα στον παρατηρητή, ανά ώρα, {from} έως {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Πακέτα που αυτός ο παρατηρητής άκουσε χωρίς αναμεταδότη ενδιάμεσα.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Πακέτα που σταμάτησε το φίλτρο του παρατηρητή, ανά ημέρα, {from} έως {to}.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Γνωρίζουμε μόνο τα πακέτα που αναμετέδωσε στη συνέχεια.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Δείχνουμε μόνο πακέτα για τα οποία είναι βέβαιο ότι ήταν αυτός ο αναμεταδότης.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} πακέτο σε {span} που αυτός ο αναμεταδότης έλαβε από τον ίδιο τον αποστολέα.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} πακέτο σε {span} που αναμετέδωσε αυτός ο αναμεταδότης.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} πακέτα από πριν μετρηθούν τα bytes λείπουν από τα Bytes και τον Χρόνο εκπομπής.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} πακέτα σε {span} που αυτός ο αναμεταδότης έλαβε από τον ίδιο τον αποστολέα.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} πακέτα σε {span} που αναμετέδωσε αυτός ο αναμεταδότης.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, τελευταίες {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, απευθείας στον {name}: {messages} και {adverts} σε {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, μέσω {name}: {messages} και {adverts} σε {span}.",

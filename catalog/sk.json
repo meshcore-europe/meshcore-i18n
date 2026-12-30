@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Od samotného odosielateľa, nula skokov",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Od tímu za týmto analyzátorom",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Priamo počul",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Počuté priamo týmto uzlom",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Počuté priamo týmto repeaterom",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Priamo zachytil {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Pakety, ktoré niektorý z týchto observerov počul bez repeatera medzi tým.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Pakety, ktoré prišli k observeru poškodené, za deň, od {from} do {to}.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Pakety, ktoré k observeru dorazili poškodené, po hodinách, {from} až {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Pakety, ktoré tento observer počul bez repeatera medzi tým.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Pakety, ktoré zastavil filter observera, za deň, od {from} do {to}.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Poznáme len pakety, ktoré potom preposlal.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Ukazujeme len pakety, pri ktorých je isté, že to bol tento repeater.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paket, ktorý tento repeater dostal za {span} od samotného odosielateľa.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} paket, ktorý tento repeater preposlal za {span}.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} paketov spred začiatku počítania bajtov nie je v Bajtoch ani vo Vysielacom čase.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "Pakety, ktoré tento repeater dostal za {span} od samotného odosielateľa: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "Pakety, ktoré tento repeater preposlal za {span}: {n}.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, posledných {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, priamo k {name}: {messages} a {adverts} za {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, cez {name}: {messages} a {adverts} za {span}.",

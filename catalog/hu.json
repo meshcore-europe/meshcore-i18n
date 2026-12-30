@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Magától a feladótól, nulla ugrás",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Az analizátor mögötti csapattól",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Közvetlenül hallotta",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Ez a csomópont közvetlenül hallotta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Ez az átjátszó közvetlenül hallotta",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Közvetlenül hallotta: {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Olyan csomagok, amelyeket e megfigyelők egyike átjátszó közbeiktatása nélkül hallott.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Sérülten a megfigyelőhöz érkezett csomagok naponta, {from} és {to} között.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Hibásan érkezett csomagok a megfigyelőnél, óránként, {from} és {to} között.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Olyan csomagok, amelyeket ez a megfigyelő átjátszó közbeiktatása nélkül hallott.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "A megfigyelő szűrője által megállított csomagok naponta, {from} és {to} között.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Csak azokat a csomagokat ismerjük, amelyeket utána továbbított.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Csak olyan csomagokat mutatunk, amelyeknél biztos, hogy ez az átjátszó volt.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} csomag, amelyet ez az átjátszó magától a feladótól kapott, {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} csomag, amelyet ez az átjátszó továbbított, {span}.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} csomag abból az időből, amikor a bájtokat még nem számoltuk, kimarad a Bájtok és az Adásidő nézetből.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} csomag, amelyet ez az átjátszó magától a feladótól kapott, {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} csomag, amelyet ez az átjátszó továbbított, {span}.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, utolsó {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, közvetlenül ide: {name}: {messages} és {adverts}, {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, ezen át: {name}: {messages} és {adverts}, {span}.",

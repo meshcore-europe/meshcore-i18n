@@ -12394,6 +12394,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Gan yr anfonwr ei hun, dim un naid",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Gan y tîm y tu ôl i'r dadansoddwr hwn",
     "_ai": true,
@@ -13378,6 +13383,16 @@
     "value": "Clywyd yn uniongyrchol gan",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Heard directly by this node": {
+    "value": "Wedi'u clywed yn uniongyrchol gan y nod hwn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Wedi'u clywed yn uniongyrchol gan yr ailadroddydd hwn",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Clywyd yn uniongyrchol gan {name}",
@@ -26329,6 +26344,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Pecynnau a glywodd un o'r arsylwyr hyn heb ailadroddydd yn y canol.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Pecynnau a gyrhaeddodd yr arsylwr wedi torri, y dydd, {from} i {to}.",
     "_ai": true,
@@ -26338,6 +26358,11 @@
     "value": "Pecynnau a gyrhaeddodd yr arsylwr wedi torri, fesul awr, {from} i {to}.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Pecynnau a glywodd yr arsylwr hwn heb ailadroddydd yn y canol.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Pecynnau a ataliodd hidlydd yr arsylwr, y dydd, {from} i {to}.",
@@ -42259,6 +42284,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Dim ond y pecynnau a ail-drosglwyddodd wedyn sy'n hysbys i ni.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Dim ond pecynnau lle rydym yn siŵr mai'r ailadroddydd hwn oedd e sy'n cael eu dangos.",
     "_ai": true,
@@ -55334,6 +55364,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pecyn yn {span} a gafodd yr ailadroddydd hwn gan yr anfonwr ei hun.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} pecyn yn {span} a ail-drosglwyddwyd gan yr ailadroddydd hwn.",
     "_ai": true,
@@ -55368,6 +55403,11 @@
     "value": "Mae {n} pecyn o'r cyfnod cyn cyfrif beitiau wedi'u gadael allan o Beitiau ac Amser darlledu.",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pecyn yn {span} a gafodd yr ailadroddydd hwn gan yr anfonwr ei hun.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} pecyn yn {span} a ail-drosglwyddwyd gan yr ailadroddydd hwn.",
@@ -56638,6 +56678,11 @@
     "value": "{where}, y {window} diwethaf",
     "_ai": true,
     "_seeded": "2026-12-24"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, yn syth i {name}: {messages} a {adverts} yn {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, drwy {name}: {messages} a {adverts} yn {span}.",

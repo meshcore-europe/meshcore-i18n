@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Lähettäjältä itseltään, nolla hyppyä",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Tämän analysaattorin tiimiltä",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Kuuli suoraan",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Tämän solmun suoraan kuulemat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Tämän toistimen suoraan kuulemat",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Kuuli suoraan: {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Paketit, jotka jokin näistä tarkkailijoista kuuli ilman välissä olevaa toistinta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Rikkinäisinä tarkkailijalle tulleet paketit, päivittäin, {from}–{to}.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Rikkinäisinä tarkkailijalle tulleet paketit tunneittain, {from}–{to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Paketit, jotka tämä tarkkailija kuuli ilman välissä olevaa toistinta.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Tarkkailijan suodattimen pysäyttämät paketit, päivittäin, {from}–{to}.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Tiedämme vain paketit, jotka se välitti sen jälkeen.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Näytämme vain paketit, joista on varmaa, että välittäjä oli tämä toistin.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paketti ajalta {span}, jonka tämä toistin sai lähettäjältä itseltään.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} tämän toistimen välittämä paketti ajalta {span}.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} pakettia ajalta ennen tavujen laskentaa on jätetty pois Tavuista ja Lähetysajasta.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pakettia ajalta {span}, jotka tämä toistin sai lähettäjältä itseltään.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} tämän toistimen välittämää pakettia ajalta {span}.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, viimeiset {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, suoraan kohteeseen {name}: {messages} ja {adverts} ajalta {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, kautta: {name}: {messages} ja {adverts} ajalta {span}.",

@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Od samog pošiljatelja, nula skokova",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Od tima koji stoji iza ovog analizatora",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Izravno čuli",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Izravno čuo ovaj čvor",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Izravno čuo ovaj repetitor",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Izravno čuo {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Paketi koje je jedan od ovih observera čuo bez repetitora između.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Paketi koji su do observera stigli oštećeni, po danu, od {from} do {to}.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Paketi koji su do observera stigli oštećeni, po satu, {from} do {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Paketi koje je ovaj observer čuo bez repetitora između.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Paketi koje je zaustavio filtar observera, po danu, od {from} do {to}.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Znamo samo za pakete koje je nakon toga prenio.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Prikazujemo samo pakete za koje je sigurno da je to bio ovaj repetitor.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paket koji je ovaj repetitor za {span} dobio od samog pošiljatelja.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} paket koji je ovaj repetitor prenio za {span}.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} paketa od prije brojanja bajtova izostavljeno je iz Bajtova i Vremena emitiranja.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "Paketi koje je ovaj repetitor za {span} dobio od samog pošiljatelja: {n}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "Paketi koje je ovaj repetitor prenio za {span}: {n}.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, zadnjih {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, izravno do {name}: {messages} i {adverts} za {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, preko {name}: {messages} i {adverts} za {span}.",

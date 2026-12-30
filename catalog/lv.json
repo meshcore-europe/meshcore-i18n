@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "No paša sūtītāja, nulle lēcienu",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "No komandas, kas veido šo analizatoru",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Tieši dzirdēja",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Šis mezgls dzirdēja tieši",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Šis retranslators dzirdēja tieši",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Tieši dzirdēja {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Paketes, ko viens no šiem novērotājiem uztvēra bez neviena retranslatora starpā.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Paketes, kas novērotāju sasniedza bojātas, pa dienām, no {from} līdz {to}.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Paketes, kas novērotāju sasniedza bojātas, pa stundām, {from} līdz {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Paketes, ko šis novērotājs uztvēra bez neviena retranslatora starpā.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Paketes, ko novērotāja filtrs apturēja, pa dienām, no {from} līdz {to}.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Mēs zinām tikai par paketēm, ko tas pēc tam pārsūtīja.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Rādām tikai paketes, par kurām ir droši zināms, ka tas bija šis retranslators.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pakete laikā {span}, ko šis retranslators saņēma no paša sūtītāja.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} pakete laikā {span}, ko šis retranslators pārsūtīja.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} paketes no laika pirms baitu skaitīšanas nav iekļautas sadaļās Baiti un Ētera laiks.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} paketes laikā {span}, ko šis retranslators saņēma no paša sūtītāja.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} paketes laikā {span}, ko šis retranslators pārsūtīja.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, pēdējās {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, tieši uz {name}: {messages} un {adverts} laikā {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, caur {name}: {messages} un {adverts} laikā {span}.",

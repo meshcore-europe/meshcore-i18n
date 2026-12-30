@@ -12399,6 +12399,11 @@
     "_ai": true,
     "_seeded": "2026-12-24"
   },
+  "From the sender itself, zero hops": {
+    "value": "Fra afsenderen selv, nul hop",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "From the team behind this analyser": {
     "value": "Fra teamet bag denne analyser",
     "_ai": true,
@@ -13383,6 +13388,16 @@
     "value": "Hørt direkte af",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Heard directly by this node": {
+    "value": "Hørt direkte af denne node",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
+  "Heard directly by this repeater": {
+    "value": "Hørt direkte af denne repeater",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Heard directly by {name}": {
     "value": "Hørt direkte af {name}",
@@ -26334,6 +26349,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Packets that one of these observers heard with no repeater in between.": {
+    "value": "Pakker, som en af disse observere hørte uden en repeater imellem.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "Packets that reached the observer broken, per day, {from} to {to}.": {
     "value": "Pakker, der nåede observeren i stykker, per dag, {from} til {to}.",
     "_ai": true,
@@ -26343,6 +26363,11 @@
     "value": "Pakker, der nåede observeren ødelagt, pr. time, {from} til {to}.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Packets that this observer heard with no repeater in between.": {
+    "value": "Pakker, som denne observer hørte uden en repeater imellem.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "Packets the filter of the observer stopped, per day, {from} to {to}.": {
     "value": "Pakker, som observerens filter stoppede, per dag, {from} til {to}.",
@@ -42264,6 +42289,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "We only know the packets it passed on after that.": {
+    "value": "Vi kender kun de pakker, den sendte videre bagefter.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "We only show packets when we are sure it was this repeater.": {
     "value": "Vi viser kun pakker, hvor det er sikkert, at det var denne repeater.",
     "_ai": true,
@@ -55339,6 +55369,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "{n} packet in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pakke i {span}, som denne repeater fik fra afsenderen selv.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
+  },
   "{n} packet in {span} that this repeater passed on.": {
     "value": "{n} pakke i {span}, som denne repeater videresendte.",
     "_ai": true,
@@ -55373,6 +55408,11 @@
     "value": "{n} pakker fra før bytes blev talt, er udeladt af Bytes og Sendetid.",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{n} packets in {span} that this repeater got from the sender itself.": {
+    "value": "{n} pakker i {span}, som denne repeater fik fra afsenderen selv.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{n} packets in {span} that this repeater passed on.": {
     "value": "{n} pakker i {span}, som denne repeater videresendte.",
@@ -56643,6 +56683,11 @@
     "value": "{where}, seneste {window}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{where}, straight to {name}: {messages} and {adverts} in {span}.": {
+    "value": "{where}, direkte til {name}: {messages} og {adverts} i {span}.",
+    "_ai": true,
+    "_seeded": "2026-12-30"
   },
   "{where}, via {name}: {messages} and {adverts} in {span}.": {
     "value": "{where}, via {name}: {messages} og {adverts} i {span}.",
