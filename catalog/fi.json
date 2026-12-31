@@ -9009,6 +9009,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "Direction: 1 cell to go": {
+    "value": "Suunta: vielä 1 solu",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
+  "Direction: {n} cells to go": {
+    "value": "Suunta: vielä {n} solua",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "Directions": {
     "value": "Suunnat",
     "_ai": true,
@@ -12908,6 +12918,11 @@
     "value": "Seuraa livenä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Go on, best around it": {
+    "value": "Jatka matkaa, mieluiten sen ympäri",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "Go to Discord": {
     "value": "Siirry Discordiin",
@@ -28033,6 +28048,11 @@
     "value": "Yksityinen, salaus puretaan vain selaimessasi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "Probably further": {
+    "value": "Luultavasti kauempana",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "Probably sent near {name}": {
     "value": "Todennäköisesti lähetetty lähellä: {name}",
@@ -44414,6 +44434,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "You are close": {
+    "value": "Olet lähellä",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "You are close to {name}": {
     "value": "Olet lähellä kohdetta {name}",
     "_ai": true,
@@ -46054,6 +46079,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "ahead to the left": {
+    "value": "edessä vasemmalla",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
+  "ahead to the right": {
+    "value": "edessä oikealla",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "air pressure": {
     "value": "ilmanpaine",
     "_ai": true,
@@ -46339,6 +46374,16 @@
     "_ai": true,
     "_seeded": "2026-12-28"
   },
+  "back to the left": {
+    "value": "takana vasemmalla",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
+  "back to the right": {
+    "value": "takana oikealla",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "back {v} dB": {
     "value": "paluu {v} dB",
     "_ai": true,
@@ -46383,6 +46428,11 @@
     "value": "tarkkailijoita jäljessä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "behind you": {
+    "value": "takanasi",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "below {v} dB: drops": {
     "value": "alle {v} dB: katkeaa",
@@ -46998,6 +47048,11 @@
     "value": "itä",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "east\u0004nx_mapper_dir_e": {
+    "value": "itä",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "edge score: {score}": {
     "value": "yhteyden pisteet: {score}",
@@ -48034,6 +48089,11 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "inside a circle {m} m across": {
+    "value": "ympyrässä, jonka leveys on {m} m",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "invalid": {
     "value": "virheellinen",
     "_ai": true,
@@ -49044,15 +49104,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "north\u0004nx_mapper_dir_n": {
+    "value": "pohjoinen",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "north-east": {
     "value": "koillinen",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "north-east\u0004nx_mapper_dir_ne": {
+    "value": "koillinen",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "north-west": {
     "value": "luode",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "north-west\u0004nx_mapper_dir_nw": {
+    "value": "luode",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "not asked": {
     "value": "ei pyydetty",
@@ -50924,15 +50999,30 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "south\u0004nx_mapper_dir_s": {
+    "value": "etelä",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "south-east": {
     "value": "kaakko",
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "south-east\u0004nx_mapper_dir_se": {
+    "value": "kaakko",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "south-west": {
     "value": "lounas",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "south-west\u0004nx_mapper_dir_sw": {
+    "value": "lounas",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "spot": {
     "value": "kohta",
@@ -51023,6 +51113,11 @@
     "value": "pysähtyy",
     "_ai": true,
     "_seeded": "2026-12-29"
+  },
+  "straight ahead": {
+    "value": "suoraan edessä",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "strong": {
     "value": "vahva",
@@ -51544,6 +51639,16 @@
     "_ai": true,
     "_seeded": "2026-12-23"
   },
+  "to the left": {
+    "value": "vasemmalla",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
+  "to the right": {
+    "value": "oikealla",
+    "_ai": true,
+    "_seeded": "2026-12-31"
+  },
   "to {name}": {
     "value": "kohteeseen {name}",
     "_ai": true,
@@ -51883,6 +51988,11 @@
     "value": "länsi",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "west\u0004nx_mapper_dir_w": {
+    "value": "länsi",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "west,south,east,north": {
     "value": "länsi,etelä,itä,pohjoinen",
@@ -52513,6 +52623,11 @@
     "value": "{deg}° {dir}",
     "_ai": true,
     "_seeded": "2026-12-23"
+  },
+  "{dist}, {dir}": {
+    "value": "{dist}, {dir}",
+    "_ai": true,
+    "_seeded": "2026-12-31"
   },
   "{done} of {n} steps done": {
     "value": "{done}/{n} vaihetta tehty",
